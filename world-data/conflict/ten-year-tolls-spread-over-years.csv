@@ -1,384 +1,384 @@
-code_of_government,place_of_deaths,what,kind,source,best_estimate,share_2016,share_2017,share_2018,share_2019,share_2020,share_2021,share_2022,share_2023,share_2024,share_2025
-CAF,Central African Republic,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4878,0.0439,0.2372,0.0863,0.0732,0.0539,0.1857,0.1388,0.0793,0.0472,0.0545
-CAF,Central African Republic,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2263,0.2095,0.3129,0.0981,0.0663,0.0159,0.0769,0.0424,0.0172,0.1184,0.0424
-PSE,Palestine,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),62626,0.0001,0.0,0.001,0.0012,0.0001,0.0041,0.0015,0.4181,0.3432,0.2306
-PSE,Palestine,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),223,0.0224,0.009,0.0493,0.0135,0.009,0.0314,0.0135,0.2422,0.2242,0.3857
-SSD,South Sudan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),7344,0.1454,0.1385,0.1409,0.0714,0.098,0.1151,0.0882,0.0253,0.0896,0.0876
-SSD,South Sudan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1063,0.2211,0.2389,0.1825,0.111,0.0263,0.0433,0.0875,0.0357,0.0367,0.0169
-SYR,Syria,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),138526,0.3817,0.2711,0.1511,0.0798,0.0404,0.0134,0.0114,0.0155,0.0249,0.0106
-SYR,Syria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5463,0.1856,0.1796,0.1461,0.032,0.0187,0.0167,0.0168,0.0103,0.0309,0.3634
-UKR,Ukraine,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),359815,0.0019,0.0012,0.0007,0.0009,0.0005,0.0006,0.2765,0.2116,0.255,0.251
-UKR,Ukraine,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1484,0.0,0.0,0.0,0.0,0.0,0.0,0.7628,0.2109,0.0115,0.0148
-YEM,Yemen,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),52850,0.0789,0.0693,0.0956,0.0571,0.1271,0.4433,0.0605,0.0175,0.019,0.0316
-YEM,Yemen,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),209,0.0144,0.0191,0.0096,0.0096,0.2488,0.1675,0.1244,0.0574,0.1292,0.2201
-ETH,Ethiopia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),320432,0.0007,0.001,0.0016,0.0009,0.0671,0.3892,0.5094,0.006,0.0097,0.0145
-ETH,Ethiopia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),12694,0.0237,0.0136,0.0147,0.0114,0.2309,0.3786,0.1413,0.0369,0.0839,0.0649
-AFG,Afghanistan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),152633,0.1223,0.1274,0.1725,0.1969,0.1342,0.2345,0.0066,0.0018,0.0017,0.002
-AFG,Afghanistan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3447,0.1033,0.0995,0.163,0.1108,0.1001,0.1706,0.1865,0.0316,0.027,0.0075
-SDN,Sudan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),34897,0.0444,0.0138,0.0102,0.0062,0.0162,0.0217,0.0382,0.3568,0.1372,0.3553
-SDN,Sudan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),68458,0.0066,0.001,0.0011,0.0032,0.0009,0.0015,0.0011,0.0339,0.0338,0.917
-NGA,Nigeria,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),29130,0.1139,0.0979,0.093,0.0718,0.0905,0.1038,0.0885,0.1282,0.0959,0.1165
-NGA,Nigeria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4973,0.1275,0.149,0.1078,0.0782,0.0975,0.042,0.079,0.0835,0.082,0.1534
-SOM,Somalia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),26082,0.0761,0.0754,0.091,0.0812,0.0777,0.0835,0.1167,0.16,0.0901,0.1483
-SOM,Somalia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),817,0.1089,0.1273,0.164,0.1236,0.1138,0.1126,0.0869,0.0514,0.1077,0.0037
-BFA,Burkina Faso,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),14761,0.0,0.0012,0.007,0.0256,0.045,0.0727,0.1456,0.3376,0.1503,0.215
-BFA,Burkina Faso,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),7139,0.0036,0.005,0.0129,0.1216,0.0705,0.0539,0.0794,0.1908,0.2846,0.1776
-LBY,Libya,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),6589,0.3541,0.1662,0.1008,0.2706,0.104,0.0018,0.002,0.0003,0.0003,0.0
-LBY,Libya,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),31,0.5161,0.0323,0.1935,0.0968,0.1613,0.0,0.0,0.0,0.0,0.0
-LBN,Lebanon,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),5179,0.0098,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.8378,0.067
-LBN,Lebanon,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-MEX,Mexico,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),106276,0.0405,0.0914,0.1056,0.0986,0.1263,0.1418,0.1173,0.1021,0.1027,0.0736
-MEX,Mexico,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),437,0.0046,0.0206,0.0526,0.016,0.0252,0.1281,0.1968,0.1098,0.27,0.1762
-AZE,Azerbaijan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),8352,0.0164,0.0043,0.0019,0.0011,0.9013,0.0036,0.0184,0.0529,0.0,0.0
-MLI,Mali,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),10946,0.0153,0.0511,0.0667,0.0705,0.0942,0.0978,0.2005,0.1474,0.1171,0.1393
-MLI,Mali,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5034,0.006,0.0105,0.1095,0.0904,0.1017,0.0429,0.2902,0.1003,0.123,0.1255
-IRQ,Iraq,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),25846,0.3726,0.3965,0.0501,0.0319,0.035,0.0338,0.0397,0.0187,0.0167,0.0051
-IRQ,Iraq,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4205,0.5715,0.2828,0.0414,0.0411,0.0133,0.0364,0.0033,0.0069,0.0021,0.0012
-COD,Democratic Republic of Congo,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),24574,0.0619,0.1823,0.1072,0.0625,0.0795,0.0601,0.103,0.0657,0.0609,0.2168
-COD,Democratic Republic of Congo,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),21938,0.0304,0.0684,0.0233,0.0452,0.0935,0.1032,0.1545,0.1262,0.18,0.1752
-HTI,Haiti,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1850,0.0,0.0,0.0,0.0,0.0,0.0281,0.0708,0.0411,0.2054,0.6546
-HTI,Haiti,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3012,0.0,0.0027,0.0236,0.0003,0.0561,0.0292,0.0349,0.1262,0.3164,0.4107
-MMR,Myanmar,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),11592,0.0109,0.0458,0.0102,0.0486,0.017,0.0926,0.1776,0.2126,0.2029,0.1819
-MMR,Myanmar,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4730,0.0121,0.3941,0.0008,0.0051,0.0021,0.1497,0.1484,0.1288,0.115,0.044
-NER,Niger,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4656,0.0588,0.0503,0.0226,0.0644,0.1153,0.1211,0.122,0.0769,0.2131,0.1555
-NER,Niger,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2005,0.0125,0.007,0.0379,0.0768,0.1411,0.2823,0.0479,0.0773,0.1212,0.196
-VEN,Venezuela,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),17,0.0,0.0,0.0,0.0,0.0,0.4706,0.5294,0.0,0.0,0.0
-VEN,Venezuela,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),390,0.1538,0.1949,0.241,0.2128,0.0128,0.0308,0.0769,0.041,0.0308,0.0051
-CMR,Cameroon,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4278,0.0432,0.0428,0.1872,0.1685,0.1031,0.1489,0.0972,0.0877,0.0647,0.0566
-CMR,Cameroon,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2224,0.1376,0.1021,0.0953,0.0661,0.1578,0.0854,0.1129,0.1183,0.0647,0.0598
-MOZ,Mozambique,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3340,0.0165,0.0,0.0153,0.0871,0.2811,0.2596,0.124,0.0617,0.0587,0.0961
-MOZ,Mozambique,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3177,0.0041,0.0009,0.0378,0.0963,0.2166,0.3308,0.0988,0.0211,0.1026,0.091
-ISR,Israel,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),788,0.0,0.0266,0.0038,0.0025,0.0038,0.019,0.0051,0.7982,0.099,0.0419
-ISR,Israel,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),673,0.0,0.0,0.0,0.0,0.0015,0.0015,0.0,0.9881,0.0015,0.0074
-TCD,Chad,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1886,0.0117,0.0467,0.0795,0.1172,0.1172,0.342,0.0541,0.0562,0.0949,0.0806
-TCD,Chad,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),177,0.0226,0.0169,0.1017,0.2373,0.1582,0.1243,0.0734,0.0508,0.0904,0.1243
-PHL,Philippines,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4406,0.1269,0.3693,0.0953,0.071,0.0792,0.0663,0.0547,0.0556,0.0445,0.0372
-PHL,Philippines,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),329,0.1733,0.2614,0.0486,0.155,0.0821,0.0547,0.0213,0.0729,0.0304,0.1003
-SLV,El Salvador,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),13,0.8462,0.0,0.0,0.0,0.0,0.1538,0.0,0.0,0.0,0.0
-SLV,El Salvador,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),108,0.0,0.0556,0.0,0.0185,0.0,0.1111,0.8148,0.0,0.0,0.0
-RUS,Russia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),15368,0.005,0.0034,0.0021,0.0017,0.0021,0.0001,0.0044,0.0133,0.6796,0.2883
-RUS,Russia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),156,0.0064,0.0,0.0385,0.0,0.0064,0.0,0.0,0.0,0.9359,0.0128
-IRN,Iran,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2011,0.0343,0.0288,0.0453,0.0303,0.1089,0.0278,0.0199,0.0199,0.0636,0.6211
-IRN,Iran,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),634,0.0,0.0,0.0016,0.3975,0.0426,0.041,0.3328,0.0047,0.1498,0.03
-ECU,Ecuador,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1738,0.0,0.0,0.0,0.0012,0.0063,0.1674,0.0656,0.3107,0.1962,0.2526
-ECU,Ecuador,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
-BRA,Brazil,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),18721,0.008,0.163,0.1417,0.0899,0.1409,0.1376,0.0836,0.1231,0.0835,0.0287
-BRA,Brazil,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),711,0.0098,0.0141,0.0141,0.0675,0.0478,0.1195,0.2053,0.2489,0.1589,0.1139
-SAU,Saudi Arabia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),201,0.597,0.2239,0.0547,0.0249,0.0,0.0299,0.0,0.0448,0.0,0.0249
-SAU,Saudi Arabia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),6,0.8333,0.0,0.0,0.1667,0.0,0.0,0.0,0.0,0.0,0.0
-COL,Colombia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2253,0.0155,0.0324,0.0985,0.0741,0.0222,0.0648,0.0923,0.103,0.213,0.2841
-COL,Colombia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1914,0.0261,0.0773,0.0993,0.0423,0.0873,0.0846,0.0799,0.1625,0.1599,0.1808
-ARM,Armenia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),201,0.0199,0.0,0.005,0.01,0.0498,0.0498,0.7662,0.0995,0.0,0.0
-BDI,Burundi,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),238,0.0336,0.021,0.0294,0.0672,0.2647,0.1008,0.042,0.3613,0.0798,0.0
-BDI,Burundi,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),620,0.1371,0.0613,0.1758,0.0952,0.1323,0.0919,0.0613,0.0629,0.0823,0.1
-SWZ,Eswatini,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),57,0.0,0.0,0.0,0.0175,0.0351,0.8421,0.0351,0.0526,0.0,0.0175
-PAK,Pakistan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),9501,0.0854,0.0754,0.0266,0.0281,0.0417,0.0448,0.0674,0.1142,0.1896,0.3269
-PAK,Pakistan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1418,0.2038,0.1721,0.1622,0.0205,0.0106,0.0226,0.0621,0.0691,0.1185,0.1587
-EGY,Egypt,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3056,0.1204,0.1626,0.2225,0.2084,0.1724,0.0366,0.0756,0.0003,0.0,0.001
-EGY,Egypt,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),522,0.069,0.7759,0.023,0.0517,0.0383,0.023,0.0096,0.0096,0.0,0.0
-PNG,Papua New Guinea,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),391,0.0,0.0,0.0,0.0767,0.0,0.1432,0.266,0.1688,0.266,0.0793
-PNG,Papua New Guinea,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),37,0.0,0.0,0.0,0.0,0.0,0.0,0.1351,0.027,0.8378,0.0
-CRI,Costa Rica,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),212,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0613,0.2689,0.6698
-TUR,Turkey,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3237,0.4464,0.1297,0.1421,0.0942,0.067,0.0423,0.0309,0.0327,0.0114,0.0031
-TUR,Turkey,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),205,0.5854,0.2293,0.0,0.0439,0.0634,0.0,0.0341,0.0098,0.0293,0.0049
-TGO,Togo,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),178,0.0,0.0,0.0,0.0,0.0,0.0,0.191,0.1629,0.2584,0.3876
-TGO,Togo,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),98,0.0,0.0,0.0,0.0102,0.0,0.0,0.2857,0.4796,0.2245,0.0
-KEN,Kenya,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1228,0.0765,0.1254,0.1034,0.1287,0.0985,0.101,0.0627,0.1645,0.0822,0.057
-KEN,Kenya,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),285,0.1263,0.2596,0.1298,0.1053,0.1053,0.0386,0.0842,0.0772,0.0386,0.0351
-BEN,Benin,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),296,0.0,0.0,0.0,0.0,0.0034,0.0372,0.1014,0.0946,0.2601,0.5034
-BEN,Benin,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),38,0.0,0.0,0.0,0.0263,0.0,0.0,0.0,0.4737,0.2105,0.2895
-HND,Honduras,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),166,0.0602,0.0,0.006,0.2169,0.006,0.0301,0.006,0.6145,0.0361,0.0241
-HND,Honduras,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),80,0.0375,0.0125,0.0375,0.15,0.0,0.075,0.0875,0.3,0.3,0.0
-TJK,Tajikistan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),208,0.0,0.0,0.25,0.2548,0.0,0.0769,0.4183,0.0,0.0,0.0
-TJK,Tajikistan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-TZA,Tanzania,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),41,0.0,0.0,0.0,0.0,0.6098,0.3415,0.0488,0.0,0.0,0.0
-TZA,Tanzania,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1058,0.0,0.0009,0.0009,0.0076,0.018,0.0113,0.0019,0.0,0.0057,0.9537
-JAM,Jamaica,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),51,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
-COG,Congo,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),96,0.7604,0.2083,0.0,0.0,0.0,0.0,0.0312,0.0,0.0,0.0
-KGZ,Kyrgyzstan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),103,0.0,0.0,0.0,0.0,0.0,0.3883,0.6117,0.0,0.0,0.0
-KGZ,Kyrgyzstan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
-TUN,Tunisia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),183,0.4809,0.082,0.1311,0.1093,0.0656,0.0984,0.0164,0.0164,0.0,0.0
-TUN,Tunisia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-CHN,China,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),7,0.0,0.8571,0.0,0.0,0.0,0.0,0.0,0.1429,0.0,0.0
-BGD,Bangladesh,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),511,0.0802,0.092,0.0489,0.0059,0.0059,0.002,0.0117,0.0059,0.7182,0.0294
-BGD,Bangladesh,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),94,0.3404,0.0106,0.0319,0.0,0.0213,0.0106,0.0745,0.0957,0.3936,0.0213
-LKA,Sri Lanka,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),256,0.0,0.0039,0.0,0.9961,0.0,0.0,0.0,0.0,0.0,0.0
-KHM,Cambodia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),175,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
-ERI,Eritrea,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),29,0.8621,0.0,0.0,0.0,0.0,0.0,0.1379,0.0,0.0,0.0
-GTM,Guatemala,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),65,0.0769,0.0,0.0,0.0,0.0,0.0,0.1846,0.2154,0.1538,0.3692
-GTM,Guatemala,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),77,0.026,0.0909,0.0519,0.013,0.0,0.013,0.0909,0.1169,0.4156,0.1818
-DJI,Djibouti,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),9,0.0,0.0,0.6667,0.0,0.0,0.3333,0.0,0.0,0.0,0.0
-THA,Thailand,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),474,0.1055,0.0907,0.0759,0.116,0.097,0.0802,0.0612,0.0633,0.0717,0.2384
-THA,Thailand,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),82,0.2317,0.0854,0.3049,0.061,0.0122,0.0366,0.0854,0.0122,0.061,0.1098
-RWA,Rwanda,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),48,0.0,0.0,0.1875,0.3958,0.0,0.1458,0.125,0.0,0.0208,0.125
-RWA,Rwanda,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),48,0.5625,0.2083,0.1875,0.0,0.0,0.0,0.0417,0.0,0.0,0.0
-AGO,Angola,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),167,0.1497,0.1497,0.006,0.1497,0.1257,0.0,0.1198,0.0,0.1497,0.1497
-AGO,Angola,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),48,0.0208,0.0208,0.4792,0.0208,0.1667,0.2708,0.0208,0.0,0.0,0.0
-DZA,Algeria,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),277,0.3213,0.278,0.1191,0.0505,0.1011,0.065,0.0505,0.0036,0.0108,0.0
-DZA,Algeria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.6667,0.3333,0.0,0.0,0.0,0.0,0.0,0.0
-JOR,Jordan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),40,0.925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.075,0.0
-GHA,Ghana,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),159,0.0,0.0,0.0,0.0,0.0,0.0,0.1006,0.0943,0.1887,0.6164
-IND,India,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),5538,0.1166,0.1224,0.1515,0.1092,0.1172,0.0829,0.058,0.0601,0.0845,0.0975
-IND,India,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1007,0.1152,0.1678,0.1122,0.1281,0.1053,0.0616,0.0715,0.0725,0.0834,0.0824
-ARG,Argentina,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),209,0.0,0.0,0.0,0.0,0.0,0.0,0.6603,0.0,0.1244,0.2153
-GIN,Guinea,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),50,0.0,0.0,0.0,0.0,0.98,0.02,0.0,0.0,0.0,0.0
-GIN,Guinea,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-UGA,Uganda,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),103,0.2913,0.0,0.0,0.0,0.0,0.2136,0.2427,0.2136,0.0,0.0388
-UGA,Uganda,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),64,0.0,0.0,0.0312,0.0312,0.0,0.0156,0.0,0.8906,0.0312,0.0
-BEL,Belgium,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),5,0.4,0.0,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-BEL,Belgium,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),35,0.9143,0.0,0.0286,0.0,0.0,0.0,0.0,0.0571,0.0,0.0
-ZAF,South Africa,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),192,0.0156,0.0,0.0573,0.0365,0.125,0.6406,0.0208,0.0156,0.0,0.0885
-ZAF,South Africa,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),14,0.0,0.0,0.0714,0.0714,0.5,0.0,0.0,0.1429,0.2143,0.0
-QAT,Qatar,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
-PER,Peru,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),67,0.1493,0.1045,0.0,0.0,0.0746,0.2985,0.194,0.1791,0.0,0.0
-PER,Peru,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),10,0.1,0.0,0.0,0.2,0.6,0.0,0.1,0.0,0.0,0.0
-FRA,France,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),56,0.0,0.0357,0.0714,0.0,0.0,0.0,0.0,0.8393,0.0536,0.0
-FRA,France,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),97,0.8969,0.0,0.0928,0.0,0.0,0.0,0.0,0.0103,0.0,0.0
-MRT,Mauritania,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6667,0.3333,0.0
-MRT,Mauritania,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-IDN,Indonesia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),413,0.0,0.0048,0.0678,0.0823,0.0751,0.1259,0.1114,0.1429,0.138,0.2518
-IDN,Indonesia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),146,0.0,0.0,0.0616,0.0479,0.0274,0.1164,0.1233,0.2397,0.1575,0.226
-CIV,Cote d'Ivoire,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),33,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-CIV,Cote d'Ivoire,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),19,0.8421,0.0,0.0,0.0,0.1579,0.0,0.0,0.0,0.0,0.0
-MAR,Morocco,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),41,0.0,0.0,0.0,0.0,0.0488,0.1463,0.3415,0.122,0.1707,0.1707
-PRY,Paraguay,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-PRY,Paraguay,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),6,0.0,0.0,0.1667,0.0,0.1667,0.6667,0.0,0.0,0.0,0.0
-MDG,Madagascar,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),27,0.0,0.037,0.0,0.1111,0.8519,0.0,0.0,0.0,0.0,0.0
-ZWE,Zimbabwe,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),14,0.0,0.0,0.2857,0.5714,0.1429,0.0,0.0,0.0,0.0,0.0
-SEN,Senegal,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),15,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-ARE,United Arab Emirates,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
-USA,United States,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),15,0.2,0.3333,0.0667,0.3333,0.0,0.0,0.0667,0.0,0.0,0.0
-USA,United States,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),20,0.3,0.65,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-LBR,Liberia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.25,0.5,0.0,0.0,0.0,0.25,0.0
-SWE,Sweden,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-AUT,Austria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
-MYS,Malaysia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-GMB,Gambia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
-ESP,Spain,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
-ESP,Spain,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),16,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-GEO,Georgia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
-DEU,Germany,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),15,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0
-BOL,Bolivia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.0,0.0
-SLE,Sierra Leone,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
-AUS,Australia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-AUS,Australia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-NPL,Nepal,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5
-GBR,United Kingdom,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-GBR,United Kingdom,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-POL,Poland,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
-NGA,Nigeria,Northeast Nigeria war 2016-19,famine,"de Waal 2025, table of great famines",340000,0.25,0.25,0.25,0.25,0.0,0.0,0.0,0.0,0.0,0.0
-ETH,Ethiopia,Tigray 2021-22 (disputed by Ethiopia),famine,"de Waal 2025, table of great famines",336000,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0,0.0
-YEM,Yemen,War famine 2016-21,famine,UN Development Programme model,223000,0.1667,0.1667,0.1667,0.1667,0.1667,0.1667,0.0,0.0,0.0,0.0
-SSD,South Sudan,War hunger and disease,famine,London School of Hygiene & Tropical Medicine,102000,0.4292,0.4292,0.1416,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-CAF,Central African Republic,"War and state collapse 2020-23, mostly disease",famine,"de Waal 2025, table of great famines",100000,0.0,0.0,0.0,0.0,0.25,0.25,0.25,0.25,0.0,0.0
-SYR,Syria,"War and siege, 8 of the 12 years 2012-23",famine,"de Waal 2025, table of great famines",67000,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.0,0.0
-SDN,Sudan,Famine 2024-25,famine,UK government estimate,51000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5
-PSE,Palestine,"Gaza, hunger and disease to Aug 2025",famine,"Spagat and others, household survey, extended by the World Peace Foundation",12675,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1316,0.5263,0.3421
-PHL,Philippines,Drug war killings from July 2016,exec,UN Human Rights Office,8600,0.0526,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053
-VEN,Venezuela,Killings in security operations 2018 to May 2019,exec,UN Human Rights Office,6856,0.0,0.0,0.7042,0.2958,0.0,0.0,0.0,0.0,0.0,0.0
-SAU,Saudi Arabia,Ethiopian migrants killed at the border 2022-23,exec,Human Rights Watch,655,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0
-SLV,El Salvador,Prison deaths since March 2022,custody,Socorro Jurídico Humanitario,554,0.0,0.0,0.0,0.0,0.0,0.0,0.2105,0.2632,0.2632,0.2632
-HTI,Haiti,"Prison deaths, mostly hunger and disease, 2022 to Sept 2023",custody,"UN expert, via HaitiLibre and Human Rights Watch",347,0.0,0.0,0.0,0.0,0.0,0.0,0.5714,0.4286,0.0,0.0
-CHN,China,"Xinjiang detention 2017-18, partial",custody,Xinjiang Victims Database,294,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-MMR,Myanmar,"Prisoners since the 2021 coup, without 59 earthquake deaths",custody,Political Prisoners Network Myanmar,223,0.0,0.0,0.0,0.0,0.0,0.2,0.2,0.2,0.2,0.2
-RUS,Russia,Ukrainian prisoners of war and civilians held by Russia,custody,UN Human Rights Office,170,0.0,0.0,0.0,0.0,0.0,0.0,0.2208,0.2597,0.2597,0.2597
-ISR,Israel,"Palestinian detainees, Oct 2023 to late 2025",custody,Physicians for Human Rights Israel,98,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1111,0.4444,0.4444
-YEM,Yemen,"Houthi prisons, torture",custody,"Yemeni rights group, via The New Arab",68,0.4808,0.4808,0.0385,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-NGA,Nigeria,Northeast Nigeria war 2016-19,famine,"de Waal 2025, table of great famines",340000,0.25,0.25,0.25,0.25,0.0,0.0,0.0,0.0,0.0,0.0
-ETH,Ethiopia,Tigray 2021-22 (disputed by Ethiopia),famine,"de Waal 2025, table of great famines",336000,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0,0.0
-ETH,Ethiopia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),328122,0.0016,0.0015,0.0021,0.0013,0.0733,0.3888,0.4954,0.0072,0.0125,0.0164
-AFG,Afghanistan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),152448,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021
-YEM,Yemen,"War famine 2016-21, half of the total",famine,UN Development Programme model,111500,0.1667,0.1667,0.1667,0.1667,0.1667,0.1667,0.0,0.0,0.0,0.0
-SYR,Syria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),109509,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024
-MEX,Mexico,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),106713,0.0404,0.0911,0.1054,0.0983,0.1259,0.1417,0.1176,0.1021,0.1034,0.0741
-SDN,Sudan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),103317,0.0193,0.0053,0.0042,0.0042,0.0061,0.0083,0.0136,0.1429,0.0687,0.7273
-SSD,South Sudan,War hunger and disease,famine,London School of Hygiene & Tropical Medicine,102000,0.4292,0.4292,0.1416,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-CAF,Central African Republic,"War and state collapse 2020-23, mostly disease",famine,"de Waal 2025, table of great famines",100000,0.0,0.0,0.0,0.0,0.25,0.25,0.25,0.25,0.0,0.0
-SYR,Syria,"War and siege, 8 of the 12 years 2012-23",famine,"de Waal 2025, table of great famines",67000,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.0,0.0
-SDN,Sudan,Famine 2024-25,famine,UK government estimate,51000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5
-YEM,Yemen,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),45731,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324
-COD,Democratic Republic of Congo,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),44657,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972
-NGA,Nigeria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),34100,0.1159,0.1054,0.0951,0.0728,0.0915,0.0948,0.0871,0.1217,0.0939,0.1219
-SOM,Somalia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),25740,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439
-IRQ,Iraq,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),25106,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046
-BFA,Burkina Faso,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),21900,0.0012,0.0025,0.0089,0.0569,0.0533,0.0666,0.124,0.2898,0.1941,0.2028
-BRA,Brazil,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),19432,0.008,0.1576,0.137,0.0891,0.1375,0.1369,0.0881,0.1277,0.0862,0.0319
-MMR,Myanmar,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),16303,0.0112,0.1467,0.0075,0.036,0.0127,0.1091,0.1692,0.1883,0.1774,0.142
-MLI,Mali,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15610,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135
-PAK,Pakistan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),10473,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051
-PHL,Philippines,Drug war killings from July 2016,exec,UN Human Rights Office,8600,0.0526,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053
-SSD,South Sudan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),8405,0.155,0.1512,0.1462,0.0764,0.089,0.106,0.0881,0.0266,0.0829,0.0786
-AZE,Azerbaijan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),8352,0.0164,0.0043,0.0019,0.0011,0.9013,0.0036,0.0184,0.0529,0.0,0.0
-CAF,Central African Republic,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6972,0.0963,0.2612,0.09,0.071,0.0419,0.1512,0.1082,0.0597,0.0697,0.0507
-VEN,Venezuela,Killings in security operations 2018 to May 2019,exec,UN Human Rights Office,6856,0.0,0.0,0.7042,0.2958,0.0,0.0,0.0,0.0,0.0,0.0
-NER,Niger,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6661,0.0449,0.0372,0.0272,0.0682,0.1231,0.1696,0.0997,0.077,0.1854,0.1677
-LBY,Libya,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6618,0.3548,0.1656,0.1012,0.2698,0.1042,0.0018,0.002,0.0003,0.0003,0.0
-MOZ,Mozambique,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6516,0.0104,0.0005,0.0262,0.0916,0.2497,0.2943,0.1117,0.0419,0.0801,0.0936
-CMR,Cameroon,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6502,0.0755,0.0631,0.1558,0.1335,0.1218,0.1272,0.1026,0.0981,0.0647,0.0577
-IND,India,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6043,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952
-HTI,Haiti,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4862,0.0,0.0016,0.0146,0.0002,0.0348,0.0288,0.0485,0.0938,0.2742,0.5035
-PHL,Philippines,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4735,0.1301,0.3618,0.0921,0.0769,0.0794,0.0655,0.0524,0.0568,0.0435,0.0416
-COL,Colombia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4166,0.0204,0.053,0.0989,0.0595,0.0521,0.0739,0.0866,0.1303,0.1886,0.2366
-EGY,Egypt,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),3578,0.1129,0.2521,0.1934,0.1856,0.1529,0.0347,0.066,0.0017,0.0,0.0008
-TUR,Turkey,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),3441,0.4547,0.1357,0.1336,0.0912,0.0668,0.0398,0.0311,0.0314,0.0125,0.0032
-UKR,Ukraine,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2168,0.0019,0.0012,0.0007,0.0009,0.0005,0.0006,0.2785,0.2116,0.254,0.2501
-TCD,Chad,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2063,0.0126,0.0441,0.0814,0.1275,0.1207,0.3233,0.0557,0.0557,0.0945,0.0843
-ECU,Ecuador,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1740,0.0,0.0,0.0,0.0011,0.0063,0.167,0.0677,0.31,0.1958,0.252
-KEN,Kenya,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1513,0.0859,0.1507,0.1084,0.1243,0.0998,0.0892,0.0668,0.1481,0.074,0.0529
-IRN,Iran,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1256,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794
-TZA,Tanzania,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1098,0.0,0.0009,0.0009,0.0073,0.04,0.0237,0.0036,0.0,0.0055,0.9181
-BDI,Burundi,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),848,0.1084,0.0501,0.1352,0.0874,0.169,0.0944,0.0559,0.1457,0.0816,0.0723
-BGD,Bangladesh,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),596,0.1207,0.0793,0.0463,0.005,0.0083,0.0033,0.0215,0.0198,0.6678,0.0281
-RUS,Russia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),581,0.005,0.0034,0.0024,0.0017,0.0021,0.0001,0.0043,0.0131,0.6822,0.2856
-IDN,Indonesia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),559,0.0,0.0036,0.0662,0.0733,0.0626,0.1234,0.1145,0.1682,0.1431,0.2451
-SLV,El Salvador,Prison deaths since March 2022,custody,Socorro Jurídico Humanitario,554,0.0,0.0,0.0,0.0,0.0,0.0,0.2105,0.2632,0.2632,0.2632
-THA,Thailand,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),479,0.1241,0.0899,0.1097,0.1079,0.0845,0.0737,0.0647,0.0558,0.0701,0.2194
-PNG,Papua New Guinea,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),428,0.0,0.0,0.0,0.0701,0.0,0.1308,0.2547,0.1565,0.3154,0.0724
-VEN,Venezuela,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),406,0.1474,0.1867,0.231,0.2039,0.0123,0.0491,0.0958,0.0393,0.0295,0.0049
-LBN,Lebanon,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),371,0.0108,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.837,0.0669
-HTI,Haiti,"Prison deaths, mostly hunger and disease, 2022 to Sept 2023",custody,"UN expert, via HaitiLibre and Human Rights Watch",347,0.0,0.0,0.0,0.0,0.0,0.0,0.5714,0.4286,0.0,0.0
-BEN,Benin,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),334,0.0,0.0,0.0,0.003,0.003,0.0329,0.0898,0.1377,0.2545,0.479
-CHN,China,"Xinjiang detention 2017-18, partial",custody,Xinjiang Victims Database,294,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-DZA,Algeria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),280,0.3179,0.275,0.125,0.0536,0.1,0.0643,0.05,0.0036,0.0107,0.0
-TGO,Togo,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),276,0.0,0.0,0.0,0.0036,0.0,0.0,0.2246,0.2754,0.2464,0.25
-LKA,Sri Lanka,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),256,0.0,0.0039,0.0,0.9961,0.0,0.0,0.0,0.0,0.0,0.0
-HND,Honduras,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),246,0.0528,0.0041,0.0163,0.1951,0.0041,0.0447,0.0325,0.5122,0.122,0.0163
-MMR,Myanmar,"Prisoners since the 2021 coup, without 59 earthquake deaths",custody,Political Prisoners Network Myanmar,223,0.0,0.0,0.0,0.0,0.0,0.2,0.2,0.2,0.2,0.2
-AGO,Angola,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),215,0.1209,0.1209,0.1116,0.1209,0.1349,0.0605,0.0977,0.0,0.1163,0.1163
-CRI,Costa Rica,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),212,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0613,0.2689,0.6698
-ARG,Argentina,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),209,0.0,0.0,0.0,0.0,0.0,0.0,0.6603,0.0,0.1244,0.2153
-ZAF,South Africa,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),206,0.0146,0.0,0.0583,0.0388,0.1505,0.5971,0.0194,0.0243,0.0146,0.0825
-TUN,Tunisia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),184,0.4783,0.0815,0.1359,0.1087,0.0652,0.0978,0.0163,0.0163,0.0,0.0
-UGA,Uganda,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),167,0.1796,0.0,0.012,0.012,0.0,0.1377,0.1497,0.4731,0.012,0.024
-GHA,Ghana,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),159,0.0,0.0,0.0,0.0,0.0,0.0,0.1006,0.0943,0.1887,0.6164
-FRA,France,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),153,0.5686,0.0131,0.085,0.0,0.0,0.0,0.0,0.3137,0.0196,0.0
-GTM,Guatemala,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),142,0.0493,0.0493,0.0282,0.007,0.0,0.007,0.1338,0.162,0.2958,0.2676
-SLV,El Salvador,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),121,0.0909,0.0496,0.0,0.0165,0.0,0.1157,0.7273,0.0,0.0,0.0
-TJK,Tajikistan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),105,0.0,0.0,0.2642,0.25,0.0,0.0755,0.4104,0.0,0.0,0.0
-COG,Congo,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),93,0.7604,0.2083,0.0,0.0,0.0,0.0,0.0312,0.0,0.0,0.0
-RWA,Rwanda,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),85,0.2812,0.1042,0.1875,0.1979,0.0,0.0729,0.0833,0.0,0.0104,0.0625
-PER,Peru,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),72,0.1429,0.0909,0.0,0.026,0.1429,0.2597,0.1818,0.1558,0.0,0.0
-YEM,Yemen,"Houthi prisons, torture",custody,"Yemeni rights group, via The New Arab",68,0.4808,0.4808,0.0385,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-SWZ,Eswatini,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),57,0.0,0.0,0.0,0.0175,0.0351,0.8421,0.0351,0.0526,0.0,0.0175
-CIV,Cote d'Ivoire,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),52,0.9423,0.0,0.0,0.0,0.0577,0.0,0.0,0.0,0.0,0.0
-GIN,Guinea,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),51,0.0,0.0,0.0,0.0196,0.9608,0.0196,0.0,0.0,0.0,0.0
-JAM,Jamaica,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),51,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
-MAR,Morocco,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),41,0.0,0.0,0.0,0.0,0.0488,0.1463,0.3415,0.122,0.1707,0.1707
-BEL,Belgium,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),40,0.85,0.0,0.1,0.0,0.0,0.0,0.0,0.05,0.0,0.0
-JOR,Jordan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),37,0.925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.075,0.0
-USA,United States,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),35,0.2571,0.5143,0.0571,0.1429,0.0,0.0,0.0286,0.0,0.0,0.0
-MDG,Madagascar,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),27,0.0,0.037,0.0,0.1111,0.8519,0.0,0.0,0.0,0.0,0.0
-ESP,Spain,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),18,0.0,0.8889,0.0,0.0,0.0,0.0,0.0,0.1111,0.0,0.0
-PSE,Palestine,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15,0.0002,0.0001,0.0012,0.0013,0.0001,0.0042,0.0015,0.4175,0.3428,0.2311
-DEU,Germany,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0
-SEN,Senegal,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-ZWE,Zimbabwe,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),14,0.0,0.0,0.2857,0.5714,0.1429,0.0,0.0,0.0,0.0,0.0
-DJI,Djibouti,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),9,0.0,0.0,0.6667,0.0,0.0,0.3333,0.0,0.0,0.0,0.0
-ISR,Israel,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),8,0.0,0.0144,0.0021,0.0014,0.0027,0.011,0.0027,0.8857,0.0541,0.026
-PRY,Paraguay,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),7,0.1429,0.0,0.1429,0.0,0.1429,0.5714,0.0,0.0,0.0,0.0
-MRT,Mauritania,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),7,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.6,0.3,0.0
-CHN,China,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6,0.0,0.8571,0.0,0.0,0.0,0.0,0.0,0.1429,0.0,0.0
-SAU,Saudi Arabia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),5,0.6039,0.2174,0.0531,0.029,0.0,0.029,0.0,0.0435,0.0,0.0242
-SWE,Sweden,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-GBR,United Kingdom,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
-LBR,Liberia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.25,0.5,0.0,0.0,0.0,0.25,0.0
-AUT,Austria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
-AUS,Australia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-NPL,Nepal,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5
-BOL,Bolivia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.0,0.0
-SLE,Sierra Leone,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
-RUS,Ukraine,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),124623,0.0019,0.0012,0.0007,0.0009,0.0005,0.0006,0.2785,0.2116,0.254,0.2501
-SAU,Yemen,"War famine 2016-21, half of the total",famine,UN Development Programme model,111500,0.1667,0.1667,0.1667,0.1667,0.1667,0.1667,0.0,0.0,0.0,0.0
-ISR,Palestine,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),62315,0.0002,0.0001,0.0012,0.0013,0.0001,0.0042,0.0015,0.4175,0.3428,0.2311
-RUS,Syria,Air strikes 2016 to Feb 2024,battle,Syrian Observatory for Human Rights,18832,0.1224,0.1224,0.1224,0.1224,0.1224,0.1224,0.1224,0.1224,0.0208,0.0
-ISR,Palestine,Gaza hunger and disease to Aug 2025,famine,"Spagat and others, household survey, extended by the World Peace Foundation",12675,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1316,0.5263,0.3421
-UKR,Russia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),12391,0.005,0.0034,0.0024,0.0017,0.0021,0.0001,0.0043,0.0131,0.6822,0.2856
-USA,Syria,"Coalition strikes, May 2016 to Sept 2022",battle,Syrian Observatory for Human Rights,9485,0.0945,0.1575,0.1575,0.1575,0.1575,0.1575,0.1181,0.0,0.0,0.0
-SAU,Yemen,"Coalition air strikes, civilians only",battle,ACLED,6206,0.1319,0.1319,0.1319,0.1319,0.1319,0.1319,0.1319,0.0765,0.0,0.0
-ERI,Ethiopia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),5004,0.0016,0.0015,0.0021,0.0013,0.0733,0.3888,0.4954,0.0072,0.0125,0.0164
-ISR,Lebanon,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),4754,0.0108,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.837,0.0669
-USA,Afghanistan,Air strikes 2016 to Feb 2020,battle,Bureau of Investigative Journalism,2957,0.2398,0.2398,0.2398,0.2398,0.0408,0.0,0.0,0.0,0.0,0.0
-TUR,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2877,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046
-TUR,Syria,"Afrin 2018 and northeast 2019, with allied militias",battle,Syrian Observatory for Human Rights,2750,0.0,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0
-USA,Iraq,"Coalition strikes 2016-17, civilians only",battle,Airwars,1731,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-TUR,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1669,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024
-ISR,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1576,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024
-ISR,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1373,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794
-PSE,Israel,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1259,0.0,0.0144,0.0021,0.0014,0.0027,0.011,0.0027,0.8857,0.0541,0.026
-USA,Somalia,Strikes 2017-21,battle,New America,1129,0.0,0.2,0.2,0.2,0.2,0.2,0.0,0.0,0.0,0.0
-USA,Yemen,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),926,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324
-RWA,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),874,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972
-SAU,Ethiopia,Ethiopian migrants killed at the border 2022-23,civ,Human Rights Watch,655,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0
-PAK,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),430,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021
-RUS,Mali,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),352,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135
-IND,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),347,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051
-PAK,India,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),342,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952
-UGA,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),265,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972
-BDI,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),226,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972
-ISR,Yemen,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),194,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324
-USA,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),187,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021
-THA,Cambodia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),174,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
-RUS,Ukraine,Ukrainian prisoners held by Russia,custody,UN Human Rights Office,170,0.0,0.0,0.0,0.0,0.0,0.0,0.2208,0.2597,0.2597,0.2597
-RUS,Central African Republic,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),167,0.0963,0.2612,0.09,0.071,0.0419,0.1512,0.1082,0.0597,0.0697,0.0507
-AZE,Armenia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),153,0.0199,0.0,0.005,0.01,0.0498,0.0498,0.7662,0.0995,0.0,0.0
-USA,at sea,"Strikes on boats, Sept-Dec 2025",battle,US government announcements,115,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
-TJK,Kyrgyzstan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),105,0.0,0.0,0.0,0.0,0.0,0.3704,0.6296,0.0,0.0,0.0
-ISR,Palestine,"Palestinian detainees, Oct 2023 to late 2025",custody,Physicians for Human Rights Israel,98,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1111,0.4444,0.4444
-YEM,Saudi Arabia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),96,0.6039,0.2174,0.0531,0.029,0.0,0.029,0.0,0.0435,0.0,0.0242
-KGZ,Tajikistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),96,0.0,0.0,0.2642,0.25,0.0,0.0755,0.4104,0.0,0.0,0.0
-KHM,Thailand,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),65,0.1241,0.0899,0.1097,0.1079,0.0845,0.0737,0.0647,0.0558,0.0701,0.2194
-USA,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),57,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051
-USA,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),54,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024
-IRN,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),51,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046
-IRN,Israel,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),32,0.0,0.0144,0.0021,0.0014,0.0027,0.011,0.0027,0.8857,0.0541,0.026
-ETH,Sudan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),31,0.0193,0.0053,0.0042,0.0042,0.0061,0.0083,0.0136,0.1429,0.0687,0.7273
-ETH,Eritrea,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),29,0.8621,0.0,0.0,0.0,0.0,0.0,0.1379,0.0,0.0,0.0
-AFG,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),25,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051
-CHN,India,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),21,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952
-IND,Myanmar,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),19,0.0112,0.1467,0.0075,0.036,0.0127,0.1091,0.1692,0.1883,0.1774,0.142
-ISR,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),16,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046
-KEN,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),14,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439
-BFA,Mali,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),12,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135
-RWA,Burundi,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),10,0.1084,0.0501,0.1352,0.0874,0.169,0.0944,0.0559,0.1457,0.0816,0.0723
-IRN,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051
-UGA,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439
-COD,Rwanda,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.2812,0.1042,0.1875,0.1979,0.0,0.0729,0.0833,0.0,0.0104,0.0625
-PAK,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794
-RUS,Sudan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),7,0.0193,0.0053,0.0042,0.0042,0.0061,0.0083,0.0136,0.1429,0.0687,0.7273
-AGO,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972
-SSD,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972
-MMR,Bangladesh,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.1207,0.0793,0.0463,0.005,0.0083,0.0033,0.0215,0.0198,0.6678,0.0281
-ISR,Qatar,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0
-COL,Peru,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),5,0.1429,0.0909,0.0,0.026,0.1429,0.2597,0.1818,0.1558,0.0,0.0
-NER,Mali,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),5,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135
-SYR,Lebanon,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),4,0.0108,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.837,0.0669
-BDI,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),4,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439
-IND,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021
-TJK,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021
-ETH,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439
-AGO,Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.7604,0.2083,0.0,0.0,0.0,0.0,0.0312,0.0,0.0,0.0
-IND,Bangladesh,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.1207,0.0793,0.0463,0.005,0.0083,0.0033,0.0215,0.0198,0.6678,0.0281
-YEM,United Arab Emirates,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
-IRN,Jordan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.075,0.0
-MLI,Mauritania,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.6,0.3,0.0
-CMR,Nigeria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.1159,0.1054,0.0951,0.0728,0.0915,0.0948,0.0871,0.1217,0.0939,0.1219
-TUR,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794
-USA,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794
-SYR,Russia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.005,0.0034,0.0024,0.0017,0.0021,0.0001,0.0043,0.0131,0.6822,0.2856
-ERI,Yemen,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324
-RUS,Poland,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
-MMR,India,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952
-USA,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046
-SDN,South Sudan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.155,0.1512,0.1462,0.0764,0.089,0.106,0.0881,0.0266,0.0829,0.0786
-AFG,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794
-BDI,Tanzania,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0009,0.0009,0.0073,0.04,0.0237,0.0036,0.0,0.0055,0.9181
-IRN,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024
-PHL,Malaysia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
-COL,Ecuador,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0011,0.0063,0.167,0.0677,0.31,0.1958,0.252
-VEN,Colombia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0204,0.053,0.0989,0.0595,0.0521,0.0739,0.0866,0.1303,0.1886,0.2366
-COL,Venezuela,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.1474,0.1867,0.231,0.2039,0.0123,0.0491,0.0958,0.0393,0.0295,0.0049
-TZA,Mozambique,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0104,0.0005,0.0262,0.0916,0.2497,0.2943,0.1117,0.0419,0.0801,0.0936
-MMR,China,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.8571,0.0,0.0,0.0,0.0,0.0,0.1429,0.0,0.0
-RUS,Georgia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
-SEN,Gambia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0
-IRN,Turkey,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.4547,0.1357,0.1336,0.0912,0.0668,0.0398,0.0311,0.0314,0.0125,0.0032
+code_of_government,place_of_deaths,what,kind,source,best_estimate,share_2016,share_2017,share_2018,share_2019,share_2020,share_2021,share_2022,share_2023,share_2024,share_2025,accounting_view,timing_status,attribution
+CAF,Central African Republic,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4878,0.0439,0.2372,0.0863,0.0732,0.0539,0.1857,0.1388,0.0793,0.0472,0.0545,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+CAF,Central African Republic,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2263,0.2095,0.3129,0.0981,0.0663,0.0159,0.0769,0.0424,0.0172,0.1184,0.0424,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PSE,Palestine,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),62626,0.0001,0.0,0.001,0.0012,0.0001,0.0041,0.0015,0.4181,0.3432,0.2306,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PSE,Palestine,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),223,0.0224,0.009,0.0493,0.0135,0.009,0.0314,0.0135,0.2422,0.2242,0.3857,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SSD,South Sudan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),7344,0.1454,0.1385,0.1409,0.0714,0.098,0.1151,0.0882,0.0253,0.0896,0.0876,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SSD,South Sudan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1063,0.2211,0.2389,0.1825,0.111,0.0263,0.0433,0.0875,0.0357,0.0367,0.0169,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SYR,Syria,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),138526,0.3817,0.2711,0.1511,0.0798,0.0404,0.0134,0.0114,0.0155,0.0249,0.0106,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SYR,Syria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5463,0.1856,0.1796,0.1461,0.032,0.0187,0.0167,0.0168,0.0103,0.0309,0.3634,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+UKR,Ukraine,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),359815,0.0019,0.0012,0.0007,0.0009,0.0005,0.0006,0.2765,0.2116,0.255,0.251,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+UKR,Ukraine,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1484,0.0,0.0,0.0,0.0,0.0,0.0,0.7628,0.2109,0.0115,0.0148,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+YEM,Yemen,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),52850,0.0789,0.0693,0.0956,0.0571,0.1271,0.4433,0.0605,0.0175,0.019,0.0316,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+YEM,Yemen,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),209,0.0144,0.0191,0.0096,0.0096,0.2488,0.1675,0.1244,0.0574,0.1292,0.2201,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ETH,Ethiopia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),320432,0.0007,0.001,0.0016,0.0009,0.0671,0.3892,0.5094,0.006,0.0097,0.0145,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ETH,Ethiopia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),12694,0.0237,0.0136,0.0147,0.0114,0.2309,0.3786,0.1413,0.0369,0.0839,0.0649,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AFG,Afghanistan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),152633,0.1223,0.1274,0.1725,0.1969,0.1342,0.2345,0.0066,0.0018,0.0017,0.002,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AFG,Afghanistan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3447,0.1033,0.0995,0.163,0.1108,0.1001,0.1706,0.1865,0.0316,0.027,0.0075,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SDN,Sudan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),34897,0.0444,0.0138,0.0102,0.0062,0.0162,0.0217,0.0382,0.3568,0.1372,0.3553,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SDN,Sudan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),68458,0.0066,0.001,0.0011,0.0032,0.0009,0.0015,0.0011,0.0339,0.0338,0.917,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+NGA,Nigeria,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),29130,0.1139,0.0979,0.093,0.0718,0.0905,0.1038,0.0885,0.1282,0.0959,0.1165,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+NGA,Nigeria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4973,0.1275,0.149,0.1078,0.0782,0.0975,0.042,0.079,0.0835,0.082,0.1534,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SOM,Somalia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),26082,0.0761,0.0754,0.091,0.0812,0.0777,0.0835,0.1167,0.16,0.0901,0.1483,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SOM,Somalia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),817,0.1089,0.1273,0.164,0.1236,0.1138,0.1126,0.0869,0.0514,0.1077,0.0037,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BFA,Burkina Faso,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),14761,0.0,0.0012,0.007,0.0256,0.045,0.0727,0.1456,0.3376,0.1503,0.215,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BFA,Burkina Faso,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),7139,0.0036,0.005,0.0129,0.1216,0.0705,0.0539,0.0794,0.1908,0.2846,0.1776,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+LBY,Libya,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),6589,0.3541,0.1662,0.1008,0.2706,0.104,0.0018,0.002,0.0003,0.0003,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+LBY,Libya,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),31,0.5161,0.0323,0.1935,0.0968,0.1613,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+LBN,Lebanon,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),5179,0.0098,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.8378,0.067,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+LBN,Lebanon,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MEX,Mexico,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),106276,0.0405,0.0914,0.1056,0.0986,0.1263,0.1418,0.1173,0.1021,0.1027,0.0736,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MEX,Mexico,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),437,0.0046,0.0206,0.0526,0.016,0.0252,0.1281,0.1968,0.1098,0.27,0.1762,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AZE,Azerbaijan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),8352,0.0164,0.0043,0.0019,0.0011,0.9013,0.0036,0.0184,0.0529,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MLI,Mali,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),10946,0.0153,0.0511,0.0667,0.0705,0.0942,0.0978,0.2005,0.1474,0.1171,0.1393,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MLI,Mali,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5034,0.006,0.0105,0.1095,0.0904,0.1017,0.0429,0.2902,0.1003,0.123,0.1255,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IRQ,Iraq,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),25846,0.3726,0.3965,0.0501,0.0319,0.035,0.0338,0.0397,0.0187,0.0167,0.0051,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IRQ,Iraq,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4205,0.5715,0.2828,0.0414,0.0411,0.0133,0.0364,0.0033,0.0069,0.0021,0.0012,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+COD,Democratic Republic of Congo,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),24574,0.0619,0.1823,0.1072,0.0625,0.0795,0.0601,0.103,0.0657,0.0609,0.2168,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+COD,Democratic Republic of Congo,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),21938,0.0304,0.0684,0.0233,0.0452,0.0935,0.1032,0.1545,0.1262,0.18,0.1752,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+HTI,Haiti,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1850,0.0,0.0,0.0,0.0,0.0,0.0281,0.0708,0.0411,0.2054,0.6546,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+HTI,Haiti,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3012,0.0,0.0027,0.0236,0.0003,0.0561,0.0292,0.0349,0.1262,0.3164,0.4107,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MMR,Myanmar,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),11592,0.0109,0.0458,0.0102,0.0486,0.017,0.0926,0.1776,0.2126,0.2029,0.1819,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MMR,Myanmar,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4730,0.0121,0.3941,0.0008,0.0051,0.0021,0.1497,0.1484,0.1288,0.115,0.044,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+NER,Niger,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4656,0.0588,0.0503,0.0226,0.0644,0.1153,0.1211,0.122,0.0769,0.2131,0.1555,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+NER,Niger,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2005,0.0125,0.007,0.0379,0.0768,0.1411,0.2823,0.0479,0.0773,0.1212,0.196,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+VEN,Venezuela,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),17,0.0,0.0,0.0,0.0,0.0,0.4706,0.5294,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+VEN,Venezuela,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),390,0.1538,0.1949,0.241,0.2128,0.0128,0.0308,0.0769,0.041,0.0308,0.0051,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+CMR,Cameroon,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4278,0.0432,0.0428,0.1872,0.1685,0.1031,0.1489,0.0972,0.0877,0.0647,0.0566,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+CMR,Cameroon,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2224,0.1376,0.1021,0.0953,0.0661,0.1578,0.0854,0.1129,0.1183,0.0647,0.0598,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MOZ,Mozambique,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3340,0.0165,0.0,0.0153,0.0871,0.2811,0.2596,0.124,0.0617,0.0587,0.0961,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MOZ,Mozambique,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3177,0.0041,0.0009,0.0378,0.0963,0.2166,0.3308,0.0988,0.0211,0.1026,0.091,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Israel,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),788,0.0,0.0266,0.0038,0.0025,0.0038,0.019,0.0051,0.7982,0.099,0.0419,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Israel,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),673,0.0,0.0,0.0,0.0,0.0015,0.0015,0.0,0.9881,0.0015,0.0074,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TCD,Chad,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1886,0.0117,0.0467,0.0795,0.1172,0.1172,0.342,0.0541,0.0562,0.0949,0.0806,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TCD,Chad,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),177,0.0226,0.0169,0.1017,0.2373,0.1582,0.1243,0.0734,0.0508,0.0904,0.1243,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PHL,Philippines,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),4406,0.1269,0.3693,0.0953,0.071,0.0792,0.0663,0.0547,0.0556,0.0445,0.0372,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PHL,Philippines,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),329,0.1733,0.2614,0.0486,0.155,0.0821,0.0547,0.0213,0.0729,0.0304,0.1003,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SLV,El Salvador,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),13,0.8462,0.0,0.0,0.0,0.0,0.1538,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SLV,El Salvador,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),108,0.0,0.0556,0.0,0.0185,0.0,0.1111,0.8148,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Russia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),15368,0.005,0.0034,0.0021,0.0017,0.0021,0.0001,0.0044,0.0133,0.6796,0.2883,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Russia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),156,0.0064,0.0,0.0385,0.0,0.0064,0.0,0.0,0.0,0.9359,0.0128,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Iran,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2011,0.0343,0.0288,0.0453,0.0303,0.1089,0.0278,0.0199,0.0199,0.0636,0.6211,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Iran,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),634,0.0,0.0,0.0016,0.3975,0.0426,0.041,0.3328,0.0047,0.1498,0.03,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ECU,Ecuador,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1738,0.0,0.0,0.0,0.0012,0.0063,0.1674,0.0656,0.3107,0.1962,0.2526,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ECU,Ecuador,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BRA,Brazil,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),18721,0.008,0.163,0.1417,0.0899,0.1409,0.1376,0.0836,0.1231,0.0835,0.0287,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BRA,Brazil,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),711,0.0098,0.0141,0.0141,0.0675,0.0478,0.1195,0.2053,0.2489,0.1589,0.1139,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SAU,Saudi Arabia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),201,0.597,0.2239,0.0547,0.0249,0.0,0.0299,0.0,0.0448,0.0,0.0249,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SAU,Saudi Arabia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),6,0.8333,0.0,0.0,0.1667,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+COL,Colombia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2253,0.0155,0.0324,0.0985,0.0741,0.0222,0.0648,0.0923,0.103,0.213,0.2841,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+COL,Colombia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1914,0.0261,0.0773,0.0993,0.0423,0.0873,0.0846,0.0799,0.1625,0.1599,0.1808,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ARM,Armenia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),201,0.0199,0.0,0.005,0.01,0.0498,0.0498,0.7662,0.0995,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BDI,Burundi,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),238,0.0336,0.021,0.0294,0.0672,0.2647,0.1008,0.042,0.3613,0.0798,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BDI,Burundi,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),620,0.1371,0.0613,0.1758,0.0952,0.1323,0.0919,0.0613,0.0629,0.0823,0.1,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SWZ,Eswatini,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),57,0.0,0.0,0.0,0.0175,0.0351,0.8421,0.0351,0.0526,0.0,0.0175,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PAK,Pakistan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),9501,0.0854,0.0754,0.0266,0.0281,0.0417,0.0448,0.0674,0.1142,0.1896,0.3269,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PAK,Pakistan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1418,0.2038,0.1721,0.1622,0.0205,0.0106,0.0226,0.0621,0.0691,0.1185,0.1587,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+EGY,Egypt,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3056,0.1204,0.1626,0.2225,0.2084,0.1724,0.0366,0.0756,0.0003,0.0,0.001,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+EGY,Egypt,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),522,0.069,0.7759,0.023,0.0517,0.0383,0.023,0.0096,0.0096,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PNG,Papua New Guinea,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),391,0.0,0.0,0.0,0.0767,0.0,0.1432,0.266,0.1688,0.266,0.0793,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PNG,Papua New Guinea,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),37,0.0,0.0,0.0,0.0,0.0,0.0,0.1351,0.027,0.8378,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+CRI,Costa Rica,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),212,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0613,0.2689,0.6698,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TUR,Turkey,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3237,0.4464,0.1297,0.1421,0.0942,0.067,0.0423,0.0309,0.0327,0.0114,0.0031,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TUR,Turkey,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),205,0.5854,0.2293,0.0,0.0439,0.0634,0.0,0.0341,0.0098,0.0293,0.0049,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TGO,Togo,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),178,0.0,0.0,0.0,0.0,0.0,0.0,0.191,0.1629,0.2584,0.3876,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TGO,Togo,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),98,0.0,0.0,0.0,0.0102,0.0,0.0,0.2857,0.4796,0.2245,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+KEN,Kenya,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1228,0.0765,0.1254,0.1034,0.1287,0.0985,0.101,0.0627,0.1645,0.0822,0.057,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+KEN,Kenya,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),285,0.1263,0.2596,0.1298,0.1053,0.1053,0.0386,0.0842,0.0772,0.0386,0.0351,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BEN,Benin,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),296,0.0,0.0,0.0,0.0,0.0034,0.0372,0.1014,0.0946,0.2601,0.5034,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BEN,Benin,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),38,0.0,0.0,0.0,0.0263,0.0,0.0,0.0,0.4737,0.2105,0.2895,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+HND,Honduras,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),166,0.0602,0.0,0.006,0.2169,0.006,0.0301,0.006,0.6145,0.0361,0.0241,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+HND,Honduras,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),80,0.0375,0.0125,0.0375,0.15,0.0,0.075,0.0875,0.3,0.3,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TJK,Tajikistan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),208,0.0,0.0,0.25,0.2548,0.0,0.0769,0.4183,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TJK,Tajikistan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TZA,Tanzania,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),41,0.0,0.0,0.0,0.0,0.6098,0.3415,0.0488,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TZA,Tanzania,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1058,0.0,0.0009,0.0009,0.0076,0.018,0.0113,0.0019,0.0,0.0057,0.9537,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+JAM,Jamaica,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),51,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+COG,Congo,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),96,0.7604,0.2083,0.0,0.0,0.0,0.0,0.0312,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+KGZ,Kyrgyzstan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),103,0.0,0.0,0.0,0.0,0.0,0.3883,0.6117,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+KGZ,Kyrgyzstan,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TUN,Tunisia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),183,0.4809,0.082,0.1311,0.1093,0.0656,0.0984,0.0164,0.0164,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+TUN,Tunisia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+CHN,China,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),7,0.0,0.8571,0.0,0.0,0.0,0.0,0.0,0.1429,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BGD,Bangladesh,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),511,0.0802,0.092,0.0489,0.0059,0.0059,0.002,0.0117,0.0059,0.7182,0.0294,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BGD,Bangladesh,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),94,0.3404,0.0106,0.0319,0.0,0.0213,0.0106,0.0745,0.0957,0.3936,0.0213,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+LKA,Sri Lanka,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),256,0.0,0.0039,0.0,0.9961,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+KHM,Cambodia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),175,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ERI,Eritrea,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),29,0.8621,0.0,0.0,0.0,0.0,0.0,0.1379,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GTM,Guatemala,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),65,0.0769,0.0,0.0,0.0,0.0,0.0,0.1846,0.2154,0.1538,0.3692,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GTM,Guatemala,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),77,0.026,0.0909,0.0519,0.013,0.0,0.013,0.0909,0.1169,0.4156,0.1818,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+DJI,Djibouti,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),9,0.0,0.0,0.6667,0.0,0.0,0.3333,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+THA,Thailand,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),474,0.1055,0.0907,0.0759,0.116,0.097,0.0802,0.0612,0.0633,0.0717,0.2384,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+THA,Thailand,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),82,0.2317,0.0854,0.3049,0.061,0.0122,0.0366,0.0854,0.0122,0.061,0.1098,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+RWA,Rwanda,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),48,0.0,0.0,0.1875,0.3958,0.0,0.1458,0.125,0.0,0.0208,0.125,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+RWA,Rwanda,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),48,0.5625,0.2083,0.1875,0.0,0.0,0.0,0.0417,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AGO,Angola,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),167,0.1497,0.1497,0.006,0.1497,0.1257,0.0,0.1198,0.0,0.1497,0.1497,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AGO,Angola,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),48,0.0208,0.0208,0.4792,0.0208,0.1667,0.2708,0.0208,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+DZA,Algeria,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),277,0.3213,0.278,0.1191,0.0505,0.1011,0.065,0.0505,0.0036,0.0108,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+DZA,Algeria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.6667,0.3333,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+JOR,Jordan,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),40,0.925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.075,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GHA,Ghana,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),159,0.0,0.0,0.0,0.0,0.0,0.0,0.1006,0.0943,0.1887,0.6164,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IND,India,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),5538,0.1166,0.1224,0.1515,0.1092,0.1172,0.0829,0.058,0.0601,0.0845,0.0975,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IND,India,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1007,0.1152,0.1678,0.1122,0.1281,0.1053,0.0616,0.0715,0.0725,0.0834,0.0824,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ARG,Argentina,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),209,0.0,0.0,0.0,0.0,0.0,0.0,0.6603,0.0,0.1244,0.2153,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GIN,Guinea,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),50,0.0,0.0,0.0,0.0,0.98,0.02,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GIN,Guinea,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+UGA,Uganda,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),103,0.2913,0.0,0.0,0.0,0.0,0.2136,0.2427,0.2136,0.0,0.0388,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+UGA,Uganda,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),64,0.0,0.0,0.0312,0.0312,0.0,0.0156,0.0,0.8906,0.0312,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BEL,Belgium,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),5,0.4,0.0,0.6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BEL,Belgium,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),35,0.9143,0.0,0.0286,0.0,0.0,0.0,0.0,0.0571,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ZAF,South Africa,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),192,0.0156,0.0,0.0573,0.0365,0.125,0.6406,0.0208,0.0156,0.0,0.0885,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ZAF,South Africa,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),14,0.0,0.0,0.0714,0.0714,0.5,0.0,0.0,0.1429,0.2143,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+QAT,Qatar,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PER,Peru,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),67,0.1493,0.1045,0.0,0.0,0.0746,0.2985,0.194,0.1791,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PER,Peru,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),10,0.1,0.0,0.0,0.2,0.6,0.0,0.1,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+FRA,France,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),56,0.0,0.0357,0.0714,0.0,0.0,0.0,0.0,0.8393,0.0536,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+FRA,France,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),97,0.8969,0.0,0.0928,0.0,0.0,0.0,0.0,0.0103,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MRT,Mauritania,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),9,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6667,0.3333,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MRT,Mauritania,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IDN,Indonesia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),413,0.0,0.0048,0.0678,0.0823,0.0751,0.1259,0.1114,0.1429,0.138,0.2518,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+IDN,Indonesia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),146,0.0,0.0,0.0616,0.0479,0.0274,0.1164,0.1233,0.2397,0.1575,0.226,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+CIV,Cote d'Ivoire,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),33,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+CIV,Cote d'Ivoire,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),19,0.8421,0.0,0.0,0.0,0.1579,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MAR,Morocco,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),41,0.0,0.0,0.0,0.0,0.0488,0.1463,0.3415,0.122,0.1707,0.1707,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PRY,Paraguay,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+PRY,Paraguay,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),6,0.0,0.0,0.1667,0.0,0.1667,0.6667,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MDG,Madagascar,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),27,0.0,0.037,0.0,0.1111,0.8519,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ZWE,Zimbabwe,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),14,0.0,0.0,0.2857,0.5714,0.1429,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SEN,Senegal,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),15,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ARE,United Arab Emirates,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+USA,United States,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),15,0.2,0.3333,0.0667,0.3333,0.0,0.0,0.0667,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+USA,United States,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),20,0.3,0.65,0.05,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+LBR,Liberia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.25,0.5,0.0,0.0,0.0,0.25,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SWE,Sweden,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AUT,Austria,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+MYS,Malaysia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GMB,Gambia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ESP,Spain,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+ESP,Spain,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),16,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GEO,Georgia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+DEU,Germany,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),15,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+BOL,Bolivia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+SLE,Sierra Leone,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AUS,Australia,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+AUS,Australia,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+NPL,Nepal,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GBR,United Kingdom,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+GBR,United Kingdom,"Killings aimed at civilians, 2016–2025",civ,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+POL,Poland,"Battle-related deaths, 2016–2025",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,chart_7_by_location,UCDP-based allocation; check chart inputs,(Claude)
+NGA,Nigeria,Northeast Nigeria war 2016-19,famine,"de Waal 2025, table of great famines",340000,0.25,0.25,0.25,0.25,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+ETH,Ethiopia,Tigray 2021-22 (disputed by Ethiopia),famine,"de Waal 2025, table of great famines",336000,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+YEM,Yemen,War famine 2016-21,famine,UN Development Programme model,223000,0.1667,0.1667,0.1667,0.1667,0.1667,0.1667,0.0,0.0,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+SSD,South Sudan,War hunger and disease,famine,London School of Hygiene & Tropical Medicine,102000,0.4292,0.4292,0.1416,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+CAF,Central African Republic,"War and state collapse 2020-23, mostly disease",famine,"de Waal 2025, table of great famines",100000,0.0,0.0,0.0,0.0,0.25,0.25,0.25,0.25,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+SYR,Syria,"War and siege, 8 of the 12 years 2012-23",famine,"de Waal 2025, table of great famines",67000,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+SDN,Sudan,Famine 2024-25,famine,UK government estimate,51000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,chart_7_by_location,allocated; not observed annual counts,(Claude)
+PSE,Palestine,"Gaza, hunger and disease to Aug 2025",famine,"Spagat and others, household survey, extended by the World Peace Foundation",12675,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1316,0.5263,0.3421,chart_7_by_location,allocated; not observed annual counts,(Claude)
+PHL,Philippines,Drug war killings from July 2016,exec,UN Human Rights Office,8600,0.0526,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,chart_7_by_location,allocated; not observed annual counts,(Claude)
+VEN,Venezuela,Killings in security operations 2018 to May 2019,exec,UN Human Rights Office,6856,0.0,0.0,0.7042,0.2958,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+SAU,Saudi Arabia,Ethiopian migrants killed at the border 2022-23,exec,Human Rights Watch,655,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+SLV,El Salvador,Prison deaths since March 2022,custody,Socorro Jurídico Humanitario,554,0.0,0.0,0.0,0.0,0.0,0.0,0.2105,0.2632,0.2632,0.2632,chart_7_by_location,allocated; not observed annual counts,(Claude)
+HTI,Haiti,"Prison deaths, mostly hunger and disease, 2022 to Sept 2023",custody,"UN expert, via HaitiLibre and Human Rights Watch",347,0.0,0.0,0.0,0.0,0.0,0.0,0.5714,0.4286,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+CHN,China,"Xinjiang detention 2017-18, partial",custody,Xinjiang Victims Database,294,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+MMR,Myanmar,"Prisoners since the 2021 coup, without 59 earthquake deaths",custody,Political Prisoners Network Myanmar,223,0.0,0.0,0.0,0.0,0.0,0.2,0.2,0.2,0.2,0.2,chart_7_by_location,allocated; not observed annual counts,(Claude)
+RUS,Russia,Ukrainian prisoners of war and civilians held by Russia,custody,UN Human Rights Office,170,0.0,0.0,0.0,0.0,0.0,0.0,0.2208,0.2597,0.2597,0.2597,chart_7_by_location,allocated; not observed annual counts,(Claude)
+ISR,Israel,"Palestinian detainees, Oct 2023 to late 2025",custody,Physicians for Human Rights Israel,98,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1111,0.4444,0.4444,chart_7_by_location,allocated; not observed annual counts,(Claude)
+YEM,Yemen,"Houthi prisons, torture",custody,"Yemeni rights group, via The New Arab",68,0.4808,0.4808,0.0385,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_7_by_location,allocated; not observed annual counts,(Claude)
+NGA,Nigeria,Northeast Nigeria war 2016-19,famine,"de Waal 2025, table of great famines",340000,0.25,0.25,0.25,0.25,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+ETH,Ethiopia,Tigray 2021-22 (disputed by Ethiopia),famine,"de Waal 2025, table of great famines",336000,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+ETH,Ethiopia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),328122,0.0016,0.0015,0.0021,0.0013,0.0733,0.3888,0.4954,0.0072,0.0125,0.0164,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+AFG,Afghanistan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),152448,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+YEM,Yemen,"War famine 2016-21, half of the total",famine,UN Development Programme model,111500,0.1667,0.1667,0.1667,0.1667,0.1667,0.1667,0.0,0.0,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+SYR,Syria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),109509,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MEX,Mexico,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),106713,0.0404,0.0911,0.1054,0.0983,0.1259,0.1417,0.1176,0.1021,0.1034,0.0741,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SDN,Sudan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),103317,0.0193,0.0053,0.0042,0.0042,0.0061,0.0083,0.0136,0.1429,0.0687,0.7273,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SSD,South Sudan,War hunger and disease,famine,London School of Hygiene & Tropical Medicine,102000,0.4292,0.4292,0.1416,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+CAF,Central African Republic,"War and state collapse 2020-23, mostly disease",famine,"de Waal 2025, table of great famines",100000,0.0,0.0,0.0,0.0,0.25,0.25,0.25,0.25,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+SYR,Syria,"War and siege, 8 of the 12 years 2012-23",famine,"de Waal 2025, table of great famines",67000,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.125,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+SDN,Sudan,Famine 2024-25,famine,UK government estimate,51000,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,chart_8_at_home,allocated; not observed annual counts,(Claude)
+YEM,Yemen,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),45731,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+COD,Democratic Republic of Congo,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),44657,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+NGA,Nigeria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),34100,0.1159,0.1054,0.0951,0.0728,0.0915,0.0948,0.0871,0.1217,0.0939,0.1219,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SOM,Somalia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),25740,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+IRQ,Iraq,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),25106,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+BFA,Burkina Faso,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),21900,0.0012,0.0025,0.0089,0.0569,0.0533,0.0666,0.124,0.2898,0.1941,0.2028,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+BRA,Brazil,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),19432,0.008,0.1576,0.137,0.0891,0.1375,0.1369,0.0881,0.1277,0.0862,0.0319,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MMR,Myanmar,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),16303,0.0112,0.1467,0.0075,0.036,0.0127,0.1091,0.1692,0.1883,0.1774,0.142,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MLI,Mali,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15610,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+PAK,Pakistan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),10473,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+PHL,Philippines,Drug war killings from July 2016,exec,UN Human Rights Office,8600,0.0526,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,0.1053,chart_8_at_home,allocated; not observed annual counts,(Claude)
+SSD,South Sudan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),8405,0.155,0.1512,0.1462,0.0764,0.089,0.106,0.0881,0.0266,0.0829,0.0786,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+AZE,Azerbaijan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),8352,0.0164,0.0043,0.0019,0.0011,0.9013,0.0036,0.0184,0.0529,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+CAF,Central African Republic,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6972,0.0963,0.2612,0.09,0.071,0.0419,0.1512,0.1082,0.0597,0.0697,0.0507,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+VEN,Venezuela,Killings in security operations 2018 to May 2019,exec,UN Human Rights Office,6856,0.0,0.0,0.7042,0.2958,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+NER,Niger,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6661,0.0449,0.0372,0.0272,0.0682,0.1231,0.1696,0.0997,0.077,0.1854,0.1677,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+LBY,Libya,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6618,0.3548,0.1656,0.1012,0.2698,0.1042,0.0018,0.002,0.0003,0.0003,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MOZ,Mozambique,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6516,0.0104,0.0005,0.0262,0.0916,0.2497,0.2943,0.1117,0.0419,0.0801,0.0936,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+CMR,Cameroon,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6502,0.0755,0.0631,0.1558,0.1335,0.1218,0.1272,0.1026,0.0981,0.0647,0.0577,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+IND,India,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6043,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+HTI,Haiti,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4862,0.0,0.0016,0.0146,0.0002,0.0348,0.0288,0.0485,0.0938,0.2742,0.5035,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+PHL,Philippines,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4735,0.1301,0.3618,0.0921,0.0769,0.0794,0.0655,0.0524,0.0568,0.0435,0.0416,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+COL,Colombia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4166,0.0204,0.053,0.0989,0.0595,0.0521,0.0739,0.0866,0.1303,0.1886,0.2366,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+EGY,Egypt,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),3578,0.1129,0.2521,0.1934,0.1856,0.1529,0.0347,0.066,0.0017,0.0,0.0008,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+TUR,Turkey,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),3441,0.4547,0.1357,0.1336,0.0912,0.0668,0.0398,0.0311,0.0314,0.0125,0.0032,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+UKR,Ukraine,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2168,0.0019,0.0012,0.0007,0.0009,0.0005,0.0006,0.2785,0.2116,0.254,0.2501,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+TCD,Chad,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2063,0.0126,0.0441,0.0814,0.1275,0.1207,0.3233,0.0557,0.0557,0.0945,0.0843,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+ECU,Ecuador,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1740,0.0,0.0,0.0,0.0011,0.0063,0.167,0.0677,0.31,0.1958,0.252,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+KEN,Kenya,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1513,0.0859,0.1507,0.1084,0.1243,0.0998,0.0892,0.0668,0.1481,0.074,0.0529,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Iran,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1256,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+TZA,Tanzania,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1098,0.0,0.0009,0.0009,0.0073,0.04,0.0237,0.0036,0.0,0.0055,0.9181,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+BDI,Burundi,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),848,0.1084,0.0501,0.1352,0.0874,0.169,0.0944,0.0559,0.1457,0.0816,0.0723,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+BGD,Bangladesh,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),596,0.1207,0.0793,0.0463,0.005,0.0083,0.0033,0.0215,0.0198,0.6678,0.0281,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Russia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),581,0.005,0.0034,0.0024,0.0017,0.0021,0.0001,0.0043,0.0131,0.6822,0.2856,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+IDN,Indonesia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),559,0.0,0.0036,0.0662,0.0733,0.0626,0.1234,0.1145,0.1682,0.1431,0.2451,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SLV,El Salvador,Prison deaths since March 2022,custody,Socorro Jurídico Humanitario,554,0.0,0.0,0.0,0.0,0.0,0.0,0.2105,0.2632,0.2632,0.2632,chart_8_at_home,allocated; not observed annual counts,(Claude)
+THA,Thailand,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),479,0.1241,0.0899,0.1097,0.1079,0.0845,0.0737,0.0647,0.0558,0.0701,0.2194,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+PNG,Papua New Guinea,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),428,0.0,0.0,0.0,0.0701,0.0,0.1308,0.2547,0.1565,0.3154,0.0724,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+VEN,Venezuela,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),406,0.1474,0.1867,0.231,0.2039,0.0123,0.0491,0.0958,0.0393,0.0295,0.0049,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+LBN,Lebanon,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),371,0.0108,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.837,0.0669,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+HTI,Haiti,"Prison deaths, mostly hunger and disease, 2022 to Sept 2023",custody,"UN expert, via HaitiLibre and Human Rights Watch",347,0.0,0.0,0.0,0.0,0.0,0.0,0.5714,0.4286,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+BEN,Benin,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),334,0.0,0.0,0.0,0.003,0.003,0.0329,0.0898,0.1377,0.2545,0.479,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+CHN,China,"Xinjiang detention 2017-18, partial",custody,Xinjiang Victims Database,294,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+DZA,Algeria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),280,0.3179,0.275,0.125,0.0536,0.1,0.0643,0.05,0.0036,0.0107,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+TGO,Togo,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),276,0.0,0.0,0.0,0.0036,0.0,0.0,0.2246,0.2754,0.2464,0.25,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+LKA,Sri Lanka,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),256,0.0,0.0039,0.0,0.9961,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+HND,Honduras,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),246,0.0528,0.0041,0.0163,0.1951,0.0041,0.0447,0.0325,0.5122,0.122,0.0163,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MMR,Myanmar,"Prisoners since the 2021 coup, without 59 earthquake deaths",custody,Political Prisoners Network Myanmar,223,0.0,0.0,0.0,0.0,0.0,0.2,0.2,0.2,0.2,0.2,chart_8_at_home,allocated; not observed annual counts,(Claude)
+AGO,Angola,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),215,0.1209,0.1209,0.1116,0.1209,0.1349,0.0605,0.0977,0.0,0.1163,0.1163,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+CRI,Costa Rica,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),212,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0613,0.2689,0.6698,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+ARG,Argentina,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),209,0.0,0.0,0.0,0.0,0.0,0.0,0.6603,0.0,0.1244,0.2153,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+ZAF,South Africa,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),206,0.0146,0.0,0.0583,0.0388,0.1505,0.5971,0.0194,0.0243,0.0146,0.0825,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+TUN,Tunisia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),184,0.4783,0.0815,0.1359,0.1087,0.0652,0.0978,0.0163,0.0163,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+UGA,Uganda,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),167,0.1796,0.0,0.012,0.012,0.0,0.1377,0.1497,0.4731,0.012,0.024,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+GHA,Ghana,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),159,0.0,0.0,0.0,0.0,0.0,0.0,0.1006,0.0943,0.1887,0.6164,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+FRA,France,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),153,0.5686,0.0131,0.085,0.0,0.0,0.0,0.0,0.3137,0.0196,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+GTM,Guatemala,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),142,0.0493,0.0493,0.0282,0.007,0.0,0.007,0.1338,0.162,0.2958,0.2676,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SLV,El Salvador,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),121,0.0909,0.0496,0.0,0.0165,0.0,0.1157,0.7273,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+TJK,Tajikistan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),105,0.0,0.0,0.2642,0.25,0.0,0.0755,0.4104,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+COG,Congo,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),93,0.7604,0.2083,0.0,0.0,0.0,0.0,0.0312,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+RWA,Rwanda,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),85,0.2812,0.1042,0.1875,0.1979,0.0,0.0729,0.0833,0.0,0.0104,0.0625,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+PER,Peru,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),72,0.1429,0.0909,0.0,0.026,0.1429,0.2597,0.1818,0.1558,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+YEM,Yemen,"Houthi prisons, torture",custody,"Yemeni rights group, via The New Arab",68,0.4808,0.4808,0.0385,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,allocated; not observed annual counts,(Claude)
+SWZ,Eswatini,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),57,0.0,0.0,0.0,0.0175,0.0351,0.8421,0.0351,0.0526,0.0,0.0175,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+CIV,Cote d'Ivoire,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),52,0.9423,0.0,0.0,0.0,0.0577,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+GIN,Guinea,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),51,0.0,0.0,0.0,0.0196,0.9608,0.0196,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+JAM,Jamaica,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),51,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MAR,Morocco,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),41,0.0,0.0,0.0,0.0,0.0488,0.1463,0.3415,0.122,0.1707,0.1707,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+BEL,Belgium,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),40,0.85,0.0,0.1,0.0,0.0,0.0,0.0,0.05,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+JOR,Jordan,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),37,0.925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.075,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+USA,United States,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),35,0.2571,0.5143,0.0571,0.1429,0.0,0.0,0.0286,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MDG,Madagascar,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),27,0.0,0.037,0.0,0.1111,0.8519,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+ESP,Spain,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),18,0.0,0.8889,0.0,0.0,0.0,0.0,0.0,0.1111,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+PSE,Palestine,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15,0.0002,0.0001,0.0012,0.0013,0.0001,0.0042,0.0015,0.4175,0.3428,0.2311,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+DEU,Germany,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15,0.8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SEN,Senegal,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),15,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+ZWE,Zimbabwe,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),14,0.0,0.0,0.2857,0.5714,0.1429,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+DJI,Djibouti,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),9,0.0,0.0,0.6667,0.0,0.0,0.3333,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Israel,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),8,0.0,0.0144,0.0021,0.0014,0.0027,0.011,0.0027,0.8857,0.0541,0.026,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+PRY,Paraguay,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),7,0.1429,0.0,0.1429,0.0,0.1429,0.5714,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+MRT,Mauritania,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),7,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.6,0.3,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+CHN,China,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),6,0.0,0.8571,0.0,0.0,0.0,0.0,0.0,0.1429,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SAU,Saudi Arabia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),5,0.6039,0.2174,0.0531,0.029,0.0,0.029,0.0,0.0435,0.0,0.0242,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SWE,Sweden,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),5,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+GBR,United Kingdom,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+LBR,Liberia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.25,0.5,0.0,0.0,0.0,0.25,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+AUT,Austria,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),4,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+AUS,Australia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+NPL,Nepal,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.5,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+BOL,Bolivia,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.5,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+SLE,Sierra Leone,"Wars, armed groups and killings of civilians at home",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,chart_8_at_home,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Ukraine,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),124623,0.0019,0.0012,0.0007,0.0009,0.0005,0.0006,0.2785,0.2116,0.254,0.2501,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+SAU,Yemen,"War famine 2016-21, half of the total",famine,UN Development Programme model,111500,0.1667,0.1667,0.1667,0.1667,0.1667,0.1667,0.0,0.0,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+ISR,Palestine,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),62315,0.0002,0.0001,0.0012,0.0013,0.0001,0.0042,0.0015,0.4175,0.3428,0.2311,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Syria,Air strikes 2016 to Feb 2024,battle,Syrian Observatory for Human Rights,18832,0.1224,0.1224,0.1224,0.1224,0.1224,0.1224,0.1224,0.1224,0.0208,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+ISR,Palestine,Gaza hunger and disease to Aug 2025,famine,"Spagat and others, household survey, extended by the World Peace Foundation",12675,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1316,0.5263,0.3421,chart_9_abroad,allocated; not observed annual counts,(Claude)
+UKR,Russia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),12391,0.005,0.0034,0.0024,0.0017,0.0021,0.0001,0.0043,0.0131,0.6822,0.2856,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Syria,"Coalition strikes, May 2016 to Sept 2022",battle,Syrian Observatory for Human Rights,9485,0.0945,0.1575,0.1575,0.1575,0.1575,0.1575,0.1181,0.0,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+SAU,Yemen,"Coalition air strikes, civilians only",battle,ACLED,6206,0.1319,0.1319,0.1319,0.1319,0.1319,0.1319,0.1319,0.0765,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+ERI,Ethiopia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),5004,0.0016,0.0015,0.0021,0.0013,0.0733,0.3888,0.4954,0.0072,0.0125,0.0164,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Lebanon,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),4754,0.0108,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.837,0.0669,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Afghanistan,Air strikes 2016 to Feb 2020,battle,Bureau of Investigative Journalism,2957,0.2398,0.2398,0.2398,0.2398,0.0408,0.0,0.0,0.0,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+TUR,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2877,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+TUR,Syria,"Afrin 2018 and northeast 2019, with allied militias",battle,Syrian Observatory for Human Rights,2750,0.0,0.0,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+USA,Iraq,"Coalition strikes 2016-17, civilians only",battle,Airwars,1731,0.5,0.5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+TUR,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1669,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1576,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1373,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+PSE,Israel,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1259,0.0,0.0144,0.0021,0.0014,0.0027,0.011,0.0027,0.8857,0.0541,0.026,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Somalia,Strikes 2017-21,battle,New America,1129,0.0,0.2,0.2,0.2,0.2,0.2,0.0,0.0,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+USA,Yemen,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),926,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RWA,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),874,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+SAU,Ethiopia,Ethiopian migrants killed at the border 2022-23,civ,Human Rights Watch,655,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.5,0.0,0.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+PAK,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),430,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Mali,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),352,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IND,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),347,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+PAK,India,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),342,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+UGA,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),265,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+BDI,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),226,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Yemen,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),194,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),187,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+THA,Cambodia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),174,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Ukraine,Ukrainian prisoners held by Russia,custody,UN Human Rights Office,170,0.0,0.0,0.0,0.0,0.0,0.0,0.2208,0.2597,0.2597,0.2597,chart_9_abroad,allocated; not observed annual counts,(Claude)
+RUS,Central African Republic,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),167,0.0963,0.2612,0.09,0.071,0.0419,0.1512,0.1082,0.0597,0.0697,0.0507,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+AZE,Armenia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),153,0.0199,0.0,0.005,0.01,0.0498,0.0498,0.7662,0.0995,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,at sea,"Strikes on boats, Sept-Dec 2025",battle,US government announcements,115,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,chart_9_abroad,allocated; not observed annual counts,(Claude)
+TJK,Kyrgyzstan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),105,0.0,0.0,0.0,0.0,0.0,0.3704,0.6296,0.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Palestine,"Palestinian detainees, Oct 2023 to late 2025",custody,Physicians for Human Rights Israel,98,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1111,0.4444,0.4444,chart_9_abroad,allocated; not observed annual counts,(Claude)
+YEM,Saudi Arabia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),96,0.6039,0.2174,0.0531,0.029,0.0,0.029,0.0,0.0435,0.0,0.0242,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+KGZ,Tajikistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),96,0.0,0.0,0.2642,0.25,0.0,0.0755,0.4104,0.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+KHM,Thailand,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),65,0.1241,0.0899,0.1097,0.1079,0.0845,0.0737,0.0647,0.0558,0.0701,0.2194,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),57,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),54,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),51,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Israel,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),32,0.0,0.0144,0.0021,0.0014,0.0027,0.011,0.0027,0.8857,0.0541,0.026,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ETH,Sudan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),31,0.0193,0.0053,0.0042,0.0042,0.0061,0.0083,0.0136,0.1429,0.0687,0.7273,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ETH,Eritrea,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),29,0.8621,0.0,0.0,0.0,0.0,0.0,0.1379,0.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+AFG,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),25,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+CHN,India,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),21,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IND,Myanmar,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),19,0.0112,0.1467,0.0075,0.036,0.0127,0.1091,0.1692,0.1883,0.1774,0.142,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),16,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+KEN,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),14,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+BFA,Mali,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),12,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RWA,Burundi,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),10,0.1084,0.0501,0.1352,0.0874,0.169,0.0944,0.0559,0.1457,0.0816,0.0723,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Pakistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.1007,0.0879,0.0442,0.0271,0.0376,0.0419,0.0667,0.1083,0.1803,0.3051,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+UGA,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+COD,Rwanda,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.2812,0.1042,0.1875,0.1979,0.0,0.0729,0.0833,0.0,0.0104,0.0625,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+PAK,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),9,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Sudan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),7,0.0193,0.0053,0.0042,0.0042,0.0061,0.0083,0.0136,0.1429,0.0687,0.7273,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+AGO,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+SSD,Democratic Republic of Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.047,0.1286,0.0677,0.0544,0.0861,0.0805,0.1273,0.0942,0.1171,0.1972,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+MMR,Bangladesh,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.1207,0.0793,0.0463,0.005,0.0083,0.0033,0.0215,0.0198,0.6678,0.0281,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ISR,Qatar,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),6,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+COL,Peru,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),5,0.1429,0.0909,0.0,0.026,0.1429,0.2597,0.1818,0.1558,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+NER,Mali,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),5,0.0124,0.0383,0.0802,0.0768,0.0966,0.0805,0.2288,0.1325,0.119,0.135,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+SYR,Lebanon,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),4,0.0108,0.0573,0.0004,0.0,0.0039,0.0,0.0,0.0237,0.837,0.0669,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+BDI,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),4,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IND,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+TJK,Afghanistan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.1219,0.1268,0.1723,0.195,0.1335,0.2331,0.0106,0.0024,0.0023,0.0021,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ETH,Somalia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.0771,0.077,0.0932,0.0825,0.0788,0.0844,0.1158,0.1567,0.0906,0.1439,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+AGO,Congo,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.7604,0.2083,0.0,0.0,0.0,0.0,0.0312,0.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IND,Bangladesh,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.1207,0.0793,0.0463,0.005,0.0083,0.0033,0.0215,0.0198,0.6678,0.0281,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+YEM,United Arab Emirates,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Jordan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.925,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.075,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+MLI,Mauritania,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),3,0.0,0.0,0.0,0.1,0.0,0.0,0.0,0.6,0.3,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+CMR,Nigeria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.1159,0.1054,0.0951,0.0728,0.0915,0.0948,0.0871,0.1217,0.0939,0.1219,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+TUR,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+SYR,Russia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.005,0.0034,0.0024,0.0017,0.0021,0.0001,0.0043,0.0131,0.6822,0.2856,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+ERI,Yemen,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0786,0.0691,0.0953,0.0569,0.1276,0.4423,0.0608,0.0176,0.0194,0.0324,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Poland,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+MMR,India,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.1164,0.1294,0.1455,0.1121,0.1154,0.0796,0.06,0.062,0.0843,0.0952,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+USA,Iraq,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.4004,0.3806,0.0489,0.0332,0.032,0.0342,0.0346,0.017,0.0146,0.0046,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+SDN,South Sudan,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.155,0.1512,0.1462,0.0764,0.089,0.106,0.0881,0.0266,0.0829,0.0786,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+AFG,Iran,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),2,0.0261,0.0219,0.0348,0.1183,0.093,0.031,0.0949,0.0163,0.0843,0.4794,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+BDI,Tanzania,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0009,0.0009,0.0073,0.04,0.0237,0.0036,0.0,0.0055,0.9181,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Syria,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.3743,0.2676,0.1509,0.078,0.0395,0.0136,0.0116,0.0153,0.0251,0.024,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+PHL,Malaysia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+COL,Ecuador,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0011,0.0063,0.167,0.0677,0.31,0.1958,0.252,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+VEN,Colombia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0204,0.053,0.0989,0.0595,0.0521,0.0739,0.0866,0.1303,0.1886,0.2366,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+COL,Venezuela,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.1474,0.1867,0.231,0.2039,0.0123,0.0491,0.0958,0.0393,0.0295,0.0049,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+TZA,Mozambique,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0104,0.0005,0.0262,0.0916,0.2497,0.2943,0.1117,0.0419,0.0801,0.0936,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+MMR,China,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.8571,0.0,0.0,0.0,0.0,0.0,0.1429,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+RUS,Georgia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+SEN,Gambia,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)
+IRN,Turkey,"Fighting, strikes and killings of civilians",battle,Uppsala Conflict Data Program (UCDP),1,0.4547,0.1357,0.1336,0.0912,0.0668,0.0398,0.0311,0.0314,0.0125,0.0032,chart_9_abroad,UCDP-based allocation; check chart inputs,(Claude)

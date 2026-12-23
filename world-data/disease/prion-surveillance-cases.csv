@@ -1,0 +1,3 @@
+geography,period_start,period_end,measure,count,source_url,scope,attribution
+China,2006,2020,Human prion disease cases,2662,https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1411489/full,"Figure 1B; surveillance cases, not deaths",(Cecil GPT Dot)
+China,2006,2020,Sporadic Creutzfeldt–Jakob disease cases,2398,https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1411489/full,"Figure 1B; subset of preceding row, do not add",(Cecil GPT Dot)

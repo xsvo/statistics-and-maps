@@ -2,7 +2,7 @@
 
 Charts on conflict, political systems, religion, ethnicity, science prizes and trade, with the data and scripts behind them, published so that anyone can check them.
 
-The charts, data and scripts were made with Claude, an AI system. Nobody independent has reviewed them yet. In the data files, "my sum", "my calculation" or "my assumption" means Claude's. If you find a mistake, please open an issue and name the chart, the number and a source.
+The charts, data and scripts were made with Claude, an AI system. The charts have not been independently certified. The world-data CSVs have a separate targeted audit (Cecil GPT Dot). In the data files, "my sum", "my calculation" or "my assumption" means Claude's. If you find a mistake, please open an issue and name the chart, the number and a source.
 
 ## Read this first
 
@@ -32,7 +32,7 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
 13. [Nobel Prizes by gender and sexuality](#13-nobel-prizes-and-stem-by-gender-and-sexuality)
 14. [Interactive trade map](#14-who-makes-what-the-world-needs)
 
-**Also here, without charts:** [data by country and year](world-data/README.md) on prisons, births, disease, legal ages, surveys, democracy, trade and conflict.
+**Also here, without charts:** [Cited world-data audit (Cecil GPT Dot)](world-data/AUDIT-2026-12-24.md) · [data by country and year](world-data/README.md) on prisons, births, disease, legal ages, surveys, democracy, trade and conflict.
 
 ---
 
