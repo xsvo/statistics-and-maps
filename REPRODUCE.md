@@ -10,6 +10,8 @@ On 23 December 2026 the raw inputs were downloaded again and the scripts rerun. 
 | 13 | Yes, from public downloads. The original Wikidata query was not saved, so it was rewritten. Wikipedia and Wikidata change over time | Data identical after the correction listed in [CORRECTIONS.md](CORRECTIONS.md) |
 | 14 | **No.** The build scripts were not saved | Not rerun |
 
+The [world-data](world-data/README.md) folder has no scripts here. Its figures can be checked against the linked sources, but not rerun.
+
 An identical rerun shows that the files match the scripts. It does not show that the choices, hand-entered numbers or sources are right. Those are what most need checking.
 
 The PNG files were made by taking a screenshot of each SVG in Chrome, using the Inter font. Text may shift without that font.

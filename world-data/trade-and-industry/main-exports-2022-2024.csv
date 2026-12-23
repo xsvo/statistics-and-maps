@@ -1,0 +1,610 @@
+code,country,rank,export,pct_of_exports
+ABW,Aruba,1,jewelry,31
+ABW,Aruba,2,jet and gas turbines,10
+ABW,Aruba,3,scrap iron,6
+AFG,Afghanistan,1,coal,14
+AFG,Afghanistan,2,raw cotton,11
+AFG,Afghanistan,3,grapes,10
+AGO,Angola,1,crude oil,78
+AGO,Angola,2,natural gas,10
+AGO,Angola,3,diamonds,7
+AIA,Anguilla,1,medicines,45
+AIA,Anguilla,2,used clothing,14
+AIA,Anguilla,3,motorcycle and bicycle parts,7
+ALB,Albania,1,shoe parts,7
+ALB,Albania,2,ferro-alloys,6
+ALB,Albania,3,leather shoes,6
+AND,Andorra,1,paintings,35
+AND,Andorra,2,memory cards and drives,15
+AND,Andorra,3,cars,9
+ARE,United Arab Emirates,1,crude oil,32
+ARE,United Arab Emirates,2,refined oil,15
+ARE,United Arab Emirates,3,gold,12
+ARG,Argentina,1,soybean meal,12
+ARG,Argentina,2,maize,10
+ARG,Argentina,3,soybean oil,7
+ARM,Armenia,1,gold,28
+ARM,Armenia,2,copper ore,6
+ARM,Armenia,3,diamonds,6
+ASM,American Samoa,1,fish and meat meal,37
+ASM,American Samoa,2,dissolving wood pulp,7
+ASM,American Samoa,3,refined oil,6
+ATF,French Southern and Antarctic Lands,1,frozen fish,36
+ATF,French Southern and Antarctic Lands,2,"shrimp, crab and lobster",15
+ATF,French Southern and Antarctic Lands,3,fish fillets,12
+ATG,Antigua and Barbuda,1,cargo and passenger ships,51
+ATG,Antigua and Barbuda,2,refined oil,12
+ATG,Antigua and Barbuda,3,tugboats,5
+AUS,Australia,1,iron ore,23
+AUS,Australia,2,coal,20
+AUS,Australia,3,natural gas,15
+AUT,Austria,1,cars,5
+AUT,Austria,2,vaccines and blood products,4
+AZE,Azerbaijan,1,crude oil,49
+AZE,Azerbaijan,2,natural gas,36
+BDI,Burundi,1,gold,41
+BDI,Burundi,2,coffee,18
+BDI,Burundi,3,tea,9
+BEL,Belgium,1,refined oil,9
+BEL,Belgium,2,vaccines and blood products,8
+BEL,Belgium,3,natural gas,6
+BEN,Benin,1,raw cotton,32
+BEN,Benin,2,gold,19
+BEN,Benin,3,soybeans,13
+BES,Caribbean Netherlands,1,refined oil,72
+BES,Caribbean Netherlands,2,salt,11
+BES,Caribbean Netherlands,3,implants and orthopedic devices,4
+BFA,Burkina Faso,1,gold,85
+BFA,Burkina Faso,2,raw cotton,4
+BGD,Bangladesh,1,T-shirts,14
+BGD,Bangladesh,2,men’s suits and trousers,14
+BGD,Bangladesh,3,sweaters,12
+BGR,Bulgaria,1,refined oil,6
+BHR,Bahrain,1,refined oil,24
+BHR,Bahrain,2,aluminum,21
+BHR,Bahrain,3,iron ore,10
+BHS,Bahamas,1,refined oil,62
+BHS,Bahamas,2,cargo and passenger ships,9
+BHS,Bahamas,3,drilling platforms and special ships,8
+BIH,Bosnia and Herzegovina,1,electricity,6
+BLM,Saint Barthélemy,1,refined oil,89
+BLR,Belarus,1,potash fertilizer,23
+BLR,Belarus,2,rapeseed oil,7
+BLR,Belarus,3,sawn wood,6
+BLZ,Belize,1,sugar,24
+BLZ,Belize,2,bananas,14
+BLZ,Belize,3,frozen fish,9
+BMU,Bermuda,1,cargo and passenger ships,47
+BMU,Bermuda,2,crude oil,17
+BMU,Bermuda,3,aircraft,10
+BOL,Bolivia,1,natural gas,20
+BOL,Bolivia,2,gold,18
+BOL,Bolivia,3,zinc ore,11
+BRA,Brazil,1,soybeans,14
+BRA,Brazil,2,crude oil,13
+BRA,Brazil,3,iron ore,9
+BRB,Barbados,1,spirits,26
+BRB,Barbados,2,refined oil,8
+BRB,Barbados,3,crude oil,7
+BRN,Brunei,1,refined oil,33
+BRN,Brunei,2,natural gas,28
+BRN,Brunei,3,crude oil,17
+BTN,Bhutan,1,ferro-alloys,45
+BTN,Bhutan,2,aircraft,13
+BTN,Bhutan,3,dolomite,10
+BWA,Botswana,1,diamonds,79
+BWA,Botswana,2,copper ore,9
+CAF,Central African Republic,1,gold,33
+CAF,Central African Republic,2,logs,20
+CAF,Central African Republic,3,aircraft parts,16
+CAN,Canada,1,crude oil,19
+CAN,Canada,2,gold,7
+CAN,Canada,3,cars,6
+CCK,Cocos (Keeling) Islands,1,cargo and passenger ships,10
+CCK,Cocos (Keeling) Islands,2,car parts,9
+CHE,Switzerland,1,gold,27
+CHE,Switzerland,2,medicines,11
+CHE,Switzerland,3,vaccines and blood products,10
+CHL,Chile,1,copper ore,26
+CHL,Chile,2,refined copper,17
+CHL,Chile,3,"carbonates, including lithium",6
+CHN,China,1,phones and network equipment,9
+CHN,China,2,computers,6
+CHN,China,3,computer chips,4
+CIV,Cote d'Ivoire,1,gold,19
+CIV,Cote d'Ivoire,2,cocoa beans,19
+CIV,Cote d'Ivoire,3,natural rubber,12
+CMR,Cameroon,1,crude oil,37
+CMR,Cameroon,2,natural gas,16
+CMR,Cameroon,3,cocoa beans,12
+COD,Democratic Republic of Congo,1,refined copper,58
+COD,Democratic Republic of Congo,2,cobalt,15
+COD,Democratic Republic of Congo,3,copper ore,9
+COG,Congo,1,crude oil,60
+COG,Congo,2,refined copper,26
+COK,Cook Islands,1,frozen fish,34
+COK,Cook Islands,2,yachts,33
+COK,Cook Islands,3,fish fillets,21
+COL,Colombia,1,crude oil,25
+COL,Colombia,2,coal,19
+COL,Colombia,3,coffee,7
+COM,Comoros,1,cloves,52
+COM,Comoros,2,ships for scrapping,17
+COM,Comoros,3,essential oils,7
+CPV,Cape Verde,1,canned fish,59
+CPV,Cape Verde,2,"squid, octopus and shellfish",5
+CRI,Costa Rica,1,medical instruments,28
+CRI,Costa Rica,2,implants and orthopedic devices,9
+CRI,Costa Rica,3,computer chips,7
+CUB,Cuba,1,cigarettes and cigars,31
+CUB,Cuba,2,nickel matte,12
+CUB,Cuba,3,zinc ore,11
+CUW,Curacao,1,diamonds,22
+CUW,Curacao,2,refined oil,13
+CXR,Christmas Island,1,phosphate fertilizer,30
+CXR,Christmas Island,2,phosphate rock,16
+CXR,Christmas Island,3,analysis instruments,4
+CYM,Cayman Islands,1,yachts,78
+CYM,Cayman Islands,2,aircraft,14
+CYP,Cyprus,1,cargo and passenger ships,20
+CYP,Cyprus,2,refined oil,20
+CYP,Cyprus,3,medicines,9
+CZE,Czechia,1,cars,13
+CZE,Czechia,2,car parts,7
+CZE,Czechia,3,phones and network equipment,5
+DEU,Germany,1,cars,11
+DEU,Germany,2,medicines,4
+DEU,Germany,3,car parts,4
+DJI,Djibouti,1,palm oil,39
+DJI,Djibouti,2,chlorides,20
+DJI,Djibouti,3,live sheep and goats,9
+DMA,Dominica,1,medical instruments,10
+DMA,Dominica,2,steel beams,10
+DMA,Dominica,3,electrical switches,8
+DNK,Denmark,1,medicines,13
+DOM,Dominican Republic,1,medical instruments,16
+DOM,Dominican Republic,2,gold,11
+DOM,Dominican Republic,3,cigarettes and cigars,8
+DZA,Algeria,1,natural gas,47
+DZA,Algeria,2,crude oil,28
+DZA,Algeria,3,refined oil,15
+ECU,Ecuador,1,crude oil,35
+ECU,Ecuador,2,"shrimp, crab and lobster",18
+ECU,Ecuador,3,bananas,11
+EGY,Egypt,1,refined oil,9
+EGY,Egypt,2,natural gas,8
+EGY,Egypt,3,nitrogen fertilizer,5
+ERI,Eritrea,1,zinc ore,44
+ERI,Eritrea,2,copper ore,32
+ERI,Eritrea,3,gold,20
+ESP,Spain,1,cars,10
+EST,Estonia,1,phones and network equipment,6
+EST,Estonia,2,cars,4
+ETH,Ethiopia,1,coffee,37
+ETH,Ethiopia,2,oil seeds,7
+ETH,Ethiopia,3,cut flowers,7
+FIN,Finland,1,refined oil,7
+FIN,Finland,2,coated paper,5
+FIN,Finland,3,stainless steel,4
+FJI,Fiji,1,bottled water,26
+FJI,Fiji,2,refined oil,8
+FJI,Fiji,3,sugar,6
+FLK,Falkland Islands,1,"squid, octopus and shellfish",86
+FLK,Falkland Islands,2,frozen fish,10
+FRA,France,1,aircraft,4
+FRA,France,2,medicines,4
+FSM,Micronesia (country),1,frozen fish,95
+GAB,Gabon,1,crude oil,59
+GAB,Gabon,2,manganese ore,22
+GAB,Gabon,3,drilling platforms and special ships,4
+GBR,United Kingdom,1,cars,8
+GBR,United Kingdom,2,jet and gas turbines,7
+GBR,United Kingdom,3,gold,6
+GEO,Georgia,1,nitrogen fertilizer,12
+GEO,Georgia,2,electricity,10
+GEO,Georgia,3,ferro-alloys,8
+GHA,Ghana,1,gold,43
+GHA,Ghana,2,crude oil,25
+GHA,Ghana,3,cocoa beans,7
+GIB,Gibraltar,1,refined oil,41
+GIB,Gibraltar,2,crude oil,19
+GIB,Gibraltar,3,natural gas,11
+GIN,Guinea,1,bauxite,55
+GIN,Guinea,2,gold,39
+GMB,Gambia,1,refined oil,14
+GMB,Gambia,2,"coconuts, cashews and Brazil nuts",14
+GMB,Gambia,3,"squid, octopus and shellfish",8
+GNB,Guinea-Bissau,1,"coconuts, cashews and Brazil nuts",91
+GNQ,Equatorial Guinea,1,crude oil,52
+GNQ,Equatorial Guinea,2,natural gas,41
+GNQ,Equatorial Guinea,3,"alcohols, including methanol",4
+GRC,Greece,1,refined oil,28
+GRC,Greece,2,medicines,5
+GRD,Grenada,1,fresh fish,30
+GRD,Grenada,2,nutmeg and cardamom,23
+GRD,Grenada,3,frozen fruit,10
+GRL,Greenland,1,frozen fish,34
+GRL,Greenland,2,"shrimp, crab and lobster",34
+GRL,Greenland,3,prepared shellfish,16
+GTM,Guatemala,1,bananas,9
+GTM,Guatemala,2,coffee,7
+GTM,Guatemala,3,palm oil,5
+GUM,Guam,1,scrap iron,19
+GUM,Guam,2,refined oil,18
+GUM,Guam,3,scrap copper,12
+GUY,Guyana,1,crude oil,91
+GUY,Guyana,2,gold,6
+HKG,Hong Kong,1,gold,17
+HKG,Hong Kong,2,phones and network equipment,10
+HKG,Hong Kong,3,computer chips,9
+HND,Honduras,1,coffee,13
+HND,Honduras,2,insulated wire,11
+HND,Honduras,3,sweaters,10
+HTI,Haiti,1,T-shirts,41
+HTI,Haiti,2,sweaters,16
+HTI,Haiti,3,women’s knitted clothing,6
+HUN,Hungary,1,cars,9
+HUN,Hungary,2,car parts,6
+HUN,Hungary,3,batteries,5
+IDN,Indonesia,1,coal,14
+IDN,Indonesia,2,palm oil,8
+IDN,Indonesia,3,ferro-alloys,5
+IND,India,1,refined oil,17
+IND,India,2,medicines,5
+IND,India,3,diamonds,5
+IOT,British Indian Ocean Territory,1,frozen fish,70
+IOT,British Indian Ocean Territory,2,heating and cooling machines,11
+IRL,Ireland,1,vaccines and blood products,20
+IRL,Ireland,2,medicines,14
+IRL,Ireland,3,chemicals for medicines,8
+IRN,Iran,1,crude oil,19
+IRN,Iran,2,natural gas,11
+IRN,Iran,3,polyethylene,9
+IRQ,Iraq,1,crude oil,89
+IRQ,Iraq,2,refined oil,8
+ISL,Iceland,1,aluminum,33
+ISL,Iceland,2,fish fillets,15
+ISL,Iceland,3,fresh fish,6
+ISR,Israel,1,computer chips,13
+ISR,Israel,2,diamonds,12
+ITA,Italy,1,medicines,6
+JAM,Jamaica,1,alumina,24
+JAM,Jamaica,2,refined oil,22
+JAM,Jamaica,3,natural gas,8
+JOR,Jordan,1,potash fertilizer,12
+JOR,Jordan,2,phosphate rock,8
+JOR,Jordan,3,jewelry,6
+JPN,Japan,1,cars,15
+JPN,Japan,2,computer chips,5
+KAZ,Kazakhstan,1,crude oil,41
+KAZ,Kazakhstan,2,gold,14
+KAZ,Kazakhstan,3,refined copper,4
+KEN,Kenya,1,tea,17
+KEN,Kenya,2,cut flowers,9
+KEN,Kenya,3,refined oil,7
+KGZ,Kyrgyzstan,1,gold,54
+KHM,Cambodia,1,sweaters,8
+KHM,Cambodia,2,bags and cases,8
+KHM,Cambodia,3,women’s suits and dresses,5
+KIR,Kiribati,1,frozen fish,82
+KIR,Kiribati,2,fish fillets,7
+KIR,Kiribati,3,cargo and passenger ships,6
+KNA,Saint Kitts and Nevis,1,yachts,25
+KNA,Saint Kitts and Nevis,2,measuring machines,16
+KNA,Saint Kitts and Nevis,3,aircraft,10
+KOR,South Korea,1,computer chips,17
+KOR,South Korea,2,cars,9
+KOR,South Korea,3,refined oil,8
+KWT,Kuwait,1,crude oil,57
+KWT,Kuwait,2,refined oil,28
+KWT,Kuwait,3,natural gas,4
+LAO,Laos,1,electricity,22
+LAO,Laos,2,gold,11
+LAO,Laos,3,potash fertilizer,7
+LBN,Lebanon,1,jewelry,15
+LBN,Lebanon,2,diamonds,9
+LBN,Lebanon,3,gold,6
+LBR,Liberia,1,gold,34
+LBR,Liberia,2,iron ore,16
+LBR,Liberia,3,cargo and passenger ships,15
+LBY,Libya,1,crude oil,88
+LBY,Libya,2,natural gas,5
+LCA,Saint Lucia,1,spirits,10
+LCA,Saint Lucia,2,beer,8
+LCA,Saint Lucia,3,seaweed,7
+LKA,Sri Lanka,1,tea,8
+LKA,Sri Lanka,2,bras,5
+LKA,Sri Lanka,3,underwear and nightwear,4
+LSO,Lesotho,1,diamonds,40
+LSO,Lesotho,2,men’s suits and trousers,7
+LSO,Lesotho,3,women’s knitted clothing,7
+LTU,Lithuania,1,refined oil,11
+LTU,Lithuania,2,furniture,5
+LUX,Luxembourg,1,steel beams,7
+LUX,Luxembourg,2,tires,4
+LUX,Luxembourg,3,jet and gas turbines,4
+LVA,Latvia,1,wheat,5
+LVA,Latvia,2,sawn wood,5
+MAC,Macao,1,jewelry,19
+MAC,Macao,2,phones and network equipment,7
+MAC,Macao,3,gold watches,7
+MAR,Morocco,1,mixed fertilizer,13
+MAR,Morocco,2,cars,13
+MAR,Morocco,3,insulated wire,11
+MDA,Moldova,1,insulated wire,13
+MDA,Moldova,2,sunflower seeds,6
+MDA,Moldova,3,sunflower oil,6
+MDG,Madagascar,1,nickel,18
+MDG,Madagascar,2,vanilla,10
+MDG,Madagascar,3,cloves,8
+MDV,Maldives,1,aircraft,39
+MDV,Maldives,2,frozen fish,21
+MDV,Maldives,3,canned fish,8
+MEX,Mexico,1,cars,10
+MEX,Mexico,2,computers,7
+MEX,Mexico,3,car parts,7
+MHL,Marshall Islands,1,cargo and passenger ships,56
+MHL,Marshall Islands,2,yachts,14
+MHL,Marshall Islands,3,drilling platforms and special ships,11
+MKD,North Macedonia,1,catalysts,26
+MKD,North Macedonia,2,insulated wire,8
+MKD,North Macedonia,3,electricity,4
+MLI,Mali,1,gold,89
+MLT,Malta,1,refined oil,27
+MLT,Malta,2,computer chips,19
+MLT,Malta,3,medicines,9
+MMR,Myanmar,1,natural gas,16
+MMR,Myanmar,2,dried beans and peas,8
+MMR,Myanmar,3,gemstones,8
+MNE,Montenegro,1,electricity,46
+MNE,Montenegro,2,copper ore,12
+MNE,Montenegro,3,aluminum,10
+MNG,Mongolia,1,coal,53
+MNG,Mongolia,2,copper ore,19
+MNG,Mongolia,3,gold,10
+MNP,Northern Mariana Islands,1,scrap iron,28
+MNP,Northern Mariana Islands,2,scrap aluminum,11
+MNP,Northern Mariana Islands,3,scrap copper,8
+MOZ,Mozambique,1,coal,27
+MOZ,Mozambique,2,natural gas,16
+MOZ,Mozambique,3,aluminum,13
+MRT,Mauritania,1,gold,35
+MRT,Mauritania,2,iron ore,33
+MRT,Mauritania,3,"squid, octopus and shellfish",11
+MSR,Montserrat,1,computers,17
+MSR,Montserrat,2,phones and network equipment,14
+MSR,Montserrat,3,sand,13
+MUS,Mauritius,1,canned fish,11
+MUS,Mauritius,2,sugar,10
+MUS,Mauritius,3,men’s suits and trousers,4
+MWI,Malawi,1,raw tobacco,48
+MWI,Malawi,2,dried beans and peas,8
+MWI,Malawi,3,tea,8
+MYS,Malaysia,1,computer chips,20
+MYS,Malaysia,2,refined oil,9
+MYS,Malaysia,3,crude oil,7
+NAM,Namibia,1,diamonds,16
+NAM,Namibia,2,gold,14
+NAM,Namibia,3,uranium,10
+NCL,New Caledonia,1,ferro-alloys,47
+NCL,New Caledonia,2,nickel ore,29
+NCL,New Caledonia,3,nickel matte,22
+NER,Niger,1,gold,45
+NER,Niger,2,oil seeds,19
+NER,Niger,3,uranium,10
+NFK,Norfolk Island,1,natural rubber,13
+NFK,Norfolk Island,2,seeds for sowing,12
+NFK,Norfolk Island,3,live plants,11
+NGA,Nigeria,1,crude oil,70
+NGA,Nigeria,2,natural gas,14
+NIC,Nicaragua,1,gold,15
+NIC,Nicaragua,2,T-shirts,12
+NIC,Nicaragua,3,insulated wire,10
+NIU,Niue,1,sandpaper,32
+NIU,Niue,2,phones and network equipment,11
+NIU,Niue,3,antiques and collections,7
+NLD,Netherlands,1,refined oil,10
+NOR,Norway,1,natural gas,42
+NOR,Norway,2,crude oil,25
+NOR,Norway,3,fresh fish,4
+NPL,Nepal,1,palm oil,7
+NPL,Nepal,2,soybean oil,7
+NPL,Nepal,3,hand-knotted carpets,7
+NRU,Nauru,1,frozen fish,78
+NRU,Nauru,2,phosphate rock,14
+NZL,New Zealand,1,milk powder,14
+NZL,New Zealand,2,butter,6
+NZL,New Zealand,3,frozen beef,5
+OMN,Oman,1,crude oil,40
+OMN,Oman,2,natural gas,15
+OMN,Oman,3,refined oil,14
+PAK,Pakistan,1,bed and table linen,12
+PAK,Pakistan,2,rice,9
+PAK,Pakistan,3,men’s suits and trousers,7
+PAN,Panama,1,copper ore,35
+PAN,Panama,2,cargo and passenger ships,9
+PAN,Panama,3,bananas,4
+PCN,Pitcairn Islands,1,bread and biscuits,8
+PCN,Pitcairn Islands,2,cereal foods,6
+PCN,Pitcairn Islands,3,insulated wire,6
+PER,Peru,1,copper ore,27
+PER,Peru,2,gold,15
+PER,Peru,3,refined copper,4
+PHL,Philippines,1,computer chips,27
+PHL,Philippines,2,gold,5
+PHL,Philippines,3,computers,4
+PLW,Palau,1,yachts,40
+PLW,Palau,2,cargo and passenger ships,18
+PLW,Palau,3,ships for scrapping,10
+PNG,Papua New Guinea,1,natural gas,42
+PNG,Papua New Guinea,2,gold,15
+PNG,Papua New Guinea,3,copper ore,7
+POL,Poland,1,car parts,5
+PRK,North Korea,1,wigs and false eyelashes,32
+PRK,North Korea,2,refined oil,11
+PRK,North Korea,3,tungsten ore,8
+PRT,Portugal,1,cars,6
+PRT,Portugal,2,car parts,4
+PRY,Paraguay,1,soybeans,23
+PRY,Paraguay,2,electricity,13
+PRY,Paraguay,3,frozen beef,7
+PSE,Palestine,1,"dates, figs and tropical fruit",34
+PSE,Palestine,2,scrap iron,25
+PSE,Palestine,3,olive oil,10
+PYF,French Polynesia,1,pearls,50
+PYF,French Polynesia,2,fresh fish,10
+PYF,French Polynesia,3,aircraft parts,6
+QAT,Qatar,1,natural gas,54
+QAT,Qatar,2,crude oil,21
+QAT,Qatar,3,refined oil,13
+ROU,Romania,1,cars,9
+ROU,Romania,2,car parts,7
+RUS,Russia,1,crude oil,30
+RUS,Russia,2,refined oil,13
+RUS,Russia,3,natural gas,12
+RWA,Rwanda,1,gold,48
+RWA,Rwanda,2,"zirconium, niobium and tantalum ore",10
+RWA,Rwanda,3,coffee,10
+SAU,Saudi Arabia,1,crude oil,63
+SAU,Saudi Arabia,2,refined oil,11
+SDN,Sudan,1,gold,24
+SDN,Sudan,2,crude oil,17
+SDN,Sudan,3,oil seeds,14
+SEN,Senegal,1,gold,15
+SEN,Senegal,2,refined oil,15
+SEN,Senegal,3,phosphoric acid,11
+SGP,Singapore,1,computer chips,20
+SGP,Singapore,2,refined oil,17
+SGP,Singapore,3,chip-making machines,5
+SHN,"Saint Helena, Ascension and Tristan da Cunha",1,frozen fish,41
+SHN,"Saint Helena, Ascension and Tristan da Cunha",2,"shrimp, crab and lobster",24
+SHN,"Saint Helena, Ascension and Tristan da Cunha",3,ferro-alloys,6
+SLB,Solomon Islands,1,logs,51
+SLB,Solomon Islands,2,canned fish,13
+SLB,Solomon Islands,3,gold,9
+SLE,Sierra Leone,1,iron ore,53
+SLE,Sierra Leone,2,titanium ore,14
+SLE,Sierra Leone,3,diamonds,8
+SLV,El Salvador,1,T-shirts,11
+SLV,El Salvador,2,sweaters,7
+SLV,El Salvador,3,plastic packaging,4
+SMR,San Marino,1,packing machines,24
+SMR,San Marino,2,food preparations,10
+SMR,San Marino,3,woodworking machines,6
+SOM,Somalia,1,live sheep and goats,44
+SOM,Somalia,2,gold,26
+SOM,Somalia,3,live animals,8
+SPM,Saint Pierre and Miquelon,1,"shrimp, crab and lobster",52
+SPM,Saint Pierre and Miquelon,2,sea cucumbers,23
+SPM,Saint Pierre and Miquelon,3,"squid, octopus and shellfish",5
+SRB,Serbia,1,insulated wire,6
+SRB,Serbia,2,copper ore,5
+SRB,Serbia,3,electricity,4
+SSD,South Sudan,1,crude oil,81
+SSD,South Sudan,2,refined oil,7
+STP,Sao Tome and Principe,1,cocoa beans,30
+STP,Sao Tome and Principe,2,crude oil,29
+STP,Sao Tome and Principe,3,palm oil,14
+SUR,Suriname,1,gold,83
+SVK,Slovakia,1,cars,30
+SVK,Slovakia,2,car parts,6
+SVN,Slovenia,1,medicines,28
+SVN,Slovenia,2,cars,6
+SWE,Sweden,1,cars,7
+SWE,Sweden,2,refined oil,6
+SWE,Sweden,3,medicines,4
+SWZ,Eswatini,1,flavors and fragrances,27
+SWZ,Eswatini,2,sugar,17
+SWZ,Eswatini,3,industrial chemicals,12
+SXM,Sint Maarten,1,jet and gas turbines,18
+SXM,Sint Maarten,2,scrap iron,17
+SXM,Sint Maarten,3,jewelry,8
+SYC,Seychelles,1,frozen fish,38
+SYC,Seychelles,2,canned fish,35
+SYC,Seychelles,3,refined oil,10
+SYR,Syria,1,olive oil,26
+SYR,Syria,2,phosphate rock,10
+SYR,Syria,3,spice seeds,5
+TCA,Turks and Caicos Islands,1,polyester and other plastics,13
+TCA,Turks and Caicos Islands,2,"carbonates, including lithium",12
+TCA,Turks and Caicos Islands,3,"squid, octopus and shellfish",10
+TCD,Chad,1,crude oil,78
+TCD,Chad,2,gold,16
+TGO,Togo,1,gold,33
+TGO,Togo,2,refined oil,15
+TGO,Togo,3,phosphate rock,9
+THA,Thailand,1,computers,6
+THA,Thailand,2,computer chips,5
+TJK,Tajikistan,1,gold,28
+TJK,Tajikistan,2,silver and gold ore,11
+TJK,Tajikistan,3,antimony,10
+TKL,Tokelau,1,cars,90
+TKM,Turkmenistan,1,natural gas,77
+TKM,Turkmenistan,2,refined oil,12
+TLS,East Timor,1,crude oil,71
+TLS,East Timor,2,natural gas,14
+TLS,East Timor,3,coffee,10
+TON,Tonga,1,refined oil,18
+TON,Tonga,2,cassava and roots,16
+TON,Tonga,3,vegetables,5
+TTO,Trinidad and Tobago,1,natural gas,35
+TTO,Trinidad and Tobago,2,ammonia,19
+TTO,Trinidad and Tobago,3,"alcohols, including methanol",15
+TUN,Tunisia,1,insulated wire,15
+TUN,Tunisia,2,olive oil,5
+TUN,Tunisia,3,men’s suits and trousers,5
+TUR,Turkey,1,cars,4
+TUR,Turkey,2,refined oil,4
+TUV,Tuvalu,1,frozen fish,80
+TUV,Tuvalu,2,tugboats,9
+TUV,Tuvalu,3,yachts,7
+TWN,Taiwan,1,computer chips,45
+TWN,Taiwan,2,computers,7
+TZA,Tanzania,1,gold,37
+TZA,Tanzania,2,unrefined copper,5
+UGA,Uganda,1,gold,45
+UGA,Uganda,2,coffee,15
+UKR,Ukraine,1,maize,14
+UKR,Ukraine,2,sunflower oil,12
+UKR,Ukraine,3,wheat,8
+URY,Uruguay,1,wood pulp,20
+URY,Uruguay,2,frozen beef,15
+URY,Uruguay,3,milk powder,5
+USA,United States,1,crude oil,6
+USA,United States,2,refined oil,6
+USA,United States,3,natural gas,5
+UZB,Uzbekistan,1,gold,44
+UZB,Uzbekistan,2,cotton yarn,6
+VCT,Saint Vincent and the Grenadines,1,refined oil,20
+VCT,Saint Vincent and the Grenadines,2,yachts,18
+VCT,Saint Vincent and the Grenadines,3,cargo and passenger ships,9
+VEN,Venezuela,1,crude oil,56
+VEN,Venezuela,2,petroleum coke,6
+VEN,Venezuela,3,scrap iron,5
+VGB,British Virgin Islands,1,yachts,37
+VGB,British Virgin Islands,2,paintings,16
+VGB,British Virgin Islands,3,aircraft,7
+VNM,Vietnam,1,phones and network equipment,14
+VNM,Vietnam,2,display screens,5
+VNM,Vietnam,3,computer chips,5
+VUT,Vanuatu,1,frozen fish,56
+VUT,Vanuatu,2,drilling platforms and special ships,17
+VUT,Vanuatu,3,medicinal plants,10
+WLF,Wallis and Futuna,1,seats,21
+WLF,Wallis and Futuna,2,phones and network equipment,11
+WLF,Wallis and Futuna,3,memory cards and drives,10
+WSM,Samoa,1,computer chips,14
+WSM,Samoa,2,insulated wire,11
+WSM,Samoa,3,coconut oil,10
+YEM,Yemen,1,crude oil,29
+YEM,Yemen,2,gold,10
+YEM,Yemen,3,scrap iron,9
+ZAF,South Africa,1,gold,17
+ZAF,South Africa,2,platinum metals,11
+ZAF,South Africa,3,coal,7
+ZMB,Zambia,1,unrefined copper,47
+ZMB,Zambia,2,refined copper,18
+ZMB,Zambia,3,gold,7
+ZWE,Zimbabwe,1,gold,40
+ZWE,Zimbabwe,2,raw tobacco,16
+ZWE,Zimbabwe,3,nickel matte,9

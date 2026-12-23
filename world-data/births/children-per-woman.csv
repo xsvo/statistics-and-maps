@@ -1,0 +1,7757 @@
+code,country,year,children_per_woman
+AFG,Afghanistan,1800,7.0
+AFG,Afghanistan,1925,7.0
+AFG,Afghanistan,1930,7.14
+AFG,Afghanistan,1950,7.46
+AFG,Afghanistan,1967,7.36
+AFG,Afghanistan,1980,7.64
+AFG,Afghanistan,1984,7.55
+AFG,Afghanistan,1989,7.56
+AFG,Afghanistan,1991,7.63
+AFG,Afghanistan,1993,7.76
+AFG,Afghanistan,1995,7.77
+AFG,Afghanistan,1997,7.73
+AFG,Afghanistan,2000,7.57
+AFG,Afghanistan,2002,7.32
+AFG,Afghanistan,2007,6.51
+AFG,Afghanistan,2008,6.39
+AFG,Afghanistan,2017,5.43
+AFG,Afghanistan,2023,4.84
+AGO,Angola,1800,6.93
+AGO,Angola,1926,7.02
+AGO,Angola,1930,7.0
+AGO,Angola,1950,6.35
+AGO,Angola,1952,6.41
+AGO,Angola,1967,7.28
+AGO,Angola,1971,7.47
+AGO,Angola,1974,7.5
+AGO,Angola,1984,7.46
+AGO,Angola,1986,7.44
+AGO,Angola,1989,7.33
+AGO,Angola,1998,6.73
+AGO,Angola,2008,6.32
+AGO,Angola,2011,6.12
+AGO,Angola,2023,5.12
+ALB,Albania,1800,4.6
+ALB,Albania,1925,4.6
+ALB,Albania,1932,3.38
+ALB,Albania,1938,4.67
+ALB,Albania,1939,3.82
+ALB,Albania,1940,4.29
+ALB,Albania,1941,3.85
+ALB,Albania,1942,4.52
+ALB,Albania,1950,5.98
+ALB,Albania,1951,6.05
+ALB,Albania,1955,6.48
+ALB,Albania,1957,6.35
+ALB,Albania,1958,6.38
+ALB,Albania,1960,6.33
+ALB,Albania,1962,6.08
+ALB,Albania,1965,5.49
+ALB,Albania,1966,5.34
+ALB,Albania,1969,5.28
+ALB,Albania,1972,4.98
+ALB,Albania,1975,4.57
+ALB,Albania,1980,3.59
+ALB,Albania,1981,3.47
+ALB,Albania,1986,3.14
+ALB,Albania,1990,3.01
+ALB,Albania,1993,2.81
+ALB,Albania,1995,2.76
+ALB,Albania,1999,2.31
+ALB,Albania,2001,2.14
+ALB,Albania,2002,2.0
+ALB,Albania,2003,2.01
+ALB,Albania,2006,1.69
+ALB,Albania,2007,1.63
+ALB,Albania,2010,1.65
+ALB,Albania,2013,1.74
+ALB,Albania,2014,1.72
+ALB,Albania,2018,1.42
+ALB,Albania,2023,1.35
+AND,Andorra,1800,2.11
+AND,Andorra,1950,2.11
+AND,Andorra,1953,2.32
+AND,Andorra,1955,2.27
+AND,Andorra,1956,2.3
+AND,Andorra,1959,2.55
+AND,Andorra,1962,2.55
+AND,Andorra,1964,2.69
+AND,Andorra,1967,2.78
+AND,Andorra,1970,2.79
+AND,Andorra,1972,2.91
+AND,Andorra,1974,2.74
+AND,Andorra,1976,2.21
+AND,Andorra,1978,1.88
+AND,Andorra,1979,1.8
+AND,Andorra,1980,1.83
+AND,Andorra,1981,1.8
+AND,Andorra,1982,1.73
+AND,Andorra,1983,1.57
+AND,Andorra,1985,1.43
+AND,Andorra,1987,1.37
+AND,Andorra,1991,1.4
+AND,Andorra,1994,1.32
+AND,Andorra,1996,1.33
+AND,Andorra,1999,1.42
+AND,Andorra,2000,1.27
+AND,Andorra,2001,1.31
+AND,Andorra,2003,1.18
+AND,Andorra,2004,1.23
+AND,Andorra,2007,1.19
+AND,Andorra,2008,1.25
+AND,Andorra,2009,1.21
+AND,Andorra,2011,1.32
+AND,Andorra,2012,1.26
+AND,Andorra,2013,1.14
+AND,Andorra,2015,1.22
+AND,Andorra,2018,1.05
+AND,Andorra,2020,1.03
+AND,Andorra,2023,1.08
+ARE,United Arab Emirates,1800,6.94
+ARE,United Arab Emirates,1930,6.94
+ARE,United Arab Emirates,1954,6.7
+ARE,United Arab Emirates,1962,6.57
+ARE,United Arab Emirates,1972,6.5
+ARE,United Arab Emirates,1976,6.29
+ARE,United Arab Emirates,1978,6.15
+ARE,United Arab Emirates,1980,5.95
+ARE,United Arab Emirates,1982,5.66
+ARE,United Arab Emirates,1985,5.13
+ARE,United Arab Emirates,1990,4.51
+ARE,United Arab Emirates,1991,4.25
+ARE,United Arab Emirates,1992,4.09
+ARE,United Arab Emirates,1993,3.82
+ARE,United Arab Emirates,1994,3.76
+ARE,United Arab Emirates,1995,3.28
+ARE,United Arab Emirates,1997,2.83
+ARE,United Arab Emirates,2000,2.73
+ARE,United Arab Emirates,2004,2.39
+ARE,United Arab Emirates,2005,2.23
+ARE,United Arab Emirates,2006,1.96
+ARE,United Arab Emirates,2007,1.79
+ARE,United Arab Emirates,2008,1.52
+ARE,United Arab Emirates,2009,1.58
+ARE,United Arab Emirates,2013,1.53
+ARE,United Arab Emirates,2019,1.25
+ARE,United Arab Emirates,2020,1.29
+ARE,United Arab Emirates,2021,1.16
+ARE,United Arab Emirates,2022,1.15
+ARE,United Arab Emirates,2023,1.2
+ARG,Argentina,1800,6.8
+ARG,Argentina,1869,6.8
+ARG,Argentina,1872,6.58
+ARG,Argentina,1882,6.55
+ARG,Argentina,1887,6.14
+ARG,Argentina,1892,5.9
+ARG,Argentina,1895,7.0
+ARG,Argentina,1897,5.96
+ARG,Argentina,1902,5.94
+ARG,Argentina,1907,5.64
+ARG,Argentina,1912,5.25
+ARG,Argentina,1914,5.3
+ARG,Argentina,1927,4.36
+ARG,Argentina,1937,3.44
+ARG,Argentina,1942,3.42
+ARG,Argentina,1947,3.2
+ARG,Argentina,1950,3.16
+ARG,Argentina,1962,3.12
+ARG,Argentina,1966,2.97
+ARG,Argentina,1973,3.17
+ARG,Argentina,1977,3.36
+ARG,Argentina,1979,3.34
+ARG,Argentina,1985,3.07
+ARG,Argentina,1990,3.03
+ARG,Argentina,1994,2.94
+ARG,Argentina,1997,2.71
+ARG,Argentina,2003,2.45
+ARG,Argentina,2007,2.37
+ARG,Argentina,2008,2.43
+ARG,Argentina,2010,2.41
+ARG,Argentina,2011,2.39
+ARG,Argentina,2012,2.3
+ARG,Argentina,2014,2.39
+ARG,Argentina,2015,2.35
+ARG,Argentina,2018,2.07
+ARG,Argentina,2019,1.88
+ARG,Argentina,2020,1.6
+ARG,Argentina,2021,1.59
+ARG,Argentina,2022,1.48
+ARG,Argentina,2023,1.5
+ARM,Armenia,1800,7.8
+ARM,Armenia,1894,8.1
+ARM,Armenia,1925,7.8
+ARM,Armenia,1930,7.04
+ARM,Armenia,1940,5.62
+ARM,Armenia,1941,4.66
+ARM,Armenia,1942,3.45
+ARM,Armenia,1943,1.95
+ARM,Armenia,1944,1.87
+ARM,Armenia,1945,2.53
+ARM,Armenia,1946,3.73
+ARM,Armenia,1947,4.26
+ARM,Armenia,1948,3.8
+ARM,Armenia,1950,4.71
+ARM,Armenia,1953,4.66
+ARM,Armenia,1955,4.68
+ARM,Armenia,1956,4.76
+ARM,Armenia,1958,4.8
+ARM,Armenia,1960,4.73
+ARM,Armenia,1961,4.63
+ARM,Armenia,1963,4.34
+ARM,Armenia,1966,3.82
+ARM,Armenia,1968,3.61
+ARM,Armenia,1970,3.33
+ARM,Armenia,1971,3.29
+ARM,Armenia,1979,2.53
+ARM,Armenia,1981,2.48
+ARM,Armenia,1985,2.64
+ARM,Armenia,1990,2.71
+ARM,Armenia,1991,2.64
+ARM,Armenia,1992,2.5
+ARM,Armenia,1994,2.08
+ARM,Armenia,1996,2.06
+ARM,Armenia,1997,1.9
+ARM,Armenia,1998,1.81
+ARM,Armenia,1999,1.53
+ARM,Armenia,2001,1.4
+ARM,Armenia,2013,1.67
+ARM,Armenia,2016,1.63
+ARM,Armenia,2017,1.56
+ARM,Armenia,2020,1.62
+ARM,Armenia,2021,1.71
+ARM,Armenia,2023,1.71
+ATG,Antigua and Barbuda,1800,5.0
+ATG,Antigua and Barbuda,1929,4.52
+ATG,Antigua and Barbuda,1950,4.79
+ATG,Antigua and Barbuda,1954,4.76
+ATG,Antigua and Barbuda,1957,4.69
+ATG,Antigua and Barbuda,1961,4.52
+ATG,Antigua and Barbuda,1963,4.49
+ATG,Antigua and Barbuda,1966,4.3
+ATG,Antigua and Barbuda,1968,4.01
+ATG,Antigua and Barbuda,1975,2.77
+ATG,Antigua and Barbuda,1977,2.78
+ATG,Antigua and Barbuda,1978,2.57
+ATG,Antigua and Barbuda,1979,2.63
+ATG,Antigua and Barbuda,1980,2.31
+ATG,Antigua and Barbuda,1981,2.17
+ATG,Antigua and Barbuda,1982,2.09
+ATG,Antigua and Barbuda,1983,2.12
+ATG,Antigua and Barbuda,1984,2.04
+ATG,Antigua and Barbuda,1985,2.15
+ATG,Antigua and Barbuda,1986,2.03
+ATG,Antigua and Barbuda,1990,2.25
+ATG,Antigua and Barbuda,1991,2.04
+ATG,Antigua and Barbuda,1992,2.13
+ATG,Antigua and Barbuda,1993,2.04
+ATG,Antigua and Barbuda,1994,2.07
+ATG,Antigua and Barbuda,1996,2.27
+ATG,Antigua and Barbuda,1997,2.19
+ATG,Antigua and Barbuda,1998,2.02
+ATG,Antigua and Barbuda,1999,1.96
+ATG,Antigua and Barbuda,2000,2.2
+ATG,Antigua and Barbuda,2001,2.02
+ATG,Antigua and Barbuda,2004,1.85
+ATG,Antigua and Barbuda,2007,1.86
+ATG,Antigua and Barbuda,2008,2.04
+ATG,Antigua and Barbuda,2009,2.01
+ATG,Antigua and Barbuda,2010,1.79
+ATG,Antigua and Barbuda,2011,1.75
+ATG,Antigua and Barbuda,2013,1.54
+ATG,Antigua and Barbuda,2015,1.57
+ATG,Antigua and Barbuda,2016,1.46
+ATG,Antigua and Barbuda,2017,1.49
+ATG,Antigua and Barbuda,2018,1.37
+ATG,Antigua and Barbuda,2020,1.57
+ATG,Antigua and Barbuda,2023,1.58
+AUS,Australia,1800,6.5
+AUS,Australia,1825,6.0
+AUS,Australia,1850,4.94
+AUS,Australia,1851,5.01
+AUS,Australia,1852,4.7
+AUS,Australia,1853,5.03
+AUS,Australia,1854,4.86
+AUS,Australia,1855,5.32
+AUS,Australia,1856,5.19
+AUS,Australia,1857,5.63
+AUS,Australia,1859,5.75
+AUS,Australia,1861,5.67
+AUS,Australia,1862,5.8
+AUS,Australia,1863,5.59
+AUS,Australia,1864,5.75
+AUS,Australia,1865,5.64
+AUS,Australia,1866,5.33
+AUS,Australia,1867,5.41
+AUS,Australia,1868,5.43
+AUS,Australia,1869,5.19
+AUS,Australia,1870,5.19
+AUS,Australia,1872,4.97
+AUS,Australia,1873,5.01
+AUS,Australia,1875,4.81
+AUS,Australia,1876,4.81
+AUS,Australia,1877,4.69
+AUS,Australia,1879,4.8
+AUS,Australia,1880,4.73
+AUS,Australia,1881,4.73
+AUS,Australia,1882,4.62
+AUS,Australia,1883,4.66
+AUS,Australia,1884,4.77
+AUS,Australia,1885,4.78
+AUS,Australia,1886,4.74
+AUS,Australia,1888,4.76
+AUS,Australia,1889,4.65
+AUS,Australia,1890,4.69
+AUS,Australia,1893,4.4
+AUS,Australia,1894,4.13
+AUS,Australia,1895,4.07
+AUS,Australia,1896,3.81
+AUS,Australia,1897,3.78
+AUS,Australia,1898,3.64
+AUS,Australia,1901,3.64
+AUS,Australia,1902,3.58
+AUS,Australia,1903,3.39
+AUS,Australia,1904,3.54
+AUS,Australia,1905,3.51
+AUS,Australia,1906,3.35
+AUS,Australia,1910,3.35
+AUS,Australia,1911,3.51
+AUS,Australia,1915,3.51
+AUS,Australia,1916,3.07
+AUS,Australia,1922,3.11
+AUS,Australia,1923,3.02
+AUS,Australia,1925,2.95
+AUS,Australia,1926,2.85
+AUS,Australia,1928,2.77
+AUS,Australia,1929,2.64
+AUS,Australia,1930,2.58
+AUS,Australia,1932,2.19
+AUS,Australia,1934,2.11
+AUS,Australia,1935,2.11
+AUS,Australia,1937,2.21
+AUS,Australia,1939,2.22
+AUS,Australia,1940,2.26
+AUS,Australia,1941,2.36
+AUS,Australia,1942,2.37
+AUS,Australia,1943,2.57
+AUS,Australia,1945,2.73
+AUS,Australia,1946,2.98
+AUS,Australia,1947,3.07
+AUS,Australia,1948,2.98
+AUS,Australia,1949,2.98
+AUS,Australia,1950,3.07
+AUS,Australia,1951,3.06
+AUS,Australia,1952,3.18
+AUS,Australia,1954,3.19
+AUS,Australia,1957,3.42
+AUS,Australia,1960,3.45
+AUS,Australia,1961,3.54
+AUS,Australia,1963,3.34
+AUS,Australia,1965,2.98
+AUS,Australia,1966,2.88
+AUS,Australia,1970,2.86
+AUS,Australia,1971,2.95
+AUS,Australia,1973,2.49
+AUS,Australia,1974,2.38
+AUS,Australia,1976,2.06
+AUS,Australia,1979,1.91
+AUS,Australia,1982,1.94
+AUS,Australia,1984,1.87
+AUS,Australia,1985,1.9
+AUS,Australia,1988,1.84
+AUS,Australia,1989,1.84
+AUS,Australia,1990,1.91
+AUS,Australia,1991,1.86
+AUS,Australia,1992,1.89
+AUS,Australia,2001,1.74
+AUS,Australia,2004,1.78
+AUS,Australia,2006,1.88
+AUS,Australia,2007,1.99
+AUS,Australia,2008,2.02
+AUS,Australia,2011,1.92
+AUS,Australia,2012,1.93
+AUS,Australia,2014,1.81
+AUS,Australia,2018,1.74
+AUS,Australia,2020,1.59
+AUS,Australia,2021,1.65
+AUS,Australia,2023,1.64
+AUT,Austria,1800,5.1
+AUT,Austria,1860,5.1
+AUT,Austria,1871,4.65
+AUT,Austria,1873,4.83
+AUT,Austria,1875,4.81
+AUT,Austria,1876,4.92
+AUT,Austria,1877,4.72
+AUT,Austria,1878,4.61
+AUT,Austria,1880,4.62
+AUT,Austria,1881,4.55
+AUT,Austria,1882,4.56
+AUT,Austria,1883,4.51
+AUT,Austria,1884,4.58
+AUT,Austria,1885,4.49
+AUT,Austria,1886,4.51
+AUT,Austria,1888,4.43
+AUT,Austria,1889,4.44
+AUT,Austria,1890,4.24
+AUT,Austria,1891,4.48
+AUT,Austria,1892,4.31
+AUT,Austria,1893,4.36
+AUT,Austria,1894,4.34
+AUT,Austria,1895,4.4
+AUT,Austria,1896,4.4
+AUT,Austria,1897,4.33
+AUT,Austria,1902,4.35
+AUT,Austria,1903,4.13
+AUT,Austria,1904,4.17
+AUT,Austria,1905,3.99
+AUT,Austria,1906,4.01
+AUT,Austria,1907,3.89
+AUT,Austria,1909,3.8
+AUT,Austria,1910,3.69
+AUT,Austria,1911,3.5
+AUT,Austria,1912,3.5
+AUT,Austria,1913,3.33
+AUT,Austria,1919,2.55
+AUT,Austria,1920,3.14
+AUT,Austria,1921,3.21
+AUT,Austria,1922,3.19
+AUT,Austria,1925,2.85
+AUT,Austria,1927,2.47
+AUT,Austria,1928,2.43
+AUT,Austria,1929,2.32
+AUT,Austria,1930,2.32
+AUT,Austria,1934,1.89
+AUT,Austria,1936,1.84
+AUT,Austria,1937,1.58
+AUT,Austria,1938,1.96
+AUT,Austria,1939,2.91
+AUT,Austria,1945,1.96
+AUT,Austria,1950,1.98
+AUT,Austria,1953,2.09
+AUT,Austria,1954,2.15
+AUT,Austria,1955,2.28
+AUT,Austria,1956,2.47
+AUT,Austria,1957,2.56
+AUT,Austria,1958,2.59
+AUT,Austria,1959,2.68
+AUT,Austria,1960,2.69
+AUT,Austria,1961,2.79
+AUT,Austria,1963,2.82
+AUT,Austria,1968,2.59
+AUT,Austria,1969,2.48
+AUT,Austria,1970,2.29
+AUT,Austria,1972,2.08
+AUT,Austria,1973,1.93
+AUT,Austria,1974,1.9
+AUT,Austria,1975,1.82
+AUT,Austria,1976,1.68
+AUT,Austria,1977,1.62
+AUT,Austria,1979,1.6
+AUT,Austria,1981,1.67
+AUT,Austria,1982,1.66
+AUT,Austria,1983,1.56
+AUT,Austria,1987,1.44
+AUT,Austria,1992,1.52
+AUT,Austria,1995,1.43
+AUT,Austria,1996,1.45
+AUT,Austria,1999,1.34
+AUT,Austria,2001,1.33
+AUT,Austria,2004,1.42
+AUT,Austria,2007,1.38
+AUT,Austria,2009,1.39
+AUT,Austria,2010,1.44
+AUT,Austria,2013,1.44
+AUT,Austria,2016,1.53
+AUT,Austria,2020,1.44
+AUT,Austria,2021,1.47
+AUT,Austria,2023,1.32
+AZE,Azerbaijan,1800,8.1
+AZE,Azerbaijan,1895,8.1
+AZE,Azerbaijan,1925,7.2
+AZE,Azerbaijan,1930,6.89
+AZE,Azerbaijan,1950,5.36
+AZE,Azerbaijan,1952,5.31
+AZE,Azerbaijan,1954,5.34
+AZE,Azerbaijan,1961,5.86
+AZE,Azerbaijan,1963,5.88
+AZE,Azerbaijan,1964,5.83
+AZE,Azerbaijan,1966,5.62
+AZE,Azerbaijan,1967,5.35
+AZE,Azerbaijan,1973,4.43
+AZE,Azerbaijan,1976,4.12
+AZE,Azerbaijan,1979,3.7
+AZE,Azerbaijan,1983,3.32
+AZE,Azerbaijan,1987,3.07
+AZE,Azerbaijan,1991,2.95
+AZE,Azerbaijan,1992,2.86
+AZE,Azerbaijan,1993,2.75
+AZE,Azerbaijan,1995,2.19
+AZE,Azerbaijan,1996,1.98
+AZE,Azerbaijan,1997,2.02
+AZE,Azerbaijan,1999,1.72
+AZE,Azerbaijan,2000,1.7
+AZE,Azerbaijan,2001,1.59
+AZE,Azerbaijan,2003,1.59
+AZE,Azerbaijan,2004,1.97
+AZE,Azerbaijan,2006,2.02
+AZE,Azerbaijan,2009,1.82
+AZE,Azerbaijan,2011,1.98
+AZE,Azerbaijan,2012,2.14
+AZE,Azerbaijan,2013,2.15
+AZE,Azerbaijan,2015,2.09
+AZE,Azerbaijan,2021,1.71
+AZE,Azerbaijan,2023,1.67
+BDI,Burundi,1800,6.8
+BDI,Burundi,1931,6.81
+BDI,Burundi,1952,6.85
+BDI,Burundi,1957,6.9
+BDI,Burundi,1969,7.22
+BDI,Burundi,1978,7.26
+BDI,Burundi,1980,7.35
+BDI,Burundi,1985,7.29
+BDI,Burundi,1987,7.38
+BDI,Burundi,1989,7.39
+BDI,Burundi,1994,7.23
+BDI,Burundi,1999,6.9
+BDI,Burundi,2005,6.71
+BDI,Burundi,2008,6.52
+BDI,Burundi,2012,5.99
+BDI,Burundi,2023,4.88
+BEL,Belgium,1800,4.85
+BEL,Belgium,1830,4.72
+BEL,Belgium,1835,4.97
+BEL,Belgium,1840,5.0
+BEL,Belgium,1853,4.18
+BEL,Belgium,1858,4.51
+BEL,Belgium,1873,4.87
+BEL,Belgium,1878,4.78
+BEL,Belgium,1883,4.61
+BEL,Belgium,1888,4.3
+BEL,Belgium,1893,4.17
+BEL,Belgium,1898,3.98
+BEL,Belgium,1902,3.73
+BEL,Belgium,1925,2.51
+BEL,Belgium,1930,2.25
+BEL,Belgium,1932,2.19
+BEL,Belgium,1935,1.95
+BEL,Belgium,1937,2.0
+BEL,Belgium,1938,2.12
+BEL,Belgium,1939,2.11
+BEL,Belgium,1940,1.85
+BEL,Belgium,1941,1.67
+BEL,Belgium,1942,1.83
+BEL,Belgium,1943,2.08
+BEL,Belgium,1945,2.19
+BEL,Belgium,1946,2.55
+BEL,Belgium,1951,2.3
+BEL,Belgium,1964,2.69
+BEL,Belgium,1968,2.31
+BEL,Belgium,1971,2.21
+BEL,Belgium,1973,1.95
+BEL,Belgium,1975,1.75
+BEL,Belgium,1981,1.67
+BEL,Belgium,1985,1.5
+BEL,Belgium,1991,1.66
+BEL,Belgium,1994,1.56
+BEL,Belgium,1998,1.59
+BEL,Belgium,2000,1.66
+BEL,Belgium,2003,1.67
+BEL,Belgium,2008,1.85
+BEL,Belgium,2010,1.85
+BEL,Belgium,2017,1.64
+BEL,Belgium,2020,1.58
+BEL,Belgium,2021,1.6
+BEL,Belgium,2022,1.55
+BEL,Belgium,2023,1.38
+BEN,Benin,1800,5.55
+BEN,Benin,1919,5.65
+BEN,Benin,1950,5.75
+BEN,Benin,1955,5.99
+BEN,Benin,1960,6.28
+BEN,Benin,1961,6.39
+BEN,Benin,1965,6.6
+BEN,Benin,1972,6.8
+BEN,Benin,1978,6.82
+BEN,Benin,1981,7.06
+BEN,Benin,1982,7.06
+BEN,Benin,1985,7.0
+BEN,Benin,1989,6.82
+BEN,Benin,1995,6.33
+BEN,Benin,1997,6.23
+BEN,Benin,2002,5.79
+BEN,Benin,2007,5.63
+BEN,Benin,2010,5.45
+BEN,Benin,2013,5.41
+BEN,Benin,2015,5.32
+BEN,Benin,2017,5.16
+BEN,Benin,2020,4.8
+BEN,Benin,2023,4.56
+BFA,Burkina Faso,1800,6.03
+BFA,Burkina Faso,1926,6.11
+BFA,Burkina Faso,1950,5.93
+BFA,Burkina Faso,1963,6.36
+BFA,Burkina Faso,1968,6.64
+BFA,Burkina Faso,1972,6.72
+BFA,Burkina Faso,1976,6.95
+BFA,Burkina Faso,1978,7.15
+BFA,Burkina Faso,1979,7.19
+BFA,Burkina Faso,1981,7.26
+BFA,Burkina Faso,1984,7.25
+BFA,Burkina Faso,1986,7.22
+BFA,Burkina Faso,1989,7.05
+BFA,Burkina Faso,1996,6.78
+BFA,Burkina Faso,2000,6.52
+BFA,Burkina Faso,2002,6.34
+BFA,Burkina Faso,2004,6.22
+BFA,Burkina Faso,2006,6.17
+BFA,Burkina Faso,2011,5.87
+BFA,Burkina Faso,2015,5.48
+BFA,Burkina Faso,2017,5.17
+BFA,Burkina Faso,2020,4.44
+BFA,Burkina Faso,2023,4.19
+BGD,Bangladesh,1800,6.7
+BGD,Bangladesh,1925,6.7
+BGD,Bangladesh,1950,6.3
+BGD,Bangladesh,1961,6.78
+BGD,Bangladesh,1966,6.78
+BGD,Bangladesh,1970,6.84
+BGD,Bangladesh,1974,6.78
+BGD,Bangladesh,1978,6.51
+BGD,Bangladesh,1982,6.12
+BGD,Bangladesh,1985,5.54
+BGD,Bangladesh,1988,4.85
+BGD,Bangladesh,1990,4.51
+BGD,Bangladesh,1993,3.83
+BGD,Bangladesh,1994,3.74
+BGD,Bangladesh,1995,3.59
+BGD,Bangladesh,1996,3.51
+BGD,Bangladesh,1997,3.5
+BGD,Bangladesh,2002,3.13
+BGD,Bangladesh,2011,2.31
+BGD,Bangladesh,2014,2.23
+BGD,Bangladesh,2023,2.16
+BGR,Bulgaria,1800,5.16
+BGR,Bulgaria,1875,5.16
+BGR,Bulgaria,1881,4.52
+BGR,Bulgaria,1882,4.92
+BGR,Bulgaria,1883,5.16
+BGR,Bulgaria,1884,5.16
+BGR,Bulgaria,1885,5.04
+BGR,Bulgaria,1886,4.37
+BGR,Bulgaria,1887,5.15
+BGR,Bulgaria,1889,4.92
+BGR,Bulgaria,1890,4.7
+BGR,Bulgaria,1891,5.24
+BGR,Bulgaria,1892,4.82
+BGR,Bulgaria,1893,4.69
+BGR,Bulgaria,1895,5.45
+BGR,Bulgaria,1897,5.7
+BGR,Bulgaria,1898,5.28
+BGR,Bulgaria,1900,5.67
+BGR,Bulgaria,1905,5.83
+BGR,Bulgaria,1909,5.6
+BGR,Bulgaria,1912,5.48
+BGR,Bulgaria,1915,5.39
+BGR,Bulgaria,1920,5.35
+BGR,Bulgaria,1925,4.94
+BGR,Bulgaria,1934,3.65
+BGR,Bulgaria,1940,2.93
+BGR,Bulgaria,1945,3.16
+BGR,Bulgaria,1950,2.57
+BGR,Bulgaria,1956,2.34
+BGR,Bulgaria,1957,2.26
+BGR,Bulgaria,1959,2.23
+BGR,Bulgaria,1960,2.29
+BGR,Bulgaria,1961,2.27
+BGR,Bulgaria,1964,2.18
+BGR,Bulgaria,1966,2.04
+BGR,Bulgaria,1967,2.04
+BGR,Bulgaria,1968,2.26
+BGR,Bulgaria,1969,2.27
+BGR,Bulgaria,1972,2.04
+BGR,Bulgaria,1974,2.29
+BGR,Bulgaria,1979,2.15
+BGR,Bulgaria,1981,2.01
+BGR,Bulgaria,1988,1.97
+BGR,Bulgaria,1990,1.8
+BGR,Bulgaria,1991,1.65
+BGR,Bulgaria,1995,1.25
+BGR,Bulgaria,1996,1.24
+BGR,Bulgaria,1997,1.11
+BGR,Bulgaria,1998,1.14
+BGR,Bulgaria,1999,1.26
+BGR,Bulgaria,2000,1.29
+BGR,Bulgaria,2001,1.23
+BGR,Bulgaria,2003,1.25
+BGR,Bulgaria,2007,1.48
+BGR,Bulgaria,2009,1.64
+BGR,Bulgaria,2011,1.51
+BGR,Bulgaria,2013,1.48
+BGR,Bulgaria,2014,1.53
+BGR,Bulgaria,2020,1.56
+BGR,Bulgaria,2021,1.59
+BGR,Bulgaria,2022,1.77
+BGR,Bulgaria,2023,1.75
+BHR,Bahrain,1800,7.03
+BHR,Bahrain,1927,6.97
+BHR,Bahrain,1961,7.21
+BHR,Bahrain,1964,7.11
+BHR,Bahrain,1967,6.85
+BHR,Bahrain,1972,6.14
+BHR,Bahrain,1981,4.6
+BHR,Bahrain,1984,4.3
+BHR,Bahrain,1986,4.25
+BHR,Bahrain,1989,3.96
+BHR,Bahrain,1991,3.63
+BHR,Bahrain,1993,3.46
+BHR,Bahrain,1996,2.99
+BHR,Bahrain,1997,2.92
+BHR,Bahrain,1999,2.9
+BHR,Bahrain,2001,2.65
+BHR,Bahrain,2003,2.78
+BHR,Bahrain,2004,2.77
+BHR,Bahrain,2005,2.67
+BHR,Bahrain,2007,2.28
+BHR,Bahrain,2009,2.05
+BHR,Bahrain,2010,1.99
+BHR,Bahrain,2013,2.17
+BHR,Bahrain,2015,2.11
+BHR,Bahrain,2019,1.84
+BHR,Bahrain,2023,1.82
+BHS,Bahamas,1800,5.9
+BHS,Bahamas,1925,5.9
+BHS,Bahamas,1931,5.45
+BHS,Bahamas,1950,4.25
+BHS,Bahamas,1952,4.34
+BHS,Bahamas,1961,5.01
+BHS,Bahamas,1962,4.99
+BHS,Bahamas,1963,4.94
+BHS,Bahamas,1968,4.51
+BHS,Bahamas,1975,3.42
+BHS,Bahamas,1979,2.94
+BHS,Bahamas,1980,2.84
+BHS,Bahamas,1984,2.59
+BHS,Bahamas,1986,2.53
+BHS,Bahamas,1991,2.51
+BHS,Bahamas,1992,2.71
+BHS,Bahamas,1994,2.47
+BHS,Bahamas,1998,2.23
+BHS,Bahamas,2000,2.06
+BHS,Bahamas,2003,1.97
+BHS,Bahamas,2007,2.04
+BHS,Bahamas,2009,2.01
+BHS,Bahamas,2010,1.84
+BHS,Bahamas,2014,1.69
+BHS,Bahamas,2017,1.42
+BHS,Bahamas,2023,1.37
+BIH,Bosnia and Herzegovina,1800,5.91
+BIH,Bosnia and Herzegovina,1850,5.91
+BIH,Bosnia and Herzegovina,1862,5.4
+BIH,Bosnia and Herzegovina,1950,5.07
+BIH,Bosnia and Herzegovina,1951,4.92
+BIH,Bosnia and Herzegovina,1952,4.95
+BIH,Bosnia and Herzegovina,1954,4.75
+BIH,Bosnia and Herzegovina,1957,4.17
+BIH,Bosnia and Herzegovina,1960,3.99
+BIH,Bosnia and Herzegovina,1965,3.53
+BIH,Bosnia and Herzegovina,1970,2.79
+BIH,Bosnia and Herzegovina,1972,2.67
+BIH,Bosnia and Herzegovina,1973,2.54
+BIH,Bosnia and Herzegovina,1976,2.31
+BIH,Bosnia and Herzegovina,1979,1.99
+BIH,Bosnia and Herzegovina,1983,2.05
+BIH,Bosnia and Herzegovina,1989,1.79
+BIH,Bosnia and Herzegovina,1991,1.78
+BIH,Bosnia and Herzegovina,1996,1.65
+BIH,Bosnia and Herzegovina,1997,1.69
+BIH,Bosnia and Herzegovina,1998,1.56
+BIH,Bosnia and Herzegovina,1999,1.37
+BIH,Bosnia and Herzegovina,2001,1.23
+BIH,Bosnia and Herzegovina,2006,1.18
+BIH,Bosnia and Herzegovina,2008,1.21
+BIH,Bosnia and Herzegovina,2009,1.27
+BIH,Bosnia and Herzegovina,2011,1.21
+BIH,Bosnia and Herzegovina,2013,1.28
+BIH,Bosnia and Herzegovina,2014,1.26
+BIH,Bosnia and Herzegovina,2018,1.5
+BIH,Bosnia and Herzegovina,2023,1.49
+BLR,Belarus,1800,7.0
+BLR,Belarus,1880,7.0
+BLR,Belarus,1897,6.08
+BLR,Belarus,1926,5.16
+BLR,Belarus,1940,3.62
+BLR,Belarus,1950,2.59
+BLR,Belarus,1960,2.75
+BLR,Belarus,1962,2.62
+BLR,Belarus,1963,2.51
+BLR,Belarus,1964,2.33
+BLR,Belarus,1965,2.27
+BLR,Belarus,1966,2.29
+BLR,Belarus,1969,2.23
+BLR,Belarus,1971,2.31
+BLR,Belarus,1976,2.09
+BLR,Belarus,1980,1.98
+BLR,Belarus,1982,1.99
+BLR,Belarus,1983,2.13
+BLR,Belarus,1985,2.04
+BLR,Belarus,1986,2.13
+BLR,Belarus,1987,2.06
+BLR,Belarus,1988,2.07
+BLR,Belarus,1991,1.75
+BLR,Belarus,1992,1.7
+BLR,Belarus,1995,1.37
+BLR,Belarus,1997,1.22
+BLR,Belarus,1998,1.27
+BLR,Belarus,2000,1.27
+BLR,Belarus,2003,1.19
+BLR,Belarus,2005,1.22
+BLR,Belarus,2008,1.45
+BLR,Belarus,2011,1.52
+BLR,Belarus,2013,1.67
+BLR,Belarus,2016,1.73
+BLR,Belarus,2017,1.55
+BLR,Belarus,2018,1.46
+BLR,Belarus,2019,1.39
+BLR,Belarus,2022,1.33
+BLR,Belarus,2023,1.21
+BLZ,Belize,1800,6.69
+BLZ,Belize,1910,6.65
+BLZ,Belize,1950,6.69
+BLZ,Belize,1970,6.3
+BLZ,Belize,1975,6.28
+BLZ,Belize,1977,6.2
+BLZ,Belize,1979,5.99
+BLZ,Belize,1981,5.68
+BLZ,Belize,1984,5.12
+BLZ,Belize,1985,5.0
+BLZ,Belize,1987,4.88
+BLZ,Belize,1989,4.86
+BLZ,Belize,1990,4.8
+BLZ,Belize,1992,4.43
+BLZ,Belize,1994,3.97
+BLZ,Belize,1996,3.76
+BLZ,Belize,1999,3.73
+BLZ,Belize,2005,3.17
+BLZ,Belize,2007,2.89
+BLZ,Belize,2010,2.55
+BLZ,Belize,2018,2.34
+BLZ,Belize,2019,2.14
+BLZ,Belize,2020,2.04
+BLZ,Belize,2021,1.84
+BLZ,Belize,2023,2.01
+BOL,Bolivia,1800,6.48
+BOL,Bolivia,1933,6.48
+BOL,Bolivia,1959,6.4
+BOL,Bolivia,1968,6.13
+BOL,Bolivia,1972,5.89
+BOL,Bolivia,1976,5.74
+BOL,Bolivia,1985,5.15
+BOL,Bolivia,1988,5.03
+BOL,Bolivia,1991,4.85
+BOL,Bolivia,1994,4.49
+BOL,Bolivia,2004,3.63
+BOL,Bolivia,2006,3.53
+BOL,Bolivia,2010,3.21
+BOL,Bolivia,2016,2.83
+BOL,Bolivia,2023,2.55
+BRA,Brazil,1800,6.26
+BRA,Brazil,1875,6.26
+BRA,Brazil,1881,6.3
+BRA,Brazil,1895,6.16
+BRA,Brazil,1902,5.76
+BRA,Brazil,1910,5.9
+BRA,Brazil,1940,5.88
+BRA,Brazil,1950,6.15
+BRA,Brazil,1960,6.09
+BRA,Brazil,1963,5.95
+BRA,Brazil,1965,5.69
+BRA,Brazil,1968,5.17
+BRA,Brazil,1969,5.04
+BRA,Brazil,1973,4.64
+BRA,Brazil,1974,4.5
+BRA,Brazil,1980,4.04
+BRA,Brazil,1982,3.84
+BRA,Brazil,1988,3.11
+BRA,Brazil,1992,2.71
+BRA,Brazil,1998,2.42
+BRA,Brazil,2003,2.01
+BRA,Brazil,2007,1.85
+BRA,Brazil,2009,1.8
+BRA,Brazil,2018,1.74
+BRA,Brazil,2020,1.65
+BRA,Brazil,2023,1.62
+BRB,Barbados,1800,4.96
+BRB,Barbados,1818,4.45
+BRB,Barbados,1833,5.4
+BRB,Barbados,1834,5.4
+BRB,Barbados,1916,4.98
+BRB,Barbados,1920,5.03
+BRB,Barbados,1930,4.38
+BRB,Barbados,1935,4.23
+BRB,Barbados,1940,4.33
+BRB,Barbados,1945,4.31
+BRB,Barbados,1951,4.5
+BRB,Barbados,1955,4.4
+BRB,Barbados,1956,4.23
+BRB,Barbados,1957,4.33
+BRB,Barbados,1958,4.27
+BRB,Barbados,1959,4.29
+BRB,Barbados,1960,4.61
+BRB,Barbados,1961,4.19
+BRB,Barbados,1962,4.29
+BRB,Barbados,1963,4.29
+BRB,Barbados,1964,4.2
+BRB,Barbados,1966,4.11
+BRB,Barbados,1967,3.6
+BRB,Barbados,1968,3.57
+BRB,Barbados,1970,3.08
+BRB,Barbados,1971,3.2
+BRB,Barbados,1972,3.15
+BRB,Barbados,1973,2.87
+BRB,Barbados,1976,2.24
+BRB,Barbados,1977,2.2
+BRB,Barbados,1978,1.84
+BRB,Barbados,1979,1.86
+BRB,Barbados,1980,1.78
+BRB,Barbados,1981,1.85
+BRB,Barbados,1983,1.86
+BRB,Barbados,1984,1.75
+BRB,Barbados,1985,1.77
+BRB,Barbados,1987,1.61
+BRB,Barbados,1988,1.58
+BRB,Barbados,1989,1.64
+BRB,Barbados,1990,1.84
+BRB,Barbados,1998,1.62
+BRB,Barbados,2000,1.93
+BRB,Barbados,2001,1.96
+BRB,Barbados,2002,1.86
+BRB,Barbados,2003,1.86
+BRB,Barbados,2006,1.7
+BRB,Barbados,2007,1.76
+BRB,Barbados,2010,1.79
+BRB,Barbados,2012,1.73
+BRB,Barbados,2023,1.71
+BRN,Brunei,1800,7.06
+BRN,Brunei,1925,7.06
+BRN,Brunei,1931,7.16
+BRN,Brunei,1950,7.25
+BRN,Brunei,1952,7.09
+BRN,Brunei,1954,7.05
+BRN,Brunei,1958,7.17
+BRN,Brunei,1959,7.16
+BRN,Brunei,1961,7.03
+BRN,Brunei,1967,6.33
+BRN,Brunei,1971,5.62
+BRN,Brunei,1973,5.36
+BRN,Brunei,1979,4.22
+BRN,Brunei,1981,3.94
+BRN,Brunei,1983,3.75
+BRN,Brunei,1990,3.29
+BRN,Brunei,1996,2.68
+BRN,Brunei,2006,1.97
+BRN,Brunei,2008,1.92
+BRN,Brunei,2014,1.97
+BRN,Brunei,2023,1.75
+BTN,Bhutan,1800,6.67
+BTN,Bhutan,1931,6.67
+BTN,Bhutan,1950,6.76
+BTN,Bhutan,1977,6.61
+BTN,Bhutan,1980,6.51
+BTN,Bhutan,1983,6.34
+BTN,Bhutan,1986,6.1
+BTN,Bhutan,1989,5.76
+BTN,Bhutan,1991,5.45
+BTN,Bhutan,1994,4.87
+BTN,Bhutan,1997,4.09
+BTN,Bhutan,2000,3.38
+BTN,Bhutan,2002,3.01
+BTN,Bhutan,2003,2.87
+BTN,Bhutan,2007,2.59
+BTN,Bhutan,2010,2.25
+BTN,Bhutan,2015,1.84
+BTN,Bhutan,2018,1.52
+BTN,Bhutan,2019,1.45
+BTN,Bhutan,2020,1.5
+BTN,Bhutan,2023,1.46
+BWA,Botswana,1800,6.47
+BWA,Botswana,1930,6.5
+BWA,Botswana,1950,6.45
+BWA,Botswana,1952,6.46
+BWA,Botswana,1958,6.61
+BWA,Botswana,1962,6.56
+BWA,Botswana,1964,6.62
+BWA,Botswana,1966,6.62
+BWA,Botswana,1971,6.54
+BWA,Botswana,1974,6.61
+BWA,Botswana,1976,6.6
+BWA,Botswana,1979,6.4
+BWA,Botswana,1981,6.16
+BWA,Botswana,1983,5.79
+BWA,Botswana,1986,5.33
+BWA,Botswana,1989,4.67
+BWA,Botswana,1991,4.37
+BWA,Botswana,1994,4.02
+BWA,Botswana,1996,3.57
+BWA,Botswana,1997,3.43
+BWA,Botswana,2001,3.25
+BWA,Botswana,2004,3.06
+BWA,Botswana,2010,3.14
+BWA,Botswana,2019,2.91
+BWA,Botswana,2023,2.73
+CAF,Central African Republic,1800,6.51
+CAF,Central African Republic,1925,6.51
+CAF,Central African Republic,1932,6.22
+CAF,Central African Republic,1950,5.67
+CAF,Central African Republic,1956,5.84
+CAF,Central African Republic,1968,6.09
+CAF,Central African Republic,1975,5.88
+CAF,Central African Republic,1981,6.17
+CAF,Central African Republic,1987,6.12
+CAF,Central African Republic,1991,6.03
+CAF,Central African Republic,1993,5.93
+CAF,Central African Republic,1996,5.96
+CAF,Central African Republic,2001,5.81
+CAF,Central African Republic,2004,5.78
+CAF,Central African Republic,2015,6.13
+CAF,Central African Republic,2017,6.13
+CAF,Central African Republic,2023,6.01
+CAN,Canada,1800,5.72
+CAN,Canada,1861,5.72
+CAN,Canada,1871,4.8
+CAN,Canada,1881,4.56
+CAN,Canada,1891,4.2
+CAN,Canada,1901,4.02
+CAN,Canada,1911,4.05
+CAN,Canada,1921,3.53
+CAN,Canada,1923,3.23
+CAN,Canada,1924,3.22
+CAN,Canada,1925,3.13
+CAN,Canada,1926,3.35
+CAN,Canada,1929,3.22
+CAN,Canada,1930,3.28
+CAN,Canada,1932,3.08
+CAN,Canada,1933,2.86
+CAN,Canada,1937,2.63
+CAN,Canada,1938,2.69
+CAN,Canada,1939,2.64
+CAN,Canada,1943,3.01
+CAN,Canada,1945,2.98
+CAN,Canada,1946,3.34
+CAN,Canada,1947,3.56
+CAN,Canada,1948,3.4
+CAN,Canada,1950,3.4
+CAN,Canada,1951,3.45
+CAN,Canada,1952,3.59
+CAN,Canada,1954,3.77
+CAN,Canada,1956,3.8
+CAN,Canada,1957,3.87
+CAN,Canada,1958,3.84
+CAN,Canada,1959,3.88
+CAN,Canada,1961,3.78
+CAN,Canada,1963,3.6
+CAN,Canada,1964,3.44
+CAN,Canada,1966,2.76
+CAN,Canada,1967,2.55
+CAN,Canada,1968,2.41
+CAN,Canada,1970,2.27
+CAN,Canada,1972,1.94
+CAN,Canada,1974,1.81
+CAN,Canada,1978,1.68
+CAN,Canada,1987,1.56
+CAN,Canada,1990,1.7
+CAN,Canada,1992,1.72
+CAN,Canada,2000,1.51
+CAN,Canada,2002,1.51
+CAN,Canada,2009,1.68
+CAN,Canada,2016,1.59
+CAN,Canada,2020,1.41
+CAN,Canada,2021,1.43
+CAN,Canada,2023,1.35
+CHE,Switzerland,1800,4.14
+CHE,Switzerland,1850,4.14
+CHE,Switzerland,1853,3.74
+CHE,Switzerland,1854,3.65
+CHE,Switzerland,1855,3.44
+CHE,Switzerland,1856,3.82
+CHE,Switzerland,1857,3.85
+CHE,Switzerland,1859,4.27
+CHE,Switzerland,1861,4.14
+CHE,Switzerland,1862,4.18
+CHE,Switzerland,1863,4.32
+CHE,Switzerland,1864,4.32
+CHE,Switzerland,1865,4.26
+CHE,Switzerland,1866,4.33
+CHE,Switzerland,1868,4.04
+CHE,Switzerland,1869,4.14
+CHE,Switzerland,1870,3.99
+CHE,Switzerland,1873,3.98
+CHE,Switzerland,1874,4.07
+CHE,Switzerland,1876,4.4
+CHE,Switzerland,1880,3.97
+CHE,Switzerland,1881,3.99
+CHE,Switzerland,1882,3.87
+CHE,Switzerland,1885,3.71
+CHE,Switzerland,1887,3.74
+CHE,Switzerland,1889,3.7
+CHE,Switzerland,1890,3.56
+CHE,Switzerland,1891,3.78
+CHE,Switzerland,1892,3.71
+CHE,Switzerland,1893,3.74
+CHE,Switzerland,1894,3.66
+CHE,Switzerland,1895,3.66
+CHE,Switzerland,1896,3.77
+CHE,Switzerland,1898,3.82
+CHE,Switzerland,1899,3.89
+CHE,Switzerland,1900,3.83
+CHE,Switzerland,1901,3.89
+CHE,Switzerland,1902,3.82
+CHE,Switzerland,1903,3.67
+CHE,Switzerland,1906,3.6
+CHE,Switzerland,1907,3.51
+CHE,Switzerland,1908,3.54
+CHE,Switzerland,1909,3.42
+CHE,Switzerland,1910,3.1
+CHE,Switzerland,1914,3.0
+CHE,Switzerland,1915,2.61
+CHE,Switzerland,1916,2.53
+CHE,Switzerland,1917,2.48
+CHE,Switzerland,1919,2.49
+CHE,Switzerland,1920,2.34
+CHE,Switzerland,1923,2.43
+CHE,Switzerland,1930,1.99
+CHE,Switzerland,1935,1.85
+CHE,Switzerland,1937,1.75
+CHE,Switzerland,1940,1.83
+CHE,Switzerland,1942,2.29
+CHE,Switzerland,1945,2.63
+CHE,Switzerland,1946,2.65
+CHE,Switzerland,1948,2.58
+CHE,Switzerland,1950,2.36
+CHE,Switzerland,1951,2.31
+CHE,Switzerland,1954,2.3
+CHE,Switzerland,1960,2.46
+CHE,Switzerland,1963,2.63
+CHE,Switzerland,1964,2.64
+CHE,Switzerland,1966,2.5
+CHE,Switzerland,1969,2.19
+CHE,Switzerland,1971,2.04
+CHE,Switzerland,1975,1.61
+CHE,Switzerland,1976,1.55
+CHE,Switzerland,1978,1.51
+CHE,Switzerland,1980,1.55
+CHE,Switzerland,1985,1.51
+CHE,Switzerland,1991,1.58
+CHE,Switzerland,1994,1.49
+CHE,Switzerland,2000,1.49
+CHE,Switzerland,2001,1.39
+CHE,Switzerland,2002,1.38
+CHE,Switzerland,2010,1.52
+CHE,Switzerland,2015,1.54
+CHE,Switzerland,2020,1.47
+CHE,Switzerland,2021,1.53
+CHE,Switzerland,2022,1.4
+CHE,Switzerland,2023,1.43
+CHL,Chile,1800,5.98
+CHL,Chile,1840,5.98
+CHL,Chile,1852,6.24
+CHL,Chile,1854,5.8
+CHL,Chile,1855,5.99
+CHL,Chile,1856,6.1
+CHL,Chile,1857,6.0
+CHL,Chile,1858,5.57
+CHL,Chile,1859,5.57
+CHL,Chile,1860,6.38
+CHL,Chile,1861,5.31
+CHL,Chile,1862,5.47
+CHL,Chile,1863,5.47
+CHL,Chile,1864,5.67
+CHL,Chile,1865,4.82
+CHL,Chile,1866,5.15
+CHL,Chile,1867,5.29
+CHL,Chile,1868,5.53
+CHL,Chile,1869,5.64
+CHL,Chile,1870,5.67
+CHL,Chile,1871,5.56
+CHL,Chile,1872,5.91
+CHL,Chile,1873,6.02
+CHL,Chile,1874,5.99
+CHL,Chile,1877,5.21
+CHL,Chile,1878,4.89
+CHL,Chile,1879,5.44
+CHL,Chile,1880,5.12
+CHL,Chile,1881,6.19
+CHL,Chile,1882,5.61
+CHL,Chile,1883,5.72
+CHL,Chile,1884,5.4
+CHL,Chile,1885,3.46
+CHL,Chile,1886,4.29
+CHL,Chile,1887,4.42
+CHL,Chile,1888,4.74
+CHL,Chile,1889,5.19
+CHL,Chile,1890,5.04
+CHL,Chile,1891,4.6
+CHL,Chile,1892,5.13
+CHL,Chile,1893,5.05
+CHL,Chile,1894,5.29
+CHL,Chile,1895,4.85
+CHL,Chile,1896,4.64
+CHL,Chile,1897,4.66
+CHL,Chile,1898,4.44
+CHL,Chile,1899,4.49
+CHL,Chile,1902,6.34
+CHL,Chile,1907,6.12
+CHL,Chile,1912,6.16
+CHL,Chile,1917,5.76
+CHL,Chile,1927,5.61
+CHL,Chile,1932,5.44
+CHL,Chile,1937,4.94
+CHL,Chile,1942,4.94
+CHL,Chile,1947,4.88
+CHL,Chile,1950,4.73
+CHL,Chile,1956,5.01
+CHL,Chile,1960,4.92
+CHL,Chile,1964,4.57
+CHL,Chile,1971,3.65
+CHL,Chile,1975,3.18
+CHL,Chile,1980,2.74
+CHL,Chile,1984,2.6
+CHL,Chile,1991,2.56
+CHL,Chile,1995,2.35
+CHL,Chile,1999,2.07
+CHL,Chile,2001,2.01
+CHL,Chile,2004,1.84
+CHL,Chile,2006,1.8
+CHL,Chile,2009,1.86
+CHL,Chile,2015,1.74
+CHL,Chile,2016,1.69
+CHL,Chile,2017,1.56
+CHL,Chile,2018,1.54
+CHL,Chile,2021,1.18
+CHL,Chile,2022,1.26
+CHL,Chile,2023,1.17
+CHN,China,1800,5.5
+CHN,China,1930,5.5
+CHN,China,1940,5.38
+CHN,China,1945,4.96
+CHN,China,1947,5.42
+CHN,China,1948,5.14
+CHN,China,1949,5.78
+CHN,China,1950,5.55
+CHN,China,1951,5.49
+CHN,China,1952,6.25
+CHN,China,1953,5.88
+CHN,China,1954,6.15
+CHN,China,1955,6.16
+CHN,China,1956,5.77
+CHN,China,1957,6.35
+CHN,China,1958,5.64
+CHN,China,1959,4.59
+CHN,China,1960,4.33
+CHN,China,1961,3.73
+CHN,China,1962,6.06
+CHN,China,1963,7.5
+CHN,China,1964,6.59
+CHN,China,1965,6.53
+CHN,China,1966,6.3
+CHN,China,1967,5.76
+CHN,China,1968,6.5
+CHN,China,1969,6.16
+CHN,China,1970,6.09
+CHN,China,1971,5.52
+CHN,China,1973,4.73
+CHN,China,1975,3.57
+CHN,China,1976,3.24
+CHN,China,1977,2.84
+CHN,China,1978,2.72
+CHN,China,1981,2.79
+CHN,China,1982,2.97
+CHN,China,1983,2.56
+CHN,China,1985,2.63
+CHN,China,1987,2.76
+CHN,China,1988,2.54
+CHN,China,1990,2.51
+CHN,China,1991,1.93
+CHN,China,1992,1.78
+CHN,China,1994,1.63
+CHN,China,1996,1.55
+CHN,China,1999,1.53
+CHN,China,2000,1.63
+CHN,China,2001,1.56
+CHN,China,2003,1.57
+CHN,China,2009,1.71
+CHN,China,2011,1.67
+CHN,China,2012,1.8
+CHN,China,2013,1.71
+CHN,China,2014,1.77
+CHN,China,2015,1.67
+CHN,China,2016,1.77
+CHN,China,2017,1.8
+CHN,China,2018,1.54
+CHN,China,2019,1.5
+CHN,China,2020,1.24
+CHN,China,2022,1.03
+CHN,China,2023,1.0
+CIV,Cote d'Ivoire,1800,6.78
+CIV,Cote d'Ivoire,1930,6.75
+CIV,Cote d'Ivoire,1950,7.12
+CIV,Cote d'Ivoire,1966,7.86
+CIV,Cote d'Ivoire,1970,7.94
+CIV,Cote d'Ivoire,1974,7.93
+CIV,Cote d'Ivoire,1977,7.83
+CIV,Cote d'Ivoire,1978,7.67
+CIV,Cote d'Ivoire,1982,7.49
+CIV,Cote d'Ivoire,1986,7.19
+CIV,Cote d'Ivoire,1991,6.59
+CIV,Cote d'Ivoire,1994,6.13
+CIV,Cote d'Ivoire,1996,5.95
+CIV,Cote d'Ivoire,2000,5.77
+CIV,Cote d'Ivoire,2003,5.57
+CIV,Cote d'Ivoire,2013,5.14
+CIV,Cote d'Ivoire,2016,4.87
+CIV,Cote d'Ivoire,2018,4.6
+CIV,Cote d'Ivoire,2023,4.28
+CMR,Cameroon,1800,5.54
+CMR,Cameroon,1931,5.54
+CMR,Cameroon,1953,5.62
+CMR,Cameroon,1964,5.76
+CMR,Cameroon,1966,5.87
+CMR,Cameroon,1969,6.14
+CMR,Cameroon,1971,6.26
+CMR,Cameroon,1978,6.55
+CMR,Cameroon,1981,6.61
+CMR,Cameroon,1987,6.54
+CMR,Cameroon,1992,6.26
+CMR,Cameroon,1996,5.8
+CMR,Cameroon,2001,5.44
+CMR,Cameroon,2005,5.42
+CMR,Cameroon,2009,5.24
+CMR,Cameroon,2011,5.05
+CMR,Cameroon,2014,4.84
+CMR,Cameroon,2016,4.84
+CMR,Cameroon,2018,4.74
+CMR,Cameroon,2023,4.32
+COD,Democratic Republic of Congo,1800,5.99
+COD,Democratic Republic of Congo,1956,5.98
+COD,Democratic Republic of Congo,1970,6.33
+COD,Democratic Republic of Congo,1987,6.65
+COD,Democratic Republic of Congo,1994,6.64
+COD,Democratic Republic of Congo,1998,6.7
+COD,Democratic Republic of Congo,2000,6.7
+COD,Democratic Republic of Congo,2004,6.53
+COD,Democratic Republic of Congo,2009,6.59
+COD,Democratic Republic of Congo,2012,6.56
+COD,Democratic Republic of Congo,2023,6.05
+COG,Congo,1800,5.67
+COG,Congo,1930,5.67
+COG,Congo,1954,5.91
+COG,Congo,1962,6.07
+COG,Congo,1966,6.25
+COG,Congo,1972,6.44
+COG,Congo,1975,6.36
+COG,Congo,1978,6.21
+COG,Congo,1980,6.07
+COG,Congo,1984,5.66
+COG,Congo,1986,5.51
+COG,Congo,1991,5.22
+COG,Congo,1997,5.0
+COG,Congo,2000,4.72
+COG,Congo,2001,4.67
+COG,Congo,2003,4.7
+COG,Congo,2007,4.65
+COG,Congo,2009,4.81
+COG,Congo,2011,4.83
+COG,Congo,2023,4.16
+COL,Colombia,1800,6.19
+COL,Colombia,1900,6.19
+COL,Colombia,1907,6.34
+COL,Colombia,1917,6.35
+COL,Colombia,1927,6.47
+COL,Colombia,1932,6.22
+COL,Colombia,1937,6.07
+COL,Colombia,1942,6.0
+COL,Colombia,1947,6.09
+COL,Colombia,1950,6.59
+COL,Colombia,1958,6.74
+COL,Colombia,1961,6.73
+COL,Colombia,1963,6.61
+COL,Colombia,1965,6.36
+COL,Colombia,1967,5.98
+COL,Colombia,1971,5.06
+COL,Colombia,1974,4.53
+COL,Colombia,1978,4.0
+COL,Colombia,1982,3.62
+COL,Colombia,1985,3.23
+COL,Colombia,1988,3.04
+COL,Colombia,1994,2.94
+COL,Colombia,1996,2.77
+COL,Colombia,1998,2.72
+COL,Colombia,2000,2.57
+COL,Colombia,2003,2.45
+COL,Colombia,2006,2.24
+COL,Colombia,2008,2.16
+COL,Colombia,2011,1.94
+COL,Colombia,2016,1.72
+COL,Colombia,2023,1.65
+COM,Comoros,1800,6.01
+COM,Comoros,1925,6.01
+COM,Comoros,1950,5.69
+COM,Comoros,1951,5.77
+COM,Comoros,1953,6.09
+COM,Comoros,1956,6.46
+COM,Comoros,1959,6.73
+COM,Comoros,1961,6.85
+COM,Comoros,1973,7.17
+COM,Comoros,1979,7.16
+COM,Comoros,1983,7.11
+COM,Comoros,1987,6.87
+COM,Comoros,1990,6.51
+COM,Comoros,1994,5.86
+COM,Comoros,1999,5.28
+COM,Comoros,2004,5.07
+COM,Comoros,2008,4.81
+COM,Comoros,2011,4.72
+COM,Comoros,2023,3.88
+CPV,Cape Verde,1800,6.43
+CPV,Cape Verde,1922,6.62
+CPV,Cape Verde,1950,6.5
+CPV,Cape Verde,1953,6.58
+CPV,Cape Verde,1963,6.98
+CPV,Cape Verde,1970,6.94
+CPV,Cape Verde,1974,6.82
+CPV,Cape Verde,1977,6.65
+CPV,Cape Verde,1984,5.97
+CPV,Cape Verde,1985,5.92
+CPV,Cape Verde,1988,5.55
+CPV,Cape Verde,1991,5.26
+CPV,Cape Verde,1993,4.95
+CPV,Cape Verde,1997,4.05
+CPV,Cape Verde,2003,3.03
+CPV,Cape Verde,2007,2.41
+CPV,Cape Verde,2008,2.3
+CPV,Cape Verde,2009,2.25
+CPV,Cape Verde,2010,2.33
+CPV,Cape Verde,2011,2.33
+CPV,Cape Verde,2012,2.15
+CPV,Cape Verde,2015,1.97
+CPV,Cape Verde,2017,1.93
+CPV,Cape Verde,2020,1.59
+CPV,Cape Verde,2023,1.52
+CRI,Costa Rica,1800,6.93
+CRI,Costa Rica,1892,6.9
+CRI,Costa Rica,1897,7.01
+CRI,Costa Rica,1902,7.04
+CRI,Costa Rica,1907,7.23
+CRI,Costa Rica,1912,7.34
+CRI,Costa Rica,1917,6.71
+CRI,Costa Rica,1922,6.74
+CRI,Costa Rica,1927,6.93
+CRI,Costa Rica,1937,6.45
+CRI,Costa Rica,1940,6.74
+CRI,Costa Rica,1945,6.93
+CRI,Costa Rica,1950,6.43
+CRI,Costa Rica,1957,6.82
+CRI,Costa Rica,1959,6.88
+CRI,Costa Rica,1960,6.86
+CRI,Costa Rica,1961,6.8
+CRI,Costa Rica,1963,6.51
+CRI,Costa Rica,1964,6.3
+CRI,Costa Rica,1966,5.76
+CRI,Costa Rica,1967,5.46
+CRI,Costa Rica,1968,5.06
+CRI,Costa Rica,1971,4.36
+CRI,Costa Rica,1973,3.99
+CRI,Costa Rica,1975,3.8
+CRI,Costa Rica,1980,3.58
+CRI,Costa Rica,1985,3.51
+CRI,Costa Rica,1986,3.45
+CRI,Costa Rica,1994,2.86
+CRI,Costa Rica,1997,2.59
+CRI,Costa Rica,2000,2.41
+CRI,Costa Rica,2003,2.08
+CRI,Costa Rica,2004,2.03
+CRI,Costa Rica,2005,2.04
+CRI,Costa Rica,2006,1.94
+CRI,Costa Rica,2008,1.98
+CRI,Costa Rica,2009,1.95
+CRI,Costa Rica,2010,1.83
+CRI,Costa Rica,2011,1.88
+CRI,Costa Rica,2013,1.78
+CRI,Costa Rica,2015,1.8
+CRI,Costa Rica,2017,1.71
+CRI,Costa Rica,2018,1.71
+CRI,Costa Rica,2021,1.35
+CRI,Costa Rica,2023,1.33
+CUB,Cuba,1800,5.78
+CUB,Cuba,1890,5.78
+CUB,Cuba,1899,4.01
+CUB,Cuba,1902,5.63
+CUB,Cuba,1907,5.82
+CUB,Cuba,1919,5.78
+CUB,Cuba,1931,4.48
+CUB,Cuba,1943,3.76
+CUB,Cuba,1950,4.4
+CUB,Cuba,1952,4.06
+CUB,Cuba,1953,3.94
+CUB,Cuba,1955,3.82
+CUB,Cuba,1957,3.83
+CUB,Cuba,1958,3.88
+CUB,Cuba,1959,4.0
+CUB,Cuba,1963,4.57
+CUB,Cuba,1965,4.52
+CUB,Cuba,1969,4.13
+CUB,Cuba,1971,3.8
+CUB,Cuba,1974,3.16
+CUB,Cuba,1978,1.88
+CUB,Cuba,1980,1.64
+CUB,Cuba,1981,1.59
+CUB,Cuba,1982,1.78
+CUB,Cuba,1986,1.78
+CUB,Cuba,1988,1.85
+CUB,Cuba,1990,1.81
+CUB,Cuba,1992,1.56
+CUB,Cuba,1994,1.47
+CUB,Cuba,1996,1.46
+CUB,Cuba,1997,1.59
+CUB,Cuba,1998,1.62
+CUB,Cuba,2001,1.6
+CUB,Cuba,2002,1.65
+CUB,Cuba,2003,1.63
+CUB,Cuba,2006,1.4
+CUB,Cuba,2007,1.44
+CUB,Cuba,2009,1.68
+CUB,Cuba,2010,1.67
+CUB,Cuba,2011,1.73
+CUB,Cuba,2012,1.67
+CUB,Cuba,2015,1.69
+CUB,Cuba,2016,1.6
+CUB,Cuba,2018,1.61
+CUB,Cuba,2021,1.43
+CUB,Cuba,2023,1.44
+CYP,Cyprus,1800,6.03
+CYP,Cyprus,1875,6.03
+CYP,Cyprus,1900,4.17
+CYP,Cyprus,1903,4.03
+CYP,Cyprus,1905,3.97
+CYP,Cyprus,1915,4.6
+CYP,Cyprus,1925,3.43
+CYP,Cyprus,1930,4.3
+CYP,Cyprus,1935,4.33
+CYP,Cyprus,1940,4.44
+CYP,Cyprus,1945,4.09
+CYP,Cyprus,1951,3.8
+CYP,Cyprus,1952,3.58
+CYP,Cyprus,1954,3.55
+CYP,Cyprus,1956,3.44
+CYP,Cyprus,1960,3.42
+CYP,Cyprus,1961,3.59
+CYP,Cyprus,1962,3.49
+CYP,Cyprus,1964,3.39
+CYP,Cyprus,1965,3.43
+CYP,Cyprus,1969,3.18
+CYP,Cyprus,1970,3.07
+CYP,Cyprus,1972,2.99
+CYP,Cyprus,1973,2.4
+CYP,Cyprus,1975,2.11
+CYP,Cyprus,1976,2.33
+CYP,Cyprus,1977,2.09
+CYP,Cyprus,1978,2.08
+CYP,Cyprus,1979,2.14
+CYP,Cyprus,1980,2.3
+CYP,Cyprus,1981,2.15
+CYP,Cyprus,1982,2.49
+CYP,Cyprus,1984,2.51
+CYP,Cyprus,1985,2.43
+CYP,Cyprus,1986,2.45
+CYP,Cyprus,1987,2.39
+CYP,Cyprus,1988,2.47
+CYP,Cyprus,1989,2.37
+CYP,Cyprus,1990,2.4
+CYP,Cyprus,1991,2.34
+CYP,Cyprus,1992,2.46
+CYP,Cyprus,1993,2.25
+CYP,Cyprus,1995,2.03
+CYP,Cyprus,1999,1.67
+CYP,Cyprus,2002,1.5
+CYP,Cyprus,2006,1.51
+CYP,Cyprus,2007,1.45
+CYP,Cyprus,2009,1.48
+CYP,Cyprus,2011,1.36
+CYP,Cyprus,2012,1.38
+CYP,Cyprus,2013,1.3
+CYP,Cyprus,2016,1.36
+CYP,Cyprus,2018,1.32
+CYP,Cyprus,2023,1.39
+CZE,Czechia,1800,5.33
+CZE,Czechia,1825,5.14
+CZE,Czechia,1850,5.15
+CZE,Czechia,1859,5.07
+CZE,Czechia,1871,5.14
+CZE,Czechia,1889,4.93
+CZE,Czechia,1900,4.85
+CZE,Czechia,1910,4.03
+CZE,Czechia,1920,2.96
+CZE,Czechia,1921,3.04
+CZE,Czechia,1923,2.77
+CZE,Czechia,1924,2.59
+CZE,Czechia,1926,2.39
+CZE,Czechia,1927,2.24
+CZE,Czechia,1929,2.12
+CZE,Czechia,1930,2.15
+CZE,Czechia,1932,1.96
+CZE,Czechia,1933,1.82
+CZE,Czechia,1935,1.67
+CZE,Czechia,1937,1.68
+CZE,Czechia,1939,1.93
+CZE,Czechia,1940,2.2
+CZE,Czechia,1941,2.25
+CZE,Czechia,1942,2.41
+CZE,Czechia,1943,2.77
+CZE,Czechia,1944,2.79
+CZE,Czechia,1945,2.66
+CZE,Czechia,1946,3.24
+CZE,Czechia,1947,3.03
+CZE,Czechia,1949,2.72
+CZE,Czechia,1950,2.84
+CZE,Czechia,1954,2.57
+CZE,Czechia,1956,2.53
+CZE,Czechia,1957,2.46
+CZE,Czechia,1959,2.16
+CZE,Czechia,1962,2.14
+CZE,Czechia,1963,2.29
+CZE,Czechia,1964,2.31
+CZE,Czechia,1966,2.03
+CZE,Czechia,1968,1.86
+CZE,Czechia,1971,1.99
+CZE,Czechia,1972,2.09
+CZE,Czechia,1973,2.31
+CZE,Czechia,1974,2.46
+CZE,Czechia,1979,2.27
+CZE,Czechia,1980,2.08
+CZE,Czechia,1981,1.99
+CZE,Czechia,1987,1.9
+CZE,Czechia,1988,1.93
+CZE,Czechia,1991,1.84
+CZE,Czechia,1992,1.71
+CZE,Czechia,1993,1.65
+CZE,Czechia,1995,1.28
+CZE,Czechia,1996,1.19
+CZE,Czechia,1999,1.14
+CZE,Czechia,2003,1.18
+CZE,Czechia,2006,1.33
+CZE,Czechia,2008,1.51
+CZE,Czechia,2010,1.51
+CZE,Czechia,2011,1.43
+CZE,Czechia,2013,1.46
+CZE,Czechia,2017,1.72
+CZE,Czechia,2020,1.76
+CZE,Czechia,2021,1.82
+CZE,Czechia,2023,1.45
+DEU,Germany,1800,5.4
+DEU,Germany,1816,5.32
+DEU,Germany,1820,5.37
+DEU,Germany,1823,5.31
+DEU,Germany,1825,5.26
+DEU,Germany,1830,4.78
+DEU,Germany,1835,4.9
+DEU,Germany,1840,4.9
+DEU,Germany,1845,5.02
+DEU,Germany,1850,5.01
+DEU,Germany,1855,4.33
+DEU,Germany,1860,4.9
+DEU,Germany,1870,5.18
+DEU,Germany,1875,5.46
+DEU,Germany,1880,5.06
+DEU,Germany,1883,5.29
+DEU,Germany,1893,5.16
+DEU,Germany,1898,5.04
+DEU,Germany,1903,4.77
+DEU,Germany,1908,4.34
+DEU,Germany,1913,3.52
+DEU,Germany,1918,2.26
+DEU,Germany,1923,2.62
+DEU,Germany,1925,2.21
+DEU,Germany,1927,1.98
+DEU,Germany,1928,1.99
+DEU,Germany,1930,1.88
+DEU,Germany,1931,1.71
+DEU,Germany,1933,1.59
+DEU,Germany,1934,1.94
+DEU,Germany,1935,2.05
+DEU,Germany,1937,2.11
+DEU,Germany,1939,2.42
+DEU,Germany,1940,2.43
+DEU,Germany,1941,2.28
+DEU,Germany,1942,1.87
+DEU,Germany,1943,2.04
+DEU,Germany,1944,1.93
+DEU,Germany,1945,1.58
+DEU,Germany,1946,2.05
+DEU,Germany,1949,2.21
+DEU,Germany,1950,2.13
+DEU,Germany,1953,2.13
+DEU,Germany,1958,2.28
+DEU,Germany,1961,2.46
+DEU,Germany,1964,2.52
+DEU,Germany,1966,2.5
+DEU,Germany,1968,2.34
+DEU,Germany,1970,2.02
+DEU,Germany,1971,1.95
+DEU,Germany,1973,1.55
+DEU,Germany,1975,1.48
+DEU,Germany,1979,1.49
+DEU,Germany,1980,1.56
+DEU,Germany,1984,1.39
+DEU,Germany,1990,1.46
+DEU,Germany,1991,1.34
+DEU,Germany,1994,1.25
+DEU,Germany,1995,1.26
+DEU,Germany,1997,1.38
+DEU,Germany,2006,1.34
+DEU,Germany,2013,1.42
+DEU,Germany,2015,1.5
+DEU,Germany,2016,1.59
+DEU,Germany,2020,1.53
+DEU,Germany,2021,1.58
+DEU,Germany,2022,1.46
+DEU,Germany,2023,1.44
+DJI,Djibouti,1800,6.3
+DJI,Djibouti,1930,6.3
+DJI,Djibouti,1952,6.58
+DJI,Djibouti,1964,6.83
+DJI,Djibouti,1971,6.88
+DJI,Djibouti,1978,6.59
+DJI,Djibouti,1991,5.86
+DJI,Djibouti,1994,5.51
+DJI,Djibouti,1998,4.8
+DJI,Djibouti,2003,4.3
+DJI,Djibouti,2008,3.62
+DJI,Djibouti,2011,3.34
+DJI,Djibouti,2016,2.97
+DJI,Djibouti,2023,2.61
+DMA,Dominica,1800,5.24
+DMA,Dominica,1950,5.24
+DMA,Dominica,1956,6.03
+DMA,Dominica,1958,6.17
+DMA,Dominica,1960,6.18
+DMA,Dominica,1963,6.08
+DMA,Dominica,1965,5.95
+DMA,Dominica,1967,5.74
+DMA,Dominica,1969,5.41
+DMA,Dominica,1971,4.99
+DMA,Dominica,1972,4.67
+DMA,Dominica,1975,3.46
+DMA,Dominica,1976,3.19
+DMA,Dominica,1977,3.02
+DMA,Dominica,1978,2.96
+DMA,Dominica,1979,2.96
+DMA,Dominica,1982,3.17
+DMA,Dominica,1983,3.18
+DMA,Dominica,1986,3.08
+DMA,Dominica,1989,3.06
+DMA,Dominica,1993,3.2
+DMA,Dominica,1995,2.71
+DMA,Dominica,1997,2.41
+DMA,Dominica,1998,2.32
+DMA,Dominica,1999,2.46
+DMA,Dominica,2000,2.35
+DMA,Dominica,2001,2.4
+DMA,Dominica,2002,2.16
+DMA,Dominica,2004,2.02
+DMA,Dominica,2005,2.0
+DMA,Dominica,2006,2.07
+DMA,Dominica,2009,1.92
+DMA,Dominica,2012,1.83
+DMA,Dominica,2017,1.54
+DMA,Dominica,2023,1.48
+DNK,Denmark,1800,4.04
+DNK,Denmark,1825,4.23
+DNK,Denmark,1830,3.9
+DNK,Denmark,1841,4.12
+DNK,Denmark,1850,4.24
+DNK,Denmark,1851,4.06
+DNK,Denmark,1852,4.48
+DNK,Denmark,1853,4.27
+DNK,Denmark,1854,4.41
+DNK,Denmark,1855,4.31
+DNK,Denmark,1859,4.53
+DNK,Denmark,1862,4.17
+DNK,Denmark,1863,4.17
+DNK,Denmark,1864,4.06
+DNK,Denmark,1866,4.32
+DNK,Denmark,1867,4.09
+DNK,Denmark,1868,4.18
+DNK,Denmark,1869,3.96
+DNK,Denmark,1870,4.1
+DNK,Denmark,1871,4.06
+DNK,Denmark,1874,4.17
+DNK,Denmark,1876,4.4
+DNK,Denmark,1878,4.27
+DNK,Denmark,1880,4.28
+DNK,Denmark,1882,4.36
+DNK,Denmark,1883,4.29
+DNK,Denmark,1884,4.5
+DNK,Denmark,1885,4.39
+DNK,Denmark,1889,4.21
+DNK,Denmark,1890,4.11
+DNK,Denmark,1891,4.18
+DNK,Denmark,1892,4.0
+DNK,Denmark,1893,4.16
+DNK,Denmark,1894,4.1
+DNK,Denmark,1896,4.11
+DNK,Denmark,1897,4.02
+DNK,Denmark,1898,4.08
+DNK,Denmark,1899,4.01
+DNK,Denmark,1901,4.14
+DNK,Denmark,1903,3.96
+DNK,Denmark,1904,3.97
+DNK,Denmark,1905,3.87
+DNK,Denmark,1909,3.78
+DNK,Denmark,1911,3.6
+DNK,Denmark,1912,3.58
+DNK,Denmark,1913,3.43
+DNK,Denmark,1914,3.42
+DNK,Denmark,1915,3.23
+DNK,Denmark,1916,3.23
+DNK,Denmark,1917,3.11
+DNK,Denmark,1918,3.16
+DNK,Denmark,1919,2.96
+DNK,Denmark,1920,3.29
+DNK,Denmark,1922,2.87
+DNK,Denmark,1923,2.86
+DNK,Denmark,1924,2.78
+DNK,Denmark,1927,2.44
+DNK,Denmark,1928,2.43
+DNK,Denmark,1929,2.3
+DNK,Denmark,1930,2.3
+DNK,Denmark,1931,2.2
+DNK,Denmark,1932,2.19
+DNK,Denmark,1933,2.09
+DNK,Denmark,1934,2.15
+DNK,Denmark,1935,2.12
+DNK,Denmark,1939,2.16
+DNK,Denmark,1941,2.24
+DNK,Denmark,1942,2.49
+DNK,Denmark,1944,2.84
+DNK,Denmark,1945,2.98
+DNK,Denmark,1946,3.01
+DNK,Denmark,1947,2.9
+DNK,Denmark,1949,2.57
+DNK,Denmark,1951,2.51
+DNK,Denmark,1953,2.6
+DNK,Denmark,1954,2.55
+DNK,Denmark,1956,2.6
+DNK,Denmark,1959,2.49
+DNK,Denmark,1960,2.56
+DNK,Denmark,1962,2.55
+DNK,Denmark,1963,2.65
+DNK,Denmark,1964,2.6
+DNK,Denmark,1966,2.61
+DNK,Denmark,1968,2.12
+DNK,Denmark,1969,2.0
+DNK,Denmark,1970,1.96
+DNK,Denmark,1971,2.04
+DNK,Denmark,1972,2.03
+DNK,Denmark,1973,1.92
+DNK,Denmark,1975,1.91
+DNK,Denmark,1976,1.75
+DNK,Denmark,1977,1.66
+DNK,Denmark,1978,1.66
+DNK,Denmark,1981,1.44
+DNK,Denmark,1983,1.38
+DNK,Denmark,1987,1.5
+DNK,Denmark,1992,1.76
+DNK,Denmark,1995,1.8
+DNK,Denmark,1998,1.72
+DNK,Denmark,2000,1.77
+DNK,Denmark,2002,1.73
+DNK,Denmark,2008,1.88
+DNK,Denmark,2009,1.84
+DNK,Denmark,2010,1.86
+DNK,Denmark,2011,1.75
+DNK,Denmark,2013,1.67
+DNK,Denmark,2015,1.71
+DNK,Denmark,2016,1.78
+DNK,Denmark,2020,1.68
+DNK,Denmark,2021,1.73
+DNK,Denmark,2022,1.56
+DNK,Denmark,2023,1.51
+DOM,Dominican Republic,1800,6.16
+DOM,Dominican Republic,1935,6.16
+DOM,Dominican Republic,1950,7.51
+DOM,Dominican Republic,1954,7.66
+DOM,Dominican Republic,1957,7.67
+DOM,Dominican Republic,1959,7.61
+DOM,Dominican Republic,1961,7.49
+DOM,Dominican Republic,1964,7.19
+DOM,Dominican Republic,1966,6.94
+DOM,Dominican Republic,1970,6.18
+DOM,Dominican Republic,1973,5.67
+DOM,Dominican Republic,1978,4.64
+DOM,Dominican Republic,1980,4.3
+DOM,Dominican Republic,1982,4.01
+DOM,Dominican Republic,1983,3.95
+DOM,Dominican Republic,1986,3.6
+DOM,Dominican Republic,1987,3.53
+DOM,Dominican Republic,1989,3.48
+DOM,Dominican Republic,1993,3.23
+DOM,Dominican Republic,1996,3.04
+DOM,Dominican Republic,1998,2.84
+DOM,Dominican Republic,2000,2.87
+DOM,Dominican Republic,2001,2.83
+DOM,Dominican Republic,2006,2.51
+DOM,Dominican Republic,2010,2.56
+DOM,Dominican Republic,2018,2.4
+DOM,Dominican Republic,2023,2.24
+DZA,Algeria,1800,6.99
+DZA,Algeria,1925,6.99
+DZA,Algeria,1930,7.12
+DZA,Algeria,1950,7.49
+DZA,Algeria,1953,7.44
+DZA,Algeria,1957,7.47
+DZA,Algeria,1965,7.7
+DZA,Algeria,1970,7.7
+DZA,Algeria,1974,7.55
+DZA,Algeria,1976,7.41
+DZA,Algeria,1979,7.12
+DZA,Algeria,1982,6.68
+DZA,Algeria,1983,6.5
+DZA,Algeria,1985,6.04
+DZA,Algeria,1987,5.3
+DZA,Algeria,1990,4.51
+DZA,Algeria,1992,4.27
+DZA,Algeria,1994,3.91
+DZA,Algeria,1995,3.49
+DZA,Algeria,1996,3.14
+DZA,Algeria,1998,2.69
+DZA,Algeria,2002,2.43
+DZA,Algeria,2003,2.45
+DZA,Algeria,2008,2.79
+DZA,Algeria,2011,2.9
+DZA,Algeria,2012,3.0
+DZA,Algeria,2015,3.09
+DZA,Algeria,2017,3.09
+DZA,Algeria,2023,2.77
+ECU,Ecuador,1800,6.98
+ECU,Ecuador,1900,7.01
+ECU,Ecuador,1917,6.79
+ECU,Ecuador,1927,7.17
+ECU,Ecuador,1937,6.97
+ECU,Ecuador,1942,6.73
+ECU,Ecuador,1951,6.71
+ECU,Ecuador,1957,6.75
+ECU,Ecuador,1962,6.67
+ECU,Ecuador,1966,6.51
+ECU,Ecuador,1970,6.14
+ECU,Ecuador,1978,4.99
+ECU,Ecuador,1981,4.61
+ECU,Ecuador,1984,4.31
+ECU,Ecuador,1987,3.87
+ECU,Ecuador,1988,3.79
+ECU,Ecuador,2004,2.85
+ECU,Ecuador,2007,2.7
+ECU,Ecuador,2011,2.61
+ECU,Ecuador,2013,2.36
+ECU,Ecuador,2016,2.12
+ECU,Ecuador,2018,2.11
+ECU,Ecuador,2023,1.82
+EGY,Egypt,1800,6.06
+EGY,Egypt,1904,6.03
+EGY,Egypt,1912,6.02
+EGY,Egypt,1915,5.94
+EGY,Egypt,1920,6.08
+EGY,Egypt,1925,6.07
+EGY,Egypt,1930,6.51
+EGY,Egypt,1935,6.02
+EGY,Egypt,1940,5.98
+EGY,Egypt,1945,6.24
+EGY,Egypt,1950,6.82
+EGY,Egypt,1953,6.89
+EGY,Egypt,1955,6.88
+EGY,Egypt,1963,6.63
+EGY,Egypt,1966,6.31
+EGY,Egypt,1973,5.84
+EGY,Egypt,1978,5.63
+EGY,Egypt,1980,5.49
+EGY,Egypt,1981,5.37
+EGY,Egypt,1983,5.31
+EGY,Egypt,1988,4.83
+EGY,Egypt,1993,3.99
+EGY,Egypt,1995,3.76
+EGY,Egypt,1996,3.7
+EGY,Egypt,1998,3.68
+EGY,Egypt,2000,3.51
+EGY,Egypt,2004,3.28
+EGY,Egypt,2006,3.22
+EGY,Egypt,2011,3.31
+EGY,Egypt,2013,3.49
+EGY,Egypt,2015,3.5
+EGY,Egypt,2016,3.35
+EGY,Egypt,2017,3.31
+EGY,Egypt,2018,3.02
+EGY,Egypt,2019,2.87
+EGY,Egypt,2020,2.85
+EGY,Egypt,2021,2.75
+EGY,Egypt,2023,2.75
+ERI,Eritrea,1800,6.96
+ERI,Eritrea,1928,6.96
+ERI,Eritrea,1953,6.72
+ERI,Eritrea,1964,6.53
+ERI,Eritrea,1969,6.51
+ERI,Eritrea,1983,6.65
+ERI,Eritrea,1987,6.52
+ERI,Eritrea,1990,6.34
+ERI,Eritrea,1993,6.07
+ERI,Eritrea,1995,5.94
+ERI,Eritrea,2000,5.4
+ERI,Eritrea,2005,4.93
+ERI,Eritrea,2008,4.74
+ERI,Eritrea,2014,4.27
+ERI,Eritrea,2019,4.0
+ERI,Eritrea,2023,3.71
+ESP,Spain,1800,5.13
+ESP,Spain,1850,5.13
+ESP,Spain,1858,4.66
+ESP,Spain,1860,4.86
+ESP,Spain,1861,5.16
+ESP,Spain,1863,5.0
+ESP,Spain,1864,5.19
+ESP,Spain,1866,5.07
+ESP,Spain,1867,5.09
+ESP,Spain,1868,4.72
+ESP,Spain,1869,4.9
+ESP,Spain,1870,4.84
+ESP,Spain,1878,4.78
+ESP,Spain,1880,4.7
+ESP,Spain,1881,4.91
+ESP,Spain,1883,4.71
+ESP,Spain,1884,4.86
+ESP,Spain,1885,4.8
+ESP,Spain,1886,4.86
+ESP,Spain,1887,4.78
+ESP,Spain,1889,4.82
+ESP,Spain,1890,4.55
+ESP,Spain,1891,4.67
+ESP,Spain,1892,4.71
+ESP,Spain,1893,4.71
+ESP,Spain,1894,4.6
+ESP,Spain,1895,4.63
+ESP,Spain,1896,4.75
+ESP,Spain,1897,4.51
+ESP,Spain,1898,4.41
+ESP,Spain,1899,4.53
+ESP,Spain,1900,4.49
+ESP,Spain,1901,4.71
+ESP,Spain,1905,4.66
+ESP,Spain,1915,4.22
+ESP,Spain,1920,4.14
+ESP,Spain,1922,4.02
+ESP,Spain,1923,4.02
+ESP,Spain,1925,3.82
+ESP,Spain,1926,3.87
+ESP,Spain,1927,3.7
+ESP,Spain,1928,3.8
+ESP,Spain,1929,3.69
+ESP,Spain,1930,3.68
+ESP,Spain,1931,3.58
+ESP,Spain,1932,3.64
+ESP,Spain,1933,3.59
+ESP,Spain,1934,3.38
+ESP,Spain,1936,3.18
+ESP,Spain,1938,2.56
+ESP,Spain,1939,2.12
+ESP,Spain,1940,3.1
+ESP,Spain,1941,2.48
+ESP,Spain,1942,2.54
+ESP,Spain,1943,2.89
+ESP,Spain,1944,2.85
+ESP,Spain,1945,2.92
+ESP,Spain,1946,2.71
+ESP,Spain,1947,2.68
+ESP,Spain,1948,2.89
+ESP,Spain,1950,2.46
+ESP,Spain,1951,2.46
+ESP,Spain,1952,2.53
+ESP,Spain,1954,2.5
+ESP,Spain,1956,2.58
+ESP,Spain,1957,2.69
+ESP,Spain,1960,2.8
+ESP,Spain,1962,2.8
+ESP,Spain,1964,2.97
+ESP,Spain,1965,2.91
+ESP,Spain,1967,2.96
+ESP,Spain,1973,2.84
+ESP,Spain,1974,2.87
+ESP,Spain,1975,2.77
+ESP,Spain,1976,2.76
+ESP,Spain,1978,2.54
+ESP,Spain,1981,2.04
+ESP,Spain,1983,1.8
+ESP,Spain,1987,1.49
+ESP,Spain,1992,1.31
+ESP,Spain,1995,1.15
+ESP,Spain,1998,1.13
+ESP,Spain,2008,1.44
+ESP,Spain,2013,1.28
+ESP,Spain,2016,1.33
+ESP,Spain,2020,1.19
+ESP,Spain,2023,1.21
+EST,Estonia,1800,5.59
+EST,Estonia,1803,5.32
+EST,Estonia,1808,4.96
+EST,Estonia,1813,5.04
+EST,Estonia,1818,4.93
+EST,Estonia,1823,5.13
+EST,Estonia,1828,5.07
+EST,Estonia,1833,4.89
+EST,Estonia,1838,4.54
+EST,Estonia,1842,4.42
+EST,Estonia,1848,4.33
+EST,Estonia,1853,4.65
+EST,Estonia,1858,4.72
+EST,Estonia,1863,5.24
+EST,Estonia,1868,4.26
+EST,Estonia,1873,4.52
+EST,Estonia,1878,4.23
+EST,Estonia,1893,3.77
+EST,Estonia,1898,3.91
+EST,Estonia,1903,3.82
+EST,Estonia,1908,3.51
+EST,Estonia,1913,3.3
+EST,Estonia,1918,2.59
+EST,Estonia,1926,2.51
+EST,Estonia,1935,2.15
+EST,Estonia,1940,2.2
+EST,Estonia,1951,2.18
+EST,Estonia,1955,2.08
+EST,Estonia,1956,1.98
+EST,Estonia,1957,1.95
+EST,Estonia,1961,1.98
+EST,Estonia,1963,1.91
+EST,Estonia,1964,1.95
+EST,Estonia,1966,1.89
+EST,Estonia,1967,1.91
+EST,Estonia,1969,2.11
+EST,Estonia,1971,2.2
+EST,Estonia,1973,2.09
+EST,Estonia,1975,2.04
+EST,Estonia,1977,2.06
+EST,Estonia,1979,2.01
+EST,Estonia,1982,2.09
+EST,Estonia,1983,2.17
+EST,Estonia,1984,2.18
+EST,Estonia,1985,2.13
+EST,Estonia,1987,2.26
+EST,Estonia,1988,2.27
+EST,Estonia,1989,2.21
+EST,Estonia,1990,2.04
+EST,Estonia,1991,1.8
+EST,Estonia,1992,1.7
+EST,Estonia,1993,1.49
+EST,Estonia,1994,1.41
+EST,Estonia,1998,1.27
+EST,Estonia,2000,1.35
+EST,Estonia,2001,1.32
+EST,Estonia,2003,1.37
+EST,Estonia,2007,1.69
+EST,Estonia,2008,1.72
+EST,Estonia,2010,1.72
+EST,Estonia,2011,1.62
+EST,Estonia,2013,1.52
+EST,Estonia,2017,1.6
+EST,Estonia,2018,1.67
+EST,Estonia,2019,1.66
+EST,Estonia,2020,1.59
+EST,Estonia,2021,1.59
+EST,Estonia,2022,1.41
+EST,Estonia,2023,1.35
+ETH,Ethiopia,1800,7.17
+ETH,Ethiopia,1925,7.17
+ETH,Ethiopia,1930,7.21
+ETH,Ethiopia,1950,6.89
+ETH,Ethiopia,1954,6.69
+ETH,Ethiopia,1959,6.6
+ETH,Ethiopia,1969,6.72
+ETH,Ethiopia,1977,7.19
+ETH,Ethiopia,1984,7.36
+ETH,Ethiopia,1994,7.05
+ETH,Ethiopia,2002,6.5
+ETH,Ethiopia,2005,6.19
+ETH,Ethiopia,2007,5.89
+ETH,Ethiopia,2013,4.71
+ETH,Ethiopia,2017,4.4
+ETH,Ethiopia,2019,4.35
+ETH,Ethiopia,2023,3.99
+FIN,Finland,1800,4.92
+FIN,Finland,1802,5.23
+FIN,Finland,1803,4.78
+FIN,Finland,1804,5.24
+FIN,Finland,1805,5.21
+FIN,Finland,1806,4.84
+FIN,Finland,1807,4.97
+FIN,Finland,1808,4.16
+FIN,Finland,1809,3.69
+FIN,Finland,1810,5.1
+FIN,Finland,1811,4.66
+FIN,Finland,1812,4.95
+FIN,Finland,1813,4.6
+FIN,Finland,1815,4.84
+FIN,Finland,1817,4.84
+FIN,Finland,1818,4.78
+FIN,Finland,1819,4.51
+FIN,Finland,1820,4.55
+FIN,Finland,1821,5.34
+FIN,Finland,1822,4.59
+FIN,Finland,1823,5.21
+FIN,Finland,1824,4.84
+FIN,Finland,1825,4.83
+FIN,Finland,1826,4.89
+FIN,Finland,1827,4.77
+FIN,Finland,1828,5.12
+FIN,Finland,1830,4.85
+FIN,Finland,1831,4.58
+FIN,Finland,1832,4.47
+FIN,Finland,1833,3.96
+FIN,Finland,1834,4.75
+FIN,Finland,1835,4.57
+FIN,Finland,1836,4.17
+FIN,Finland,1837,4.17
+FIN,Finland,1840,4.59
+FIN,Finland,1841,4.56
+FIN,Finland,1842,4.96
+FIN,Finland,1843,4.77
+FIN,Finland,1844,4.64
+FIN,Finland,1845,4.76
+FIN,Finland,1846,4.39
+FIN,Finland,1847,4.46
+FIN,Finland,1848,4.84
+FIN,Finland,1849,4.92
+FIN,Finland,1850,4.78
+FIN,Finland,1851,5.17
+FIN,Finland,1852,4.79
+FIN,Finland,1853,4.8
+FIN,Finland,1854,5.02
+FIN,Finland,1855,4.82
+FIN,Finland,1856,4.86
+FIN,Finland,1857,4.48
+FIN,Finland,1858,4.87
+FIN,Finland,1859,4.74
+FIN,Finland,1860,4.84
+FIN,Finland,1861,5.2
+FIN,Finland,1863,4.85
+FIN,Finland,1864,5.28
+FIN,Finland,1865,4.79
+FIN,Finland,1866,4.46
+FIN,Finland,1867,4.47
+FIN,Finland,1868,3.4
+FIN,Finland,1869,4.52
+FIN,Finland,1870,4.86
+FIN,Finland,1871,4.95
+FIN,Finland,1872,4.87
+FIN,Finland,1874,5.12
+FIN,Finland,1875,4.95
+FIN,Finland,1876,4.97
+FIN,Finland,1877,5.19
+FIN,Finland,1878,4.81
+FIN,Finland,1879,5.14
+FIN,Finland,1880,5.01
+FIN,Finland,1881,4.79
+FIN,Finland,1882,4.99
+FIN,Finland,1883,4.96
+FIN,Finland,1884,5.04
+FIN,Finland,1885,4.79
+FIN,Finland,1887,5.17
+FIN,Finland,1888,5.07
+FIN,Finland,1889,4.89
+FIN,Finland,1890,4.83
+FIN,Finland,1891,5.04
+FIN,Finland,1892,4.65
+FIN,Finland,1893,4.43
+FIN,Finland,1894,4.59
+FIN,Finland,1895,4.87
+FIN,Finland,1897,4.77
+FIN,Finland,1898,5.07
+FIN,Finland,1900,4.83
+FIN,Finland,1901,4.92
+FIN,Finland,1903,4.62
+FIN,Finland,1904,4.85
+FIN,Finland,1905,4.67
+FIN,Finland,1906,4.81
+FIN,Finland,1908,4.65
+FIN,Finland,1909,4.72
+FIN,Finland,1911,4.46
+FIN,Finland,1912,4.45
+FIN,Finland,1913,4.15
+FIN,Finland,1914,4.13
+FIN,Finland,1916,3.69
+FIN,Finland,1917,3.71
+FIN,Finland,1918,3.6
+FIN,Finland,1919,2.87
+FIN,Finland,1920,3.76
+FIN,Finland,1922,3.43
+FIN,Finland,1923,3.44
+FIN,Finland,1924,3.22
+FIN,Finland,1925,3.17
+FIN,Finland,1927,2.92
+FIN,Finland,1928,2.92
+FIN,Finland,1930,2.75
+FIN,Finland,1933,2.27
+FIN,Finland,1935,2.37
+FIN,Finland,1936,2.31
+FIN,Finland,1937,2.52
+FIN,Finland,1939,2.56
+FIN,Finland,1940,2.15
+FIN,Finland,1941,2.9
+FIN,Finland,1942,2.0
+FIN,Finland,1943,2.46
+FIN,Finland,1944,2.56
+FIN,Finland,1945,3.07
+FIN,Finland,1946,3.41
+FIN,Finland,1948,3.47
+FIN,Finland,1951,3.01
+FIN,Finland,1952,3.06
+FIN,Finland,1953,2.96
+FIN,Finland,1956,2.91
+FIN,Finland,1957,2.85
+FIN,Finland,1958,2.68
+FIN,Finland,1959,2.74
+FIN,Finland,1963,2.67
+FIN,Finland,1967,2.32
+FIN,Finland,1969,1.93
+FIN,Finland,1973,1.5
+FIN,Finland,1975,1.68
+FIN,Finland,1976,1.7
+FIN,Finland,1980,1.63
+FIN,Finland,1983,1.73
+FIN,Finland,1987,1.59
+FIN,Finland,1988,1.69
+FIN,Finland,1992,1.84
+FIN,Finland,1994,1.84
+FIN,Finland,1998,1.7
+FIN,Finland,2002,1.72
+FIN,Finland,2004,1.8
+FIN,Finland,2010,1.86
+FIN,Finland,2014,1.71
+FIN,Finland,2019,1.35
+FIN,Finland,2020,1.37
+FIN,Finland,2021,1.46
+FIN,Finland,2022,1.32
+FIN,Finland,2023,1.28
+FJI,Fiji,1800,6.45
+FJI,Fiji,1900,6.45
+FJI,Fiji,1930,4.78
+FJI,Fiji,1935,4.95
+FJI,Fiji,1940,5.23
+FJI,Fiji,1945,5.43
+FJI,Fiji,1950,6.41
+FJI,Fiji,1953,6.62
+FJI,Fiji,1956,6.7
+FJI,Fiji,1959,6.51
+FJI,Fiji,1964,5.92
+FJI,Fiji,1972,4.32
+FJI,Fiji,1973,4.16
+FJI,Fiji,1974,4.07
+FJI,Fiji,1976,4.12
+FJI,Fiji,1979,4.08
+FJI,Fiji,1983,3.88
+FJI,Fiji,1984,3.8
+FJI,Fiji,1986,3.54
+FJI,Fiji,1988,3.43
+FJI,Fiji,1994,3.26
+FJI,Fiji,1996,3.25
+FJI,Fiji,2000,2.99
+FJI,Fiji,2006,2.91
+FJI,Fiji,2011,2.63
+FJI,Fiji,2015,2.57
+FJI,Fiji,2018,2.42
+FJI,Fiji,2023,2.28
+FRA,France,1800,4.41
+FRA,France,1810,3.9
+FRA,France,1822,3.82
+FRA,France,1839,3.57
+FRA,France,1850,3.49
+FRA,France,1853,3.38
+FRA,France,1855,3.24
+FRA,France,1856,3.4
+FRA,France,1857,3.36
+FRA,France,1859,3.61
+FRA,France,1860,3.4
+FRA,France,1861,3.51
+FRA,France,1862,3.46
+FRA,France,1863,3.53
+FRA,France,1867,3.55
+FRA,France,1869,3.49
+FRA,France,1870,3.44
+FRA,France,1871,3.08
+FRA,France,1872,3.59
+FRA,France,1873,3.51
+FRA,France,1875,3.51
+FRA,France,1876,3.57
+FRA,France,1880,3.36
+FRA,France,1881,3.4
+FRA,France,1884,3.38
+FRA,France,1889,3.12
+FRA,France,1890,2.95
+FRA,France,1891,3.03
+FRA,France,1892,2.96
+FRA,France,1893,3.02
+FRA,France,1895,2.86
+FRA,France,1896,2.98
+FRA,France,1898,2.87
+FRA,France,1899,2.88
+FRA,France,1900,2.8
+FRA,France,1901,2.9
+FRA,France,1903,2.78
+FRA,France,1906,2.7
+FRA,France,1907,2.58
+FRA,France,1908,2.64
+FRA,France,1909,2.56
+FRA,France,1910,2.57
+FRA,France,1911,2.46
+FRA,France,1913,2.47
+FRA,France,1914,2.34
+FRA,France,1915,1.52
+FRA,France,1916,1.23
+FRA,France,1917,1.34
+FRA,France,1918,1.56
+FRA,France,1919,1.59
+FRA,France,1920,2.69
+FRA,France,1921,2.6
+FRA,France,1922,2.42
+FRA,France,1924,2.36
+FRA,France,1926,2.37
+FRA,France,1927,2.29
+FRA,France,1928,2.31
+FRA,France,1929,2.24
+FRA,France,1930,2.3
+FRA,France,1932,2.23
+FRA,France,1933,2.12
+FRA,France,1934,2.15
+FRA,France,1935,2.09
+FRA,France,1939,2.2
+FRA,France,1941,1.89
+FRA,France,1943,2.23
+FRA,France,1945,2.36
+FRA,France,1946,3.05
+FRA,France,1947,3.09
+FRA,France,1949,3.07
+FRA,France,1950,2.9
+FRA,France,1953,2.71
+FRA,France,1958,2.7
+FRA,France,1960,2.74
+FRA,France,1961,2.82
+FRA,France,1962,2.79
+FRA,France,1964,2.87
+FRA,France,1966,2.78
+FRA,France,1968,2.57
+FRA,France,1970,2.48
+FRA,France,1971,2.5
+FRA,France,1972,2.43
+FRA,France,1973,2.32
+FRA,France,1975,1.94
+FRA,France,1976,1.83
+FRA,France,1977,1.87
+FRA,France,1978,1.83
+FRA,France,1979,1.86
+FRA,France,1980,1.95
+FRA,France,1981,1.95
+FRA,France,1982,1.92
+FRA,France,1983,1.79
+FRA,France,1988,1.81
+FRA,France,1991,1.77
+FRA,France,1993,1.66
+FRA,France,1999,1.79
+FRA,France,2000,1.88
+FRA,France,2003,1.87
+FRA,France,2006,1.97
+FRA,France,2007,1.95
+FRA,France,2010,2.02
+FRA,France,2014,1.97
+FRA,France,2017,1.86
+FRA,France,2021,1.8
+FRA,France,2022,1.76
+FRA,France,2023,1.64
+FSM,Micronesia (country),1800,6.02
+FSM,Micronesia (country),1925,6.02
+FSM,Micronesia (country),1930,6.28
+FSM,Micronesia (country),1950,6.97
+FSM,Micronesia (country),1956,6.8
+FSM,Micronesia (country),1963,6.75
+FSM,Micronesia (country),1965,6.76
+FSM,Micronesia (country),1970,6.93
+FSM,Micronesia (country),1973,6.97
+FSM,Micronesia (country),1976,6.82
+FSM,Micronesia (country),1979,6.55
+FSM,Micronesia (country),1989,5.18
+FSM,Micronesia (country),1993,4.68
+FSM,Micronesia (country),1995,4.49
+FSM,Micronesia (country),2000,4.22
+FSM,Micronesia (country),2003,3.79
+FSM,Micronesia (country),2006,3.51
+FSM,Micronesia (country),2009,3.31
+FSM,Micronesia (country),2013,3.13
+FSM,Micronesia (country),2023,2.75
+GAB,Gabon,1800,6.5
+GAB,Gabon,1925,6.5
+GAB,Gabon,1950,3.95
+GAB,Gabon,1953,3.99
+GAB,Gabon,1957,4.17
+GAB,Gabon,1962,4.58
+GAB,Gabon,1972,5.24
+GAB,Gabon,1981,5.73
+GAB,Gabon,1983,5.76
+GAB,Gabon,1987,5.67
+GAB,Gabon,1989,5.55
+GAB,Gabon,1993,5.19
+GAB,Gabon,1996,4.74
+GAB,Gabon,1999,4.5
+GAB,Gabon,2006,4.17
+GAB,Gabon,2008,4.12
+GAB,Gabon,2011,4.15
+GAB,Gabon,2014,3.95
+GAB,Gabon,2019,3.88
+GAB,Gabon,2023,3.65
+GBR,United Kingdom,1800,4.97
+GBR,United Kingdom,1801,4.6
+GBR,United Kingdom,1802,5.3
+GBR,United Kingdom,1803,5.61
+GBR,United Kingdom,1804,5.65
+GBR,United Kingdom,1805,5.55
+GBR,United Kingdom,1808,5.4
+GBR,United Kingdom,1809,5.24
+GBR,United Kingdom,1811,5.43
+GBR,United Kingdom,1812,5.31
+GBR,United Kingdom,1813,5.45
+GBR,United Kingdom,1814,5.46
+GBR,United Kingdom,1815,6.02
+GBR,United Kingdom,1816,5.73
+GBR,United Kingdom,1817,5.69
+GBR,United Kingdom,1818,5.54
+GBR,United Kingdom,1819,5.45
+GBR,United Kingdom,1820,5.4
+GBR,United Kingdom,1822,5.69
+GBR,United Kingdom,1824,5.42
+GBR,United Kingdom,1826,5.36
+GBR,United Kingdom,1827,5.07
+GBR,United Kingdom,1828,5.23
+GBR,United Kingdom,1829,4.85
+GBR,United Kingdom,1831,4.78
+GBR,United Kingdom,1832,4.78
+GBR,United Kingdom,1833,5.0
+GBR,United Kingdom,1835,4.83
+GBR,United Kingdom,1836,4.86
+GBR,United Kingdom,1837,4.79
+GBR,United Kingdom,1838,4.78
+GBR,United Kingdom,1839,4.93
+GBR,United Kingdom,1842,4.83
+GBR,United Kingdom,1844,4.83
+GBR,United Kingdom,1845,4.75
+GBR,United Kingdom,1846,4.9
+GBR,United Kingdom,1847,4.58
+GBR,United Kingdom,1848,4.71
+GBR,United Kingdom,1851,4.94
+GBR,United Kingdom,1852,4.94
+GBR,United Kingdom,1853,4.78
+GBR,United Kingdom,1854,4.89
+GBR,United Kingdom,1855,4.85
+GBR,United Kingdom,1856,4.94
+GBR,United Kingdom,1857,4.9
+GBR,United Kingdom,1858,4.79
+GBR,United Kingdom,1859,4.97
+GBR,United Kingdom,1860,4.86
+GBR,United Kingdom,1864,4.96
+GBR,United Kingdom,1866,4.92
+GBR,United Kingdom,1868,4.97
+GBR,United Kingdom,1869,4.82
+GBR,United Kingdom,1870,4.88
+GBR,United Kingdom,1871,4.85
+GBR,United Kingdom,1873,4.94
+GBR,United Kingdom,1878,4.88
+GBR,United Kingdom,1883,4.55
+GBR,United Kingdom,1888,4.16
+GBR,United Kingdom,1898,3.62
+GBR,United Kingdom,1908,3.14
+GBR,United Kingdom,1911,2.92
+GBR,United Kingdom,1913,2.93
+GBR,United Kingdom,1914,2.88
+GBR,United Kingdom,1915,2.59
+GBR,United Kingdom,1916,2.6
+GBR,United Kingdom,1917,2.1
+GBR,United Kingdom,1918,2.03
+GBR,United Kingdom,1919,2.31
+GBR,United Kingdom,1920,3.08
+GBR,United Kingdom,1921,2.69
+GBR,United Kingdom,1922,2.44
+GBR,United Kingdom,1926,2.15
+GBR,United Kingdom,1927,2.01
+GBR,United Kingdom,1930,1.95
+GBR,United Kingdom,1933,1.73
+GBR,United Kingdom,1937,1.81
+GBR,United Kingdom,1938,1.87
+GBR,United Kingdom,1939,1.87
+GBR,United Kingdom,1940,1.78
+GBR,United Kingdom,1941,1.76
+GBR,United Kingdom,1942,1.97
+GBR,United Kingdom,1943,2.08
+GBR,United Kingdom,1944,2.3
+GBR,United Kingdom,1945,2.1
+GBR,United Kingdom,1946,2.53
+GBR,United Kingdom,1947,2.76
+GBR,United Kingdom,1948,2.45
+GBR,United Kingdom,1949,2.33
+GBR,United Kingdom,1950,2.15
+GBR,United Kingdom,1951,2.14
+GBR,United Kingdom,1955,2.3
+GBR,United Kingdom,1962,2.85
+GBR,United Kingdom,1964,2.91
+GBR,United Kingdom,1971,2.34
+GBR,United Kingdom,1973,2.04
+GBR,United Kingdom,1975,1.81
+GBR,United Kingdom,1977,1.69
+GBR,United Kingdom,1979,1.86
+GBR,United Kingdom,1980,1.89
+GBR,United Kingdom,1982,1.78
+GBR,United Kingdom,1988,1.82
+GBR,United Kingdom,1989,1.79
+GBR,United Kingdom,1990,1.83
+GBR,United Kingdom,1995,1.71
+GBR,United Kingdom,1998,1.71
+GBR,United Kingdom,2001,1.62
+GBR,United Kingdom,2002,1.63
+GBR,United Kingdom,2008,1.91
+GBR,United Kingdom,2010,1.92
+GBR,United Kingdom,2012,1.91
+GBR,United Kingdom,2013,1.83
+GBR,United Kingdom,2016,1.79
+GBR,United Kingdom,2020,1.57
+GBR,United Kingdom,2023,1.56
+GEO,Georgia,1800,7.8
+GEO,Georgia,1900,7.8
+GEO,Georgia,1930,5.5
+GEO,Georgia,1940,3.64
+GEO,Georgia,1952,2.93
+GEO,Georgia,1955,2.88
+GEO,Georgia,1960,2.95
+GEO,Georgia,1963,2.94
+GEO,Georgia,1966,2.73
+GEO,Georgia,1967,2.74
+GEO,Georgia,1968,2.69
+GEO,Georgia,1971,2.71
+GEO,Georgia,1977,2.44
+GEO,Georgia,1980,2.35
+GEO,Georgia,1982,2.31
+GEO,Georgia,1985,2.4
+GEO,Georgia,1987,2.32
+GEO,Georgia,1990,2.31
+GEO,Georgia,1991,2.21
+GEO,Georgia,1993,1.91
+GEO,Georgia,1994,1.84
+GEO,Georgia,2001,1.58
+GEO,Georgia,2003,1.55
+GEO,Georgia,2006,1.62
+GEO,Georgia,2007,1.7
+GEO,Georgia,2009,1.99
+GEO,Georgia,2011,1.92
+GEO,Georgia,2012,1.93
+GEO,Georgia,2013,1.99
+GEO,Georgia,2014,2.18
+GEO,Georgia,2016,2.23
+GEO,Georgia,2019,2.02
+GEO,Georgia,2021,1.98
+GEO,Georgia,2022,1.82
+GEO,Georgia,2023,1.81
+GHA,Ghana,1800,6.43
+GHA,Ghana,1931,6.42
+GHA,Ghana,1950,6.53
+GHA,Ghana,1962,6.92
+GHA,Ghana,1966,6.87
+GHA,Ghana,1969,6.95
+GHA,Ghana,1971,6.95
+GHA,Ghana,1981,6.42
+GHA,Ghana,1984,6.15
+GHA,Ghana,1987,6.02
+GHA,Ghana,1993,5.41
+GHA,Ghana,1996,4.96
+GHA,Ghana,1997,4.88
+GHA,Ghana,1998,4.83
+GHA,Ghana,2000,4.83
+GHA,Ghana,2004,4.5
+GHA,Ghana,2005,4.5
+GHA,Ghana,2008,4.22
+GHA,Ghana,2013,4.11
+GHA,Ghana,2015,3.98
+GHA,Ghana,2017,3.72
+GHA,Ghana,2023,3.4
+GIN,Guinea,1800,6.11
+GIN,Guinea,1925,6.11
+GIN,Guinea,1950,5.97
+GIN,Guinea,1970,6.24
+GIN,Guinea,1977,6.43
+GIN,Guinea,1987,6.57
+GIN,Guinea,1989,6.55
+GIN,Guinea,1993,6.41
+GIN,Guinea,2001,5.83
+GIN,Guinea,2003,5.74
+GIN,Guinea,2006,5.7
+GIN,Guinea,2008,5.6
+GIN,Guinea,2016,4.92
+GIN,Guinea,2018,4.67
+GIN,Guinea,2023,4.22
+GMB,Gambia,1800,6.51
+GMB,Gambia,1925,6.51
+GMB,Gambia,1931,6.23
+GMB,Gambia,1950,5.79
+GMB,Gambia,1956,6.0
+GMB,Gambia,1966,6.15
+GMB,Gambia,1970,6.26
+GMB,Gambia,1973,6.41
+GMB,Gambia,1984,6.39
+GMB,Gambia,1988,6.26
+GMB,Gambia,1990,6.25
+GMB,Gambia,1993,6.03
+GMB,Gambia,1994,6.04
+GMB,Gambia,1997,5.85
+GMB,Gambia,2001,5.67
+GMB,Gambia,2003,5.66
+GMB,Gambia,2006,5.74
+GMB,Gambia,2009,5.57
+GMB,Gambia,2012,5.52
+GMB,Gambia,2013,5.39
+GMB,Gambia,2018,4.42
+GMB,Gambia,2023,4.01
+GNB,Guinea-Bissau,1800,7.25
+GNB,Guinea-Bissau,1925,7.25
+GNB,Guinea-Bissau,1930,7.51
+GNB,Guinea-Bissau,1950,7.21
+GNB,Guinea-Bissau,1951,6.99
+GNB,Guinea-Bissau,1952,6.66
+GNB,Guinea-Bissau,1953,6.4
+GNB,Guinea-Bissau,1955,6.07
+GNB,Guinea-Bissau,1957,5.93
+GNB,Guinea-Bissau,1964,5.86
+GNB,Guinea-Bissau,1976,6.19
+GNB,Guinea-Bissau,1982,6.64
+GNB,Guinea-Bissau,1984,6.73
+GNB,Guinea-Bissau,1987,6.72
+GNB,Guinea-Bissau,1989,6.66
+GNB,Guinea-Bissau,1990,6.5
+GNB,Guinea-Bissau,1992,6.44
+GNB,Guinea-Bissau,1994,6.3
+GNB,Guinea-Bissau,2001,5.69
+GNB,Guinea-Bissau,2004,5.5
+GNB,Guinea-Bissau,2007,5.37
+GNB,Guinea-Bissau,2009,5.18
+GNB,Guinea-Bissau,2013,4.93
+GNB,Guinea-Bissau,2018,4.24
+GNB,Guinea-Bissau,2023,3.84
+GNQ,Equatorial Guinea,1800,5.51
+GNQ,Equatorial Guinea,1931,5.51
+GNQ,Equatorial Guinea,1958,5.6
+GNQ,Equatorial Guinea,1962,5.64
+GNQ,Equatorial Guinea,1969,5.8
+GNQ,Equatorial Guinea,1978,5.8
+GNQ,Equatorial Guinea,1985,5.95
+GNQ,Equatorial Guinea,1994,5.98
+GNQ,Equatorial Guinea,1999,5.88
+GNQ,Equatorial Guinea,2006,5.5
+GNQ,Equatorial Guinea,2011,5.13
+GNQ,Equatorial Guinea,2023,4.08
+GRC,Greece,1800,6.03
+GRC,Greece,1850,6.03
+GRC,Greece,1860,3.81
+GRC,Greece,1861,3.95
+GRC,Greece,1863,3.78
+GRC,Greece,1864,3.94
+GRC,Greece,1865,3.73
+GRC,Greece,1866,4.03
+GRC,Greece,1867,3.83
+GRC,Greece,1869,3.86
+GRC,Greece,1870,3.77
+GRC,Greece,1872,3.83
+GRC,Greece,1873,3.7
+GRC,Greece,1874,3.91
+GRC,Greece,1875,3.78
+GRC,Greece,1876,3.97
+GRC,Greece,1878,3.64
+GRC,Greece,1879,3.32
+GRC,Greece,1880,3.27
+GRC,Greece,1881,3.28
+GRC,Greece,1882,3.38
+GRC,Greece,1883,3.35
+GRC,Greece,1884,3.83
+GRC,Greece,1885,3.82
+GRC,Greece,1890,4.73
+GRC,Greece,1900,5.47
+GRC,Greece,1921,2.84
+GRC,Greece,1922,2.88
+GRC,Greece,1923,2.55
+GRC,Greece,1924,2.61
+GRC,Greece,1925,3.52
+GRC,Greece,1926,4.02
+GRC,Greece,1927,3.86
+GRC,Greece,1928,4.09
+GRC,Greece,1929,3.87
+GRC,Greece,1930,4.19
+GRC,Greece,1931,3.84
+GRC,Greece,1932,3.81
+GRC,Greece,1933,3.86
+GRC,Greece,1934,4.19
+GRC,Greece,1935,3.81
+GRC,Greece,1936,3.73
+GRC,Greece,1937,3.56
+GRC,Greece,1938,3.53
+GRC,Greece,1939,3.39
+GRC,Greece,1940,3.36
+GRC,Greece,1950,2.42
+GRC,Greece,1952,2.36
+GRC,Greece,1955,2.37
+GRC,Greece,1961,2.23
+GRC,Greece,1963,2.24
+GRC,Greece,1967,2.47
+GRC,Greece,1973,2.37
+GRC,Greece,1974,2.43
+GRC,Greece,1976,2.42
+GRC,Greece,1980,2.3
+GRC,Greece,1985,1.74
+GRC,Greece,1987,1.58
+GRC,Greece,1989,1.49
+GRC,Greece,1998,1.34
+GRC,Greece,2003,1.33
+GRC,Greece,2005,1.36
+GRC,Greece,2009,1.51
+GRC,Greece,2010,1.49
+GRC,Greece,2013,1.29
+GRC,Greece,2016,1.38
+GRC,Greece,2019,1.34
+GRC,Greece,2021,1.43
+GRC,Greece,2022,1.31
+GRC,Greece,2023,1.33
+GRD,Grenada,1800,5.81
+GRD,Grenada,1925,5.81
+GRD,Grenada,1950,5.18
+GRD,Grenada,1951,5.36
+GRD,Grenada,1953,5.97
+GRD,Grenada,1955,6.43
+GRD,Grenada,1957,6.71
+GRD,Grenada,1958,6.78
+GRD,Grenada,1959,6.79
+GRD,Grenada,1960,6.74
+GRD,Grenada,1961,6.63
+GRD,Grenada,1962,6.44
+GRD,Grenada,1963,6.2
+GRD,Grenada,1966,5.3
+GRD,Grenada,1967,5.04
+GRD,Grenada,1969,4.69
+GRD,Grenada,1970,4.46
+GRD,Grenada,1974,3.92
+GRD,Grenada,1977,3.46
+GRD,Grenada,1978,3.35
+GRD,Grenada,1980,3.3
+GRD,Grenada,1981,2.99
+GRD,Grenada,1983,3.31
+GRD,Grenada,1984,3.22
+GRD,Grenada,1985,3.48
+GRD,Grenada,1986,3.58
+GRD,Grenada,1987,3.58
+GRD,Grenada,1988,3.19
+GRD,Grenada,1989,3.23
+GRD,Grenada,1990,3.06
+GRD,Grenada,1991,3.11
+GRD,Grenada,1993,2.81
+GRD,Grenada,1994,2.79
+GRD,Grenada,1996,2.85
+GRD,Grenada,1997,2.8
+GRD,Grenada,1998,2.49
+GRD,Grenada,1999,2.39
+GRD,Grenada,2000,2.44
+GRD,Grenada,2001,2.42
+GRD,Grenada,2012,1.97
+GRD,Grenada,2016,1.62
+GRD,Grenada,2017,1.44
+GRD,Grenada,2018,1.53
+GRD,Grenada,2019,1.54
+GRD,Grenada,2023,1.49
+GTM,Guatemala,1800,6.45
+GTM,Guatemala,1900,6.45
+GTM,Guatemala,1907,6.06
+GTM,Guatemala,1912,6.48
+GTM,Guatemala,1917,6.0
+GTM,Guatemala,1922,6.71
+GTM,Guatemala,1927,6.84
+GTM,Guatemala,1932,6.4
+GTM,Guatemala,1937,6.07
+GTM,Guatemala,1942,6.15
+GTM,Guatemala,1947,6.64
+GTM,Guatemala,1950,7.02
+GTM,Guatemala,1954,6.89
+GTM,Guatemala,1961,6.87
+GTM,Guatemala,1966,6.76
+GTM,Guatemala,1976,6.37
+GTM,Guatemala,1982,6.06
+GTM,Guatemala,1986,5.66
+GTM,Guatemala,1989,5.56
+GTM,Guatemala,1991,5.38
+GTM,Guatemala,1995,5.11
+GTM,Guatemala,2001,4.5
+GTM,Guatemala,2009,3.47
+GTM,Guatemala,2011,3.29
+GTM,Guatemala,2016,2.97
+GTM,Guatemala,2020,2.47
+GTM,Guatemala,2023,2.31
+GUY,Guyana,1800,5.01
+GUY,Guyana,1880,5.01
+GUY,Guyana,1891,4.12
+GUY,Guyana,1895,4.48
+GUY,Guyana,1900,5.69
+GUY,Guyana,1902,5.1
+GUY,Guyana,1906,5.69
+GUY,Guyana,1912,4.98
+GUY,Guyana,1917,4.22
+GUY,Guyana,1922,4.91
+GUY,Guyana,1927,5.01
+GUY,Guyana,1930,5.01
+GUY,Guyana,1937,5.11
+GUY,Guyana,1942,5.5
+GUY,Guyana,1950,5.57
+GUY,Guyana,1953,5.92
+GUY,Guyana,1956,6.13
+GUY,Guyana,1957,6.17
+GUY,Guyana,1963,6.15
+GUY,Guyana,1965,6.03
+GUY,Guyana,1968,5.72
+GUY,Guyana,1971,5.26
+GUY,Guyana,1975,4.45
+GUY,Guyana,1978,3.97
+GUY,Guyana,1980,3.77
+GUY,Guyana,1983,3.64
+GUY,Guyana,1988,3.23
+GUY,Guyana,1990,3.18
+GUY,Guyana,1995,3.24
+GUY,Guyana,1997,3.22
+GUY,Guyana,2000,3.06
+GUY,Guyana,2002,2.84
+GUY,Guyana,2004,2.68
+GUY,Guyana,2005,2.65
+GUY,Guyana,2008,2.7
+GUY,Guyana,2014,2.7
+GUY,Guyana,2023,2.41
+HKG,Hong Kong,1800,5.47
+HKG,Hong Kong,1925,5.47
+HKG,Hong Kong,1950,4.38
+HKG,Hong Kong,1954,4.45
+HKG,Hong Kong,1956,4.63
+HKG,Hong Kong,1959,5.01
+HKG,Hong Kong,1961,5.18
+HKG,Hong Kong,1962,5.18
+HKG,Hong Kong,1964,5.05
+HKG,Hong Kong,1965,4.88
+HKG,Hong Kong,1966,4.44
+HKG,Hong Kong,1968,3.78
+HKG,Hong Kong,1970,3.39
+HKG,Hong Kong,1971,3.4
+HKG,Hong Kong,1973,3.14
+HKG,Hong Kong,1974,2.95
+HKG,Hong Kong,1975,2.63
+HKG,Hong Kong,1976,2.42
+HKG,Hong Kong,1982,1.87
+HKG,Hong Kong,1984,1.59
+HKG,Hong Kong,1986,1.39
+HKG,Hong Kong,1987,1.34
+HKG,Hong Kong,1988,1.4
+HKG,Hong Kong,1990,1.28
+HKG,Hong Kong,1992,1.36
+HKG,Hong Kong,1994,1.37
+HKG,Hong Kong,1998,1.03
+HKG,Hong Kong,1999,0.99
+HKG,Hong Kong,2000,1.03
+HKG,Hong Kong,2001,0.94
+HKG,Hong Kong,2003,0.9
+HKG,Hong Kong,2007,1.03
+HKG,Hong Kong,2009,1.05
+HKG,Hong Kong,2013,1.27
+HKG,Hong Kong,2014,1.2
+HKG,Hong Kong,2016,1.21
+HKG,Hong Kong,2019,1.06
+HKG,Hong Kong,2020,0.89
+HKG,Hong Kong,2021,0.78
+HKG,Hong Kong,2022,0.71
+HKG,Hong Kong,2023,0.72
+HND,Honduras,1800,6.05
+HND,Honduras,1912,6.29
+HND,Honduras,1917,6.0
+HND,Honduras,1922,6.38
+HND,Honduras,1927,6.35
+HND,Honduras,1932,6.05
+HND,Honduras,1937,6.03
+HND,Honduras,1942,6.31
+HND,Honduras,1947,6.41
+HND,Honduras,1950,7.47
+HND,Honduras,1956,7.51
+HND,Honduras,1965,7.44
+HND,Honduras,1967,7.36
+HND,Honduras,1977,6.73
+HND,Honduras,1980,6.42
+HND,Honduras,1989,5.35
+HND,Honduras,1994,4.94
+HND,Honduras,1998,4.47
+HND,Honduras,2000,4.29
+HND,Honduras,2003,3.84
+HND,Honduras,2006,3.45
+HND,Honduras,2010,3.08
+HND,Honduras,2014,2.79
+HND,Honduras,2016,2.7
+HND,Honduras,2023,2.5
+HOS,Holy See,1800,1.0
+HOS,Holy See,2023,1.0
+HRV,Croatia,1800,5.75
+HRV,Croatia,1881,5.75
+HRV,Croatia,1885,6.18
+HRV,Croatia,1890,5.31
+HRV,Croatia,1895,5.87
+HRV,Croatia,1900,5.45
+HRV,Croatia,1914,4.9
+HRV,Croatia,1919,5.37
+HRV,Croatia,1924,5.08
+HRV,Croatia,1947,2.73
+HRV,Croatia,1948,2.86
+HRV,Croatia,1949,3.09
+HRV,Croatia,1951,2.77
+HRV,Croatia,1952,2.76
+HRV,Croatia,1955,2.58
+HRV,Croatia,1958,2.3
+HRV,Croatia,1964,2.15
+HRV,Croatia,1965,2.22
+HRV,Croatia,1966,2.22
+HRV,Croatia,1967,2.1
+HRV,Croatia,1970,1.88
+HRV,Croatia,1972,2.01
+HRV,Croatia,1984,1.88
+HRV,Croatia,1990,1.63
+HRV,Croatia,1992,1.46
+HRV,Croatia,1994,1.52
+HRV,Croatia,1996,1.68
+HRV,Croatia,1997,1.69
+HRV,Croatia,1998,1.5
+HRV,Croatia,2000,1.42
+HRV,Croatia,2001,1.46
+HRV,Croatia,2004,1.42
+HRV,Croatia,2005,1.51
+HRV,Croatia,2006,1.47
+HRV,Croatia,2009,1.59
+HRV,Croatia,2011,1.49
+HRV,Croatia,2012,1.52
+HRV,Croatia,2015,1.4
+HRV,Croatia,2020,1.48
+HRV,Croatia,2021,1.62
+HRV,Croatia,2023,1.47
+HTI,Haiti,1800,6.31
+HTI,Haiti,1933,6.31
+HTI,Haiti,1956,6.26
+HTI,Haiti,1963,6.19
+HTI,Haiti,1981,5.53
+HTI,Haiti,1988,5.47
+HTI,Haiti,1990,5.41
+HTI,Haiti,2005,3.84
+HTI,Haiti,2011,3.43
+HTI,Haiti,2013,3.22
+HTI,Haiti,2023,2.66
+HUN,Hungary,1800,5.18
+HUN,Hungary,1850,5.18
+HUN,Hungary,1861,4.85
+HUN,Hungary,1863,5.41
+HUN,Hungary,1864,5.03
+HUN,Hungary,1865,5.11
+HUN,Hungary,1866,5.02
+HUN,Hungary,1867,4.64
+HUN,Hungary,1868,5.09
+HUN,Hungary,1870,5.14
+HUN,Hungary,1871,5.23
+HUN,Hungary,1872,4.96
+HUN,Hungary,1873,5.18
+HUN,Hungary,1874,5.23
+HUN,Hungary,1875,5.55
+HUN,Hungary,1876,5.61
+HUN,Hungary,1877,5.29
+HUN,Hungary,1878,5.23
+HUN,Hungary,1879,5.58
+HUN,Hungary,1880,5.23
+HUN,Hungary,1881,5.28
+HUN,Hungary,1884,5.59
+HUN,Hungary,1885,5.48
+HUN,Hungary,1886,5.57
+HUN,Hungary,1887,5.41
+HUN,Hungary,1889,5.35
+HUN,Hungary,1890,4.93
+HUN,Hungary,1891,5.2
+HUN,Hungary,1892,4.96
+HUN,Hungary,1893,5.25
+HUN,Hungary,1894,5.08
+HUN,Hungary,1895,5.11
+HUN,Hungary,1896,4.97
+HUN,Hungary,1897,4.95
+HUN,Hungary,1898,4.62
+HUN,Hungary,1899,4.79
+HUN,Hungary,1900,5.28
+HUN,Hungary,1910,4.67
+HUN,Hungary,1920,3.84
+HUN,Hungary,1921,3.81
+HUN,Hungary,1924,3.18
+HUN,Hungary,1925,3.36
+HUN,Hungary,1926,3.24
+HUN,Hungary,1927,3.05
+HUN,Hungary,1928,3.08
+HUN,Hungary,1929,2.92
+HUN,Hungary,1930,2.84
+HUN,Hungary,1931,2.84
+HUN,Hungary,1933,2.71
+HUN,Hungary,1934,2.55
+HUN,Hungary,1935,2.53
+HUN,Hungary,1937,2.39
+HUN,Hungary,1950,2.7
+HUN,Hungary,1952,2.59
+HUN,Hungary,1954,2.82
+HUN,Hungary,1956,2.55
+HUN,Hungary,1957,2.31
+HUN,Hungary,1961,1.95
+HUN,Hungary,1962,1.82
+HUN,Hungary,1965,1.83
+HUN,Hungary,1968,2.06
+HUN,Hungary,1971,1.93
+HUN,Hungary,1973,1.95
+HUN,Hungary,1974,2.28
+HUN,Hungary,1975,2.36
+HUN,Hungary,1980,1.92
+HUN,Hungary,1983,1.75
+HUN,Hungary,1984,1.76
+HUN,Hungary,1985,1.85
+HUN,Hungary,1989,1.82
+HUN,Hungary,1991,1.86
+HUN,Hungary,1995,1.57
+HUN,Hungary,1997,1.38
+HUN,Hungary,1999,1.29
+HUN,Hungary,2000,1.32
+HUN,Hungary,2004,1.28
+HUN,Hungary,2008,1.35
+HUN,Hungary,2011,1.25
+HUN,Hungary,2016,1.51
+HUN,Hungary,2019,1.53
+HUN,Hungary,2021,1.61
+HUN,Hungary,2023,1.49
+IDN,Indonesia,1800,6.07
+IDN,Indonesia,1896,6.07
+IDN,Indonesia,1903,6.03
+IDN,Indonesia,1905,5.95
+IDN,Indonesia,1906,6.06
+IDN,Indonesia,1907,6.26
+IDN,Indonesia,1913,6.08
+IDN,Indonesia,1914,5.84
+IDN,Indonesia,1919,5.21
+IDN,Indonesia,1920,5.48
+IDN,Indonesia,1930,5.44
+IDN,Indonesia,1950,5.23
+IDN,Indonesia,1955,5.46
+IDN,Indonesia,1958,5.52
+IDN,Indonesia,1965,5.6
+IDN,Indonesia,1968,5.57
+IDN,Indonesia,1970,5.49
+IDN,Indonesia,1973,5.25
+IDN,Indonesia,1974,5.09
+IDN,Indonesia,1975,5.03
+IDN,Indonesia,1979,4.63
+IDN,Indonesia,1984,3.96
+IDN,Indonesia,1986,3.53
+IDN,Indonesia,1989,3.25
+IDN,Indonesia,1990,3.11
+IDN,Indonesia,1992,2.95
+IDN,Indonesia,1997,2.74
+IDN,Indonesia,2000,2.5
+IDN,Indonesia,2003,2.41
+IDN,Indonesia,2007,2.48
+IDN,Indonesia,2009,2.44
+IDN,Indonesia,2011,2.52
+IDN,Indonesia,2012,2.51
+IDN,Indonesia,2017,2.25
+IDN,Indonesia,2023,2.13
+IND,India,1800,5.95
+IND,India,1880,5.95
+IND,India,1886,5.76
+IND,India,1914,5.7
+IND,India,1936,5.91
+IND,India,1950,5.81
+IND,India,1954,5.91
+IND,India,1959,5.89
+IND,India,1964,5.95
+IND,India,1967,5.82
+IND,India,1971,5.57
+IND,India,1974,5.33
+IND,India,1979,4.81
+IND,India,1986,4.4
+IND,India,1994,3.72
+IND,India,1999,3.38
+IND,India,2001,3.3
+IND,India,2007,2.78
+IND,India,2012,2.47
+IND,India,2014,2.29
+IND,India,2016,2.28
+IND,India,2017,2.19
+IND,India,2018,2.18
+IND,India,2020,2.05
+IND,India,2023,1.98
+IRL,Ireland,1800,4.2
+IRL,Ireland,1850,4.2
+IRL,Ireland,1864,3.24
+IRL,Ireland,1865,3.47
+IRL,Ireland,1866,3.54
+IRL,Ireland,1869,3.58
+IRL,Ireland,1870,3.71
+IRL,Ireland,1871,3.67
+IRL,Ireland,1872,3.72
+IRL,Ireland,1875,3.51
+IRL,Ireland,1876,3.57
+IRL,Ireland,1877,3.54
+IRL,Ireland,1878,3.4
+IRL,Ireland,1879,3.44
+IRL,Ireland,1880,3.31
+IRL,Ireland,1881,3.33
+IRL,Ireland,1883,3.15
+IRL,Ireland,1884,3.2
+IRL,Ireland,1890,2.99
+IRL,Ireland,1891,3.05
+IRL,Ireland,1892,3.01
+IRL,Ireland,1893,3.09
+IRL,Ireland,1894,3.08
+IRL,Ireland,1896,3.17
+IRL,Ireland,1900,3.04
+IRL,Ireland,1901,2.92
+IRL,Ireland,1902,3.08
+IRL,Ireland,1903,3.09
+IRL,Ireland,1904,3.16
+IRL,Ireland,1907,3.11
+IRL,Ireland,1909,3.14
+IRL,Ireland,1911,3.07
+IRL,Ireland,1912,3.1
+IRL,Ireland,1914,3.05
+IRL,Ireland,1915,2.99
+IRL,Ireland,1917,2.71
+IRL,Ireland,1919,2.75
+IRL,Ireland,1920,3.2
+IRL,Ireland,1921,2.79
+IRL,Ireland,1922,2.61
+IRL,Ireland,1924,2.83
+IRL,Ireland,1929,2.66
+IRL,Ireland,1930,2.67
+IRL,Ireland,1932,2.56
+IRL,Ireland,1935,2.63
+IRL,Ireland,1936,2.92
+IRL,Ireland,1937,2.57
+IRL,Ireland,1938,2.6
+IRL,Ireland,1940,2.57
+IRL,Ireland,1941,2.91
+IRL,Ireland,1942,3.0
+IRL,Ireland,1943,2.94
+IRL,Ireland,1945,3.05
+IRL,Ireland,1946,3.34
+IRL,Ireland,1948,3.59
+IRL,Ireland,1950,3.49
+IRL,Ireland,1953,3.48
+IRL,Ireland,1955,3.39
+IRL,Ireland,1956,3.42
+IRL,Ireland,1957,3.51
+IRL,Ireland,1958,3.53
+IRL,Ireland,1960,3.78
+IRL,Ireland,1961,3.82
+IRL,Ireland,1962,3.94
+IRL,Ireland,1964,4.07
+IRL,Ireland,1965,4.03
+IRL,Ireland,1968,3.77
+IRL,Ireland,1971,3.93
+IRL,Ireland,1972,3.85
+IRL,Ireland,1974,3.59
+IRL,Ireland,1975,3.37
+IRL,Ireland,1977,3.24
+IRL,Ireland,1980,3.21
+IRL,Ireland,1982,2.95
+IRL,Ireland,1984,2.59
+IRL,Ireland,1986,2.44
+IRL,Ireland,1988,2.17
+IRL,Ireland,1989,2.08
+IRL,Ireland,1991,2.08
+IRL,Ireland,1994,1.85
+IRL,Ireland,1995,1.84
+IRL,Ireland,1998,1.94
+IRL,Ireland,2000,1.89
+IRL,Ireland,2002,1.97
+IRL,Ireland,2005,1.87
+IRL,Ireland,2008,2.07
+IRL,Ireland,2010,2.06
+IRL,Ireland,2020,1.65
+IRL,Ireland,2021,1.78
+IRL,Ireland,2022,1.59
+IRL,Ireland,2023,1.6
+IRN,Iran,1800,7.08
+IRN,Iran,1925,7.08
+IRN,Iran,1950,6.94
+IRN,Iran,1954,6.99
+IRN,Iran,1959,7.39
+IRN,Iran,1960,7.37
+IRN,Iran,1964,7.18
+IRN,Iran,1967,7.15
+IRN,Iran,1969,7.0
+IRN,Iran,1970,6.8
+IRN,Iran,1972,6.26
+IRN,Iran,1973,6.06
+IRN,Iran,1974,5.97
+IRN,Iran,1975,5.95
+IRN,Iran,1977,6.18
+IRN,Iran,1979,6.55
+IRN,Iran,1980,6.63
+IRN,Iran,1982,6.59
+IRN,Iran,1984,6.43
+IRN,Iran,1986,6.01
+IRN,Iran,1988,5.43
+IRN,Iran,1990,4.93
+IRN,Iran,1991,4.57
+IRN,Iran,1994,3.24
+IRN,Iran,1995,2.85
+IRN,Iran,1996,2.54
+IRN,Iran,1997,2.32
+IRN,Iran,1999,2.09
+IRN,Iran,2002,1.84
+IRN,Iran,2003,1.8
+IRN,Iran,2008,1.74
+IRN,Iran,2010,1.75
+IRN,Iran,2014,1.98
+IRN,Iran,2016,2.05
+IRN,Iran,2017,2.02
+IRN,Iran,2019,1.77
+IRN,Iran,2020,1.7
+IRN,Iran,2023,1.7
+IRQ,Iraq,1800,7.13
+IRQ,Iraq,1925,7.13
+IRQ,Iraq,1930,7.33
+IRQ,Iraq,1950,7.16
+IRQ,Iraq,1951,7.1
+IRQ,Iraq,1952,7.11
+IRQ,Iraq,1954,6.76
+IRQ,Iraq,1955,6.19
+IRQ,Iraq,1956,6.12
+IRQ,Iraq,1957,5.26
+IRQ,Iraq,1958,5.21
+IRQ,Iraq,1959,5.54
+IRQ,Iraq,1960,5.54
+IRQ,Iraq,1961,5.93
+IRQ,Iraq,1962,6.9
+IRQ,Iraq,1966,7.04
+IRQ,Iraq,1969,7.09
+IRQ,Iraq,1971,7.06
+IRQ,Iraq,1976,6.86
+IRQ,Iraq,1990,5.93
+IRQ,Iraq,1996,5.25
+IRQ,Iraq,1999,5.04
+IRQ,Iraq,2002,4.67
+IRQ,Iraq,2005,4.45
+IRQ,Iraq,2009,4.38
+IRQ,Iraq,2011,4.59
+IRQ,Iraq,2012,4.54
+IRQ,Iraq,2014,4.31
+IRQ,Iraq,2017,3.64
+IRQ,Iraq,2019,3.48
+IRQ,Iraq,2023,3.25
+ISL,Iceland,1800,4.88
+ISL,Iceland,1850,4.88
+ISL,Iceland,1860,4.8
+ISL,Iceland,1870,4.2
+ISL,Iceland,1880,3.81
+ISL,Iceland,1890,3.86
+ISL,Iceland,1901,4.1
+ISL,Iceland,1908,4.0
+ISL,Iceland,1910,3.69
+ISL,Iceland,1913,4.0
+ISL,Iceland,1921,3.86
+ISL,Iceland,1922,3.67
+ISL,Iceland,1923,3.72
+ISL,Iceland,1925,3.54
+ISL,Iceland,1926,3.66
+ISL,Iceland,1927,3.55
+ISL,Iceland,1928,3.32
+ISL,Iceland,1930,3.49
+ISL,Iceland,1931,3.5
+ISL,Iceland,1932,3.34
+ISL,Iceland,1933,3.11
+ISL,Iceland,1934,3.16
+ISL,Iceland,1935,3.08
+ISL,Iceland,1936,3.06
+ISL,Iceland,1937,2.84
+ISL,Iceland,1939,2.73
+ISL,Iceland,1941,2.97
+ISL,Iceland,1942,3.31
+ISL,Iceland,1943,3.41
+ISL,Iceland,1944,3.44
+ISL,Iceland,1945,3.62
+ISL,Iceland,1946,3.55
+ISL,Iceland,1948,3.85
+ISL,Iceland,1949,3.87
+ISL,Iceland,1950,3.74
+ISL,Iceland,1951,3.71
+ISL,Iceland,1953,3.93
+ISL,Iceland,1954,3.96
+ISL,Iceland,1956,4.12
+ISL,Iceland,1957,4.17
+ISL,Iceland,1958,4.11
+ISL,Iceland,1959,4.2
+ISL,Iceland,1960,4.23
+ISL,Iceland,1961,3.95
+ISL,Iceland,1963,3.96
+ISL,Iceland,1966,3.57
+ISL,Iceland,1968,3.07
+ISL,Iceland,1969,2.99
+ISL,Iceland,1970,2.82
+ISL,Iceland,1971,2.92
+ISL,Iceland,1972,3.09
+ISL,Iceland,1973,2.94
+ISL,Iceland,1974,2.66
+ISL,Iceland,1975,2.64
+ISL,Iceland,1976,2.52
+ISL,Iceland,1977,2.32
+ISL,Iceland,1978,2.35
+ISL,Iceland,1979,2.49
+ISL,Iceland,1980,2.48
+ISL,Iceland,1981,2.34
+ISL,Iceland,1983,2.25
+ISL,Iceland,1985,1.94
+ISL,Iceland,1986,1.94
+ISL,Iceland,1988,2.26
+ISL,Iceland,1989,2.21
+ISL,Iceland,1990,2.3
+ISL,Iceland,1991,2.2
+ISL,Iceland,1993,2.22
+ISL,Iceland,1995,2.08
+ISL,Iceland,1996,2.11
+ISL,Iceland,1997,2.04
+ISL,Iceland,1999,2.0
+ISL,Iceland,2000,2.07
+ISL,Iceland,2001,1.96
+ISL,Iceland,2002,1.94
+ISL,Iceland,2004,2.04
+ISL,Iceland,2007,2.09
+ISL,Iceland,2009,2.23
+ISL,Iceland,2010,2.19
+ISL,Iceland,2011,2.02
+ISL,Iceland,2012,2.03
+ISL,Iceland,2013,1.94
+ISL,Iceland,2014,1.93
+ISL,Iceland,2016,1.74
+ISL,Iceland,2020,1.72
+ISL,Iceland,2021,1.82
+ISL,Iceland,2022,1.59
+ISL,Iceland,2023,1.54
+ISR,Israel,1800,4.43
+ISR,Israel,1924,4.43
+ISR,Israel,1925,4.38
+ISR,Israel,1930,4.42
+ISR,Israel,1935,4.13
+ISR,Israel,1940,3.16
+ISR,Israel,1945,4.02
+ISR,Israel,1950,4.55
+ISR,Israel,1951,4.56
+ISR,Israel,1953,4.5
+ISR,Israel,1954,4.25
+ISR,Israel,1956,4.27
+ISR,Israel,1958,4.19
+ISR,Israel,1960,4.24
+ISR,Israel,1961,4.08
+ISR,Israel,1962,4.03
+ISR,Israel,1963,4.04
+ISR,Israel,1964,4.11
+ISR,Israel,1965,4.09
+ISR,Israel,1967,3.82
+ISR,Israel,1969,3.68
+ISR,Israel,1971,3.85
+ISR,Israel,1972,3.8
+ISR,Israel,1973,3.61
+ISR,Israel,1976,3.62
+ISR,Israel,1977,3.47
+ISR,Israel,1978,3.25
+ISR,Israel,1981,3.07
+ISR,Israel,1983,3.14
+ISR,Israel,1989,2.84
+ISR,Israel,1993,2.87
+ISR,Israel,1995,2.82
+ISR,Israel,1998,2.92
+ISR,Israel,2000,2.92
+ISR,Israel,2001,2.87
+ISR,Israel,2003,2.92
+ISR,Israel,2005,2.79
+ISR,Israel,2009,2.94
+ISR,Israel,2010,3.03
+ISR,Israel,2011,3.01
+ISR,Israel,2017,3.12
+ISR,Israel,2018,3.1
+ISR,Israel,2020,2.94
+ISR,Israel,2021,3.02
+ISR,Israel,2023,2.83
+ITA,Italy,1800,5.47
+ITA,Italy,1850,5.47
+ITA,Italy,1863,4.9
+ITA,Italy,1873,4.88
+ITA,Italy,1878,4.92
+ITA,Italy,1883,5.06
+ITA,Italy,1888,5.02
+ITA,Italy,1893,4.84
+ITA,Italy,1898,4.59
+ITA,Italy,1903,4.43
+ITA,Italy,1908,4.47
+ITA,Italy,1913,4.28
+ITA,Italy,1918,3.08
+ITA,Italy,1923,3.9
+ITA,Italy,1928,3.46
+ITA,Italy,1930,3.38
+ITA,Italy,1932,3.06
+ITA,Italy,1935,2.99
+ITA,Italy,1936,2.88
+ITA,Italy,1937,2.94
+ITA,Italy,1938,3.07
+ITA,Italy,1940,3.09
+ITA,Italy,1941,2.76
+ITA,Italy,1943,2.63
+ITA,Italy,1944,2.42
+ITA,Italy,1945,2.4
+ITA,Italy,1946,3.04
+ITA,Italy,1947,2.92
+ITA,Italy,1948,2.86
+ITA,Italy,1950,2.49
+ITA,Italy,1952,2.34
+ITA,Italy,1953,2.3
+ITA,Italy,1958,2.32
+ITA,Italy,1962,2.45
+ITA,Italy,1963,2.51
+ITA,Italy,1964,2.64
+ITA,Italy,1969,2.47
+ITA,Italy,1970,2.4
+ITA,Italy,1974,2.29
+ITA,Italy,1977,1.94
+ITA,Italy,1980,1.65
+ITA,Italy,1986,1.35
+ITA,Italy,1992,1.3
+ITA,Italy,1995,1.19
+ITA,Italy,2002,1.26
+ITA,Italy,2008,1.44
+ITA,Italy,2010,1.44
+ITA,Italy,2023,1.2
+JAM,Jamaica,1800,5.13
+JAM,Jamaica,1870,5.13
+JAM,Jamaica,1879,4.5
+JAM,Jamaica,1880,5.13
+JAM,Jamaica,1885,5.11
+JAM,Jamaica,1895,5.2
+JAM,Jamaica,1900,4.78
+JAM,Jamaica,1905,5.28
+JAM,Jamaica,1910,5.16
+JAM,Jamaica,1915,4.76
+JAM,Jamaica,1920,5.64
+JAM,Jamaica,1925,4.68
+JAM,Jamaica,1930,5.03
+JAM,Jamaica,1940,4.16
+JAM,Jamaica,1945,4.07
+JAM,Jamaica,1950,3.86
+JAM,Jamaica,1952,4.09
+JAM,Jamaica,1954,4.41
+JAM,Jamaica,1958,5.18
+JAM,Jamaica,1960,5.51
+JAM,Jamaica,1964,5.79
+JAM,Jamaica,1967,5.68
+JAM,Jamaica,1970,5.35
+JAM,Jamaica,1972,5.06
+JAM,Jamaica,1973,5.0
+JAM,Jamaica,1974,4.67
+JAM,Jamaica,1977,4.0
+JAM,Jamaica,1978,3.84
+JAM,Jamaica,1980,3.59
+JAM,Jamaica,1983,3.41
+JAM,Jamaica,1987,3.02
+JAM,Jamaica,1989,2.93
+JAM,Jamaica,1992,3.03
+JAM,Jamaica,1993,2.99
+JAM,Jamaica,1997,2.68
+JAM,Jamaica,2000,2.35
+JAM,Jamaica,2005,2.15
+JAM,Jamaica,2013,1.59
+JAM,Jamaica,2018,1.4
+JAM,Jamaica,2023,1.36
+JOR,Jordan,1800,6.97
+JOR,Jordan,1925,6.97
+JOR,Jordan,1950,7.5
+JOR,Jordan,1954,7.35
+JOR,Jordan,1956,7.39
+JOR,Jordan,1959,7.53
+JOR,Jordan,1963,7.88
+JOR,Jordan,1966,8.0
+JOR,Jordan,1969,8.19
+JOR,Jordan,1970,8.18
+JOR,Jordan,1972,8.12
+JOR,Jordan,1975,7.93
+JOR,Jordan,1977,7.72
+JOR,Jordan,1979,7.45
+JOR,Jordan,1982,6.96
+JOR,Jordan,1986,6.39
+JOR,Jordan,1988,6.01
+JOR,Jordan,1990,5.54
+JOR,Jordan,1992,5.14
+JOR,Jordan,1996,4.51
+JOR,Jordan,1998,4.11
+JOR,Jordan,2000,3.86
+JOR,Jordan,2001,3.8
+JOR,Jordan,2003,3.82
+JOR,Jordan,2005,3.65
+JOR,Jordan,2008,3.88
+JOR,Jordan,2009,3.84
+JOR,Jordan,2011,3.69
+JOR,Jordan,2013,3.45
+JOR,Jordan,2015,3.14
+JOR,Jordan,2020,2.79
+JOR,Jordan,2023,2.64
+JPN,Japan,1800,4.08
+JPN,Japan,1812,4.43
+JPN,Japan,1838,4.54
+JPN,Japan,1863,4.84
+JPN,Japan,1873,3.41
+JPN,Japan,1874,3.52
+JPN,Japan,1875,3.74
+JPN,Japan,1876,3.75
+JPN,Japan,1878,3.58
+JPN,Japan,1879,3.55
+JPN,Japan,1880,3.59
+JPN,Japan,1881,3.77
+JPN,Japan,1882,3.67
+JPN,Japan,1883,3.96
+JPN,Japan,1884,3.8
+JPN,Japan,1885,3.98
+JPN,Japan,1886,4.04
+JPN,Japan,1887,4.04
+JPN,Japan,1888,4.43
+JPN,Japan,1889,4.54
+JPN,Japan,1890,4.18
+JPN,Japan,1891,3.99
+JPN,Japan,1892,4.4
+JPN,Japan,1893,4.26
+JPN,Japan,1894,4.35
+JPN,Japan,1895,4.36
+JPN,Japan,1897,4.66
+JPN,Japan,1898,4.72
+JPN,Japan,1900,4.69
+JPN,Japan,1901,5.01
+JPN,Japan,1902,4.97
+JPN,Japan,1903,4.83
+JPN,Japan,1904,4.61
+JPN,Japan,1906,4.38
+JPN,Japan,1907,5.03
+JPN,Japan,1908,5.13
+JPN,Japan,1909,5.16
+JPN,Japan,1910,5.01
+JPN,Japan,1911,5.19
+JPN,Japan,1912,5.08
+JPN,Japan,1913,5.07
+JPN,Japan,1914,5.14
+JPN,Japan,1915,4.91
+JPN,Japan,1916,4.98
+JPN,Japan,1917,4.95
+JPN,Japan,1919,4.77
+JPN,Japan,1920,5.35
+JPN,Japan,1922,5.12
+JPN,Japan,1923,5.26
+JPN,Japan,1924,5.07
+JPN,Japan,1925,5.22
+JPN,Japan,1926,5.19
+JPN,Japan,1927,5.0
+JPN,Japan,1928,5.09
+JPN,Japan,1929,4.87
+JPN,Japan,1931,4.76
+JPN,Japan,1932,4.87
+JPN,Japan,1934,4.4
+JPN,Japan,1935,4.6
+JPN,Japan,1936,4.36
+JPN,Japan,1937,4.47
+JPN,Japan,1938,3.9
+JPN,Japan,1939,3.82
+JPN,Japan,1940,4.17
+JPN,Japan,1941,4.39
+JPN,Japan,1942,4.21
+JPN,Japan,1943,4.14
+JPN,Japan,1944,3.99
+JPN,Japan,1945,3.15
+JPN,Japan,1946,3.41
+JPN,Japan,1947,4.55
+JPN,Japan,1949,4.35
+JPN,Japan,1950,3.56
+JPN,Japan,1953,2.75
+JPN,Japan,1954,2.54
+JPN,Japan,1957,2.09
+JPN,Japan,1958,2.1
+JPN,Japan,1961,1.94
+JPN,Japan,1963,1.95
+JPN,Japan,1965,2.08
+JPN,Japan,1966,1.67
+JPN,Japan,1967,2.15
+JPN,Japan,1969,2.03
+JPN,Japan,1973,2.15
+JPN,Japan,1974,2.07
+JPN,Japan,1975,1.92
+JPN,Japan,1977,1.79
+JPN,Japan,1981,1.72
+JPN,Japan,1984,1.78
+JPN,Japan,1990,1.51
+JPN,Japan,1993,1.44
+JPN,Japan,1994,1.47
+JPN,Japan,1995,1.41
+JPN,Japan,2005,1.25
+JPN,Japan,2015,1.42
+JPN,Japan,2023,1.21
+KAZ,Kazakhstan,1800,6.45
+KAZ,Kazakhstan,1895,6.45
+KAZ,Kazakhstan,1925,6.25
+KAZ,Kazakhstan,1940,5.57
+KAZ,Kazakhstan,1950,4.43
+KAZ,Kazakhstan,1954,4.48
+KAZ,Kazakhstan,1958,4.65
+KAZ,Kazakhstan,1963,4.28
+KAZ,Kazakhstan,1965,3.9
+KAZ,Kazakhstan,1967,3.77
+KAZ,Kazakhstan,1969,3.51
+KAZ,Kazakhstan,1972,3.55
+KAZ,Kazakhstan,1975,3.4
+KAZ,Kazakhstan,1978,3.16
+KAZ,Kazakhstan,1982,3.02
+KAZ,Kazakhstan,1985,3.21
+KAZ,Kazakhstan,1986,3.19
+KAZ,Kazakhstan,1987,3.12
+KAZ,Kazakhstan,1990,2.75
+KAZ,Kazakhstan,1994,2.38
+KAZ,Kazakhstan,1997,1.97
+KAZ,Kazakhstan,1999,1.9
+KAZ,Kazakhstan,2001,1.91
+KAZ,Kazakhstan,2002,1.96
+KAZ,Kazakhstan,2008,2.62
+KAZ,Kazakhstan,2009,2.58
+KAZ,Kazakhstan,2011,2.61
+KAZ,Kazakhstan,2013,2.67
+KAZ,Kazakhstan,2014,2.76
+KAZ,Kazakhstan,2016,2.8
+KAZ,Kazakhstan,2017,2.75
+KAZ,Kazakhstan,2019,2.89
+KAZ,Kazakhstan,2021,3.32
+KAZ,Kazakhstan,2022,3.05
+KAZ,Kazakhstan,2023,3.01
+KEN,Kenya,1800,6.91
+KEN,Kenya,1925,6.91
+KEN,Kenya,1950,7.37
+KEN,Kenya,1960,7.72
+KEN,Kenya,1965,7.95
+KEN,Kenya,1970,7.94
+KEN,Kenya,1977,7.73
+KEN,Kenya,1981,7.45
+KEN,Kenya,1987,6.69
+KEN,Kenya,1992,5.74
+KEN,Kenya,1994,5.44
+KEN,Kenya,1996,5.31
+KEN,Kenya,2001,5.09
+KEN,Kenya,2004,4.86
+KEN,Kenya,2008,4.66
+KEN,Kenya,2010,4.45
+KEN,Kenya,2013,3.96
+KEN,Kenya,2014,3.84
+KEN,Kenya,2020,3.36
+KEN,Kenya,2023,3.21
+KGZ,Kyrgyzstan,1800,6.58
+KGZ,Kyrgyzstan,1925,6.58
+KGZ,Kyrgyzstan,1940,4.46
+KGZ,Kyrgyzstan,1951,4.55
+KGZ,Kyrgyzstan,1953,4.63
+KGZ,Kyrgyzstan,1956,4.83
+KGZ,Kyrgyzstan,1958,5.08
+KGZ,Kyrgyzstan,1960,5.27
+KGZ,Kyrgyzstan,1963,5.45
+KGZ,Kyrgyzstan,1968,5.17
+KGZ,Kyrgyzstan,1970,5.2
+KGZ,Kyrgyzstan,1972,5.14
+KGZ,Kyrgyzstan,1975,4.76
+KGZ,Kyrgyzstan,1978,4.53
+KGZ,Kyrgyzstan,1980,4.23
+KGZ,Kyrgyzstan,1983,4.17
+KGZ,Kyrgyzstan,1986,4.22
+KGZ,Kyrgyzstan,1987,4.16
+KGZ,Kyrgyzstan,1990,3.8
+KGZ,Kyrgyzstan,1992,3.64
+KGZ,Kyrgyzstan,1993,3.41
+KGZ,Kyrgyzstan,1994,3.28
+KGZ,Kyrgyzstan,1995,3.29
+KGZ,Kyrgyzstan,1997,2.88
+KGZ,Kyrgyzstan,2000,2.58
+KGZ,Kyrgyzstan,2001,2.55
+KGZ,Kyrgyzstan,2005,2.65
+KGZ,Kyrgyzstan,2008,2.84
+KGZ,Kyrgyzstan,2010,3.1
+KGZ,Kyrgyzstan,2012,3.18
+KGZ,Kyrgyzstan,2013,3.15
+KGZ,Kyrgyzstan,2014,3.21
+KGZ,Kyrgyzstan,2015,3.21
+KGZ,Kyrgyzstan,2017,3.04
+KGZ,Kyrgyzstan,2018,3.28
+KGZ,Kyrgyzstan,2019,3.33
+KGZ,Kyrgyzstan,2020,3.05
+KGZ,Kyrgyzstan,2021,2.89
+KGZ,Kyrgyzstan,2022,2.81
+KGZ,Kyrgyzstan,2023,2.8
+KHM,Cambodia,1800,6.95
+KHM,Cambodia,1930,6.95
+KHM,Cambodia,1957,6.64
+KHM,Cambodia,1960,6.48
+KHM,Cambodia,1965,6.34
+KHM,Cambodia,1972,5.94
+KHM,Cambodia,1973,5.56
+KHM,Cambodia,1974,4.8
+KHM,Cambodia,1977,2.72
+KHM,Cambodia,1978,3.34
+KHM,Cambodia,1980,5.77
+KHM,Cambodia,1981,6.04
+KHM,Cambodia,1982,6.19
+KHM,Cambodia,1983,6.3
+KHM,Cambodia,1984,6.34
+KHM,Cambodia,1986,6.23
+KHM,Cambodia,1987,6.1
+KHM,Cambodia,1988,5.94
+KHM,Cambodia,1989,5.68
+KHM,Cambodia,1991,5.59
+KHM,Cambodia,1993,5.43
+KHM,Cambodia,1994,5.28
+KHM,Cambodia,1996,4.87
+KHM,Cambodia,1997,4.4
+KHM,Cambodia,1998,4.13
+KHM,Cambodia,1999,3.93
+KHM,Cambodia,2004,3.31
+KHM,Cambodia,2007,3.13
+KHM,Cambodia,2011,2.78
+KHM,Cambodia,2014,2.73
+KHM,Cambodia,2019,2.73
+KHM,Cambodia,2023,2.58
+KIR,Kiribati,1800,5.67
+KIR,Kiribati,1930,5.67
+KIR,Kiribati,1950,5.9
+KIR,Kiribati,1953,6.25
+KIR,Kiribati,1955,6.41
+KIR,Kiribati,1961,6.6
+KIR,Kiribati,1966,6.32
+KIR,Kiribati,1973,5.2
+KIR,Kiribati,1974,5.09
+KIR,Kiribati,1976,4.96
+KIR,Kiribati,1985,4.91
+KIR,Kiribati,1988,4.73
+KIR,Kiribati,1991,4.64
+KIR,Kiribati,1994,4.44
+KIR,Kiribati,1996,4.43
+KIR,Kiribati,1997,4.37
+KIR,Kiribati,1999,4.19
+KIR,Kiribati,2003,3.7
+KIR,Kiribati,2008,3.9
+KIR,Kiribati,2011,3.88
+KIR,Kiribati,2015,3.44
+KIR,Kiribati,2023,3.15
+KNA,Saint Kitts and Nevis,1800,6.38
+KNA,Saint Kitts and Nevis,1950,6.38
+KNA,Saint Kitts and Nevis,1952,6.57
+KNA,Saint Kitts and Nevis,1956,7.09
+KNA,Saint Kitts and Nevis,1957,7.26
+KNA,Saint Kitts and Nevis,1958,7.26
+KNA,Saint Kitts and Nevis,1959,6.95
+KNA,Saint Kitts and Nevis,1960,6.54
+KNA,Saint Kitts and Nevis,1961,6.27
+KNA,Saint Kitts and Nevis,1962,6.06
+KNA,Saint Kitts and Nevis,1963,6.12
+KNA,Saint Kitts and Nevis,1965,6.01
+KNA,Saint Kitts and Nevis,1966,5.78
+KNA,Saint Kitts and Nevis,1968,5.17
+KNA,Saint Kitts and Nevis,1971,4.51
+KNA,Saint Kitts and Nevis,1972,4.16
+KNA,Saint Kitts and Nevis,1974,3.81
+KNA,Saint Kitts and Nevis,1977,3.48
+KNA,Saint Kitts and Nevis,1978,3.29
+KNA,Saint Kitts and Nevis,1979,3.23
+KNA,Saint Kitts and Nevis,1981,3.3
+KNA,Saint Kitts and Nevis,1983,3.1
+KNA,Saint Kitts and Nevis,1984,2.88
+KNA,Saint Kitts and Nevis,1985,2.82
+KNA,Saint Kitts and Nevis,1986,2.68
+KNA,Saint Kitts and Nevis,1987,2.62
+KNA,Saint Kitts and Nevis,1988,2.62
+KNA,Saint Kitts and Nevis,1990,2.73
+KNA,Saint Kitts and Nevis,1992,2.43
+KNA,Saint Kitts and Nevis,1994,2.31
+KNA,Saint Kitts and Nevis,1996,2.26
+KNA,Saint Kitts and Nevis,1998,2.31
+KNA,Saint Kitts and Nevis,2001,2.08
+KNA,Saint Kitts and Nevis,2010,1.76
+KNA,Saint Kitts and Nevis,2023,1.51
+KOR,South Korea,1800,6.0
+KOR,South Korea,1901,6.0
+KOR,South Korea,1917,5.92
+KOR,South Korea,1923,5.97
+KOR,South Korea,1928,5.87
+KOR,South Korea,1938,6.18
+KOR,South Korea,1943,6.08
+KOR,South Korea,1948,5.59
+KOR,South Korea,1950,4.02
+KOR,South Korea,1952,5.38
+KOR,South Korea,1953,5.84
+KOR,South Korea,1954,6.08
+KOR,South Korea,1955,6.17
+KOR,South Korea,1957,6.18
+KOR,South Korea,1959,6.1
+KOR,South Korea,1960,5.99
+KOR,South Korea,1961,5.8
+KOR,South Korea,1964,5.07
+KOR,South Korea,1965,4.89
+KOR,South Korea,1967,4.62
+KOR,South Korea,1969,4.45
+KOR,South Korea,1970,4.46
+KOR,South Korea,1975,3.31
+KOR,South Korea,1977,2.95
+KOR,South Korea,1978,2.7
+KOR,South Korea,1979,2.75
+KOR,South Korea,1981,2.67
+KOR,South Korea,1982,2.43
+KOR,South Korea,1984,1.83
+KOR,South Korea,1986,1.62
+KOR,South Korea,1987,1.57
+KOR,South Korea,1989,1.56
+KOR,South Korea,1992,1.74
+KOR,South Korea,1998,1.5
+KOR,South Korea,2000,1.47
+KOR,South Korea,2002,1.23
+KOR,South Korea,2005,1.12
+KOR,South Korea,2007,1.22
+KOR,South Korea,2009,1.18
+KOR,South Korea,2012,1.27
+KOR,South Korea,2013,1.21
+KOR,South Korea,2015,1.2
+KOR,South Korea,2020,0.81
+KOR,South Korea,2022,0.78
+KOR,South Korea,2023,0.72
+KWT,Kuwait,1800,6.87
+KWT,Kuwait,1925,6.87
+KWT,Kuwait,1950,7.17
+KWT,Kuwait,1957,7.18
+KWT,Kuwait,1966,7.35
+KWT,Kuwait,1967,7.33
+KWT,Kuwait,1968,7.28
+KWT,Kuwait,1970,7.03
+KWT,Kuwait,1974,6.23
+KWT,Kuwait,1976,5.9
+KWT,Kuwait,1979,5.33
+KWT,Kuwait,1982,4.85
+KWT,Kuwait,1986,4.0
+KWT,Kuwait,1987,3.83
+KWT,Kuwait,1989,3.59
+KWT,Kuwait,1991,3.4
+KWT,Kuwait,1996,3.22
+KWT,Kuwait,2000,2.89
+KWT,Kuwait,2005,2.73
+KWT,Kuwait,2008,2.27
+KWT,Kuwait,2011,1.96
+KWT,Kuwait,2013,1.97
+KWT,Kuwait,2014,2.06
+KWT,Kuwait,2015,2.03
+KWT,Kuwait,2016,2.06
+KWT,Kuwait,2017,2.16
+KWT,Kuwait,2019,2.09
+KWT,Kuwait,2020,2.1
+KWT,Kuwait,2022,1.55
+KWT,Kuwait,2023,1.53
+LAO,Laos,1800,6.13
+LAO,Laos,1925,6.13
+LAO,Laos,1930,6.09
+LAO,Laos,1951,6.09
+LAO,Laos,1963,6.26
+LAO,Laos,1970,6.31
+LAO,Laos,1977,6.29
+LAO,Laos,1984,6.37
+LAO,Laos,1990,6.06
+LAO,Laos,1993,5.8
+LAO,Laos,1996,5.15
+LAO,Laos,1999,4.64
+LAO,Laos,2000,4.43
+LAO,Laos,2002,4.13
+LAO,Laos,2004,3.9
+LAO,Laos,2005,3.69
+LAO,Laos,2008,3.33
+LAO,Laos,2014,2.8
+LAO,Laos,2015,2.8
+LAO,Laos,2023,2.42
+LBN,Lebanon,1800,5.74
+LBN,Lebanon,1930,5.74
+LBN,Lebanon,1956,5.78
+LBN,Lebanon,1963,5.86
+LBN,Lebanon,1967,5.55
+LBN,Lebanon,1976,4.39
+LBN,Lebanon,1979,4.08
+LBN,Lebanon,1982,3.86
+LBN,Lebanon,1985,3.53
+LBN,Lebanon,1989,3.36
+LBN,Lebanon,1995,2.73
+LBN,Lebanon,2001,2.58
+LBN,Lebanon,2005,2.29
+LBN,Lebanon,2008,2.17
+LBN,Lebanon,2012,2.35
+LBN,Lebanon,2016,2.39
+LBN,Lebanon,2023,2.24
+LBR,Liberia,1800,6.19
+LBR,Liberia,1931,6.2
+LBR,Liberia,1950,6.13
+LBR,Liberia,1958,6.32
+LBR,Liberia,1965,6.61
+LBR,Liberia,1968,6.66
+LBR,Liberia,1971,6.54
+LBR,Liberia,1979,6.92
+LBR,Liberia,1985,6.69
+LBR,Liberia,1990,6.37
+LBR,Liberia,1997,6.08
+LBR,Liberia,2000,5.88
+LBR,Liberia,2003,5.55
+LBR,Liberia,2004,5.51
+LBR,Liberia,2006,5.53
+LBR,Liberia,2007,5.46
+LBR,Liberia,2009,5.17
+LBR,Liberia,2012,4.88
+LBR,Liberia,2015,4.52
+LBR,Liberia,2018,4.34
+LBR,Liberia,2023,3.95
+LBY,Libya,1800,7.2
+LBY,Libya,1930,7.2
+LBY,Libya,1950,7.1
+LBY,Libya,1952,7.14
+LBY,Libya,1961,7.56
+LBY,Libya,1966,7.88
+LBY,Libya,1971,8.1
+LBY,Libya,1974,8.02
+LBY,Libya,1977,7.87
+LBY,Libya,1979,7.68
+LBY,Libya,1981,7.37
+LBY,Libya,1983,6.91
+LBY,Libya,1985,6.33
+LBY,Libya,1991,4.46
+LBY,Libya,1993,3.88
+LBY,Libya,1995,3.44
+LBY,Libya,1997,3.13
+LBY,Libya,2000,2.91
+LBY,Libya,2005,2.77
+LBY,Libya,2009,2.56
+LBY,Libya,2014,2.75
+LBY,Libya,2023,2.36
+LCA,Saint Lucia,1800,5.53
+LCA,Saint Lucia,1925,5.53
+LCA,Saint Lucia,1930,5.49
+LCA,Saint Lucia,1950,5.88
+LCA,Saint Lucia,1951,6.01
+LCA,Saint Lucia,1952,6.2
+LCA,Saint Lucia,1953,6.13
+LCA,Saint Lucia,1955,6.52
+LCA,Saint Lucia,1957,6.77
+LCA,Saint Lucia,1961,6.86
+LCA,Saint Lucia,1963,6.74
+LCA,Saint Lucia,1964,6.76
+LCA,Saint Lucia,1967,6.51
+LCA,Saint Lucia,1974,5.57
+LCA,Saint Lucia,1977,4.97
+LCA,Saint Lucia,1978,4.83
+LCA,Saint Lucia,1979,4.58
+LCA,Saint Lucia,1981,4.28
+LCA,Saint Lucia,1983,4.08
+LCA,Saint Lucia,1985,3.97
+LCA,Saint Lucia,1988,3.44
+LCA,Saint Lucia,1989,3.31
+LCA,Saint Lucia,1991,3.19
+LCA,Saint Lucia,1993,3.0
+LCA,Saint Lucia,1995,3.03
+LCA,Saint Lucia,1996,2.71
+LCA,Saint Lucia,1997,2.74
+LCA,Saint Lucia,1998,2.4
+LCA,Saint Lucia,1999,2.5
+LCA,Saint Lucia,2000,2.21
+LCA,Saint Lucia,2003,1.94
+LCA,Saint Lucia,2007,1.7
+LCA,Saint Lucia,2009,1.74
+LCA,Saint Lucia,2010,1.67
+LCA,Saint Lucia,2011,1.5
+LCA,Saint Lucia,2023,1.38
+LIE,Liechtenstein,1800,2.71
+LIE,Liechtenstein,1950,2.71
+LIE,Liechtenstein,1951,2.77
+LIE,Liechtenstein,1955,2.7
+LIE,Liechtenstein,1958,2.8
+LIE,Liechtenstein,1962,2.8
+LIE,Liechtenstein,1965,2.96
+LIE,Liechtenstein,1966,2.78
+LIE,Liechtenstein,1968,2.22
+LIE,Liechtenstein,1969,2.14
+LIE,Liechtenstein,1974,1.9
+LIE,Liechtenstein,1978,1.9
+LIE,Liechtenstein,1979,1.67
+LIE,Liechtenstein,1981,1.69
+LIE,Liechtenstein,1983,1.53
+LIE,Liechtenstein,1986,1.48
+LIE,Liechtenstein,1991,1.5
+LIE,Liechtenstein,1995,1.44
+LIE,Liechtenstein,1997,1.57
+LIE,Liechtenstein,1999,1.6
+LIE,Liechtenstein,2002,1.47
+LIE,Liechtenstein,2003,1.37
+LIE,Liechtenstein,2005,1.49
+LIE,Liechtenstein,2006,1.43
+LIE,Liechtenstein,2008,1.44
+LIE,Liechtenstein,2009,1.68
+LIE,Liechtenstein,2010,1.44
+LIE,Liechtenstein,2011,1.66
+LIE,Liechtenstein,2012,1.51
+LIE,Liechtenstein,2013,1.46
+LIE,Liechtenstein,2014,1.57
+LIE,Liechtenstein,2015,1.43
+LIE,Liechtenstein,2016,1.59
+LIE,Liechtenstein,2017,1.46
+LIE,Liechtenstein,2018,1.56
+LIE,Liechtenstein,2019,1.48
+LIE,Liechtenstein,2020,1.46
+LIE,Liechtenstein,2021,1.52
+LIE,Liechtenstein,2023,1.54
+LKA,Sri Lanka,1800,5.68
+LKA,Sri Lanka,1881,5.68
+LKA,Sri Lanka,1882,5.49
+LKA,Sri Lanka,1883,5.94
+LKA,Sri Lanka,1884,6.17
+LKA,Sri Lanka,1885,5.46
+LKA,Sri Lanka,1886,5.16
+LKA,Sri Lanka,1887,6.1
+LKA,Sri Lanka,1888,5.89
+LKA,Sri Lanka,1889,5.03
+LKA,Sri Lanka,1890,5.78
+LKA,Sri Lanka,1891,5.69
+LKA,Sri Lanka,1892,5.31
+LKA,Sri Lanka,1893,5.37
+LKA,Sri Lanka,1894,5.52
+LKA,Sri Lanka,1895,5.19
+LKA,Sri Lanka,1896,5.12
+LKA,Sri Lanka,1897,5.94
+LKA,Sri Lanka,1898,6.02
+LKA,Sri Lanka,1899,4.92
+LKA,Sri Lanka,1900,5.79
+LKA,Sri Lanka,1901,5.48
+LKA,Sri Lanka,1902,5.5
+LKA,Sri Lanka,1903,5.59
+LKA,Sri Lanka,1904,5.26
+LKA,Sri Lanka,1905,4.36
+LKA,Sri Lanka,1906,5.55
+LKA,Sri Lanka,1907,5.11
+LKA,Sri Lanka,1908,6.23
+LKA,Sri Lanka,1909,5.7
+LKA,Sri Lanka,1910,5.93
+LKA,Sri Lanka,1911,5.76
+LKA,Sri Lanka,1912,5.05
+LKA,Sri Lanka,1913,5.85
+LKA,Sri Lanka,1915,5.67
+LKA,Sri Lanka,1916,6.06
+LKA,Sri Lanka,1917,6.29
+LKA,Sri Lanka,1918,6.23
+LKA,Sri Lanka,1919,5.46
+LKA,Sri Lanka,1920,5.55
+LKA,Sri Lanka,1921,6.17
+LKA,Sri Lanka,1922,5.94
+LKA,Sri Lanka,1923,5.88
+LKA,Sri Lanka,1924,5.7
+LKA,Sri Lanka,1926,6.38
+LKA,Sri Lanka,1927,6.23
+LKA,Sri Lanka,1928,6.37
+LKA,Sri Lanka,1929,5.82
+LKA,Sri Lanka,1930,5.93
+LKA,Sri Lanka,1931,5.67
+LKA,Sri Lanka,1932,5.6
+LKA,Sri Lanka,1933,5.82
+LKA,Sri Lanka,1934,5.6
+LKA,Sri Lanka,1935,5.16
+LKA,Sri Lanka,1936,5.1
+LKA,Sri Lanka,1937,5.65
+LKA,Sri Lanka,1938,5.34
+LKA,Sri Lanka,1940,5.3
+LKA,Sri Lanka,1941,5.39
+LKA,Sri Lanka,1942,5.41
+LKA,Sri Lanka,1943,5.99
+LKA,Sri Lanka,1944,5.44
+LKA,Sri Lanka,1945,5.36
+LKA,Sri Lanka,1946,5.61
+LKA,Sri Lanka,1947,5.75
+LKA,Sri Lanka,1948,5.78
+LKA,Sri Lanka,1949,5.67
+LKA,Sri Lanka,1950,5.75
+LKA,Sri Lanka,1951,5.74
+LKA,Sri Lanka,1952,5.64
+LKA,Sri Lanka,1956,5.48
+LKA,Sri Lanka,1959,5.48
+LKA,Sri Lanka,1961,5.28
+LKA,Sri Lanka,1964,5.06
+LKA,Sri Lanka,1966,4.83
+LKA,Sri Lanka,1967,4.78
+LKA,Sri Lanka,1969,4.5
+LKA,Sri Lanka,1972,4.16
+LKA,Sri Lanka,1974,3.86
+LKA,Sri Lanka,1977,3.74
+LKA,Sri Lanka,1979,3.82
+LKA,Sri Lanka,1981,3.65
+LKA,Sri Lanka,1982,3.32
+LKA,Sri Lanka,1983,3.11
+LKA,Sri Lanka,1985,2.9
+LKA,Sri Lanka,1986,2.74
+LKA,Sri Lanka,1988,2.57
+LKA,Sri Lanka,1989,2.58
+LKA,Sri Lanka,1994,2.41
+LKA,Sri Lanka,1998,2.14
+LKA,Sri Lanka,1999,2.14
+LKA,Sri Lanka,2002,2.31
+LKA,Sri Lanka,2005,2.26
+LKA,Sri Lanka,2007,2.3
+LKA,Sri Lanka,2010,2.13
+LKA,Sri Lanka,2013,2.18
+LKA,Sri Lanka,2016,2.06
+LKA,Sri Lanka,2023,1.97
+LSO,Lesotho,1800,5.84
+LSO,Lesotho,1929,5.84
+LSO,Lesotho,1948,5.76
+LSO,Lesotho,1956,5.82
+LSO,Lesotho,1973,5.69
+LSO,Lesotho,1976,5.87
+LSO,Lesotho,1980,5.75
+LSO,Lesotho,1986,5.32
+LSO,Lesotho,1988,5.1
+LSO,Lesotho,1992,4.54
+LSO,Lesotho,1994,4.21
+LSO,Lesotho,1997,3.98
+LSO,Lesotho,1999,3.67
+LSO,Lesotho,2000,3.61
+LSO,Lesotho,2002,3.68
+LSO,Lesotho,2005,3.43
+LSO,Lesotho,2007,3.44
+LSO,Lesotho,2010,3.25
+LSO,Lesotho,2011,3.34
+LSO,Lesotho,2016,3.18
+LSO,Lesotho,2021,2.77
+LSO,Lesotho,2023,2.69
+LTU,Lithuania,1800,5.76
+LTU,Lithuania,1897,5.11
+LTU,Lithuania,1926,3.63
+LTU,Lithuania,1930,3.67
+LTU,Lithuania,1935,3.14
+LTU,Lithuania,1940,3.09
+LTU,Lithuania,1950,2.7
+LTU,Lithuania,1954,2.63
+LTU,Lithuania,1958,2.65
+LTU,Lithuania,1961,2.59
+LTU,Lithuania,1963,2.36
+LTU,Lithuania,1965,2.25
+LTU,Lithuania,1967,2.27
+LTU,Lithuania,1971,2.41
+LTU,Lithuania,1972,2.35
+LTU,Lithuania,1973,2.22
+LTU,Lithuania,1976,2.17
+LTU,Lithuania,1980,2.0
+LTU,Lithuania,1982,1.98
+LTU,Lithuania,1983,2.12
+LTU,Lithuania,1984,2.09
+LTU,Lithuania,1986,2.13
+LTU,Lithuania,1987,2.11
+LTU,Lithuania,1988,2.01
+LTU,Lithuania,1991,2.01
+LTU,Lithuania,1992,1.97
+LTU,Lithuania,1993,1.74
+LTU,Lithuania,1994,1.58
+LTU,Lithuania,1997,1.47
+LTU,Lithuania,1999,1.46
+LTU,Lithuania,2002,1.23
+LTU,Lithuania,2006,1.32
+LTU,Lithuania,2009,1.5
+LTU,Lithuania,2010,1.5
+LTU,Lithuania,2012,1.59
+LTU,Lithuania,2013,1.58
+LTU,Lithuania,2015,1.71
+LTU,Lithuania,2017,1.63
+LTU,Lithuania,2019,1.61
+LTU,Lithuania,2021,1.36
+LTU,Lithuania,2023,1.2
+LUX,Luxembourg,1800,4.78
+LUX,Luxembourg,1828,4.71
+LUX,Luxembourg,1850,4.57
+LUX,Luxembourg,1851,4.7
+LUX,Luxembourg,1852,4.34
+LUX,Luxembourg,1853,4.24
+LUX,Luxembourg,1854,4.37
+LUX,Luxembourg,1855,4.11
+LUX,Luxembourg,1856,4.33
+LUX,Luxembourg,1857,4.33
+LUX,Luxembourg,1858,4.49
+LUX,Luxembourg,1859,4.76
+LUX,Luxembourg,1860,4.53
+LUX,Luxembourg,1862,4.35
+LUX,Luxembourg,1863,4.56
+LUX,Luxembourg,1866,4.25
+LUX,Luxembourg,1867,4.32
+LUX,Luxembourg,1868,4.25
+LUX,Luxembourg,1870,4.43
+LUX,Luxembourg,1871,4.25
+LUX,Luxembourg,1872,4.27
+LUX,Luxembourg,1874,4.45
+LUX,Luxembourg,1875,4.16
+LUX,Luxembourg,1876,4.62
+LUX,Luxembourg,1878,4.33
+LUX,Luxembourg,1879,4.45
+LUX,Luxembourg,1880,4.26
+LUX,Luxembourg,1881,4.29
+LUX,Luxembourg,1883,4.02
+LUX,Luxembourg,1884,4.32
+LUX,Luxembourg,1885,4.01
+LUX,Luxembourg,1886,4.12
+LUX,Luxembourg,1888,3.89
+LUX,Luxembourg,1889,3.89
+LUX,Luxembourg,1890,3.78
+LUX,Luxembourg,1891,3.94
+LUX,Luxembourg,1892,3.76
+LUX,Luxembourg,1893,3.91
+LUX,Luxembourg,1894,3.82
+LUX,Luxembourg,1896,3.84
+LUX,Luxembourg,1897,3.97
+LUX,Luxembourg,1898,3.89
+LUX,Luxembourg,1899,4.07
+LUX,Luxembourg,1900,4.04
+LUX,Luxembourg,1901,4.22
+LUX,Luxembourg,1910,3.92
+LUX,Luxembourg,1915,3.05
+LUX,Luxembourg,1925,2.57
+LUX,Luxembourg,1930,2.71
+LUX,Luxembourg,1935,1.86
+LUX,Luxembourg,1940,1.74
+LUX,Luxembourg,1945,1.79
+LUX,Luxembourg,1947,2.93
+LUX,Luxembourg,1950,1.91
+LUX,Luxembourg,1954,2.13
+LUX,Luxembourg,1956,2.13
+LUX,Luxembourg,1961,2.34
+LUX,Luxembourg,1963,2.33
+LUX,Luxembourg,1965,2.39
+LUX,Luxembourg,1966,2.34
+LUX,Luxembourg,1969,2.02
+LUX,Luxembourg,1971,1.95
+LUX,Luxembourg,1973,1.58
+LUX,Luxembourg,1974,1.59
+LUX,Luxembourg,1976,1.5
+LUX,Luxembourg,1979,1.48
+LUX,Luxembourg,1981,1.55
+LUX,Luxembourg,1983,1.44
+LUX,Luxembourg,1985,1.39
+LUX,Luxembourg,1986,1.43
+LUX,Luxembourg,1987,1.41
+LUX,Luxembourg,1988,1.51
+LUX,Luxembourg,1990,1.6
+LUX,Luxembourg,1993,1.71
+LUX,Luxembourg,1995,1.71
+LUX,Luxembourg,1996,1.77
+LUX,Luxembourg,1998,1.69
+LUX,Luxembourg,2000,1.76
+LUX,Luxembourg,2001,1.66
+LUX,Luxembourg,2002,1.63
+LUX,Luxembourg,2004,1.66
+LUX,Luxembourg,2009,1.59
+LUX,Luxembourg,2010,1.62
+LUX,Luxembourg,2011,1.53
+LUX,Luxembourg,2012,1.57
+LUX,Luxembourg,2013,1.55
+LUX,Luxembourg,2019,1.34
+LUX,Luxembourg,2023,1.4
+LVA,Latvia,1800,5.2
+LVA,Latvia,1850,4.8
+LVA,Latvia,1896,3.58
+LVA,Latvia,1924,3.0
+LVA,Latvia,1935,2.37
+LVA,Latvia,1940,2.51
+LVA,Latvia,1953,1.91
+LVA,Latvia,1954,1.95
+LVA,Latvia,1956,1.88
+LVA,Latvia,1961,1.94
+LVA,Latvia,1965,1.74
+LVA,Latvia,1969,1.88
+LVA,Latvia,1971,2.02
+LVA,Latvia,1979,1.85
+LVA,Latvia,1981,1.87
+LVA,Latvia,1982,1.95
+LVA,Latvia,1983,2.1
+LVA,Latvia,1985,2.06
+LVA,Latvia,1986,2.17
+LVA,Latvia,1987,2.18
+LVA,Latvia,1990,1.99
+LVA,Latvia,1992,1.72
+LVA,Latvia,1993,1.5
+LVA,Latvia,1995,1.25
+LVA,Latvia,1996,1.16
+LVA,Latvia,1998,1.1
+LVA,Latvia,2000,1.24
+LVA,Latvia,2001,1.22
+LVA,Latvia,2003,1.32
+LVA,Latvia,2004,1.3
+LVA,Latvia,2008,1.59
+LVA,Latvia,2010,1.37
+LVA,Latvia,2011,1.34
+LVA,Latvia,2014,1.65
+LVA,Latvia,2016,1.74
+LVA,Latvia,2018,1.61
+LVA,Latvia,2019,1.61
+LVA,Latvia,2020,1.55
+LVA,Latvia,2021,1.57
+LVA,Latvia,2023,1.34
+MAR,Morocco,1800,6.5
+MAR,Morocco,1930,6.5
+MAR,Morocco,1950,6.32
+MAR,Morocco,1957,6.71
+MAR,Morocco,1962,7.06
+MAR,Morocco,1967,6.85
+MAR,Morocco,1973,6.48
+MAR,Morocco,1975,6.3
+MAR,Morocco,1978,5.91
+MAR,Morocco,1981,5.71
+MAR,Morocco,1982,5.6
+MAR,Morocco,1988,4.39
+MAR,Morocco,1990,4.06
+MAR,Morocco,1991,3.95
+MAR,Morocco,1993,3.55
+MAR,Morocco,1995,3.3
+MAR,Morocco,1997,3.15
+MAR,Morocco,1999,2.88
+MAR,Morocco,2001,2.69
+MAR,Morocco,2003,2.61
+MAR,Morocco,2010,2.63
+MAR,Morocco,2014,2.43
+MAR,Morocco,2023,2.23
+MCO,Monaco,1800,3.06
+MCO,Monaco,1951,3.07
+MCO,Monaco,1957,2.93
+MCO,Monaco,1975,2.35
+MCO,Monaco,1986,2.11
+MCO,Monaco,1992,1.76
+MCO,Monaco,1994,1.76
+MCO,Monaco,1996,1.82
+MCO,Monaco,2001,2.18
+MCO,Monaco,2002,2.01
+MCO,Monaco,2003,1.91
+MCO,Monaco,2006,2.1
+MCO,Monaco,2007,2.21
+MCO,Monaco,2008,2.38
+MCO,Monaco,2010,2.39
+MCO,Monaco,2011,2.22
+MCO,Monaco,2013,2.31
+MCO,Monaco,2014,2.49
+MCO,Monaco,2015,2.5
+MCO,Monaco,2016,2.58
+MCO,Monaco,2017,2.42
+MCO,Monaco,2018,2.49
+MCO,Monaco,2019,2.4
+MCO,Monaco,2020,2.38
+MCO,Monaco,2021,2.12
+MCO,Monaco,2023,2.11
+MDA,Moldova,1800,6.39
+MDA,Moldova,1898,6.37
+MDA,Moldova,1926,5.57
+MDA,Moldova,1940,3.39
+MDA,Moldova,1952,3.52
+MDA,Moldova,1955,3.5
+MDA,Moldova,1960,3.32
+MDA,Moldova,1961,3.23
+MDA,Moldova,1964,2.75
+MDA,Moldova,1969,2.57
+MDA,Moldova,1974,2.56
+MDA,Moldova,1978,2.39
+MDA,Moldova,1981,2.4
+MDA,Moldova,1982,2.45
+MDA,Moldova,1984,2.67
+MDA,Moldova,1985,2.67
+MDA,Moldova,1987,2.78
+MDA,Moldova,1989,2.46
+MDA,Moldova,1992,2.22
+MDA,Moldova,1996,1.71
+MDA,Moldova,1997,1.79
+MDA,Moldova,1999,1.56
+MDA,Moldova,2001,1.47
+MDA,Moldova,2002,1.45
+MDA,Moldova,2004,1.54
+MDA,Moldova,2006,1.54
+MDA,Moldova,2009,1.72
+MDA,Moldova,2013,1.62
+MDA,Moldova,2014,1.82
+MDA,Moldova,2016,1.89
+MDA,Moldova,2017,1.81
+MDA,Moldova,2021,1.75
+MDA,Moldova,2022,1.69
+MDA,Moldova,2023,1.73
+MDG,Madagascar,1800,6.89
+MDG,Madagascar,1925,6.89
+MDG,Madagascar,1950,7.37
+MDG,Madagascar,1960,7.33
+MDG,Madagascar,1964,7.2
+MDG,Madagascar,1970,7.1
+MDG,Madagascar,1980,6.84
+MDG,Madagascar,1984,6.55
+MDG,Madagascar,1987,6.24
+MDG,Madagascar,1988,6.18
+MDG,Madagascar,1998,5.99
+MDG,Madagascar,2000,5.67
+MDG,Madagascar,2002,5.41
+MDG,Madagascar,2006,5.13
+MDG,Madagascar,2009,5.0
+MDG,Madagascar,2010,4.9
+MDG,Madagascar,2012,4.61
+MDG,Madagascar,2014,4.42
+MDG,Madagascar,2016,4.29
+MDG,Madagascar,2019,4.22
+MDG,Madagascar,2023,3.97
+MDV,Maldives,1800,5.98
+MDV,Maldives,1925,5.98
+MDV,Maldives,1930,5.9
+MDV,Maldives,1950,5.89
+MDV,Maldives,1956,6.48
+MDV,Maldives,1959,6.67
+MDV,Maldives,1960,6.79
+MDV,Maldives,1962,6.93
+MDV,Maldives,1970,7.39
+MDV,Maldives,1973,7.4
+MDV,Maldives,1978,7.23
+MDV,Maldives,1980,7.23
+MDV,Maldives,1982,7.15
+MDV,Maldives,1984,7.03
+MDV,Maldives,1986,6.85
+MDV,Maldives,1988,6.58
+MDV,Maldives,1989,6.39
+MDV,Maldives,1990,6.13
+MDV,Maldives,1991,5.8
+MDV,Maldives,1994,4.69
+MDV,Maldives,1997,3.48
+MDV,Maldives,1999,2.9
+MDV,Maldives,2001,2.53
+MDV,Maldives,2005,2.2
+MDV,Maldives,2006,2.2
+MDV,Maldives,2008,2.37
+MDV,Maldives,2009,2.39
+MDV,Maldives,2011,2.31
+MDV,Maldives,2014,2.09
+MDV,Maldives,2019,1.64
+MDV,Maldives,2023,1.58
+MEX,Mexico,1800,6.8
+MEX,Mexico,1900,6.8
+MEX,Mexico,1902,6.23
+MEX,Mexico,1907,6.16
+MEX,Mexico,1917,5.44
+MEX,Mexico,1922,6.07
+MEX,Mexico,1927,5.94
+MEX,Mexico,1932,5.98
+MEX,Mexico,1937,5.85
+MEX,Mexico,1942,6.0
+MEX,Mexico,1950,6.66
+MEX,Mexico,1954,6.75
+MEX,Mexico,1964,6.82
+MEX,Mexico,1966,6.79
+MEX,Mexico,1968,6.71
+MEX,Mexico,1971,6.42
+MEX,Mexico,1974,5.95
+MEX,Mexico,1976,5.54
+MEX,Mexico,1978,5.2
+MEX,Mexico,1980,4.74
+MEX,Mexico,1981,4.57
+MEX,Mexico,1983,4.3
+MEX,Mexico,1986,3.97
+MEX,Mexico,1988,3.64
+MEX,Mexico,1990,3.44
+MEX,Mexico,1996,2.96
+MEX,Mexico,2000,2.71
+MEX,Mexico,2007,2.42
+MEX,Mexico,2013,2.27
+MEX,Mexico,2017,2.04
+MEX,Mexico,2023,1.91
+MHL,Marshall Islands,1800,7.76
+MHL,Marshall Islands,1951,7.76
+MHL,Marshall Islands,1958,7.98
+MHL,Marshall Islands,1961,8.12
+MHL,Marshall Islands,1963,8.12
+MHL,Marshall Islands,1966,8.2
+MHL,Marshall Islands,1974,7.9
+MHL,Marshall Islands,1978,7.58
+MHL,Marshall Islands,1984,6.99
+MHL,Marshall Islands,1987,6.57
+MHL,Marshall Islands,1992,5.55
+MHL,Marshall Islands,1995,5.09
+MHL,Marshall Islands,1997,4.96
+MHL,Marshall Islands,2002,4.49
+MHL,Marshall Islands,2006,4.2
+MHL,Marshall Islands,2008,3.97
+MHL,Marshall Islands,2013,3.25
+MHL,Marshall Islands,2016,3.09
+MHL,Marshall Islands,2023,2.92
+MKD,North Macedonia,1800,5.9
+MKD,North Macedonia,1850,5.9
+MKD,North Macedonia,1862,5.43
+MKD,North Macedonia,1864,5.96
+MKD,North Macedonia,1869,6.0
+MKD,North Macedonia,1870,6.0
+MKD,North Macedonia,1880,5.45
+MKD,North Macedonia,1890,5.4
+MKD,North Macedonia,1900,5.68
+MKD,North Macedonia,1905,5.0
+MKD,North Macedonia,1910,5.23
+MKD,North Macedonia,1930,4.66
+MKD,North Macedonia,1950,4.61
+MKD,North Macedonia,1952,4.47
+MKD,North Macedonia,1953,4.31
+MKD,North Macedonia,1954,4.3
+MKD,North Macedonia,1956,3.98
+MKD,North Macedonia,1957,3.88
+MKD,North Macedonia,1958,3.84
+MKD,North Macedonia,1959,3.87
+MKD,North Macedonia,1960,3.8
+MKD,North Macedonia,1961,3.63
+MKD,North Macedonia,1962,3.52
+MKD,North Macedonia,1963,3.6
+MKD,North Macedonia,1965,3.5
+MKD,North Macedonia,1970,3.01
+MKD,North Macedonia,1972,2.87
+MKD,North Macedonia,1973,2.72
+MKD,North Macedonia,1975,2.69
+MKD,North Macedonia,1978,2.42
+MKD,North Macedonia,1981,2.29
+MKD,North Macedonia,1984,2.24
+MKD,North Macedonia,1986,2.25
+MKD,North Macedonia,1987,2.32
+MKD,North Macedonia,1988,2.32
+MKD,North Macedonia,1989,2.25
+MKD,North Macedonia,1991,2.31
+MKD,North Macedonia,1994,2.23
+MKD,North Macedonia,1996,2.06
+MKD,North Macedonia,1997,1.92
+MKD,North Macedonia,1998,1.89
+MKD,North Macedonia,1999,1.77
+MKD,North Macedonia,2000,1.86
+MKD,North Macedonia,2001,1.73
+MKD,North Macedonia,2002,1.79
+MKD,North Macedonia,2003,1.75
+MKD,North Macedonia,2004,1.52
+MKD,North Macedonia,2005,1.47
+MKD,North Macedonia,2008,1.57
+MKD,North Macedonia,2010,1.71
+MKD,North Macedonia,2011,1.63
+MKD,North Macedonia,2012,1.71
+MKD,North Macedonia,2016,1.79
+MKD,North Macedonia,2017,1.73
+MKD,North Macedonia,2018,1.73
+MKD,North Macedonia,2019,1.65
+MKD,North Macedonia,2022,1.59
+MKD,North Macedonia,2023,1.47
+MLI,Mali,1800,6.23
+MLI,Mali,1927,6.24
+MLI,Mali,1930,6.26
+MLI,Mali,1950,6.64
+MLI,Mali,1958,6.9
+MLI,Mali,1969,7.17
+MLI,Mali,1981,7.37
+MLI,Mali,1984,7.26
+MLI,Mali,1986,7.31
+MLI,Mali,1990,7.31
+MLI,Mali,1997,6.97
+MLI,Mali,2013,6.49
+MLI,Mali,2017,6.25
+MLI,Mali,2018,6.12
+MLI,Mali,2019,5.89
+MLI,Mali,2021,5.78
+MLI,Mali,2023,5.61
+MLT,Malta,1800,5.49
+MLT,Malta,1880,5.49
+MLT,Malta,1900,5.23
+MLT,Malta,1905,5.49
+MLT,Malta,1910,4.84
+MLT,Malta,1915,4.09
+MLT,Malta,1920,4.62
+MLT,Malta,1925,4.46
+MLT,Malta,1930,4.58
+MLT,Malta,1935,4.56
+MLT,Malta,1940,4.36
+MLT,Malta,1945,5.15
+MLT,Malta,1947,5.13
+MLT,Malta,1949,4.58
+MLT,Malta,1950,4.22
+MLT,Malta,1956,4.0
+MLT,Malta,1957,3.74
+MLT,Malta,1958,3.64
+MLT,Malta,1960,3.6
+MLT,Malta,1961,3.32
+MLT,Malta,1962,3.21
+MLT,Malta,1963,2.89
+MLT,Malta,1964,2.75
+MLT,Malta,1965,2.46
+MLT,Malta,1966,2.3
+MLT,Malta,1968,2.08
+MLT,Malta,1969,2.02
+MLT,Malta,1971,2.12
+MLT,Malta,1972,2.03
+MLT,Malta,1975,2.15
+MLT,Malta,1977,2.14
+MLT,Malta,1978,2.06
+MLT,Malta,1979,2.09
+MLT,Malta,1981,1.9
+MLT,Malta,1982,2.07
+MLT,Malta,1984,1.96
+MLT,Malta,1986,1.93
+MLT,Malta,1989,2.1
+MLT,Malta,1991,2.0
+MLT,Malta,1992,2.06
+MLT,Malta,1994,1.84
+MLT,Malta,1995,1.79
+MLT,Malta,1996,1.97
+MLT,Malta,1997,1.94
+MLT,Malta,1999,1.73
+MLT,Malta,2000,1.67
+MLT,Malta,2001,1.49
+MLT,Malta,2003,1.48
+MLT,Malta,2004,1.4
+MLT,Malta,2006,1.36
+MLT,Malta,2007,1.36
+MLT,Malta,2008,1.42
+MLT,Malta,2010,1.38
+MLT,Malta,2011,1.44
+MLT,Malta,2013,1.37
+MLT,Malta,2016,1.37
+MLT,Malta,2019,1.15
+MLT,Malta,2023,1.1
+MMR,Myanmar,1800,6.03
+MMR,Myanmar,1931,6.03
+MMR,Myanmar,1965,5.94
+MMR,Myanmar,1971,5.62
+MMR,Myanmar,1981,4.69
+MMR,Myanmar,1983,4.63
+MMR,Myanmar,1984,4.52
+MMR,Myanmar,1988,3.67
+MMR,Myanmar,1998,2.91
+MMR,Myanmar,2002,2.77
+MMR,Myanmar,2005,2.52
+MMR,Myanmar,2008,2.4
+MMR,Myanmar,2013,2.26
+MMR,Myanmar,2016,2.27
+MMR,Myanmar,2023,2.12
+MNE,Montenegro,1800,5.9
+MNE,Montenegro,1850,5.9
+MNE,Montenegro,1862,5.4
+MNE,Montenegro,1910,5.2
+MNE,Montenegro,1930,4.64
+MNE,Montenegro,1948,4.26
+MNE,Montenegro,1950,4.22
+MNE,Montenegro,1951,4.36
+MNE,Montenegro,1953,4.33
+MNE,Montenegro,1954,4.28
+MNE,Montenegro,1955,4.07
+MNE,Montenegro,1958,3.77
+MNE,Montenegro,1959,3.56
+MNE,Montenegro,1963,3.35
+MNE,Montenegro,1966,3.07
+MNE,Montenegro,1968,2.79
+MNE,Montenegro,1969,2.79
+MNE,Montenegro,1970,2.69
+MNE,Montenegro,1972,2.61
+MNE,Montenegro,1974,2.43
+MNE,Montenegro,1979,2.2
+MNE,Montenegro,1980,2.22
+MNE,Montenegro,1985,2.13
+MNE,Montenegro,1987,2.07
+MNE,Montenegro,1989,1.94
+MNE,Montenegro,1990,1.95
+MNE,Montenegro,1991,2.02
+MNE,Montenegro,1997,1.89
+MNE,Montenegro,2000,1.9
+MNE,Montenegro,2005,1.7
+MNE,Montenegro,2007,1.8
+MNE,Montenegro,2009,1.96
+MNE,Montenegro,2010,1.73
+MNE,Montenegro,2011,1.68
+MNE,Montenegro,2012,1.73
+MNE,Montenegro,2016,1.8
+MNE,Montenegro,2018,1.78
+MNE,Montenegro,2022,1.88
+MNE,Montenegro,2023,1.8
+MNG,Mongolia,1800,5.94
+MNG,Mongolia,1925,5.94
+MNG,Mongolia,1950,5.5
+MNG,Mongolia,1951,5.53
+MNG,Mongolia,1954,5.81
+MNG,Mongolia,1959,6.69
+MNG,Mongolia,1963,7.28
+MNG,Mongolia,1964,7.36
+MNG,Mongolia,1966,7.43
+MNG,Mongolia,1973,7.24
+MNG,Mongolia,1975,7.07
+MNG,Mongolia,1977,6.79
+MNG,Mongolia,1979,6.42
+MNG,Mongolia,1981,5.98
+MNG,Mongolia,1985,5.26
+MNG,Mongolia,1990,4.21
+MNG,Mongolia,1991,3.86
+MNG,Mongolia,1993,3.02
+MNG,Mongolia,1994,2.82
+MNG,Mongolia,1995,2.74
+MNG,Mongolia,1998,2.36
+MNG,Mongolia,2000,2.26
+MNG,Mongolia,2003,2.02
+MNG,Mongolia,2005,1.99
+MNG,Mongolia,2006,2.12
+MNG,Mongolia,2008,2.53
+MNG,Mongolia,2009,2.63
+MNG,Mongolia,2010,2.52
+MNG,Mongolia,2011,2.6
+MNG,Mongolia,2013,2.94
+MNG,Mongolia,2014,3.0
+MNG,Mongolia,2015,3.01
+MNG,Mongolia,2017,2.89
+MNG,Mongolia,2018,2.92
+MNG,Mongolia,2019,3.01
+MNG,Mongolia,2023,2.69
+MOZ,Mozambique,1800,6.63
+MOZ,Mozambique,1929,6.63
+MOZ,Mozambique,1949,6.31
+MOZ,Mozambique,1953,6.3
+MOZ,Mozambique,1958,6.31
+MOZ,Mozambique,1970,6.7
+MOZ,Mozambique,1973,6.7
+MOZ,Mozambique,1977,6.62
+MOZ,Mozambique,1982,6.43
+MOZ,Mozambique,1985,6.43
+MOZ,Mozambique,1990,6.32
+MOZ,Mozambique,1996,5.97
+MOZ,Mozambique,2000,5.83
+MOZ,Mozambique,2003,5.6
+MOZ,Mozambique,2006,5.45
+MOZ,Mozambique,2007,5.47
+MOZ,Mozambique,2009,5.68
+MOZ,Mozambique,2010,5.66
+MOZ,Mozambique,2013,5.43
+MOZ,Mozambique,2014,5.3
+MOZ,Mozambique,2021,4.91
+MOZ,Mozambique,2023,4.76
+MRT,Mauritania,1800,6.34
+MRT,Mauritania,1925,6.34
+MRT,Mauritania,1930,6.3
+MRT,Mauritania,1950,5.95
+MRT,Mauritania,1956,6.2
+MRT,Mauritania,1962,6.35
+MRT,Mauritania,1967,6.59
+MRT,Mauritania,1970,6.68
+MRT,Mauritania,1977,6.74
+MRT,Mauritania,1981,6.64
+MRT,Mauritania,1988,6.21
+MRT,Mauritania,1994,6.06
+MRT,Mauritania,1999,5.52
+MRT,Mauritania,2001,5.41
+MRT,Mauritania,2003,5.36
+MRT,Mauritania,2008,5.44
+MRT,Mauritania,2013,5.32
+MRT,Mauritania,2017,5.11
+MRT,Mauritania,2023,4.7
+MUS,Mauritius,1800,5.03
+MUS,Mauritius,1880,5.03
+MUS,Mauritius,1890,4.81
+MUS,Mauritius,1895,4.96
+MUS,Mauritius,1900,5.17
+MUS,Mauritius,1905,4.98
+MUS,Mauritius,1910,4.61
+MUS,Mauritius,1911,5.25
+MUS,Mauritius,1915,4.66
+MUS,Mauritius,1920,4.7
+MUS,Mauritius,1925,5.71
+MUS,Mauritius,1930,4.23
+MUS,Mauritius,1935,4.39
+MUS,Mauritius,1940,3.89
+MUS,Mauritius,1945,5.14
+MUS,Mauritius,1950,6.04
+MUS,Mauritius,1953,5.87
+MUS,Mauritius,1956,5.83
+MUS,Mauritius,1960,5.96
+MUS,Mauritius,1961,6.03
+MUS,Mauritius,1962,5.93
+MUS,Mauritius,1963,6.15
+MUS,Mauritius,1964,5.93
+MUS,Mauritius,1965,5.51
+MUS,Mauritius,1966,5.43
+MUS,Mauritius,1967,4.64
+MUS,Mauritius,1968,4.59
+MUS,Mauritius,1969,3.97
+MUS,Mauritius,1970,3.82
+MUS,Mauritius,1971,3.51
+MUS,Mauritius,1972,3.41
+MUS,Mauritius,1973,3.07
+MUS,Mauritius,1974,3.45
+MUS,Mauritius,1975,3.2
+MUS,Mauritius,1978,3.01
+MUS,Mauritius,1980,2.8
+MUS,Mauritius,1983,2.4
+MUS,Mauritius,1985,2.05
+MUS,Mauritius,1986,1.95
+MUS,Mauritius,1987,2.0
+MUS,Mauritius,1990,2.3
+MUS,Mauritius,1991,2.29
+MUS,Mauritius,1992,2.36
+MUS,Mauritius,1995,2.14
+MUS,Mauritius,1996,2.12
+MUS,Mauritius,1998,1.91
+MUS,Mauritius,1999,2.03
+MUS,Mauritius,2001,1.9
+MUS,Mauritius,2002,1.92
+MUS,Mauritius,2004,1.87
+MUS,Mauritius,2009,1.53
+MUS,Mauritius,2012,1.48
+MUS,Mauritius,2015,1.32
+MUS,Mauritius,2017,1.4
+MUS,Mauritius,2019,1.35
+MUS,Mauritius,2020,1.39
+MUS,Mauritius,2023,1.24
+MWI,Malawi,1800,6.78
+MWI,Malawi,1954,6.8
+MWI,Malawi,1963,7.11
+MWI,Malawi,1965,7.12
+MWI,Malawi,1968,7.26
+MWI,Malawi,1975,7.36
+MWI,Malawi,1980,7.52
+MWI,Malawi,1982,7.45
+MWI,Malawi,1988,6.88
+MWI,Malawi,1993,6.57
+MWI,Malawi,1996,6.29
+MWI,Malawi,1998,6.21
+MWI,Malawi,2000,6.0
+MWI,Malawi,2002,5.9
+MWI,Malawi,2005,5.85
+MWI,Malawi,2007,5.72
+MWI,Malawi,2009,5.45
+MWI,Malawi,2016,4.22
+MWI,Malawi,2018,4.02
+MWI,Malawi,2023,3.65
+MYS,Malaysia,1800,5.45
+MYS,Malaysia,1920,5.45
+MYS,Malaysia,1932,4.85
+MYS,Malaysia,1937,5.27
+MYS,Malaysia,1939,5.68
+MYS,Malaysia,1940,5.51
+MYS,Malaysia,1946,4.78
+MYS,Malaysia,1948,5.52
+MYS,Malaysia,1950,6.32
+MYS,Malaysia,1957,6.4
+MYS,Malaysia,1959,6.38
+MYS,Malaysia,1961,6.32
+MYS,Malaysia,1963,6.15
+MYS,Malaysia,1964,6.0
+MYS,Malaysia,1967,5.42
+MYS,Malaysia,1968,5.28
+MYS,Malaysia,1977,4.28
+MYS,Malaysia,1979,4.09
+MYS,Malaysia,1984,3.89
+MYS,Malaysia,1988,3.5
+MYS,Malaysia,1989,3.31
+MYS,Malaysia,1990,3.3
+MYS,Malaysia,1992,3.37
+MYS,Malaysia,1996,3.3
+MYS,Malaysia,1999,3.07
+MYS,Malaysia,2002,2.66
+MYS,Malaysia,2006,2.31
+MYS,Malaysia,2007,2.25
+MYS,Malaysia,2009,2.22
+MYS,Malaysia,2010,2.14
+MYS,Malaysia,2014,2.06
+MYS,Malaysia,2019,1.78
+MYS,Malaysia,2021,1.56
+MYS,Malaysia,2023,1.55
+NAM,Namibia,1800,5.96
+NAM,Namibia,1930,5.96
+NAM,Namibia,1950,5.79
+NAM,Namibia,1954,5.93
+NAM,Namibia,1963,6.37
+NAM,Namibia,1969,6.51
+NAM,Namibia,1974,6.55
+NAM,Namibia,1978,6.38
+NAM,Namibia,1985,5.88
+NAM,Namibia,1989,5.52
+NAM,Namibia,1991,5.29
+NAM,Namibia,1992,5.11
+NAM,Namibia,1996,4.2
+NAM,Namibia,1999,4.14
+NAM,Namibia,2003,3.58
+NAM,Namibia,2004,3.55
+NAM,Namibia,2012,3.68
+NAM,Namibia,2016,3.57
+NAM,Namibia,2023,3.21
+NER,Niger,1800,6.83
+NER,Niger,1929,6.83
+NER,Niger,1958,7.38
+NER,Niger,1975,7.54
+NER,Niger,1977,7.6
+NER,Niger,1980,7.78
+NER,Niger,1983,7.9
+NER,Niger,1985,7.93
+NER,Niger,1991,7.8
+NER,Niger,1996,7.78
+NER,Niger,1998,7.84
+NER,Niger,2000,7.83
+NER,Niger,2005,7.77
+NER,Niger,2010,7.64
+NER,Niger,2013,7.45
+NER,Niger,2015,7.22
+NER,Niger,2021,6.2
+NER,Niger,2023,6.06
+NGA,Nigeria,1800,6.55
+NGA,Nigeria,1925,6.55
+NGA,Nigeria,1952,6.37
+NGA,Nigeria,1963,6.35
+NGA,Nigeria,1970,6.47
+NGA,Nigeria,1978,6.92
+NGA,Nigeria,1983,6.78
+NGA,Nigeria,1987,6.5
+NGA,Nigeria,1989,6.49
+NGA,Nigeria,1994,6.32
+NGA,Nigeria,1998,6.07
+NGA,Nigeria,2001,6.13
+NGA,Nigeria,2010,5.95
+NGA,Nigeria,2014,5.62
+NGA,Nigeria,2015,5.5
+NGA,Nigeria,2020,4.7
+NGA,Nigeria,2023,4.48
+NIC,Nicaragua,1800,6.16
+NIC,Nicaragua,1935,6.19
+NIC,Nicaragua,1953,7.18
+NIC,Nicaragua,1955,7.25
+NIC,Nicaragua,1958,7.25
+NIC,Nicaragua,1965,7.03
+NIC,Nicaragua,1968,6.89
+NIC,Nicaragua,1973,6.59
+NIC,Nicaragua,1977,6.28
+NIC,Nicaragua,1982,5.74
+NIC,Nicaragua,1985,5.36
+NIC,Nicaragua,1988,4.93
+NIC,Nicaragua,1997,3.47
+NIC,Nicaragua,2002,2.89
+NIC,Nicaragua,2004,2.78
+NIC,Nicaragua,2013,2.49
+NIC,Nicaragua,2023,2.22
+NLD,Netherlands,1800,5.11
+NLD,Netherlands,1840,5.11
+NLD,Netherlands,1845,4.99
+NLD,Netherlands,1849,4.99
+NLD,Netherlands,1853,4.6
+NLD,Netherlands,1858,4.6
+NLD,Netherlands,1863,4.98
+NLD,Netherlands,1868,5.05
+NLD,Netherlands,1878,5.42
+NLD,Netherlands,1889,5.11
+NLD,Netherlands,1898,4.75
+NLD,Netherlands,1900,4.45
+NLD,Netherlands,1901,4.53
+NLD,Netherlands,1904,4.38
+NLD,Netherlands,1908,4.13
+NLD,Netherlands,1911,3.81
+NLD,Netherlands,1914,3.86
+NLD,Netherlands,1915,3.59
+NLD,Netherlands,1916,3.64
+NLD,Netherlands,1917,3.59
+NLD,Netherlands,1919,3.36
+NLD,Netherlands,1920,3.89
+NLD,Netherlands,1921,3.75
+NLD,Netherlands,1922,3.54
+NLD,Netherlands,1923,3.55
+NLD,Netherlands,1925,3.26
+NLD,Netherlands,1927,3.08
+NLD,Netherlands,1928,3.09
+NLD,Netherlands,1929,3.0
+NLD,Netherlands,1930,3.03
+NLD,Netherlands,1931,2.88
+NLD,Netherlands,1932,2.83
+NLD,Netherlands,1933,2.66
+NLD,Netherlands,1936,2.51
+NLD,Netherlands,1937,2.53
+NLD,Netherlands,1938,2.63
+NLD,Netherlands,1940,2.67
+NLD,Netherlands,1941,2.61
+NLD,Netherlands,1942,2.71
+NLD,Netherlands,1943,2.98
+NLD,Netherlands,1944,3.13
+NLD,Netherlands,1945,2.96
+NLD,Netherlands,1946,3.97
+NLD,Netherlands,1948,3.41
+NLD,Netherlands,1949,3.22
+NLD,Netherlands,1950,3.1
+NLD,Netherlands,1955,3.03
+NLD,Netherlands,1959,3.16
+NLD,Netherlands,1960,3.12
+NLD,Netherlands,1961,3.21
+NLD,Netherlands,1964,3.16
+NLD,Netherlands,1966,2.9
+NLD,Netherlands,1968,2.71
+NLD,Netherlands,1969,2.74
+NLD,Netherlands,1971,2.37
+NLD,Netherlands,1973,1.91
+NLD,Netherlands,1975,1.67
+NLD,Netherlands,1977,1.58
+NLD,Netherlands,1980,1.6
+NLD,Netherlands,1983,1.47
+NLD,Netherlands,1986,1.55
+NLD,Netherlands,1989,1.56
+NLD,Netherlands,1990,1.61
+NLD,Netherlands,1996,1.53
+NLD,Netherlands,2000,1.72
+NLD,Netherlands,2007,1.71
+NLD,Netherlands,2010,1.79
+NLD,Netherlands,2013,1.68
+NLD,Netherlands,2014,1.7
+NLD,Netherlands,2020,1.55
+NLD,Netherlands,2021,1.62
+NLD,Netherlands,2023,1.43
+NOR,Norway,1800,4.32
+NOR,Norway,1801,4.07
+NOR,Norway,1802,3.91
+NOR,Norway,1803,4.2
+NOR,Norway,1804,3.94
+NOR,Norway,1805,4.33
+NOR,Norway,1806,4.39
+NOR,Norway,1807,4.27
+NOR,Norway,1808,4.0
+NOR,Norway,1809,3.21
+NOR,Norway,1810,3.87
+NOR,Norway,1811,3.99
+NOR,Norway,1812,4.26
+NOR,Norway,1813,3.76
+NOR,Norway,1814,3.53
+NOR,Norway,1815,4.4
+NOR,Norway,1816,5.05
+NOR,Norway,1817,4.67
+NOR,Norway,1818,4.43
+NOR,Norway,1819,4.59
+NOR,Norway,1821,5.0
+NOR,Norway,1822,4.74
+NOR,Norway,1823,4.88
+NOR,Norway,1824,4.67
+NOR,Norway,1825,4.94
+NOR,Norway,1826,5.01
+NOR,Norway,1827,4.61
+NOR,Norway,1828,4.58
+NOR,Norway,1829,4.84
+NOR,Norway,1832,4.3
+NOR,Norway,1835,4.7
+NOR,Norway,1836,4.23
+NOR,Norway,1837,4.13
+NOR,Norway,1838,4.36
+NOR,Norway,1839,3.84
+NOR,Norway,1840,4.01
+NOR,Norway,1841,4.29
+NOR,Norway,1842,4.42
+NOR,Norway,1844,4.31
+NOR,Norway,1845,4.49
+NOR,Norway,1846,4.4
+NOR,Norway,1847,4.43
+NOR,Norway,1848,4.28
+NOR,Norway,1849,4.61
+NOR,Norway,1850,4.45
+NOR,Norway,1851,4.6
+NOR,Norway,1852,4.46
+NOR,Norway,1853,4.6
+NOR,Norway,1854,4.93
+NOR,Norway,1855,4.61
+NOR,Norway,1856,4.42
+NOR,Norway,1858,4.62
+NOR,Norway,1859,4.82
+NOR,Norway,1860,4.63
+NOR,Norway,1861,4.3
+NOR,Norway,1863,4.69
+NOR,Norway,1864,4.55
+NOR,Norway,1866,4.61
+NOR,Norway,1867,4.38
+NOR,Norway,1869,4.22
+NOR,Norway,1871,4.29
+NOR,Norway,1872,4.4
+NOR,Norway,1873,4.41
+NOR,Norway,1874,4.59
+NOR,Norway,1875,4.67
+NOR,Norway,1877,4.69
+NOR,Norway,1878,4.64
+NOR,Norway,1879,4.71
+NOR,Norway,1881,4.4
+NOR,Norway,1884,4.59
+NOR,Norway,1886,4.48
+NOR,Norway,1887,4.56
+NOR,Norway,1889,4.31
+NOR,Norway,1891,4.51
+NOR,Norway,1892,4.35
+NOR,Norway,1893,4.47
+NOR,Norway,1894,4.38
+NOR,Norway,1895,4.52
+NOR,Norway,1896,4.47
+NOR,Norway,1898,4.53
+NOR,Norway,1901,4.37
+NOR,Norway,1905,3.95
+NOR,Norway,1908,3.87
+NOR,Norway,1909,3.96
+NOR,Norway,1910,3.82
+NOR,Norway,1914,3.62
+NOR,Norway,1915,3.37
+NOR,Norway,1917,3.53
+NOR,Norway,1918,3.44
+NOR,Norway,1919,3.17
+NOR,Norway,1920,3.61
+NOR,Norway,1921,3.31
+NOR,Norway,1923,3.09
+NOR,Norway,1925,2.61
+NOR,Norway,1926,2.59
+NOR,Norway,1927,2.38
+NOR,Norway,1932,2.04
+NOR,Norway,1933,1.86
+NOR,Norway,1935,1.78
+NOR,Norway,1940,1.95
+NOR,Norway,1941,1.83
+NOR,Norway,1942,2.11
+NOR,Norway,1944,2.45
+NOR,Norway,1945,2.43
+NOR,Norway,1946,2.77
+NOR,Norway,1949,2.52
+NOR,Norway,1951,2.47
+NOR,Norway,1952,2.59
+NOR,Norway,1954,2.68
+NOR,Norway,1956,2.84
+NOR,Norway,1959,2.89
+NOR,Norway,1960,2.86
+NOR,Norway,1964,2.96
+NOR,Norway,1966,2.89
+NOR,Norway,1967,2.79
+NOR,Norway,1969,2.7
+NOR,Norway,1970,2.51
+NOR,Norway,1971,2.49
+NOR,Norway,1972,2.39
+NOR,Norway,1973,2.23
+NOR,Norway,1977,1.76
+NOR,Norway,1984,1.66
+NOR,Norway,1987,1.74
+NOR,Norway,1988,1.84
+NOR,Norway,1990,1.93
+NOR,Norway,1993,1.87
+NOR,Norway,1996,1.89
+NOR,Norway,1998,1.82
+NOR,Norway,2000,1.85
+NOR,Norway,2002,1.76
+NOR,Norway,2009,1.97
+NOR,Norway,2013,1.78
+NOR,Norway,2016,1.71
+NOR,Norway,2017,1.62
+NOR,Norway,2020,1.48
+NOR,Norway,2021,1.56
+NOR,Norway,2022,1.42
+NOR,Norway,2023,1.41
+NPL,Nepal,1800,6.15
+NPL,Nepal,1925,6.15
+NPL,Nepal,1950,6.02
+NPL,Nepal,1959,6.02
+NPL,Nepal,1961,6.07
+NPL,Nepal,1964,6.04
+NPL,Nepal,1971,5.85
+NPL,Nepal,1973,5.7
+NPL,Nepal,1974,5.75
+NPL,Nepal,1976,5.72
+NPL,Nepal,1984,5.51
+NPL,Nepal,1993,5.04
+NPL,Nepal,1995,4.87
+NPL,Nepal,1997,4.44
+NPL,Nepal,2000,3.98
+NPL,Nepal,2002,3.6
+NPL,Nepal,2006,2.97
+NPL,Nepal,2009,2.63
+NPL,Nepal,2011,2.46
+NPL,Nepal,2018,2.12
+NPL,Nepal,2023,1.98
+NRU,Nauru,1800,4.6
+NRU,Nauru,1950,4.6
+NRU,Nauru,1952,4.71
+NRU,Nauru,1960,5.34
+NRU,Nauru,1965,5.48
+NRU,Nauru,1966,5.41
+NRU,Nauru,1968,5.14
+NRU,Nauru,1971,4.54
+NRU,Nauru,1973,4.19
+NRU,Nauru,1975,3.97
+NRU,Nauru,1977,3.86
+NRU,Nauru,1979,3.85
+NRU,Nauru,1984,4.11
+NRU,Nauru,1987,4.14
+NRU,Nauru,1997,3.74
+NRU,Nauru,1999,3.64
+NRU,Nauru,2002,3.4
+NRU,Nauru,2005,3.38
+NRU,Nauru,2006,3.4
+NRU,Nauru,2007,3.5
+NRU,Nauru,2010,4.02
+NRU,Nauru,2011,4.12
+NRU,Nauru,2012,4.12
+NRU,Nauru,2016,4.03
+NRU,Nauru,2019,3.53
+NRU,Nauru,2023,3.33
+NZL,New Zealand,1800,5.25
+NZL,New Zealand,1855,5.25
+NZL,New Zealand,1856,5.07
+NZL,New Zealand,1857,5.29
+NZL,New Zealand,1859,4.96
+NZL,New Zealand,1861,5.16
+NZL,New Zealand,1862,4.84
+NZL,New Zealand,1863,4.73
+NZL,New Zealand,1864,5.16
+NZL,New Zealand,1865,5.51
+NZL,New Zealand,1866,5.75
+NZL,New Zealand,1867,5.65
+NZL,New Zealand,1869,5.61
+NZL,New Zealand,1870,5.67
+NZL,New Zealand,1871,5.45
+NZL,New Zealand,1872,5.29
+NZL,New Zealand,1873,5.22
+NZL,New Zealand,1874,5.37
+NZL,New Zealand,1875,5.39
+NZL,New Zealand,1876,5.59
+NZL,New Zealand,1877,5.53
+NZL,New Zealand,1878,5.62
+NZL,New Zealand,1879,5.4
+NZL,New Zealand,1880,5.46
+NZL,New Zealand,1881,5.09
+NZL,New Zealand,1883,4.86
+NZL,New Zealand,1884,4.81
+NZL,New Zealand,1885,4.6
+NZL,New Zealand,1887,4.3
+NZL,New Zealand,1889,4.03
+NZL,New Zealand,1891,3.89
+NZL,New Zealand,1892,3.73
+NZL,New Zealand,1894,3.66
+NZL,New Zealand,1899,3.37
+NZL,New Zealand,1901,3.53
+NZL,New Zealand,1902,3.47
+NZL,New Zealand,1903,3.57
+NZL,New Zealand,1905,3.65
+NZL,New Zealand,1906,3.63
+NZL,New Zealand,1908,3.68
+NZL,New Zealand,1909,3.66
+NZL,New Zealand,1910,3.51
+NZL,New Zealand,1911,3.48
+NZL,New Zealand,1912,3.55
+NZL,New Zealand,1914,3.48
+NZL,New Zealand,1915,3.39
+NZL,New Zealand,1916,3.48
+NZL,New Zealand,1917,3.44
+NZL,New Zealand,1919,2.87
+NZL,New Zealand,1920,3.36
+NZL,New Zealand,1921,3.13
+NZL,New Zealand,1922,3.11
+NZL,New Zealand,1923,2.94
+NZL,New Zealand,1926,2.82
+NZL,New Zealand,1929,2.55
+NZL,New Zealand,1930,2.52
+NZL,New Zealand,1931,2.56
+NZL,New Zealand,1932,2.43
+NZL,New Zealand,1933,2.38
+NZL,New Zealand,1935,2.34
+NZL,New Zealand,1938,2.6
+NZL,New Zealand,1939,2.73
+NZL,New Zealand,1940,3.05
+NZL,New Zealand,1941,3.25
+NZL,New Zealand,1942,3.12
+NZL,New Zealand,1943,2.87
+NZL,New Zealand,1945,3.33
+NZL,New Zealand,1946,3.66
+NZL,New Zealand,1947,3.75
+NZL,New Zealand,1949,3.54
+NZL,New Zealand,1951,3.44
+NZL,New Zealand,1953,3.54
+NZL,New Zealand,1955,3.73
+NZL,New Zealand,1961,4.15
+NZL,New Zealand,1963,3.93
+NZL,New Zealand,1965,3.48
+NZL,New Zealand,1967,3.32
+NZL,New Zealand,1969,3.27
+NZL,New Zealand,1970,3.17
+NZL,New Zealand,1971,3.18
+NZL,New Zealand,1975,2.36
+NZL,New Zealand,1977,2.21
+NZL,New Zealand,1978,2.08
+NZL,New Zealand,1979,2.11
+NZL,New Zealand,1980,2.03
+NZL,New Zealand,1983,1.92
+NZL,New Zealand,1985,1.93
+NZL,New Zealand,1990,2.17
+NZL,New Zealand,1991,2.09
+NZL,New Zealand,1994,1.98
+NZL,New Zealand,1997,1.96
+NZL,New Zealand,1998,1.9
+NZL,New Zealand,1999,1.97
+NZL,New Zealand,2000,1.98
+NZL,New Zealand,2002,1.89
+NZL,New Zealand,2004,1.98
+NZL,New Zealand,2005,1.96
+NZL,New Zealand,2006,2.01
+NZL,New Zealand,2007,2.17
+NZL,New Zealand,2008,2.19
+NZL,New Zealand,2009,2.13
+NZL,New Zealand,2010,2.17
+NZL,New Zealand,2012,2.09
+NZL,New Zealand,2014,1.93
+NZL,New Zealand,2015,1.98
+NZL,New Zealand,2018,1.72
+NZL,New Zealand,2019,1.72
+NZL,New Zealand,2020,1.63
+NZL,New Zealand,2023,1.67
+OMN,Oman,1800,6.88
+OMN,Oman,1925,6.88
+OMN,Oman,1950,7.26
+OMN,Oman,1956,7.23
+OMN,Oman,1961,7.28
+OMN,Oman,1969,7.48
+OMN,Oman,1981,7.9
+OMN,Oman,1984,7.64
+OMN,Oman,1987,7.18
+OMN,Oman,1989,6.72
+OMN,Oman,1991,6.2
+OMN,Oman,1996,4.79
+OMN,Oman,1998,4.27
+OMN,Oman,2001,3.66
+OMN,Oman,2006,2.88
+OMN,Oman,2007,2.76
+OMN,Oman,2008,2.76
+OMN,Oman,2009,2.83
+OMN,Oman,2010,2.97
+OMN,Oman,2012,2.93
+OMN,Oman,2016,2.95
+OMN,Oman,2017,2.92
+OMN,Oman,2019,2.7
+OMN,Oman,2021,2.59
+OMN,Oman,2022,2.45
+OMN,Oman,2023,2.53
+PAK,Pakistan,1800,6.59
+PAK,Pakistan,1930,6.59
+PAK,Pakistan,1969,6.8
+PAK,Pakistan,1977,6.8
+PAK,Pakistan,1985,6.59
+PAK,Pakistan,1989,6.43
+PAK,Pakistan,1992,6.21
+PAK,Pakistan,1994,6.01
+PAK,Pakistan,1998,5.51
+PAK,Pakistan,1999,5.46
+PAK,Pakistan,2000,5.35
+PAK,Pakistan,2002,5.01
+PAK,Pakistan,2003,4.89
+PAK,Pakistan,2004,4.69
+PAK,Pakistan,2005,4.6
+PAK,Pakistan,2009,4.47
+PAK,Pakistan,2016,3.9
+PAK,Pakistan,2018,3.86
+PAK,Pakistan,2023,3.61
+PAN,Panama,1800,5.36
+PAN,Panama,1900,5.36
+PAN,Panama,1902,5.4
+PAN,Panama,1907,5.39
+PAN,Panama,1912,5.63
+PAN,Panama,1917,5.0
+PAN,Panama,1922,5.36
+PAN,Panama,1927,5.23
+PAN,Panama,1932,5.01
+PAN,Panama,1933,5.01
+PAN,Panama,1937,5.05
+PAN,Panama,1942,5.26
+PAN,Panama,1947,5.31
+PAN,Panama,1950,5.62
+PAN,Panama,1953,5.75
+PAN,Panama,1961,5.86
+PAN,Panama,1963,5.85
+PAN,Panama,1966,5.64
+PAN,Panama,1970,5.18
+PAN,Panama,1972,4.91
+PAN,Panama,1975,4.41
+PAN,Panama,1978,3.98
+PAN,Panama,1988,3.17
+PAN,Panama,1992,2.95
+PAN,Panama,1995,2.85
+PAN,Panama,2006,2.62
+PAN,Panama,2012,2.59
+PAN,Panama,2016,2.5
+PAN,Panama,2018,2.4
+PAN,Panama,2020,2.18
+PAN,Panama,2023,2.12
+PER,Peru,1800,6.82
+PER,Peru,1900,6.82
+PER,Peru,1930,6.53
+PER,Peru,1950,6.9
+PER,Peru,1959,6.93
+PER,Peru,1962,6.89
+PER,Peru,1966,6.68
+PER,Peru,1970,6.32
+PER,Peru,1983,4.68
+PER,Peru,1989,4.03
+PER,Peru,1996,3.2
+PER,Peru,2001,2.74
+PER,Peru,2003,2.66
+PER,Peru,2006,2.62
+PER,Peru,2017,2.15
+PER,Peru,2023,1.98
+PHL,Philippines,1800,6.45
+PHL,Philippines,1807,6.19
+PHL,Philippines,1812,5.82
+PHL,Philippines,1817,6.77
+PHL,Philippines,1822,6.9
+PHL,Philippines,1827,7.2
+PHL,Philippines,1832,6.73
+PHL,Philippines,1837,6.07
+PHL,Philippines,1842,5.79
+PHL,Philippines,1847,6.18
+PHL,Philippines,1852,6.45
+PHL,Philippines,1857,6.41
+PHL,Philippines,1862,6.5
+PHL,Philippines,1867,6.37
+PHL,Philippines,1872,6.51
+PHL,Philippines,1876,6.19
+PHL,Philippines,1879,5.82
+PHL,Philippines,1886,6.9
+PHL,Philippines,1887,7.2
+PHL,Philippines,1888,6.73
+PHL,Philippines,1889,6.07
+PHL,Philippines,1890,5.79
+PHL,Philippines,1891,6.18
+PHL,Philippines,1892,6.45
+PHL,Philippines,1893,6.41
+PHL,Philippines,1894,6.5
+PHL,Philippines,1895,6.37
+PHL,Philippines,1896,6.51
+PHL,Philippines,1897,6.57
+PHL,Philippines,1898,6.38
+PHL,Philippines,1903,6.34
+PHL,Philippines,1904,5.07
+PHL,Philippines,1905,5.48
+PHL,Philippines,1906,4.86
+PHL,Philippines,1907,5.55
+PHL,Philippines,1908,5.8
+PHL,Philippines,1909,5.17
+PHL,Philippines,1910,5.83
+PHL,Philippines,1911,5.94
+PHL,Philippines,1912,5.92
+PHL,Philippines,1913,5.96
+PHL,Philippines,1914,6.32
+PHL,Philippines,1915,5.95
+PHL,Philippines,1917,6.04
+PHL,Philippines,1918,5.82
+PHL,Philippines,1919,5.33
+PHL,Philippines,1920,5.84
+PHL,Philippines,1921,5.95
+PHL,Philippines,1923,6.06
+PHL,Philippines,1926,5.84
+PHL,Philippines,1927,6.07
+PHL,Philippines,1929,6.1
+PHL,Philippines,1930,5.74
+PHL,Philippines,1933,5.7
+PHL,Philippines,1934,5.48
+PHL,Philippines,1935,5.49
+PHL,Philippines,1937,5.75
+PHL,Philippines,1938,5.62
+PHL,Philippines,1946,5.09
+PHL,Philippines,1947,5.29
+PHL,Philippines,1948,5.42
+PHL,Philippines,1950,7.29
+PHL,Philippines,1953,7.24
+PHL,Philippines,1962,6.99
+PHL,Philippines,1964,6.88
+PHL,Philippines,1965,6.8
+PHL,Philippines,1970,6.22
+PHL,Philippines,1973,5.79
+PHL,Philippines,1976,5.51
+PHL,Philippines,1978,5.39
+PHL,Philippines,1981,4.97
+PHL,Philippines,1983,4.87
+PHL,Philippines,1986,4.56
+PHL,Philippines,1991,4.27
+PHL,Philippines,1993,4.1
+PHL,Philippines,1995,4.07
+PHL,Philippines,2005,3.45
+PHL,Philippines,2006,3.47
+PHL,Philippines,2007,3.4
+PHL,Philippines,2009,3.38
+PHL,Philippines,2010,3.32
+PHL,Philippines,2013,3.04
+PHL,Philippines,2014,2.89
+PHL,Philippines,2015,2.83
+PHL,Philippines,2021,1.95
+PHL,Philippines,2023,1.92
+PLW,Palau,1800,7.15
+PLW,Palau,1951,7.15
+PLW,Palau,1958,7.19
+PLW,Palau,1962,7.15
+PLW,Palau,1964,7.08
+PLW,Palau,1967,6.84
+PLW,Palau,1969,6.58
+PLW,Palau,1970,6.39
+PLW,Palau,1972,5.9
+PLW,Palau,1974,5.26
+PLW,Palau,1976,4.53
+PLW,Palau,1977,4.09
+PLW,Palau,1978,3.74
+PLW,Palau,1979,3.49
+PLW,Palau,1980,3.35
+PLW,Palau,1985,3.01
+PLW,Palau,1987,2.93
+PLW,Palau,1989,2.92
+PLW,Palau,1990,2.88
+PLW,Palau,1991,2.74
+PLW,Palau,1993,2.73
+PLW,Palau,1994,2.66
+PLW,Palau,1996,2.39
+PLW,Palau,1998,2.01
+PLW,Palau,2000,1.82
+PLW,Palau,2005,2.02
+PLW,Palau,2010,1.94
+PLW,Palau,2013,2.05
+PLW,Palau,2015,2.0
+PLW,Palau,2016,2.06
+PLW,Palau,2018,1.97
+PLW,Palau,2023,1.91
+PNG,Papua New Guinea,1800,6.23
+PNG,Papua New Guinea,1930,6.23
+PNG,Papua New Guinea,1949,5.98
+PNG,Papua New Guinea,1954,5.96
+PNG,Papua New Guinea,1959,6.04
+PNG,Papua New Guinea,1964,6.2
+PNG,Papua New Guinea,1970,6.25
+PNG,Papua New Guinea,1976,6.02
+PNG,Papua New Guinea,1980,5.71
+PNG,Papua New Guinea,1990,5.18
+PNG,Papua New Guinea,1995,4.78
+PNG,Papua New Guinea,2003,4.36
+PNG,Papua New Guinea,2013,3.68
+PNG,Papua New Guinea,2023,3.1
+POL,Poland,1800,6.28
+POL,Poland,1817,6.03
+POL,Poland,1819,6.3
+POL,Poland,1820,6.03
+POL,Poland,1821,6.3
+POL,Poland,1824,5.49
+POL,Poland,1825,6.83
+POL,Poland,1826,6.16
+POL,Poland,1827,6.3
+POL,Poland,1832,5.9
+POL,Poland,1833,6.43
+POL,Poland,1834,6.83
+POL,Poland,1835,5.9
+POL,Poland,1836,6.3
+POL,Poland,1837,6.57
+POL,Poland,1838,6.03
+POL,Poland,1839,6.43
+POL,Poland,1840,6.57
+POL,Poland,1841,6.16
+POL,Poland,1842,6.43
+POL,Poland,1843,6.3
+POL,Poland,1844,6.03
+POL,Poland,1845,5.36
+POL,Poland,1846,5.49
+POL,Poland,1847,5.09
+POL,Poland,1848,4.82
+POL,Poland,1849,5.49
+POL,Poland,1850,5.63
+POL,Poland,1851,5.63
+POL,Poland,1852,5.49
+POL,Poland,1853,5.63
+POL,Poland,1854,5.36
+POL,Poland,1855,4.82
+POL,Poland,1856,5.36
+POL,Poland,1857,5.76
+POL,Poland,1858,6.3
+POL,Poland,1859,6.57
+POL,Poland,1860,6.57
+POL,Poland,1861,6.43
+POL,Poland,1862,6.97
+POL,Poland,1867,5.09
+POL,Poland,1868,5.63
+POL,Poland,1869,5.63
+POL,Poland,1870,6.16
+POL,Poland,1871,5.76
+POL,Poland,1872,5.49
+POL,Poland,1873,5.76
+POL,Poland,1874,5.76
+POL,Poland,1875,5.49
+POL,Poland,1876,5.49
+POL,Poland,1877,5.23
+POL,Poland,1878,5.23
+POL,Poland,1879,5.36
+POL,Poland,1881,5.09
+POL,Poland,1882,5.23
+POL,Poland,1883,5.23
+POL,Poland,1884,5.09
+POL,Poland,1885,5.36
+POL,Poland,1887,5.36
+POL,Poland,1888,5.49
+POL,Poland,1889,5.76
+POL,Poland,1890,5.63
+POL,Poland,1891,5.63
+POL,Poland,1892,5.36
+POL,Poland,1894,5.9
+POL,Poland,1895,5.9
+POL,Poland,1898,5.49
+POL,Poland,1900,5.49
+POL,Poland,1901,5.36
+POL,Poland,1902,5.36
+POL,Poland,1903,5.09
+POL,Poland,1904,5.09
+POL,Poland,1905,4.96
+POL,Poland,1906,5.09
+POL,Poland,1907,5.09
+POL,Poland,1908,4.96
+POL,Poland,1909,4.96
+POL,Poland,1912,4.56
+POL,Poland,1914,4.82
+POL,Poland,1915,3.89
+POL,Poland,1916,3.62
+POL,Poland,1917,3.22
+POL,Poland,1918,3.22
+POL,Poland,1919,4.42
+POL,Poland,1920,4.69
+POL,Poland,1921,4.4
+POL,Poland,1922,4.73
+POL,Poland,1923,4.82
+POL,Poland,1924,4.69
+POL,Poland,1925,4.74
+POL,Poland,1926,4.44
+POL,Poland,1927,4.23
+POL,Poland,1928,4.29
+POL,Poland,1929,4.26
+POL,Poland,1930,4.33
+POL,Poland,1931,4.05
+POL,Poland,1932,3.87
+POL,Poland,1933,3.55
+POL,Poland,1936,3.51
+POL,Poland,1937,3.33
+POL,Poland,1938,3.25
+POL,Poland,1946,3.05
+POL,Poland,1948,3.92
+POL,Poland,1949,3.93
+POL,Poland,1950,3.66
+POL,Poland,1951,3.68
+POL,Poland,1957,3.44
+POL,Poland,1959,3.21
+POL,Poland,1960,3.0
+POL,Poland,1962,2.74
+POL,Poland,1968,2.29
+POL,Poland,1972,2.24
+POL,Poland,1976,2.31
+POL,Poland,1978,2.23
+POL,Poland,1979,2.28
+POL,Poland,1981,2.25
+POL,Poland,1983,2.42
+POL,Poland,1987,2.16
+POL,Poland,1991,2.07
+POL,Poland,1994,1.8
+POL,Poland,1995,1.63
+POL,Poland,1999,1.38
+POL,Poland,2003,1.23
+POL,Poland,2005,1.24
+POL,Poland,2008,1.39
+POL,Poland,2010,1.41
+POL,Poland,2013,1.29
+POL,Poland,2015,1.32
+POL,Poland,2017,1.47
+POL,Poland,2019,1.44
+POL,Poland,2022,1.26
+POL,Poland,2023,1.3
+PRK,North Korea,1800,6.1
+PRK,North Korea,1902,6.1
+PRK,North Korea,1923,6.14
+PRK,North Korea,1928,5.86
+PRK,North Korea,1933,6.1
+PRK,North Korea,1938,6.2
+PRK,North Korea,1943,6.0
+PRK,North Korea,1950,1.95
+PRK,North Korea,1952,2.99
+PRK,North Korea,1953,3.42
+PRK,North Korea,1954,3.68
+PRK,North Korea,1955,3.67
+PRK,North Korea,1956,3.51
+PRK,North Korea,1957,4.28
+PRK,North Korea,1958,4.27
+PRK,North Korea,1959,3.56
+PRK,North Korea,1960,3.57
+PRK,North Korea,1961,3.26
+PRK,North Korea,1962,3.41
+PRK,North Korea,1963,3.63
+PRK,North Korea,1964,3.55
+PRK,North Korea,1965,3.56
+PRK,North Korea,1966,3.71
+PRK,North Korea,1967,4.05
+PRK,North Korea,1968,3.87
+PRK,North Korea,1970,3.85
+PRK,North Korea,1971,3.74
+PRK,North Korea,1972,3.89
+PRK,North Korea,1973,3.35
+PRK,North Korea,1974,3.14
+PRK,North Korea,1975,3.05
+PRK,North Korea,1976,2.84
+PRK,North Korea,1977,2.77
+PRK,North Korea,1979,2.85
+PRK,North Korea,1980,2.84
+PRK,North Korea,1981,2.92
+PRK,North Korea,1989,2.41
+PRK,North Korea,1991,2.35
+PRK,North Korea,1997,2.03
+PRK,North Korea,2000,1.94
+PRK,North Korea,2005,1.87
+PRK,North Korea,2006,1.94
+PRK,North Korea,2008,1.97
+PRK,North Korea,2010,1.89
+PRK,North Korea,2023,1.78
+PRT,Portugal,1800,4.5
+PRT,Portugal,1850,4.5
+PRT,Portugal,1864,4.09
+PRT,Portugal,1878,4.24
+PRT,Portugal,1886,4.15
+PRT,Portugal,1887,4.38
+PRT,Portugal,1888,4.3
+PRT,Portugal,1889,4.38
+PRT,Portugal,1890,4.24
+PRT,Portugal,1892,4.06
+PRT,Portugal,1893,4.15
+PRT,Portugal,1894,3.86
+PRT,Portugal,1897,3.95
+PRT,Portugal,1899,3.89
+PRT,Portugal,1902,4.16
+PRT,Portugal,1903,4.29
+PRT,Portugal,1904,4.11
+PRT,Portugal,1906,4.17
+PRT,Portugal,1907,3.99
+PRT,Portugal,1909,3.89
+PRT,Portugal,1910,4.12
+PRT,Portugal,1911,5.02
+PRT,Portugal,1912,4.54
+PRT,Portugal,1913,4.23
+PRT,Portugal,1914,4.1
+PRT,Portugal,1915,4.24
+PRT,Portugal,1917,4.08
+PRT,Portugal,1919,3.59
+PRT,Portugal,1920,4.37
+PRT,Portugal,1921,4.21
+PRT,Portugal,1922,4.3
+PRT,Portugal,1923,4.32
+PRT,Portugal,1925,4.24
+PRT,Portugal,1926,4.36
+PRT,Portugal,1927,4.03
+PRT,Portugal,1928,4.15
+PRT,Portugal,1929,3.89
+PRT,Portugal,1933,3.88
+PRT,Portugal,1936,3.46
+PRT,Portugal,1940,3.23
+PRT,Portugal,1941,3.13
+PRT,Portugal,1942,3.16
+PRT,Portugal,1943,3.29
+PRT,Portugal,1944,3.3
+PRT,Portugal,1945,3.41
+PRT,Portugal,1947,3.16
+PRT,Portugal,1948,3.44
+PRT,Portugal,1950,3.13
+PRT,Portugal,1952,3.15
+PRT,Portugal,1954,3.02
+PRT,Portugal,1955,3.12
+PRT,Portugal,1956,3.06
+PRT,Portugal,1958,3.15
+PRT,Portugal,1962,3.22
+PRT,Portugal,1963,3.14
+PRT,Portugal,1964,3.21
+PRT,Portugal,1969,3.11
+PRT,Portugal,1970,3.01
+PRT,Portugal,1971,3.0
+PRT,Portugal,1972,2.86
+PRT,Portugal,1974,2.7
+PRT,Portugal,1976,2.81
+PRT,Portugal,1977,2.68
+PRT,Portugal,1978,2.45
+PRT,Portugal,1979,2.32
+PRT,Portugal,1984,1.9
+PRT,Portugal,1985,1.73
+PRT,Portugal,1987,1.62
+PRT,Portugal,1992,1.54
+PRT,Portugal,1995,1.41
+PRT,Portugal,2000,1.54
+PRT,Portugal,2001,1.46
+PRT,Portugal,2007,1.35
+PRT,Portugal,2010,1.38
+PRT,Portugal,2013,1.21
+PRT,Portugal,2014,1.23
+PRT,Portugal,2016,1.36
+PRT,Portugal,2018,1.41
+PRT,Portugal,2020,1.41
+PRT,Portugal,2021,1.33
+PRT,Portugal,2022,1.45
+PRT,Portugal,2023,1.51
+PRY,Paraguay,1800,6.49
+PRY,Paraguay,1961,6.49
+PRY,Paraguay,1964,6.42
+PRY,Paraguay,1965,6.35
+PRY,Paraguay,1972,5.46
+PRY,Paraguay,1975,5.18
+PRY,Paraguay,1978,5.04
+PRY,Paraguay,1981,5.15
+PRY,Paraguay,1982,5.13
+PRY,Paraguay,1986,4.93
+PRY,Paraguay,1997,3.91
+PRY,Paraguay,2003,3.12
+PRY,Paraguay,2007,2.82
+PRY,Paraguay,2011,2.67
+PRY,Paraguay,2015,2.65
+PRY,Paraguay,2023,2.42
+PSE,Palestine,1800,6.97
+PSE,Palestine,1925,6.97
+PSE,Palestine,1950,7.7
+PSE,Palestine,1954,7.61
+PSE,Palestine,1962,7.82
+PSE,Palestine,1965,7.81
+PSE,Palestine,1976,7.44
+PSE,Palestine,1979,7.28
+PSE,Palestine,1980,7.18
+PSE,Palestine,1985,6.94
+PSE,Palestine,1991,6.75
+PSE,Palestine,1993,6.5
+PSE,Palestine,1997,5.82
+PSE,Palestine,2002,5.22
+PSE,Palestine,2003,5.06
+PSE,Palestine,2005,4.87
+PSE,Palestine,2008,4.51
+PSE,Palestine,2010,4.43
+PSE,Palestine,2013,4.05
+PSE,Palestine,2015,3.98
+PSE,Palestine,2018,3.67
+PSE,Palestine,2023,3.31
+QAT,Qatar,1800,6.97
+QAT,Qatar,1930,6.97
+QAT,Qatar,1966,6.57
+QAT,Qatar,1977,5.69
+QAT,Qatar,1981,5.2
+QAT,Qatar,1985,4.64
+QAT,Qatar,1988,4.52
+QAT,Qatar,1989,4.41
+QAT,Qatar,1990,4.23
+QAT,Qatar,1991,3.99
+QAT,Qatar,1992,3.85
+QAT,Qatar,1999,3.12
+QAT,Qatar,2000,3.07
+QAT,Qatar,2001,3.08
+QAT,Qatar,2003,2.93
+QAT,Qatar,2006,2.51
+QAT,Qatar,2008,2.37
+QAT,Qatar,2010,2.14
+QAT,Qatar,2012,2.04
+QAT,Qatar,2014,2.03
+QAT,Qatar,2015,1.98
+QAT,Qatar,2016,1.86
+QAT,Qatar,2021,1.61
+QAT,Qatar,2022,1.74
+QAT,Qatar,2023,1.73
+ROU,Romania,1800,5.22
+ROU,Romania,1850,5.22
+ROU,Romania,1859,3.97
+ROU,Romania,1860,4.23
+ROU,Romania,1861,4.29
+ROU,Romania,1862,4.29
+ROU,Romania,1863,4.07
+ROU,Romania,1864,4.82
+ROU,Romania,1865,4.64
+ROU,Romania,1866,4.19
+ROU,Romania,1867,4.25
+ROU,Romania,1868,4.48
+ROU,Romania,1870,4.61
+ROU,Romania,1871,4.49
+ROU,Romania,1872,4.29
+ROU,Romania,1873,4.36
+ROU,Romania,1874,4.6
+ROU,Romania,1875,5.2
+ROU,Romania,1877,4.74
+ROU,Romania,1878,4.22
+ROU,Romania,1879,4.97
+ROU,Romania,1880,5.05
+ROU,Romania,1881,5.56
+ROU,Romania,1882,5.41
+ROU,Romania,1883,5.74
+ROU,Romania,1884,5.55
+ROU,Romania,1885,5.78
+ROU,Romania,1887,5.49
+ROU,Romania,1888,5.68
+ROU,Romania,1890,5.16
+ROU,Romania,1891,5.67
+ROU,Romania,1892,5.23
+ROU,Romania,1893,5.43
+ROU,Romania,1894,5.48
+ROU,Romania,1895,5.67
+ROU,Romania,1896,5.45
+ROU,Romania,1897,5.75
+ROU,Romania,1898,4.92
+ROU,Romania,1899,5.63
+ROU,Romania,1900,5.2
+ROU,Romania,1901,5.27
+ROU,Romania,1902,5.23
+ROU,Romania,1903,5.37
+ROU,Romania,1904,5.37
+ROU,Romania,1905,5.13
+ROU,Romania,1907,5.51
+ROU,Romania,1908,5.4
+ROU,Romania,1909,5.51
+ROU,Romania,1910,5.27
+ROU,Romania,1911,5.67
+ROU,Romania,1912,5.82
+ROU,Romania,1913,5.64
+ROU,Romania,1914,5.64
+ROU,Romania,1915,5.43
+ROU,Romania,1919,3.08
+ROU,Romania,1920,4.52
+ROU,Romania,1921,5.12
+ROU,Romania,1923,4.88
+ROU,Romania,1924,4.92
+ROU,Romania,1925,4.72
+ROU,Romania,1927,4.57
+ROU,Romania,1928,4.65
+ROU,Romania,1929,4.57
+ROU,Romania,1930,4.69
+ROU,Romania,1931,4.45
+ROU,Romania,1932,4.79
+ROU,Romania,1933,4.26
+ROU,Romania,1934,4.29
+ROU,Romania,1935,4.05
+ROU,Romania,1936,4.15
+ROU,Romania,1937,4.04
+ROU,Romania,1939,3.68
+ROU,Romania,1940,3.43
+ROU,Romania,1941,2.94
+ROU,Romania,1942,2.72
+ROU,Romania,1943,2.97
+ROU,Romania,1945,2.44
+ROU,Romania,1946,3.12
+ROU,Romania,1947,2.92
+ROU,Romania,1948,2.98
+ROU,Romania,1949,3.46
+ROU,Romania,1952,3.16
+ROU,Romania,1955,3.0
+ROU,Romania,1962,2.02
+ROU,Romania,1966,1.88
+ROU,Romania,1967,3.59
+ROU,Romania,1968,3.54
+ROU,Romania,1969,3.11
+ROU,Romania,1970,2.81
+ROU,Romania,1971,2.6
+ROU,Romania,1973,2.39
+ROU,Romania,1974,2.66
+ROU,Romania,1976,2.55
+ROU,Romania,1977,2.57
+ROU,Romania,1980,2.44
+ROU,Romania,1981,2.35
+ROU,Romania,1982,2.17
+ROU,Romania,1983,2.08
+ROU,Romania,1984,2.25
+ROU,Romania,1986,2.39
+ROU,Romania,1987,2.38
+ROU,Romania,1989,2.2
+ROU,Romania,1990,1.84
+ROU,Romania,1991,1.6
+ROU,Romania,1993,1.44
+ROU,Romania,1996,1.3
+ROU,Romania,1998,1.32
+ROU,Romania,2002,1.27
+ROU,Romania,2007,1.45
+ROU,Romania,2008,1.58
+ROU,Romania,2009,1.64
+ROU,Romania,2011,1.48
+ROU,Romania,2012,1.51
+ROU,Romania,2013,1.47
+ROU,Romania,2017,1.77
+ROU,Romania,2019,1.71
+ROU,Romania,2023,1.71
+RUS,Russia,1800,7.0
+RUS,Russia,1842,7.0
+RUS,Russia,1849,7.08
+RUS,Russia,1854,7.05
+RUS,Russia,1861,6.93
+RUS,Russia,1867,7.02
+RUS,Russia,1868,6.51
+RUS,Russia,1869,6.87
+RUS,Russia,1870,6.74
+RUS,Russia,1871,7.03
+RUS,Russia,1872,6.85
+RUS,Russia,1873,7.24
+RUS,Russia,1875,7.15
+RUS,Russia,1876,7.02
+RUS,Russia,1877,6.87
+RUS,Russia,1878,6.58
+RUS,Russia,1879,6.98
+RUS,Russia,1881,6.66
+RUS,Russia,1882,7.03
+RUS,Russia,1883,6.89
+RUS,Russia,1885,6.74
+RUS,Russia,1886,6.47
+RUS,Russia,1887,6.61
+RUS,Russia,1888,6.96
+RUS,Russia,1889,6.8
+RUS,Russia,1890,6.71
+RUS,Russia,1891,7.44
+RUS,Russia,1892,6.57
+RUS,Russia,1893,7.17
+RUS,Russia,1894,7.18
+RUS,Russia,1895,7.34
+RUS,Russia,1897,7.52
+RUS,Russia,1898,7.28
+RUS,Russia,1899,7.36
+RUS,Russia,1900,7.36
+RUS,Russia,1901,7.2
+RUS,Russia,1902,7.36
+RUS,Russia,1903,7.2
+RUS,Russia,1904,7.24
+RUS,Russia,1905,6.72
+RUS,Russia,1906,7.04
+RUS,Russia,1907,7.08
+RUS,Russia,1908,7.44
+RUS,Russia,1909,7.12
+RUS,Russia,1910,7.2
+RUS,Russia,1911,7.2
+RUS,Russia,1912,7.04
+RUS,Russia,1914,6.88
+RUS,Russia,1915,3.36
+RUS,Russia,1916,5.2
+RUS,Russia,1917,5.04
+RUS,Russia,1918,5.72
+RUS,Russia,1919,3.44
+RUS,Russia,1920,6.72
+RUS,Russia,1921,4.72
+RUS,Russia,1922,6.0
+RUS,Russia,1923,6.48
+RUS,Russia,1924,6.72
+RUS,Russia,1925,6.8
+RUS,Russia,1928,6.52
+RUS,Russia,1930,5.76
+RUS,Russia,1931,5.6
+RUS,Russia,1932,5.04
+RUS,Russia,1933,4.0
+RUS,Russia,1934,3.56
+RUS,Russia,1935,4.25
+RUS,Russia,1936,4.57
+RUS,Russia,1937,5.05
+RUS,Russia,1939,4.89
+RUS,Russia,1940,4.21
+RUS,Russia,1941,4.61
+RUS,Russia,1942,2.97
+RUS,Russia,1943,1.69
+RUS,Russia,1944,1.74
+RUS,Russia,1945,1.94
+RUS,Russia,1946,2.82
+RUS,Russia,1947,2.98
+RUS,Russia,1948,2.58
+RUS,Russia,1949,3.14
+RUS,Russia,1950,2.9
+RUS,Russia,1952,2.87
+RUS,Russia,1953,2.78
+RUS,Russia,1954,2.9
+RUS,Russia,1956,2.74
+RUS,Russia,1957,2.74
+RUS,Russia,1960,2.61
+RUS,Russia,1964,2.17
+RUS,Russia,1968,1.98
+RUS,Russia,1972,2.07
+RUS,Russia,1973,2.01
+RUS,Russia,1974,2.03
+RUS,Russia,1980,1.92
+RUS,Russia,1981,1.94
+RUS,Russia,1983,2.14
+RUS,Russia,1985,2.09
+RUS,Russia,1986,2.21
+RUS,Russia,1987,2.25
+RUS,Russia,1990,1.91
+RUS,Russia,1993,1.39
+RUS,Russia,1994,1.4
+RUS,Russia,1999,1.18
+RUS,Russia,2001,1.22
+RUS,Russia,2003,1.33
+RUS,Russia,2006,1.32
+RUS,Russia,2008,1.52
+RUS,Russia,2011,1.6
+RUS,Russia,2012,1.71
+RUS,Russia,2015,1.79
+RUS,Russia,2016,1.77
+RUS,Russia,2017,1.63
+RUS,Russia,2019,1.5
+RUS,Russia,2021,1.51
+RUS,Russia,2022,1.45
+RUS,Russia,2023,1.45
+RWA,Rwanda,1800,7.07
+RWA,Rwanda,1925,7.07
+RWA,Rwanda,1950,8.03
+RWA,Rwanda,1957,8.22
+RWA,Rwanda,1964,8.26
+RWA,Rwanda,1969,8.18
+RWA,Rwanda,1971,8.09
+RWA,Rwanda,1975,8.1
+RWA,Rwanda,1978,8.16
+RWA,Rwanda,1982,8.06
+RWA,Rwanda,1984,7.91
+RWA,Rwanda,1985,7.79
+RWA,Rwanda,1987,7.43
+RWA,Rwanda,1991,6.62
+RWA,Rwanda,1998,6.17
+RWA,Rwanda,2004,5.64
+RWA,Rwanda,2006,5.34
+RWA,Rwanda,2010,4.52
+RWA,Rwanda,2012,4.2
+RWA,Rwanda,2013,4.14
+RWA,Rwanda,2018,4.05
+RWA,Rwanda,2023,3.7
+SAU,Saudi Arabia,1800,6.86
+SAU,Saudi Arabia,1925,6.86
+SAU,Saudi Arabia,1932,6.97
+SAU,Saudi Arabia,1950,7.39
+SAU,Saudi Arabia,1956,7.44
+SAU,Saudi Arabia,1964,7.61
+SAU,Saudi Arabia,1967,7.63
+SAU,Saudi Arabia,1972,7.54
+SAU,Saudi Arabia,1975,7.37
+SAU,Saudi Arabia,1979,7.23
+SAU,Saudi Arabia,1984,6.78
+SAU,Saudi Arabia,1986,6.52
+SAU,Saudi Arabia,1990,5.8
+SAU,Saudi Arabia,1996,4.81
+SAU,Saudi Arabia,2000,4.21
+SAU,Saudi Arabia,2004,3.26
+SAU,Saudi Arabia,2005,3.16
+SAU,Saudi Arabia,2007,3.19
+SAU,Saudi Arabia,2010,2.81
+SAU,Saudi Arabia,2012,2.78
+SAU,Saudi Arabia,2013,2.67
+SAU,Saudi Arabia,2014,2.68
+SAU,Saudi Arabia,2015,2.63
+SAU,Saudi Arabia,2018,2.67
+SAU,Saudi Arabia,2020,2.27
+SAU,Saudi Arabia,2021,2.17
+SAU,Saudi Arabia,2022,2.14
+SAU,Saudi Arabia,2023,2.28
+SDN,Sudan,1800,6.64
+SDN,Sudan,1957,6.66
+SDN,Sudan,1961,6.67
+SDN,Sudan,1965,6.84
+SDN,Sudan,1971,7.02
+SDN,Sudan,1977,6.78
+SDN,Sudan,1988,6.13
+SDN,Sudan,1992,6.02
+SDN,Sudan,1998,5.65
+SDN,Sudan,2004,5.46
+SDN,Sudan,2008,5.21
+SDN,Sudan,2014,4.91
+SDN,Sudan,2015,4.9
+SDN,Sudan,2023,4.32
+SEN,Senegal,1800,5.7
+SEN,Senegal,1925,5.7
+SEN,Senegal,1930,5.85
+SEN,Senegal,1965,7.19
+SEN,Senegal,1969,7.26
+SEN,Senegal,1980,7.29
+SEN,Senegal,1982,7.25
+SEN,Senegal,1984,7.11
+SEN,Senegal,1987,6.79
+SEN,Senegal,1988,6.58
+SEN,Senegal,1990,6.4
+SEN,Senegal,1994,5.92
+SEN,Senegal,1997,5.64
+SEN,Senegal,1999,5.57
+SEN,Senegal,2002,5.3
+SEN,Senegal,2007,5.02
+SEN,Senegal,2009,5.03
+SEN,Senegal,2012,5.13
+SEN,Senegal,2013,5.05
+SEN,Senegal,2014,4.88
+SEN,Senegal,2016,4.65
+SEN,Senegal,2019,4.1
+SEN,Senegal,2023,3.82
+SGP,Singapore,1800,4.9
+SGP,Singapore,1882,4.9
+SGP,Singapore,1883,5.17
+SGP,Singapore,1888,5.73
+SGP,Singapore,1907,5.39
+SGP,Singapore,1913,5.4
+SGP,Singapore,1923,5.89
+SGP,Singapore,1928,6.46
+SGP,Singapore,1933,7.17
+SGP,Singapore,1938,7.62
+SGP,Singapore,1943,5.64
+SGP,Singapore,1948,6.49
+SGP,Singapore,1950,6.36
+SGP,Singapore,1953,6.47
+SGP,Singapore,1956,6.48
+SGP,Singapore,1958,6.3
+SGP,Singapore,1959,6.1
+SGP,Singapore,1961,5.45
+SGP,Singapore,1962,5.23
+SGP,Singapore,1963,5.13
+SGP,Singapore,1964,4.92
+SGP,Singapore,1965,4.63
+SGP,Singapore,1966,4.41
+SGP,Singapore,1967,3.91
+SGP,Singapore,1968,3.53
+SGP,Singapore,1969,3.23
+SGP,Singapore,1970,3.07
+SGP,Singapore,1972,3.03
+SGP,Singapore,1973,2.78
+SGP,Singapore,1974,2.35
+SGP,Singapore,1975,2.08
+SGP,Singapore,1976,2.09
+SGP,Singapore,1977,1.83
+SGP,Singapore,1982,1.67
+SGP,Singapore,1983,1.54
+SGP,Singapore,1985,1.53
+SGP,Singapore,1986,1.35
+SGP,Singapore,1987,1.49
+SGP,Singapore,1988,1.75
+SGP,Singapore,1989,1.53
+SGP,Singapore,1990,1.58
+SGP,Singapore,1991,1.5
+SGP,Singapore,1993,1.5
+SGP,Singapore,1996,1.42
+SGP,Singapore,1997,1.37
+SGP,Singapore,1998,1.26
+SGP,Singapore,1999,1.24
+SGP,Singapore,2000,1.34
+SGP,Singapore,2001,1.19
+SGP,Singapore,2002,1.17
+SGP,Singapore,2003,1.08
+SGP,Singapore,2007,1.07
+SGP,Singapore,2010,0.93
+SGP,Singapore,2012,1.03
+SGP,Singapore,2013,0.95
+SGP,Singapore,2014,1.0
+SGP,Singapore,2016,0.94
+SGP,Singapore,2023,0.94
+SLB,Solomon Islands,1800,6.42
+SLB,Solomon Islands,1930,6.42
+SLB,Solomon Islands,1952,6.82
+SLB,Solomon Islands,1974,7.01
+SLB,Solomon Islands,1977,6.92
+SLB,Solomon Islands,1980,6.77
+SLB,Solomon Islands,1984,6.49
+SLB,Solomon Islands,1992,5.51
+SLB,Solomon Islands,1995,5.34
+SLB,Solomon Islands,1999,4.86
+SLB,Solomon Islands,2001,4.67
+SLB,Solomon Islands,2005,4.41
+SLB,Solomon Islands,2010,4.34
+SLB,Solomon Islands,2014,4.36
+SLB,Solomon Islands,2016,4.2
+SLB,Solomon Islands,2019,3.8
+SLB,Solomon Islands,2023,3.56
+SLE,Sierra Leone,1800,5.72
+SLE,Sierra Leone,1930,5.72
+SLE,Sierra Leone,1950,5.91
+SLE,Sierra Leone,1953,5.9
+SLE,Sierra Leone,1967,6.39
+SLE,Sierra Leone,1970,6.41
+SLE,Sierra Leone,1973,6.47
+SLE,Sierra Leone,1974,6.53
+SLE,Sierra Leone,1978,6.59
+SLE,Sierra Leone,1981,6.55
+SLE,Sierra Leone,1987,6.61
+SLE,Sierra Leone,1991,6.55
+SLE,Sierra Leone,1995,6.56
+SLE,Sierra Leone,1998,6.5
+SLE,Sierra Leone,2002,6.23
+SLE,Sierra Leone,2004,5.92
+SLE,Sierra Leone,2008,5.56
+SLE,Sierra Leone,2011,5.21
+SLE,Sierra Leone,2015,4.55
+SLE,Sierra Leone,2017,4.39
+SLE,Sierra Leone,2023,3.79
+SLV,El Salvador,1800,5.9
+SLV,El Salvador,1900,5.9
+SLV,El Salvador,1907,5.83
+SLV,El Salvador,1912,5.99
+SLV,El Salvador,1917,5.75
+SLV,El Salvador,1922,6.24
+SLV,El Salvador,1927,6.31
+SLV,El Salvador,1932,6.24
+SLV,El Salvador,1937,6.11
+SLV,El Salvador,1947,6.06
+SLV,El Salvador,1958,6.59
+SLV,El Salvador,1962,6.69
+SLV,El Salvador,1964,6.69
+SLV,El Salvador,1967,6.49
+SLV,El Salvador,1970,6.18
+SLV,El Salvador,1971,6.13
+SLV,El Salvador,1975,5.71
+SLV,El Salvador,1981,4.99
+SLV,El Salvador,1984,4.48
+SLV,El Salvador,1986,4.19
+SLV,El Salvador,1987,4.18
+SLV,El Salvador,1991,3.89
+SLV,El Salvador,1993,3.69
+SLV,El Salvador,1995,3.57
+SLV,El Salvador,1997,3.38
+SLV,El Salvador,1998,3.34
+SLV,El Salvador,2004,2.52
+SLV,El Salvador,2008,2.29
+SLV,El Salvador,2014,2.13
+SLV,El Salvador,2018,1.85
+SLV,El Salvador,2023,1.78
+SMR,San Marino,1800,2.82
+SMR,San Marino,1950,2.82
+SMR,San Marino,1953,2.59
+SMR,San Marino,1958,2.4
+SMR,San Marino,1960,2.43
+SMR,San Marino,1961,2.68
+SMR,San Marino,1962,2.43
+SMR,San Marino,1965,2.33
+SMR,San Marino,1968,2.3
+SMR,San Marino,1971,2.33
+SMR,San Marino,1972,2.29
+SMR,San Marino,1977,1.87
+SMR,San Marino,1982,1.3
+SMR,San Marino,1985,1.17
+SMR,San Marino,1994,1.14
+SMR,San Marino,1999,1.29
+SMR,San Marino,2001,1.52
+SMR,San Marino,2003,1.3
+SMR,San Marino,2004,1.3
+SMR,San Marino,2005,1.2
+SMR,San Marino,2007,1.26
+SMR,San Marino,2008,1.52
+SMR,San Marino,2009,1.36
+SMR,San Marino,2010,1.46
+SMR,San Marino,2011,1.46
+SMR,San Marino,2012,1.29
+SMR,San Marino,2013,1.48
+SMR,San Marino,2014,1.26
+SMR,San Marino,2017,1.05
+SMR,San Marino,2023,1.15
+SOM,Somalia,1800,6.87
+SOM,Somalia,1925,6.87
+SOM,Somalia,1950,7.25
+SOM,Somalia,1962,7.26
+SOM,Somalia,1967,7.25
+SOM,Somalia,1977,7.0
+SOM,Somalia,1978,7.13
+SOM,Somalia,1981,7.23
+SOM,Somalia,1994,7.54
+SOM,Somalia,1997,7.66
+SOM,Somalia,1999,7.66
+SOM,Somalia,2004,7.57
+SOM,Somalia,2009,7.38
+SOM,Somalia,2012,7.21
+SOM,Somalia,2015,6.98
+SOM,Somalia,2023,6.13
+SRB,Serbia,1800,5.9
+SRB,Serbia,1850,5.9
+SRB,Serbia,1862,5.43
+SRB,Serbia,1864,5.96
+SRB,Serbia,1869,6.0
+SRB,Serbia,1870,6.0
+SRB,Serbia,1880,5.45
+SRB,Serbia,1890,5.4
+SRB,Serbia,1900,5.68
+SRB,Serbia,1905,5.0
+SRB,Serbia,1910,5.23
+SRB,Serbia,1930,4.36
+SRB,Serbia,1950,3.21
+SRB,Serbia,1955,2.63
+SRB,Serbia,1957,2.44
+SRB,Serbia,1963,2.16
+SRB,Serbia,1970,1.97
+SRB,Serbia,1986,1.78
+SRB,Serbia,1999,1.35
+SRB,Serbia,2003,1.37
+SRB,Serbia,2007,1.32
+SRB,Serbia,2012,1.44
+SRB,Serbia,2019,1.51
+SRB,Serbia,2023,1.5
+SSD,South Sudan,1800,6.63
+SSD,South Sudan,1930,6.63
+SSD,South Sudan,1957,6.99
+SSD,South Sudan,1970,7.29
+SSD,South Sudan,1987,7.39
+SSD,South Sudan,1995,7.34
+SSD,South Sudan,1996,7.32
+SSD,South Sudan,1998,7.08
+SSD,South Sudan,2002,6.52
+SSD,South Sudan,2007,5.7
+SSD,South Sudan,2012,5.06
+SSD,South Sudan,2016,4.58
+SSD,South Sudan,2023,3.86
+STP,Sao Tome and Principe,1800,6.23
+STP,Sao Tome and Principe,1950,6.23
+STP,Sao Tome and Principe,1955,6.18
+STP,Sao Tome and Principe,1959,6.22
+STP,Sao Tome and Principe,1973,6.53
+STP,Sao Tome and Principe,1976,6.52
+STP,Sao Tome and Principe,1980,6.39
+STP,Sao Tome and Principe,1990,5.83
+STP,Sao Tome and Principe,1994,5.56
+STP,Sao Tome and Principe,1995,5.55
+STP,Sao Tome and Principe,2001,5.1
+STP,Sao Tome and Principe,2004,4.96
+STP,Sao Tome and Principe,2006,4.93
+STP,Sao Tome and Principe,2007,4.96
+STP,Sao Tome and Principe,2008,4.91
+STP,Sao Tome and Principe,2013,4.58
+STP,Sao Tome and Principe,2014,4.49
+STP,Sao Tome and Principe,2017,4.07
+STP,Sao Tome and Principe,2023,3.64
+SUR,Suriname,1800,6.58
+SUR,Suriname,1930,6.58
+SUR,Suriname,1952,6.4
+SUR,Suriname,1961,6.59
+SUR,Suriname,1963,6.51
+SUR,Suriname,1966,6.2
+SUR,Suriname,1973,5.01
+SUR,Suriname,1978,4.08
+SUR,Suriname,1980,3.79
+SUR,Suriname,1981,3.75
+SUR,Suriname,1983,3.87
+SUR,Suriname,1989,3.39
+SUR,Suriname,1991,3.09
+SUR,Suriname,1994,2.9
+SUR,Suriname,2001,3.06
+SUR,Suriname,2004,2.74
+SUR,Suriname,2005,2.71
+SUR,Suriname,2007,2.74
+SUR,Suriname,2013,2.65
+SUR,Suriname,2018,2.38
+SUR,Suriname,2023,2.25
+SVK,Slovakia,1800,5.94
+SVK,Slovakia,1877,5.96
+SVK,Slovakia,1882,5.74
+SVK,Slovakia,1887,5.9
+SVK,Slovakia,1892,5.56
+SVK,Slovakia,1897,5.47
+SVK,Slovakia,1903,5.16
+SVK,Slovakia,1907,4.93
+SVK,Slovakia,1912,4.56
+SVK,Slovakia,1917,2.43
+SVK,Slovakia,1920,4.25
+SVK,Slovakia,1921,4.96
+SVK,Slovakia,1922,4.67
+SVK,Slovakia,1923,4.55
+SVK,Slovakia,1925,4.01
+SVK,Slovakia,1926,3.98
+SVK,Slovakia,1927,3.76
+SVK,Slovakia,1928,3.69
+SVK,Slovakia,1929,3.48
+SVK,Slovakia,1930,3.49
+SVK,Slovakia,1931,3.33
+SVK,Slovakia,1932,3.29
+SVK,Slovakia,1933,2.96
+SVK,Slovakia,1935,2.8
+SVK,Slovakia,1937,2.77
+SVK,Slovakia,1945,3.04
+SVK,Slovakia,1947,3.23
+SVK,Slovakia,1949,3.27
+SVK,Slovakia,1950,3.6
+SVK,Slovakia,1952,3.55
+SVK,Slovakia,1954,3.42
+SVK,Slovakia,1956,3.4
+SVK,Slovakia,1957,3.32
+SVK,Slovakia,1959,3.05
+SVK,Slovakia,1960,3.04
+SVK,Slovakia,1962,2.85
+SVK,Slovakia,1963,2.91
+SVK,Slovakia,1964,2.87
+SVK,Slovakia,1968,2.4
+SVK,Slovakia,1971,2.43
+SVK,Slovakia,1974,2.61
+SVK,Slovakia,1975,2.54
+SVK,Slovakia,1979,2.45
+SVK,Slovakia,1980,2.32
+SVK,Slovakia,1981,2.28
+SVK,Slovakia,1985,2.25
+SVK,Slovakia,1989,2.07
+SVK,Slovakia,1990,2.08
+SVK,Slovakia,1993,1.86
+SVK,Slovakia,1995,1.52
+SVK,Slovakia,2000,1.29
+SVK,Slovakia,2001,1.2
+SVK,Slovakia,2007,1.27
+SVK,Slovakia,2009,1.43
+SVK,Slovakia,2011,1.45
+SVK,Slovakia,2012,1.39
+SVK,Slovakia,2015,1.4
+SVK,Slovakia,2017,1.52
+SVK,Slovakia,2021,1.63
+SVK,Slovakia,2022,1.56
+SVK,Slovakia,2023,1.56
+SVN,Slovenia,1800,4.93
+SVN,Slovenia,1857,4.33
+SVN,Slovenia,1858,4.21
+SVN,Slovenia,1859,4.45
+SVN,Slovenia,1860,3.93
+SVN,Slovenia,1861,4.25
+SVN,Slovenia,1862,4.12
+SVN,Slovenia,1863,4.32
+SVN,Slovenia,1865,4.23
+SVN,Slovenia,1866,4.32
+SVN,Slovenia,1867,4.2
+SVN,Slovenia,1868,4.47
+SVN,Slovenia,1870,4.59
+SVN,Slovenia,1872,4.32
+SVN,Slovenia,1873,4.55
+SVN,Slovenia,1874,4.42
+SVN,Slovenia,1876,4.64
+SVN,Slovenia,1877,4.38
+SVN,Slovenia,1878,4.3
+SVN,Slovenia,1880,4.55
+SVN,Slovenia,1881,4.45
+SVN,Slovenia,1883,4.54
+SVN,Slovenia,1884,4.64
+SVN,Slovenia,1885,4.59
+SVN,Slovenia,1886,4.68
+SVN,Slovenia,1888,4.59
+SVN,Slovenia,1889,4.63
+SVN,Slovenia,1890,4.26
+SVN,Slovenia,1891,4.59
+SVN,Slovenia,1892,4.45
+SVN,Slovenia,1894,4.49
+SVN,Slovenia,1895,4.63
+SVN,Slovenia,1896,4.56
+SVN,Slovenia,1897,4.6
+SVN,Slovenia,1898,4.45
+SVN,Slovenia,1901,4.5
+SVN,Slovenia,1902,4.58
+SVN,Slovenia,1903,4.41
+SVN,Slovenia,1904,4.46
+SVN,Slovenia,1905,4.36
+SVN,Slovenia,1906,4.39
+SVN,Slovenia,1907,4.26
+SVN,Slovenia,1909,4.43
+SVN,Slovenia,1910,4.36
+SVN,Slovenia,1911,4.12
+SVN,Slovenia,1912,4.0
+SVN,Slovenia,1913,4.06
+SVN,Slovenia,1914,3.9
+SVN,Slovenia,1916,2.34
+SVN,Slovenia,1918,2.34
+SVN,Slovenia,1920,3.54
+SVN,Slovenia,1921,3.95
+SVN,Slovenia,1922,3.9
+SVN,Slovenia,1923,4.02
+SVN,Slovenia,1925,3.84
+SVN,Slovenia,1926,3.69
+SVN,Slovenia,1928,3.56
+SVN,Slovenia,1929,3.34
+SVN,Slovenia,1930,3.61
+SVN,Slovenia,1931,3.45
+SVN,Slovenia,1932,3.44
+SVN,Slovenia,1933,3.22
+SVN,Slovenia,1935,2.98
+SVN,Slovenia,1936,2.99
+SVN,Slovenia,1937,2.89
+SVN,Slovenia,1938,2.86
+SVN,Slovenia,1940,2.88
+SVN,Slovenia,1941,2.97
+SVN,Slovenia,1942,2.83
+SVN,Slovenia,1943,2.92
+SVN,Slovenia,1944,2.57
+SVN,Slovenia,1945,1.95
+SVN,Slovenia,1946,2.73
+SVN,Slovenia,1947,2.95
+SVN,Slovenia,1948,2.96
+SVN,Slovenia,1949,3.1
+SVN,Slovenia,1950,2.87
+SVN,Slovenia,1951,2.76
+SVN,Slovenia,1953,2.67
+SVN,Slovenia,1954,2.55
+SVN,Slovenia,1956,2.47
+SVN,Slovenia,1958,2.26
+SVN,Slovenia,1960,2.22
+SVN,Slovenia,1961,2.28
+SVN,Slovenia,1964,2.33
+SVN,Slovenia,1965,2.43
+SVN,Slovenia,1966,2.46
+SVN,Slovenia,1970,2.11
+SVN,Slovenia,1973,2.2
+SVN,Slovenia,1974,2.12
+SVN,Slovenia,1976,2.2
+SVN,Slovenia,1977,2.17
+SVN,Slovenia,1979,2.21
+SVN,Slovenia,1981,1.96
+SVN,Slovenia,1982,1.93
+SVN,Slovenia,1983,1.81
+SVN,Slovenia,1986,1.67
+SVN,Slovenia,1988,1.63
+SVN,Slovenia,1992,1.33
+SVN,Slovenia,1999,1.21
+SVN,Slovenia,2000,1.25
+SVN,Slovenia,2003,1.2
+SVN,Slovenia,2006,1.32
+SVN,Slovenia,2007,1.39
+SVN,Slovenia,2008,1.53
+SVN,Slovenia,2010,1.58
+SVN,Slovenia,2012,1.59
+SVN,Slovenia,2013,1.55
+SVN,Slovenia,2017,1.62
+SVN,Slovenia,2020,1.59
+SVN,Slovenia,2021,1.64
+SVN,Slovenia,2022,1.57
+SVN,Slovenia,2023,1.58
+SWE,Sweden,1800,4.07
+SWE,Sweden,1802,4.5
+SWE,Sweden,1803,4.45
+SWE,Sweden,1804,4.52
+SWE,Sweden,1805,4.5
+SWE,Sweden,1806,4.36
+SWE,Sweden,1807,4.42
+SWE,Sweden,1808,4.31
+SWE,Sweden,1809,3.78
+SWE,Sweden,1810,4.67
+SWE,Sweden,1811,5.01
+SWE,Sweden,1812,4.76
+SWE,Sweden,1813,4.22
+SWE,Sweden,1814,4.42
+SWE,Sweden,1815,4.93
+SWE,Sweden,1816,5.01
+SWE,Sweden,1817,4.74
+SWE,Sweden,1818,4.8
+SWE,Sweden,1819,4.68
+SWE,Sweden,1820,4.68
+SWE,Sweden,1821,5.03
+SWE,Sweden,1822,5.09
+SWE,Sweden,1823,5.22
+SWE,Sweden,1824,4.9
+SWE,Sweden,1825,5.18
+SWE,Sweden,1826,4.94
+SWE,Sweden,1827,4.44
+SWE,Sweden,1828,4.77
+SWE,Sweden,1829,4.94
+SWE,Sweden,1830,4.67
+SWE,Sweden,1831,4.32
+SWE,Sweden,1832,4.38
+SWE,Sweden,1833,4.84
+SWE,Sweden,1834,4.78
+SWE,Sweden,1836,4.52
+SWE,Sweden,1838,4.17
+SWE,Sweden,1839,4.18
+SWE,Sweden,1840,4.46
+SWE,Sweden,1841,4.3
+SWE,Sweden,1842,4.49
+SWE,Sweden,1843,4.36
+SWE,Sweden,1844,4.56
+SWE,Sweden,1845,4.46
+SWE,Sweden,1846,4.25
+SWE,Sweden,1847,4.2
+SWE,Sweden,1848,4.3
+SWE,Sweden,1849,4.66
+SWE,Sweden,1850,4.45
+SWE,Sweden,1851,4.36
+SWE,Sweden,1852,4.2
+SWE,Sweden,1853,4.26
+SWE,Sweden,1854,4.53
+SWE,Sweden,1855,4.3
+SWE,Sweden,1856,4.23
+SWE,Sweden,1857,4.36
+SWE,Sweden,1858,4.66
+SWE,Sweden,1859,4.71
+SWE,Sweden,1860,4.71
+SWE,Sweden,1861,4.44
+SWE,Sweden,1862,4.59
+SWE,Sweden,1863,4.65
+SWE,Sweden,1864,4.69
+SWE,Sweden,1865,4.58
+SWE,Sweden,1866,4.68
+SWE,Sweden,1867,4.4
+SWE,Sweden,1868,3.93
+SWE,Sweden,1870,4.11
+SWE,Sweden,1871,4.37
+SWE,Sweden,1872,4.34
+SWE,Sweden,1873,4.49
+SWE,Sweden,1875,4.6
+SWE,Sweden,1876,4.57
+SWE,Sweden,1877,4.62
+SWE,Sweden,1878,4.44
+SWE,Sweden,1879,4.56
+SWE,Sweden,1880,4.36
+SWE,Sweden,1881,4.29
+SWE,Sweden,1882,4.32
+SWE,Sweden,1883,4.24
+SWE,Sweden,1884,4.4
+SWE,Sweden,1885,4.34
+SWE,Sweden,1886,4.39
+SWE,Sweden,1887,4.36
+SWE,Sweden,1889,4.1
+SWE,Sweden,1890,4.15
+SWE,Sweden,1891,4.14
+SWE,Sweden,1892,3.93
+SWE,Sweden,1893,3.98
+SWE,Sweden,1894,3.94
+SWE,Sweden,1895,4.01
+SWE,Sweden,1897,3.92
+SWE,Sweden,1898,3.99
+SWE,Sweden,1899,3.9
+SWE,Sweden,1900,4.0
+SWE,Sweden,1901,4.0
+SWE,Sweden,1903,3.78
+SWE,Sweden,1909,3.69
+SWE,Sweden,1911,3.45
+SWE,Sweden,1914,3.2
+SWE,Sweden,1915,3.01
+SWE,Sweden,1917,2.88
+SWE,Sweden,1919,2.69
+SWE,Sweden,1920,3.19
+SWE,Sweden,1922,2.63
+SWE,Sweden,1927,2.07
+SWE,Sweden,1928,2.05
+SWE,Sweden,1929,1.92
+SWE,Sweden,1930,1.93
+SWE,Sweden,1932,1.8
+SWE,Sweden,1933,1.69
+SWE,Sweden,1935,1.68
+SWE,Sweden,1937,1.74
+SWE,Sweden,1939,1.86
+SWE,Sweden,1940,1.83
+SWE,Sweden,1941,1.89
+SWE,Sweden,1942,2.16
+SWE,Sweden,1944,2.57
+SWE,Sweden,1945,2.59
+SWE,Sweden,1948,2.46
+SWE,Sweden,1951,2.21
+SWE,Sweden,1953,2.26
+SWE,Sweden,1954,2.19
+SWE,Sweden,1955,2.26
+SWE,Sweden,1957,2.29
+SWE,Sweden,1960,2.18
+SWE,Sweden,1962,2.24
+SWE,Sweden,1964,2.45
+SWE,Sweden,1967,2.27
+SWE,Sweden,1968,2.07
+SWE,Sweden,1969,1.93
+SWE,Sweden,1971,1.96
+SWE,Sweden,1973,1.87
+SWE,Sweden,1974,1.87
+SWE,Sweden,1976,1.68
+SWE,Sweden,1978,1.6
+SWE,Sweden,1980,1.67
+SWE,Sweden,1983,1.61
+SWE,Sweden,1987,1.84
+SWE,Sweden,1990,2.12
+SWE,Sweden,1992,2.08
+SWE,Sweden,1994,1.88
+SWE,Sweden,1996,1.6
+SWE,Sweden,1997,1.53
+SWE,Sweden,1999,1.5
+SWE,Sweden,2001,1.57
+SWE,Sweden,2006,1.85
+SWE,Sweden,2010,1.97
+SWE,Sweden,2011,1.9
+SWE,Sweden,2016,1.85
+SWE,Sweden,2020,1.67
+SWE,Sweden,2021,1.67
+SWE,Sweden,2023,1.43
+SWZ,Eswatini,1800,6.71
+SWZ,Eswatini,1956,6.69
+SWZ,Eswatini,1963,6.8
+SWZ,Eswatini,1966,6.8
+SWZ,Eswatini,1976,6.7
+SWZ,Eswatini,1981,6.54
+SWZ,Eswatini,1985,6.28
+SWZ,Eswatini,1986,6.11
+SWZ,Eswatini,1989,5.48
+SWZ,Eswatini,1991,5.13
+SWZ,Eswatini,1994,4.66
+SWZ,Eswatini,1998,4.13
+SWZ,Eswatini,2000,4.03
+SWZ,Eswatini,2002,3.85
+SWZ,Eswatini,2007,3.58
+SWZ,Eswatini,2008,3.57
+SWZ,Eswatini,2011,3.32
+SWZ,Eswatini,2023,2.75
+SYC,Seychelles,1800,5.16
+SYC,Seychelles,1930,5.16
+SYC,Seychelles,1953,4.94
+SYC,Seychelles,1960,5.3
+SYC,Seychelles,1964,5.7
+SYC,Seychelles,1965,5.73
+SYC,Seychelles,1966,6.1
+SYC,Seychelles,1967,5.9
+SYC,Seychelles,1968,5.63
+SYC,Seychelles,1970,5.31
+SYC,Seychelles,1971,5.69
+SYC,Seychelles,1972,5.16
+SYC,Seychelles,1973,4.78
+SYC,Seychelles,1974,5.1
+SYC,Seychelles,1975,4.75
+SYC,Seychelles,1976,4.09
+SYC,Seychelles,1977,3.75
+SYC,Seychelles,1978,3.92
+SYC,Seychelles,1979,3.66
+SYC,Seychelles,1980,3.79
+SYC,Seychelles,1981,3.67
+SYC,Seychelles,1982,3.13
+SYC,Seychelles,1983,3.22
+SYC,Seychelles,1984,3.24
+SYC,Seychelles,1985,3.09
+SYC,Seychelles,1986,3.07
+SYC,Seychelles,1989,2.67
+SYC,Seychelles,1990,2.61
+SYC,Seychelles,1991,2.69
+SYC,Seychelles,1992,2.53
+SYC,Seychelles,1994,2.6
+SYC,Seychelles,1995,2.36
+SYC,Seychelles,1996,2.31
+SYC,Seychelles,1997,2.14
+SYC,Seychelles,1998,2.04
+SYC,Seychelles,2000,2.07
+SYC,Seychelles,2001,1.98
+SYC,Seychelles,2004,2.04
+SYC,Seychelles,2005,2.18
+SYC,Seychelles,2006,2.1
+SYC,Seychelles,2007,2.23
+SYC,Seychelles,2009,2.37
+SYC,Seychelles,2010,2.2
+SYC,Seychelles,2011,2.37
+SYC,Seychelles,2012,2.41
+SYC,Seychelles,2013,2.18
+SYC,Seychelles,2014,2.16
+SYC,Seychelles,2016,2.3
+SYC,Seychelles,2017,2.31
+SYC,Seychelles,2023,2.13
+SYR,Syria,1800,6.85
+SYR,Syria,1925,6.85
+SYR,Syria,1931,6.94
+SYR,Syria,1955,7.51
+SYR,Syria,1961,7.5
+SYR,Syria,1970,7.62
+SYR,Syria,1977,7.42
+SYR,Syria,1979,7.25
+SYR,Syria,1982,6.81
+SYR,Syria,1986,6.37
+SYR,Syria,1988,6.0
+SYR,Syria,1992,5.14
+SYR,Syria,1997,4.37
+SYR,Syria,2003,3.76
+SYR,Syria,2005,3.61
+SYR,Syria,2007,3.54
+SYR,Syria,2016,3.01
+SYR,Syria,2023,2.71
+TCD,Chad,1800,6.06
+TCD,Chad,1950,6.06
+TCD,Chad,1966,6.36
+TCD,Chad,1971,6.58
+TCD,Chad,1972,6.85
+TCD,Chad,1980,6.91
+TCD,Chad,1986,7.07
+TCD,Chad,1993,7.34
+TCD,Chad,2006,7.12
+TCD,Chad,2012,6.91
+TCD,Chad,2023,6.12
+TGO,Togo,1800,6.34
+TGO,Togo,1930,6.34
+TGO,Togo,1948,6.45
+TGO,Togo,1954,6.53
+TGO,Togo,1958,6.64
+TGO,Togo,1966,6.95
+TGO,Togo,1971,7.06
+TGO,Togo,1975,7.09
+TGO,Togo,1979,6.94
+TGO,Togo,1981,6.81
+TGO,Togo,1991,5.99
+TGO,Togo,1996,5.46
+TGO,Togo,1998,5.29
+TGO,Togo,2004,5.0
+TGO,Togo,2007,5.1
+TGO,Togo,2010,5.09
+TGO,Togo,2013,4.75
+TGO,Togo,2017,4.58
+TGO,Togo,2023,4.19
+THA,Thailand,1800,6.35
+THA,Thailand,1925,6.35
+THA,Thailand,1947,6.25
+THA,Thailand,1953,6.3
+THA,Thailand,1964,6.29
+THA,Thailand,1966,6.17
+THA,Thailand,1968,5.93
+THA,Thailand,1970,5.45
+THA,Thailand,1972,5.08
+THA,Thailand,1973,4.85
+THA,Thailand,1978,3.62
+THA,Thailand,1984,2.58
+THA,Thailand,1988,2.17
+THA,Thailand,2000,1.73
+THA,Thailand,2009,1.57
+THA,Thailand,2012,1.56
+THA,Thailand,2018,1.32
+THA,Thailand,2023,1.21
+TJK,Tajikistan,1800,5.87
+TJK,Tajikistan,1930,5.87
+TJK,Tajikistan,1950,5.74
+TJK,Tajikistan,1952,5.77
+TJK,Tajikistan,1957,6.0
+TJK,Tajikistan,1961,6.33
+TJK,Tajikistan,1963,6.58
+TJK,Tajikistan,1967,6.87
+TJK,Tajikistan,1968,6.91
+TJK,Tajikistan,1971,6.91
+TJK,Tajikistan,1973,6.84
+TJK,Tajikistan,1975,6.69
+TJK,Tajikistan,1982,6.03
+TJK,Tajikistan,1986,5.91
+TJK,Tajikistan,1988,5.75
+TJK,Tajikistan,1990,5.46
+TJK,Tajikistan,1992,5.06
+TJK,Tajikistan,1995,4.66
+TJK,Tajikistan,1996,3.94
+TJK,Tajikistan,1997,4.06
+TJK,Tajikistan,1998,4.07
+TJK,Tajikistan,1999,3.85
+TJK,Tajikistan,2000,3.49
+TJK,Tajikistan,2003,3.42
+TJK,Tajikistan,2004,3.51
+TJK,Tajikistan,2006,3.34
+TJK,Tajikistan,2010,3.46
+TJK,Tajikistan,2012,3.42
+TJK,Tajikistan,2015,3.46
+TJK,Tajikistan,2017,3.29
+TJK,Tajikistan,2019,3.28
+TJK,Tajikistan,2023,3.07
+TKM,Turkmenistan,1800,6.22
+TKM,Turkmenistan,1930,6.22
+TKM,Turkmenistan,1950,5.74
+TKM,Turkmenistan,1952,5.59
+TKM,Turkmenistan,1955,5.93
+TKM,Turkmenistan,1958,6.39
+TKM,Turkmenistan,1962,6.73
+TKM,Turkmenistan,1964,6.77
+TKM,Turkmenistan,1966,6.69
+TKM,Turkmenistan,1971,6.32
+TKM,Turkmenistan,1972,6.2
+TKM,Turkmenistan,1975,6.0
+TKM,Turkmenistan,1977,5.77
+TKM,Turkmenistan,1980,5.3
+TKM,Turkmenistan,1982,5.04
+TKM,Turkmenistan,1983,4.97
+TKM,Turkmenistan,1986,4.94
+TKM,Turkmenistan,1987,4.84
+TKM,Turkmenistan,1989,4.46
+TKM,Turkmenistan,1991,4.15
+TKM,Turkmenistan,1993,3.78
+TKM,Turkmenistan,1995,3.49
+TKM,Turkmenistan,1996,3.29
+TKM,Turkmenistan,2002,2.71
+TKM,Turkmenistan,2004,2.67
+TKM,Turkmenistan,2008,2.75
+TKM,Turkmenistan,2013,3.01
+TKM,Turkmenistan,2015,3.03
+TKM,Turkmenistan,2023,2.69
+TLS,East Timor,1800,6.52
+TLS,East Timor,1933,6.52
+TLS,East Timor,1950,6.56
+TLS,East Timor,1959,6.36
+TLS,East Timor,1962,6.25
+TLS,East Timor,1971,5.58
+TLS,East Timor,1975,5.19
+TLS,East Timor,1977,5.09
+TLS,East Timor,1978,5.09
+TLS,East Timor,1980,5.22
+TLS,East Timor,1981,5.53
+TLS,East Timor,1987,5.68
+TLS,East Timor,1992,5.87
+TLS,East Timor,1999,5.97
+TLS,East Timor,2003,5.85
+TLS,East Timor,2005,5.61
+TLS,East Timor,2007,5.33
+TLS,East Timor,2010,4.82
+TLS,East Timor,2017,3.4
+TLS,East Timor,2019,3.12
+TLS,East Timor,2023,2.71
+TON,Tonga,1800,6.51
+TON,Tonga,1925,6.51
+TON,Tonga,1930,6.67
+TON,Tonga,1950,7.01
+TON,Tonga,1961,6.78
+TON,Tonga,1969,6.17
+TON,Tonga,1972,5.86
+TON,Tonga,1974,5.77
+TON,Tonga,1979,5.65
+TON,Tonga,1984,5.41
+TON,Tonga,1991,4.85
+TON,Tonga,1994,4.66
+TON,Tonga,1996,4.46
+TON,Tonga,2000,4.16
+TON,Tonga,2001,4.13
+TON,Tonga,2005,4.2
+TON,Tonga,2012,3.77
+TON,Tonga,2019,3.27
+TON,Tonga,2023,3.13
+TTO,Trinidad and Tobago,1800,4.44
+TTO,Trinidad and Tobago,1814,4.44
+TTO,Trinidad and Tobago,1883,4.96
+TTO,Trinidad and Tobago,1885,4.82
+TTO,Trinidad and Tobago,1890,4.29
+TTO,Trinidad and Tobago,1895,4.64
+TTO,Trinidad and Tobago,1900,4.9
+TTO,Trinidad and Tobago,1905,4.93
+TTO,Trinidad and Tobago,1910,4.33
+TTO,Trinidad and Tobago,1916,4.34
+TTO,Trinidad and Tobago,1920,4.03
+TTO,Trinidad and Tobago,1925,4.44
+TTO,Trinidad and Tobago,1932,3.88
+TTO,Trinidad and Tobago,1935,4.4
+TTO,Trinidad and Tobago,1937,4.19
+TTO,Trinidad and Tobago,1940,4.63
+TTO,Trinidad and Tobago,1945,5.26
+TTO,Trinidad and Tobago,1950,5.23
+TTO,Trinidad and Tobago,1954,5.33
+TTO,Trinidad and Tobago,1956,5.29
+TTO,Trinidad and Tobago,1960,5.37
+TTO,Trinidad and Tobago,1962,5.3
+TTO,Trinidad and Tobago,1963,5.18
+TTO,Trinidad and Tobago,1965,4.82
+TTO,Trinidad and Tobago,1969,3.85
+TTO,Trinidad and Tobago,1971,3.61
+TTO,Trinidad and Tobago,1973,3.47
+TTO,Trinidad and Tobago,1975,3.21
+TTO,Trinidad and Tobago,1977,3.12
+TTO,Trinidad and Tobago,1980,3.15
+TTO,Trinidad and Tobago,1982,3.11
+TTO,Trinidad and Tobago,1985,2.99
+TTO,Trinidad and Tobago,1990,2.39
+TTO,Trinidad and Tobago,1996,1.89
+TTO,Trinidad and Tobago,1998,1.78
+TTO,Trinidad and Tobago,2004,1.63
+TTO,Trinidad and Tobago,2018,1.59
+TTO,Trinidad and Tobago,2023,1.53
+TUN,Tunisia,1800,6.4
+TUN,Tunisia,1930,6.4
+TUN,Tunisia,1946,5.98
+TUN,Tunisia,1948,4.9
+TUN,Tunisia,1950,6.71
+TUN,Tunisia,1953,6.81
+TUN,Tunisia,1959,7.11
+TUN,Tunisia,1964,7.16
+TUN,Tunisia,1967,6.95
+TUN,Tunisia,1971,6.29
+TUN,Tunisia,1976,5.87
+TUN,Tunisia,1977,5.68
+TUN,Tunisia,1979,5.18
+TUN,Tunisia,1980,5.03
+TUN,Tunisia,1981,5.02
+TUN,Tunisia,1985,4.52
+TUN,Tunisia,1986,4.36
+TUN,Tunisia,1989,3.57
+TUN,Tunisia,1993,3.06
+TUN,Tunisia,1996,2.49
+TUN,Tunisia,1999,2.08
+TUN,Tunisia,2002,1.94
+TUN,Tunisia,2007,1.96
+TUN,Tunisia,2009,2.0
+TUN,Tunisia,2012,2.28
+TUN,Tunisia,2015,2.31
+TUN,Tunisia,2019,2.1
+TUN,Tunisia,2020,2.0
+TUN,Tunisia,2021,1.8
+TUN,Tunisia,2022,1.85
+TUN,Tunisia,2023,1.83
+TUR,Turkey,1800,6.92
+TUR,Turkey,1900,6.92
+TUR,Turkey,1930,6.75
+TUR,Turkey,1938,6.66
+TUR,Turkey,1943,6.53
+TUR,Turkey,1948,6.81
+TUR,Turkey,1950,6.57
+TUR,Turkey,1957,6.46
+TUR,Turkey,1960,6.36
+TUR,Turkey,1961,6.38
+TUR,Turkey,1963,6.3
+TUR,Turkey,1966,6.12
+TUR,Turkey,1969,5.87
+TUR,Turkey,1972,5.55
+TUR,Turkey,1977,4.78
+TUR,Turkey,1981,4.35
+TUR,Turkey,1985,3.78
+TUR,Turkey,1989,3.34
+TUR,Turkey,1990,3.11
+TUR,Turkey,1991,3.0
+TUR,Turkey,1998,2.71
+TUR,Turkey,2002,2.27
+TUR,Turkey,2003,2.2
+TUR,Turkey,2008,2.17
+TUR,Turkey,2011,2.05
+TUR,Turkey,2013,2.11
+TUR,Turkey,2014,2.19
+TUR,Turkey,2017,2.08
+TUR,Turkey,2020,1.77
+TUR,Turkey,2022,1.63
+TUR,Turkey,2023,1.63
+TUV,Tuvalu,1800,5.42
+TUV,Tuvalu,1950,5.42
+TUV,Tuvalu,1955,5.36
+TUV,Tuvalu,1961,5.09
+TUV,Tuvalu,1966,4.64
+TUV,Tuvalu,1972,3.81
+TUV,Tuvalu,1975,3.58
+TUV,Tuvalu,1976,3.55
+TUV,Tuvalu,1978,3.59
+TUV,Tuvalu,1982,3.88
+TUV,Tuvalu,1985,3.97
+TUV,Tuvalu,1987,3.94
+TUV,Tuvalu,1990,3.75
+TUV,Tuvalu,1993,3.92
+TUV,Tuvalu,1998,3.95
+TUV,Tuvalu,1999,3.92
+TUV,Tuvalu,2003,3.58
+TUV,Tuvalu,2006,3.53
+TUV,Tuvalu,2008,3.42
+TUV,Tuvalu,2012,3.47
+TUV,Tuvalu,2014,3.33
+TUV,Tuvalu,2016,3.3
+TUV,Tuvalu,2019,3.33
+TUV,Tuvalu,2023,3.21
+TWN,Taiwan,1800,5.83
+TWN,Taiwan,1875,5.83
+TWN,Taiwan,1905,5.6
+TWN,Taiwan,1906,5.6
+TWN,Taiwan,1907,5.67
+TWN,Taiwan,1908,5.54
+TWN,Taiwan,1909,5.83
+TWN,Taiwan,1910,5.99
+TWN,Taiwan,1911,6.06
+TWN,Taiwan,1913,5.92
+TWN,Taiwan,1914,6.0
+TWN,Taiwan,1915,5.8
+TWN,Taiwan,1916,5.41
+TWN,Taiwan,1917,5.93
+TWN,Taiwan,1919,5.58
+TWN,Taiwan,1920,5.73
+TWN,Taiwan,1921,6.21
+TWN,Taiwan,1922,6.06
+TWN,Taiwan,1923,5.67
+TWN,Taiwan,1924,6.0
+TWN,Taiwan,1925,5.92
+TWN,Taiwan,1926,6.34
+TWN,Taiwan,1927,6.26
+TWN,Taiwan,1929,6.38
+TWN,Taiwan,1931,6.65
+TWN,Taiwan,1932,6.39
+TWN,Taiwan,1935,6.53
+TWN,Taiwan,1936,6.34
+TWN,Taiwan,1937,6.53
+TWN,Taiwan,1938,6.29
+TWN,Taiwan,1939,6.38
+TWN,Taiwan,1940,6.28
+TWN,Taiwan,1941,6.01
+TWN,Taiwan,1942,5.9
+TWN,Taiwan,1947,5.63
+TWN,Taiwan,1950,6.39
+TWN,Taiwan,1952,6.55
+TWN,Taiwan,1954,6.58
+TWN,Taiwan,1956,6.5
+TWN,Taiwan,1960,5.78
+TWN,Taiwan,1963,5.37
+TWN,Taiwan,1965,4.99
+TWN,Taiwan,1967,4.54
+TWN,Taiwan,1970,3.98
+TWN,Taiwan,1972,3.44
+TWN,Taiwan,1974,3.09
+TWN,Taiwan,1975,2.97
+TWN,Taiwan,1976,3.0
+TWN,Taiwan,1977,2.74
+TWN,Taiwan,1979,2.65
+TWN,Taiwan,1981,2.45
+TWN,Taiwan,1984,2.05
+TWN,Taiwan,1986,1.72
+TWN,Taiwan,1987,1.72
+TWN,Taiwan,1988,1.8
+TWN,Taiwan,1989,1.74
+TWN,Taiwan,1990,1.79
+TWN,Taiwan,1992,1.74
+TWN,Taiwan,1996,1.78
+TWN,Taiwan,1997,1.74
+TWN,Taiwan,1998,1.54
+TWN,Taiwan,1999,1.53
+TWN,Taiwan,2005,1.13
+TWN,Taiwan,2008,1.06
+TWN,Taiwan,2010,0.92
+TWN,Taiwan,2012,1.19
+TWN,Taiwan,2013,1.13
+TWN,Taiwan,2015,1.19
+TWN,Taiwan,2021,0.98
+TWN,Taiwan,2022,0.87
+TWN,Taiwan,2023,0.87
+TZA,Tanzania,1800,6.74
+TZA,Tanzania,1928,6.74
+TZA,Tanzania,1951,6.44
+TZA,Tanzania,1955,6.48
+TZA,Tanzania,1962,6.64
+TZA,Tanzania,1965,6.74
+TZA,Tanzania,1970,7.0
+TZA,Tanzania,1973,7.06
+TZA,Tanzania,1974,7.12
+TZA,Tanzania,1979,7.04
+TZA,Tanzania,1983,6.81
+TZA,Tanzania,1986,6.49
+TZA,Tanzania,1988,6.38
+TZA,Tanzania,1995,5.82
+TZA,Tanzania,1998,5.81
+TZA,Tanzania,2002,5.57
+TZA,Tanzania,2005,5.58
+TZA,Tanzania,2008,5.32
+TZA,Tanzania,2010,5.23
+TZA,Tanzania,2011,5.14
+TZA,Tanzania,2013,5.16
+TZA,Tanzania,2015,5.03
+TZA,Tanzania,2017,4.99
+TZA,Tanzania,2023,4.61
+UGA,Uganda,1800,6.89
+UGA,Uganda,1930,6.89
+UGA,Uganda,1952,6.77
+UGA,Uganda,1957,6.84
+UGA,Uganda,1968,7.13
+UGA,Uganda,1972,7.19
+UGA,Uganda,1975,7.2
+UGA,Uganda,1982,7.11
+UGA,Uganda,1984,7.02
+UGA,Uganda,1987,7.12
+UGA,Uganda,1992,6.91
+UGA,Uganda,1999,6.83
+UGA,Uganda,2002,6.74
+UGA,Uganda,2004,6.61
+UGA,Uganda,2010,6.02
+UGA,Uganda,2016,5.11
+UGA,Uganda,2023,4.28
+UKR,Ukraine,1800,7.5
+UKR,Ukraine,1880,7.5
+UKR,Ukraine,1897,6.89
+UKR,Ukraine,1926,4.98
+UKR,Ukraine,1940,3.05
+UKR,Ukraine,1950,2.58
+UKR,Ukraine,1953,2.57
+UKR,Ukraine,1960,2.32
+UKR,Ukraine,1965,1.95
+UKR,Ukraine,1966,2.03
+UKR,Ukraine,1969,2.01
+UKR,Ukraine,1970,2.08
+UKR,Ukraine,1972,2.13
+UKR,Ukraine,1973,2.04
+UKR,Ukraine,1976,2.04
+UKR,Ukraine,1977,1.98
+UKR,Ukraine,1981,1.92
+UKR,Ukraine,1982,1.95
+UKR,Ukraine,1983,2.1
+UKR,Ukraine,1985,2.03
+UKR,Ukraine,1986,2.12
+UKR,Ukraine,1988,2.04
+UKR,Ukraine,1994,1.47
+UKR,Ukraine,1999,1.13
+UKR,Ukraine,2001,1.09
+UKR,Ukraine,2004,1.22
+UKR,Ukraine,2005,1.22
+UKR,Ukraine,2008,1.44
+UKR,Ukraine,2011,1.46
+UKR,Ukraine,2012,1.53
+UKR,Ukraine,2013,1.52
+UKR,Ukraine,2015,1.39
+UKR,Ukraine,2016,1.39
+UKR,Ukraine,2018,1.23
+UKR,Ukraine,2020,1.21
+UKR,Ukraine,2021,1.15
+UKR,Ukraine,2022,0.9
+UKR,Ukraine,2023,0.98
+URY,Uruguay,1800,5.97
+URY,Uruguay,1849,5.8
+URY,Uruguay,1882,5.76
+URY,Uruguay,1883,5.71
+URY,Uruguay,1884,5.21
+URY,Uruguay,1885,5.45
+URY,Uruguay,1887,5.64
+URY,Uruguay,1888,5.63
+URY,Uruguay,1889,5.57
+URY,Uruguay,1890,5.45
+URY,Uruguay,1891,5.44
+URY,Uruguay,1892,5.31
+URY,Uruguay,1893,5.04
+URY,Uruguay,1894,5.11
+URY,Uruguay,1895,5.25
+URY,Uruguay,1896,5.07
+URY,Uruguay,1897,4.3
+URY,Uruguay,1898,4.5
+URY,Uruguay,1899,4.6
+URY,Uruguay,1902,4.31
+URY,Uruguay,1907,4.45
+URY,Uruguay,1912,4.34
+URY,Uruguay,1917,3.74
+URY,Uruguay,1922,3.48
+URY,Uruguay,1927,3.34
+URY,Uruguay,1937,2.68
+URY,Uruguay,1950,2.69
+URY,Uruguay,1963,2.88
+URY,Uruguay,1968,2.77
+URY,Uruguay,1971,2.77
+URY,Uruguay,1972,2.78
+URY,Uruguay,1975,3.02
+URY,Uruguay,1976,3.01
+URY,Uruguay,1978,2.83
+URY,Uruguay,1980,2.59
+URY,Uruguay,1981,2.53
+URY,Uruguay,1984,2.47
+URY,Uruguay,1989,2.5
+URY,Uruguay,1993,2.41
+URY,Uruguay,1994,2.43
+URY,Uruguay,2001,2.16
+URY,Uruguay,2008,2.03
+URY,Uruguay,2011,1.99
+URY,Uruguay,2015,2.04
+URY,Uruguay,2016,1.97
+URY,Uruguay,2019,1.57
+URY,Uruguay,2021,1.45
+URY,Uruguay,2023,1.41
+USA,United States,1800,7.03
+USA,United States,1840,6.18
+USA,United States,1860,5.28
+USA,United States,1880,4.75
+USA,United States,1900,3.85
+USA,United States,1903,3.83
+USA,United States,1909,3.58
+USA,United States,1912,3.56
+USA,United States,1913,3.45
+USA,United States,1914,3.57
+USA,United States,1916,3.47
+USA,United States,1917,3.33
+USA,United States,1918,3.31
+USA,United States,1919,3.07
+USA,United States,1920,3.26
+USA,United States,1921,3.33
+USA,United States,1922,3.11
+USA,United States,1924,3.12
+USA,United States,1927,2.82
+USA,United States,1929,2.53
+USA,United States,1930,2.53
+USA,United States,1932,2.32
+USA,United States,1933,2.02
+USA,United States,1934,2.08
+USA,United States,1936,2.02
+USA,United States,1938,2.11
+USA,United States,1939,2.06
+USA,United States,1941,2.24
+USA,United States,1942,2.48
+USA,United States,1943,2.59
+USA,United States,1944,2.46
+USA,United States,1945,2.4
+USA,United States,1946,2.86
+USA,United States,1947,3.19
+USA,United States,1948,3.04
+USA,United States,1950,3.05
+USA,United States,1952,3.3
+USA,United States,1957,3.71
+USA,United States,1959,3.73
+USA,United States,1961,3.68
+USA,United States,1964,3.25
+USA,United States,1966,2.76
+USA,United States,1967,2.6
+USA,United States,1968,2.51
+USA,United States,1970,2.52
+USA,United States,1972,2.06
+USA,United States,1973,1.92
+USA,United States,1975,1.82
+USA,United States,1976,1.79
+USA,United States,1980,1.86
+USA,United States,1986,1.85
+USA,United States,1990,2.07
+USA,United States,1997,1.96
+USA,United States,2000,2.03
+USA,United States,2002,2.0
+USA,United States,2005,2.04
+USA,United States,2007,2.1
+USA,United States,2011,1.88
+USA,United States,2015,1.83
+USA,United States,2020,1.62
+USA,United States,2022,1.67
+USA,United States,2023,1.62
+UZB,Uzbekistan,1800,5.71
+UZB,Uzbekistan,1930,5.71
+UZB,Uzbekistan,1950,5.44
+UZB,Uzbekistan,1951,5.46
+UZB,Uzbekistan,1957,6.1
+UZB,Uzbekistan,1958,6.24
+UZB,Uzbekistan,1960,6.64
+UZB,Uzbekistan,1962,6.86
+UZB,Uzbekistan,1963,6.8
+UZB,Uzbekistan,1965,6.8
+UZB,Uzbekistan,1967,6.57
+UZB,Uzbekistan,1968,6.4
+UZB,Uzbekistan,1972,6.25
+UZB,Uzbekistan,1973,6.16
+UZB,Uzbekistan,1975,5.92
+UZB,Uzbekistan,1976,5.75
+UZB,Uzbekistan,1978,5.28
+UZB,Uzbekistan,1981,4.91
+UZB,Uzbekistan,1983,4.71
+UZB,Uzbekistan,1984,4.73
+UZB,Uzbekistan,1986,4.68
+UZB,Uzbekistan,1987,4.53
+UZB,Uzbekistan,1988,4.26
+UZB,Uzbekistan,1989,4.1
+UZB,Uzbekistan,1991,4.19
+UZB,Uzbekistan,1992,4.06
+UZB,Uzbekistan,1994,3.66
+UZB,Uzbekistan,1995,3.57
+UZB,Uzbekistan,1999,2.83
+UZB,Uzbekistan,2001,2.61
+UZB,Uzbekistan,2005,2.44
+UZB,Uzbekistan,2006,2.46
+UZB,Uzbekistan,2008,2.64
+UZB,Uzbekistan,2011,2.35
+UZB,Uzbekistan,2012,2.34
+UZB,Uzbekistan,2014,2.55
+UZB,Uzbekistan,2017,2.57
+UZB,Uzbekistan,2019,2.87
+UZB,Uzbekistan,2021,3.27
+UZB,Uzbekistan,2023,3.5
+VCT,Saint Vincent and the Grenadines,1800,6.54
+VCT,Saint Vincent and the Grenadines,1925,6.54
+VCT,Saint Vincent and the Grenadines,1952,7.32
+VCT,Saint Vincent and the Grenadines,1955,7.37
+VCT,Saint Vincent and the Grenadines,1958,7.31
+VCT,Saint Vincent and the Grenadines,1960,7.24
+VCT,Saint Vincent and the Grenadines,1961,7.16
+VCT,Saint Vincent and the Grenadines,1967,6.53
+VCT,Saint Vincent and the Grenadines,1970,6.12
+VCT,Saint Vincent and the Grenadines,1973,5.59
+VCT,Saint Vincent and the Grenadines,1978,4.55
+VCT,Saint Vincent and the Grenadines,1979,4.29
+VCT,Saint Vincent and the Grenadines,1980,3.92
+VCT,Saint Vincent and the Grenadines,1982,3.74
+VCT,Saint Vincent and the Grenadines,1983,3.56
+VCT,Saint Vincent and the Grenadines,1984,3.28
+VCT,Saint Vincent and the Grenadines,1985,3.08
+VCT,Saint Vincent and the Grenadines,1986,2.92
+VCT,Saint Vincent and the Grenadines,1987,2.82
+VCT,Saint Vincent and the Grenadines,1989,2.73
+VCT,Saint Vincent and the Grenadines,1993,2.74
+VCT,Saint Vincent and the Grenadines,1998,2.35
+VCT,Saint Vincent and the Grenadines,2001,2.3
+VCT,Saint Vincent and the Grenadines,2003,2.14
+VCT,Saint Vincent and the Grenadines,2006,2.03
+VCT,Saint Vincent and the Grenadines,2009,2.17
+VCT,Saint Vincent and the Grenadines,2011,2.08
+VCT,Saint Vincent and the Grenadines,2015,2.13
+VCT,Saint Vincent and the Grenadines,2017,1.94
+VCT,Saint Vincent and the Grenadines,2023,1.78
+VEN,Venezuela,1800,5.63
+VEN,Venezuela,1887,5.95
+VEN,Venezuela,1892,6.1
+VEN,Venezuela,1897,5.78
+VEN,Venezuela,1902,5.6
+VEN,Venezuela,1907,5.84
+VEN,Venezuela,1912,5.96
+VEN,Venezuela,1917,5.55
+VEN,Venezuela,1922,5.52
+VEN,Venezuela,1927,5.78
+VEN,Venezuela,1932,5.35
+VEN,Venezuela,1937,5.4
+VEN,Venezuela,1942,5.59
+VEN,Venezuela,1947,5.88
+VEN,Venezuela,1950,6.59
+VEN,Venezuela,1953,6.53
+VEN,Venezuela,1958,6.56
+VEN,Venezuela,1962,6.31
+VEN,Venezuela,1965,6.03
+VEN,Venezuela,1973,4.91
+VEN,Venezuela,1981,4.1
+VEN,Venezuela,1995,3.08
+VEN,Venezuela,2000,2.79
+VEN,Venezuela,2006,2.6
+VEN,Venezuela,2009,2.42
+VEN,Venezuela,2012,2.38
+VEN,Venezuela,2018,2.15
+VEN,Venezuela,2023,2.08
+VNM,Vietnam,1800,4.7
+VNM,Vietnam,1900,4.7
+VNM,Vietnam,1913,4.15
+VNM,Vietnam,1914,4.15
+VNM,Vietnam,1915,4.42
+VNM,Vietnam,1916,4.42
+VNM,Vietnam,1917,4.69
+VNM,Vietnam,1918,4.69
+VNM,Vietnam,1919,4.29
+VNM,Vietnam,1920,4.15
+VNM,Vietnam,1921,4.29
+VNM,Vietnam,1922,4.69
+VNM,Vietnam,1923,4.49
+VNM,Vietnam,1924,4.76
+VNM,Vietnam,1928,4.66
+VNM,Vietnam,1929,4.78
+VNM,Vietnam,1930,5.03
+VNM,Vietnam,1931,4.69
+VNM,Vietnam,1933,4.74
+VNM,Vietnam,1934,5.2
+VNM,Vietnam,1935,4.94
+VNM,Vietnam,1937,5.07
+VNM,Vietnam,1950,5.06
+VNM,Vietnam,1951,4.86
+VNM,Vietnam,1952,5.4
+VNM,Vietnam,1953,5.38
+VNM,Vietnam,1954,5.76
+VNM,Vietnam,1955,5.66
+VNM,Vietnam,1956,5.75
+VNM,Vietnam,1957,6.14
+VNM,Vietnam,1960,6.29
+VNM,Vietnam,1961,5.68
+VNM,Vietnam,1962,6.29
+VNM,Vietnam,1963,6.4
+VNM,Vietnam,1965,6.2
+VNM,Vietnam,1966,6.02
+VNM,Vietnam,1967,5.93
+VNM,Vietnam,1968,6.05
+VNM,Vietnam,1970,6.02
+VNM,Vietnam,1973,6.11
+VNM,Vietnam,1974,5.78
+VNM,Vietnam,1979,4.94
+VNM,Vietnam,1981,4.67
+VNM,Vietnam,1984,4.41
+VNM,Vietnam,1985,4.21
+VNM,Vietnam,1987,3.72
+VNM,Vietnam,1988,3.62
+VNM,Vietnam,1989,3.64
+VNM,Vietnam,1991,3.52
+VNM,Vietnam,1993,3.17
+VNM,Vietnam,1997,2.27
+VNM,Vietnam,1998,2.1
+VNM,Vietnam,1999,2.0
+VNM,Vietnam,2003,2.0
+VNM,Vietnam,2006,1.87
+VNM,Vietnam,2013,1.98
+VNM,Vietnam,2014,2.09
+VNM,Vietnam,2015,2.1
+VNM,Vietnam,2016,2.0
+VNM,Vietnam,2017,1.99
+VNM,Vietnam,2018,1.88
+VNM,Vietnam,2020,1.96
+VNM,Vietnam,2023,1.91
+VUT,Vanuatu,1800,6.6
+VUT,Vanuatu,1925,6.6
+VUT,Vanuatu,1930,6.82
+VUT,Vanuatu,1950,7.36
+VUT,Vanuatu,1956,7.15
+VUT,Vanuatu,1965,6.55
+VUT,Vanuatu,1967,6.51
+VUT,Vanuatu,1972,6.23
+VUT,Vanuatu,1977,5.81
+VUT,Vanuatu,1981,5.65
+VUT,Vanuatu,1989,5.21
+VUT,Vanuatu,1992,5.09
+VUT,Vanuatu,1997,4.66
+VUT,Vanuatu,2001,4.5
+VUT,Vanuatu,2005,4.13
+VUT,Vanuatu,2006,4.1
+VUT,Vanuatu,2009,4.16
+VUT,Vanuatu,2013,4.04
+VUT,Vanuatu,2023,3.6
+WSM,Samoa,1800,6.98
+WSM,Samoa,1925,6.98
+WSM,Samoa,1950,7.6
+WSM,Samoa,1959,7.75
+WSM,Samoa,1962,7.73
+WSM,Samoa,1965,7.64
+WSM,Samoa,1968,7.49
+WSM,Samoa,1970,7.34
+WSM,Samoa,1980,5.86
+WSM,Samoa,1981,5.75
+WSM,Samoa,1986,5.42
+WSM,Samoa,1991,4.91
+WSM,Samoa,1997,4.7
+WSM,Samoa,2000,4.52
+WSM,Samoa,2005,4.32
+WSM,Samoa,2006,4.32
+WSM,Samoa,2011,4.56
+WSM,Samoa,2012,4.55
+WSM,Samoa,2019,4.06
+WSM,Samoa,2023,3.83
+YEM,Yemen,1800,6.88
+YEM,Yemen,1925,6.88
+YEM,Yemen,1930,6.96
+YEM,Yemen,1950,7.62
+YEM,Yemen,1962,7.87
+YEM,Yemen,1969,8.2
+YEM,Yemen,1973,8.29
+YEM,Yemen,1978,8.5
+YEM,Yemen,1979,8.67
+YEM,Yemen,1983,8.83
+YEM,Yemen,1986,8.86
+YEM,Yemen,1988,8.79
+YEM,Yemen,1990,8.61
+YEM,Yemen,1991,8.46
+YEM,Yemen,1993,8.05
+YEM,Yemen,1995,7.53
+YEM,Yemen,1996,7.0
+YEM,Yemen,2002,5.97
+YEM,Yemen,2009,5.0
+YEM,Yemen,2011,4.63
+YEM,Yemen,2023,4.59
+ZAF,South Africa,1800,6.47
+ZAF,South Africa,1926,6.47
+ZAF,South Africa,1950,6.19
+ZAF,South Africa,1958,6.16
+ZAF,South Africa,1962,6.06
+ZAF,South Africa,1965,5.89
+ZAF,South Africa,1966,5.9
+ZAF,South Africa,1967,5.85
+ZAF,South Africa,1973,5.41
+ZAF,South Africa,1978,4.85
+ZAF,South Africa,1982,4.7
+ZAF,South Africa,1987,4.35
+ZAF,South Africa,1989,3.98
+ZAF,South Africa,1990,3.72
+ZAF,South Africa,1995,3.17
+ZAF,South Africa,1996,2.99
+ZAF,South Africa,1997,2.73
+ZAF,South Africa,1999,2.56
+ZAF,South Africa,2000,2.41
+ZAF,South Africa,2002,2.32
+ZAF,South Africa,2005,2.51
+ZAF,South Africa,2007,2.55
+ZAF,South Africa,2008,2.68
+ZAF,South Africa,2009,2.5
+ZAF,South Africa,2010,2.45
+ZAF,South Africa,2014,2.42
+ZAF,South Africa,2016,2.26
+ZAF,South Africa,2023,2.22
+ZMB,Zambia,1800,6.71
+ZMB,Zambia,1951,6.74
+ZMB,Zambia,1956,6.82
+ZMB,Zambia,1965,7.14
+ZMB,Zambia,1970,7.22
+ZMB,Zambia,1975,7.42
+ZMB,Zambia,1977,7.35
+ZMB,Zambia,1981,7.07
+ZMB,Zambia,1986,6.87
+ZMB,Zambia,1990,6.57
+ZMB,Zambia,1992,6.35
+ZMB,Zambia,1998,6.07
+ZMB,Zambia,2003,5.71
+ZMB,Zambia,2006,5.68
+ZMB,Zambia,2011,5.26
+ZMB,Zambia,2017,4.57
+ZMB,Zambia,2023,4.1
+ZWE,Zimbabwe,1800,6.75
+ZWE,Zimbabwe,1930,6.75
+ZWE,Zimbabwe,1950,6.9
+ZWE,Zimbabwe,1962,7.24
+ZWE,Zimbabwe,1965,7.25
+ZWE,Zimbabwe,1968,7.13
+ZWE,Zimbabwe,1971,6.94
+ZWE,Zimbabwe,1973,6.94
+ZWE,Zimbabwe,1981,6.45
+ZWE,Zimbabwe,1983,6.2
+ZWE,Zimbabwe,1985,5.87
+ZWE,Zimbabwe,1990,4.88
+ZWE,Zimbabwe,1993,4.39
+ZWE,Zimbabwe,1995,4.15
+ZWE,Zimbabwe,2001,3.98
+ZWE,Zimbabwe,2006,3.64
+ZWE,Zimbabwe,2007,3.68
+ZWE,Zimbabwe,2008,3.78
+ZWE,Zimbabwe,2009,3.95
+ZWE,Zimbabwe,2011,4.13
+ZWE,Zimbabwe,2013,4.11
+ZWE,Zimbabwe,2015,3.91
+ZWE,Zimbabwe,2017,3.77
+ZWE,Zimbabwe,2022,3.77
+ZWE,Zimbabwe,2023,3.72

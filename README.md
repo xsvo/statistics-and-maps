@@ -32,6 +32,8 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
 13. [Nobel Prizes by gender and sexuality](#13-nobel-prizes-and-stem-by-gender-and-sexuality)
 14. [Interactive trade map](#14-who-makes-what-the-world-needs)
 
+**Also here, without charts:** [data by country and year](world-data/README.md) on prisons, births, disease, legal ages, surveys, democracy, trade and conflict.
+
 ---
 
 ## 1. Muslim population share and conflict

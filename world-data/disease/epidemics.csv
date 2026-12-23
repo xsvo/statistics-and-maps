@@ -1,0 +1,151 @@
+disease,name,first_year,last_year,countries,deaths,deaths_low,deaths_high,deaths_per_100_births,source,url
+"Epidemic, germ unknown",Plague of Athens,-430,-426,GRC,87500,75000,100000,13.915,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Smallpox,"Antonine Plague, probably smallpox",165,180,ITA FRA ESP PRT GBR BEL CHE AUT SVN HRV BIH SRB MKD ALB GRC BGR ROU TUR SYR LBN ISR PSE JOR EGY LBY TUN DZA MAR CYP HUN,4806948,961390,15862927,8.064,Wikipedia,https://en.wikipedia.org/wiki/Antonine_Plague
+"Epidemic, germ unknown",Plague of Cyprian,249,262,ITA FRA ESP PRT GBR BEL CHE AUT SVN HRV BIH SRB MKD ALB GRC BGR ROU TUR SYR LBN ISR PSE JOR EGY LBY TUN DZA MAR CYP HUN,310000,310000,310000,0.602,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),"Plague of Justinian, first wave",541,549,TUR GRC EGY SYR LBN ISR PSE JOR CYP BGR MKD ALB IRQ,3910510,782102,6256816,39.393,Wikipedia,https://en.wikipedia.org/wiki/Plague_of_Justinian
+"Epidemic, germ unknown",Dysentery epidemic in Gaul,580,580,FRA,450000,450000,450000,141.349,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Smallpox,Japanese smallpox epidemic,735,737,JPN,1455000,1212500,1697500,147.32,Wikipedia,https://en.wikipedia.org/wiki/735%E2%80%93737_Japanese_smallpox_epidemic
+Plague (bubonic and pneumonic),Black Death,1347,1349,ITA,5194537,4155630,6233445,278.986,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1347,1349,FRA,6757550,5406040,8109060,278.783,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1348,1350,ESP AND,3270800,2354976,3924960,278.63,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1348,1349,PRT,277999,198571,347499,233.713,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1348,1350,GBR IRL,4178400,3038836,4558254,306.939,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1349,1350,NOR,181200,151000,196300,501.661,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1349,1351,DNK SWE,510191,318869,765287,223.742,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1349,1351,NLD BEL LUX,517288,369492,646610,156.147,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1348,1351,DEU AUT CHE CZE SVK HUN,3929520,2806800,8420400,117.193,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1349,1351,POL,525000,0,1225000,83.333,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1351,1353,RUS UKR BLR LTU LVA EST,2147905,0,5154973,138.887,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1347,1349,GRC TUR CYP BGR,2835525,2148125,4296250,183.815,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1348,1349,ALB HRV BIH SRB MNE MKD SVN ROU,1676091,1015812,3047437,275.053,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1347,1349,EGY,1757800,1450185,2197250,222.551,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1348,1349,SYR LBN ISR PSE JOR,706569,535279,813625,275.288,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1348,1349,TUN DZA MAR LBY,1565190,948600,2371500,275.152,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Black Death,1347,1349,IRQ IRN,1523775,923500,2308750,183.234,Wikipedia,https://en.wikipedia.org/wiki/Consequences_of_the_Black_Death
+Plague (bubonic and pneumonic),Fall in China’s people; whether plague caused it is disputed,1340,1370,CHN,11472342,0,25239151,8.205,Wikipedia,https://en.wikipedia.org/wiki/Black_Death
+Smallpox,Smallpox in Mexico,1520,1521,MEX,6500000,5000000,8000000,275.643,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Smallpox,Smallpox in the Inca Empire,1524,1528,PER ECU BOL,200000,200000,200000,14.047,Wikipedia,https://en.wikipedia.org/wiki/History_of_smallpox
+"Epidemic, germ unknown","Cocoliztli, possibly paratyphoid",1545,1548,MEX,10000000,5000000,15000000,307.473,Wikipedia,https://en.wikipedia.org/wiki/Cocoliztli_epidemics
+"Epidemic, germ unknown",Second cocoliztli epidemic,1576,1580,MEX,2250000,2000000,2500000,121.728,Wikipedia,https://en.wikipedia.org/wiki/Cocoliztli_epidemics
+Smallpox,Smallpox in Chile,1561,1562,CHL,135000,120000,150000,187.5,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Plague in Spain,1596,1602,ESP,650000,600000,700000,18.273,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Plague in Algiers,1620,1621,DZA,40000,30000,50000,15.522,Wikipedia,https://en.wikipedia.org/wiki/Black_Death
+Plague (bubonic and pneumonic),Plague in France,1628,1632,FRA,750000,750000,750000,12.875,Wikipedia,https://en.wikipedia.org/wiki/Black_Death
+Plague (bubonic and pneumonic),Italian plague,1629,1631,ITA,1000000,1000000,1000000,41.647,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Plague in late Ming China,1633,1644,CHN,200000,200000,200000,0.282,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Great Plague of Seville,1647,1652,ESP,500000,500000,500000,16.844,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Plague in Russia,1654,1655,RUS,700000,700000,700000,57.982,Wikipedia,https://en.wikipedia.org/wiki/Second_plague_pandemic
+Plague (bubonic and pneumonic),Plague of Naples,1656,1658,ITA,1250000,1250000,1250000,52.452,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Great Plague of London,1665,1666,GBR,100000,100000,100000,27.071,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Great Plague of Vienna,1679,1679,AUT,76000,76000,76000,62.908,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Plague in Prague,1681,1681,CZE,83000,83000,83000,45.022,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Great Northern War plague,1710,1712,SWE,100000,100000,100000,67.761,Wikipedia,https://en.wikipedia.org/wiki/Second_plague_pandemic
+Plague (bubonic and pneumonic),Great Northern War plague in Prussia,1709,1711,POL LTU,300000,300000,300000,29.015,Wikipedia,https://en.wikipedia.org/wiki/Second_plague_pandemic
+Plague (bubonic and pneumonic),Great Plague of Marseille,1720,1722,FRA,100000,100000,100000,2.71,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Plague in the Balkans,1738,1738,ROU BGR SRB HUN HRV BIH MKD,50000,50000,50000,8.967,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Russian plague,1770,1772,RUS,100000,50000,100000,2.555,Wikipedia,https://en.wikipedia.org/wiki/Second_plague_pandemic
+Plague (bubonic and pneumonic),Persian Plague,1772,1773,IRN,2000000,2000000,2000000,352.585,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Smallpox,Smallpox in New South Wales,1789,1790,AUS,150000,125251,175351,514.615,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Yellow fever,Yellow fever in Spain,1800,1803,ESP,60000,60000,60000,2.895,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Typhus,"Typhus during Napoleon’s invasion, mostly French soldiers",1812,1812,RUS,300000,300000,300000,21.857,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Ottoman plague,1812,1819,TUR,300000,300000,300000,8.622,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Caragea’s plague,1813,1813,ROU,60000,60000,60000,22.646,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Typhus,Typhus in Ireland,1817,1819,IRL,65000,65000,65000,17.219,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Cholera,Cholera in Korea,1821,1821,KOR PRK,100000,100000,100000,16.953,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,First three cholera pandemics in India,1817,1860,IND PAK BGD,15000000,15000000,15000000,3.163,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Next three cholera pandemics in India,1865,1917,IND PAK BGD,23000000,23000000,23000000,3.115,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Malaria,Malaria in the Pacific Northwest,1829,1833,USA,150000,150000,150000,5.0,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Cholera,Second cholera pandemic,1831,1831,HUN,100000,100000,100000,53.121,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Second cholera pandemic,1831,1831,EGY,130000,130000,130000,71.376,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Second cholera pandemic,1832,1832,GBR,55000,55000,55000,6.27,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Second cholera pandemic,1832,1832,FRA,100000,100000,100000,10.512,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Second and third cholera pandemics,1832,1849,USA,150000,150000,150000,0.93,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Third cholera pandemic,1846,1860,RUS,1000000,1000000,1000000,3.113,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,"Third cholera pandemic, together with famine",1849,1849,VNM KHM,694500,589000,800000,208.994,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Third cholera pandemic,1854,1855,ESP,236000,236000,236000,22.016,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Cholera in Tokyo,1858,1860,JPN,150000,100000,200000,3.775,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Typhoid and paratyphoid,Typhoid in the American Civil War,1861,1865,USA,80000,80000,80000,1.062,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Cholera,Fourth cholera pandemic,1866,1866,DEU,115000,115000,115000,8.001,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Fourth cholera pandemic,1866,1866,BEL,30000,30000,30000,18.548,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Fourth cholera pandemic,1866,1866,RUS,90000,90000,90000,3.749,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Fourth cholera pandemic,1867,1867,ITA,113000,113000,113000,10.533,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Fourth cholera pandemic,1867,1867,DZA,80000,80000,80000,59.27,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Cholera in Zanzibar,1869,1870,TZA,70000,70000,70000,16.36,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Cholera,Cholera along the Mississippi,1870,1879,USA,50000,50000,50000,0.284,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Smallpox,Smallpox in India,1868,1907,IND PAK BGD,4700000,4700000,4700000,0.856,Wikipedia,https://en.wikipedia.org/wiki/History_of_smallpox
+Plague (bubonic and pneumonic),Plague in Canton,1894,1894,CHN,80000,80000,80000,0.52,Wikipedia,https://en.wikipedia.org/wiki/Third_plague_pandemic
+Plague (bubonic and pneumonic),Third plague pandemic in India,1896,1929,IND PAK BGD,10000000,10000000,12000000,1.891,Wikipedia,https://en.wikipedia.org/wiki/Third_plague_pandemic
+Sleeping sickness,Sleeping sickness in the Congo Basin,1896,1906,COD COG,500000,500000,500000,11.461,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Sleeping sickness,Sleeping sickness in Uganda,1900,1920,UGA,250000,200000,300000,8.375,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Cholera,Sixth cholera pandemic in Russia,1900,1925,RUS,500000,500000,500000,0.557,Wikipedia,https://en.wikipedia.org/wiki/Cholera_outbreaks_and_pandemics
+Influenza,1889 flu pandemic,1889,1890,RUS,75000,60000,90000,1.311,Wikipedia,https://en.wikipedia.org/wiki/1889%E2%80%931890_pandemic
+Influenza,1889 flu pandemic,1889,1890,USA,13000,13000,13000,0.264,Wikipedia,https://en.wikipedia.org/wiki/1889%E2%80%931890_pandemic
+Malaria,Malaria in Ceylon,1906,1936,LKA,80000,80000,80000,1.23,Wikipedia,https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics
+Plague (bubonic and pneumonic),Manchurian plague,1910,1911,CHN,60000,45000,60000,0.181,Wikipedia,https://en.wikipedia.org/wiki/Third_plague_pandemic
+Typhus,Typhus in Serbia,1914,1915,SRB,150000,150000,150000,66.349,Wikipedia,https://en.wikipedia.org/wiki/Typhus
+Typhus,Typhus in the Russian Civil War,1918,1922,RUS,2500000,2000000,3000000,14.308,Wikipedia,https://en.wikipedia.org/wiki/Typhus
+Influenza,1918 flu pandemic,1918,1920,EGY,138600,138600,138600,8.085,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,KEN,150000,150000,150000,36.256,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,NGA,455000,455000,455000,17.228,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,ZAF,300000,300000,300000,36.543,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,GHA,94250,88500,100000,25.742,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,ARG,10200,10200,10200,1.073,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,BRA,180000,180000,300000,5.716,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,CAN,50000,50000,50000,6.719,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,CHL,35000,35000,35000,6.823,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,GTM,48600,48600,48600,21.902,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,MEX,300000,300000,300000,16.334,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,URY,2050,2050,2050,1.843,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,USA,675000,675000,675000,8.037,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,CHN,4000000,1000000,9500000,7.473,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,IDN,1500000,1500000,1500000,27.028,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,JPN,388000,388000,482000,6.89,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,PHL,93686,93686,93686,8.06,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,TWN,25394,25394,25394,5.998,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,LKA,91600,91600,91600,14.846,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,AUT,20458,20458,20458,5.281,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,DNK,12374,12374,12374,5.321,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,IRL,18367,18367,18367,9.899,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,GBR,230710,227650,250000,8.045,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,FIN,18000,18000,18000,7.915,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,FRA,240000,240000,400000,13.322,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,DEU,225330,225330,225330,8.302,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,HUN,100000,100000,100000,13.439,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,ISL,484,484,484,6.229,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,ITA,390000,390000,390000,14.953,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,NLD,48042,48042,48042,8.976,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,NOR,14676,14676,14676,7.549,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,PRT,59000,59000,59000,10.778,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,RUS,450000,450000,2700000,4.276,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,ESP,257082,257082,257082,14.226,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,SWE,34374,34374,34374,9.224,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,CHE,23277,23277,23277,10.337,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,AUS,14528,14528,14528,3.796,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,FJI,9000,9000,9000,46.848,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,WSM,8500,8500,8500,186.404,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,IND PAK BGD,18500000,12000000,18500000,39.542,Johnson and Mueller 2002,https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf
+Influenza,1918 flu pandemic,1918,1920,IRN,1666700,902400,2431000,150.956,Wikipedia,https://en.wikipedia.org/wiki/Spanish_flu
+Ebola,West African Ebola epidemic,2014,2015,GIN,2535,2535,2535,0.288,Wikipedia,https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic
+Ebola,West African Ebola epidemic,2014,2015,LBR,4809,4809,4809,1.499,Wikipedia,https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic
+Ebola,West African Ebola epidemic,2014,2015,SLE,3955,3955,3955,0.809,Wikipedia,https://en.wikipedia.org/wiki/Western_African_Ebola_epidemic
+Ebola,Ebola outbreak,1976,1976,COD,280,280,280,0.026,Wikipedia,https://en.wikipedia.org/wiki/Kivu_Ebola_epidemic
+Ebola,Ebola outbreak,1995,1995,COD,254,254,254,0.012,Wikipedia,https://en.wikipedia.org/wiki/Kivu_Ebola_epidemic
+Ebola,Ebola outbreak,2007,2007,COD,187,187,187,0.007,Wikipedia,https://en.wikipedia.org/wiki/Kivu_Ebola_epidemic
+Ebola,Ebola outbreak,2012,2012,COD,36,36,36,0.001,Wikipedia,https://en.wikipedia.org/wiki/Kivu_Ebola_epidemic
+Ebola,Ebola outbreak,2014,2014,COD,49,49,49,0.001,Wikipedia,https://en.wikipedia.org/wiki/Kivu_Ebola_epidemic
+Ebola,Ebola outbreaks,2018,2020,COD,2368,2368,2368,0.02,Wikipedia,https://en.wikipedia.org/wiki/Kivu_Ebola_epidemic
+Kuru,Kuru,1957,1957,PNG,203,203,203,0.239,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1958,1958,PNG,212,212,212,0.245,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1959,1959,PNG,220,220,220,0.25,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1960,1960,PNG,184,184,184,0.204,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1961,1961,PNG,170,170,170,0.185,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1987,1987,PNG,12,12,12,0.009,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1988,1988,PNG,8,8,8,0.006,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1989,1989,PNG,11,11,11,0.008,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1990,1990,PNG,9,9,9,0.006,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1991,1991,PNG,3,3,3,0.002,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1992,1992,PNG,7,7,7,0.005,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1993,1993,PNG,4,4,4,0.003,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1994,1994,PNG,5,5,5,0.003,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Kuru,Kuru,1995,1995,PNG,7,7,7,0.004,"Kuru surveillance, Papua New Guinea",https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804
+Creutzfeldt-Jakob disease,Cases found by surveillance,2006,2020,CHN,2662,2662,2662,0.001,Updated atlas of human prion diseases 2024,https://pmc.ncbi.nlm.nih.gov/articles/PMC11208307/

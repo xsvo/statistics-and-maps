@@ -19,6 +19,7 @@ Only current charts are in this repository. Replaced versions were left out so t
 - **Chart 13: the trans and non-binary bar was misleading.** It covered Canada only without saying clearly that it was not a world figure. It also drew the rate within each group as one 100% bar, which looked like the make-up of the workforce. The section is now headed "Canada and New Zealand only". Canada's actual workforce has its own bar (99.7% men and women who are not trans, 0.3% trans or non-binary, about 3,600 of 1,210,000), and rates are separate bars. New Zealand degree subjects were added, and "non-binary" is defined on the chart. The Canadian rates themselves are unchanged.
 - **Chart 13: printed labels could total 101%.** They were rounded to whole numbers. The data was right. Labels now have one decimal and total exactly 100.0% in every full bar.
 - **Chart 13: actual and adjusted numbers are now side by side.** The first version showed mostly adjusted figures. The actual counts for Canadian workers and US survey respondents are our own calculations. The US rates are now separate bars too. The columns and measure names in the data file changed. No Nobel count changed, apart from the correction above.
+- **Data added:** the [world-data](world-data/README.md) folder. It changes no chart.
 - **Figures released:** see [SOURCES.md](SOURCES.md#withheld-on-purpose).
 
 ## Found while preparing this repository, and not yet fixed

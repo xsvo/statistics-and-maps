@@ -8,6 +8,7 @@ Copyright (c) 2026 xsvo. Different parts of this repository have different terms
 | Charts 6, 7, 8, 9 and 12 (PNG and SVG files), which are built on V-Dem data | [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt), as V-Dem requires |
 | Scripts (`.py` and `.sh`) and the code of `trade-map/index.html` | [MIT](LICENSES/MIT.txt) |
 | Data files (`.csv`, `.json` and `.txt`), and source figures typed into scripts | The terms of each source, listed in [SOURCES.md](SOURCES.md). Files containing V-Dem data are under CC BY-SA 4.0. |
+| `world-data` files | The terms of each source, listed under [World data](SOURCES.md#world-data). Rows from Wikipedia and V-Dem are CC BY-SA 4.0. Some rows, such as child labor laws, may not be used commercially. |
 
 These licenses cover only what was made for this repository. They give no rights over the sources' own data, which stays under its owners' terms. Some of those terms limit commercial use or republishing, so check [SOURCES.md](SOURCES.md) before you extract figures from a chart or data file.
 

@@ -28,9 +28,61 @@ Single figures quoted from reports, such as Amnesty International's yearly count
 
 Pew Research Center bears no responsibility for the analyses or interpretations of its data presented here. None of the sources has reviewed or endorsed this project.
 
+## World data
+
+These sources are used in the [world-data](world-data/README.md) folder. "Via OWID" means the file came from [Our World in Data](https://ourworldindata.org/faqs), whose own work is CC BY 4.0 but whose sources keep their own terms.
+
+| Source | Files | Terms found | What is published here |
+|---|---|---|---|
+| [World Prison Brief](https://www.prisonstudies.org/about-us), Institute for Crime & Justice Policy Research, [via OWID](https://ourworldindata.org/grapher/prison-population-rate) | crime | Asks to be credited; no license stated | Rates and shares by country |
+| Hanson and Sigman 2021, State Capacity Dataset, [via OWID](https://ourworldindata.org/grapher/police-officers-per-1000-people) | crime | No license confirmed | One of its measures, police officers |
+| [UN World Population Prospects 2024](https://ourworldindata.org/grapher/crude-birth-rate), via OWID | births, disease | CC BY 3.0 IGO | Birth rates and births |
+| [Human Mortality Database](https://www.mortality.org/Data/UserAgreement), [via OWID](https://ourworldindata.org/grapher/long-run-birth-rate) | births | CC BY 4.0; prefers that people download the current data from it | Birth rates before 1950 |
+| Wrigley and Schofield; Mitchell; Office for National Statistics, [via OWID](https://ourworldindata.org/demographic-transition) | births | No license confirmed | England's birth rate, 1541 to 1921 |
+| [Gapminder](https://www.gapminder.org/data/documentation/gd008/) | births | Its [materials](https://www.gapminder.org/free-material/) are CC BY 4.0 | Older birth rates; children per woman, thinned |
+| [Population Reference Bureau](https://www.prb.org/articles/how-many-people-have-ever-lived-on-earth/) | births | Not checked | Eight assumed values |
+| [WHO Global Health Estimates 2023](https://www.who.int/data/global-health-estimates) | disease | [WHO terms](https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions): may be shared for public health purposes, with credit, never to promote a business or suggest WHO's support | Deaths rounded to three figures, and our rate per 100 births |
+| [WHO Mortality Database](https://platform.who.int/mortality/) | disease | WHO asks people to get the records from it | Our rate per 100 births only |
+| [WHO cholera reports](https://ourworldindata.org/grapher/number-of-reported-cholera-deaths), [UNAIDS](https://ourworldindata.org/grapher/deaths-from-aids-un), [CDC](https://ourworldindata.org/grapher/long-run-deaths-from-vaccine-preventable-diseases-in-the-united-states), [Edwardes 1902](https://ourworldindata.org/grapher/deaths-from-smallpox-per-1000-population), [Davenport 2007](https://ourworldindata.org/grapher/death-rate-tuberculosis-england-wales), all via OWID | disease | WHO terms for cholera; others not confirmed | Deaths rounded to three figures |
+| [WHO Global hepatitis report 2024](https://www.globalhep.org/sites/default/files/content/resources/files/2024-04/2024%20Global%20Hepatitis%20Report%20-%20WHO.pdf), [Rajasingham and others 2022](https://gaffi.org/wp-content/uploads/Rajasingham-Global-burden-of-HIV-associated-cryptococcal-infection-2020-Lancet-Infect-Dis-2022.pdf), [Denning 2024](https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(24)00103-8/fulltext) | disease | Figures quoted from papers | Our own split over countries |
+| [Johnson and Mueller 2002](https://www.soa.org/globalassets/assets/files/sections/johnson-mueller.pdf), [kuru surveillance](https://ojs.cdi.cdc.gov.au/index.php/cdi/article/view/1804), [prion atlas 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11208307/) | disease | Figures quoted from papers | Tolls by country |
+| Wikipedia: [epidemics](https://en.wikipedia.org/wiki/List_of_epidemics_and_pandemics), [famines](https://en.wikipedia.org/wiki/List_of_famines), [legal ages](https://en.wikipedia.org/wiki/Age_of_majority) and the page named in each row | disease, law, trade-and-industry | CC BY-SA 4.0 | Figures and dates taken from its lists |
+| [World Bank, Women, Business and the Law](https://ourworldindata.org/grapher/women-can-open-bank-account-same-as-men), via OWID | law | CC BY 4.0 | The years in which each answer changed |
+| [Lexical Index of Electoral Democracy](https://ourworldindata.org/grapher/universal-suffrage-women-lexical), via OWID | law | No license found; asks for a citation: Skaaning, Gerring and Bartusevičius (2015) | The years in which women's right to vote changed |
+| [EU Agency for Fundamental Rights](https://fra.europa.eu/en/terms-and-conditions), minimum ages 2017 | law | May be reproduced with credit | Ages by country |
+| [WORLD Policy Analysis Center](https://doi.org/10.5281/zenodo.14854279), child labor laws | law | **CC BY-NC 4.0, no commercial use** | Minimum age for full-time work |
+| [Law Library of Congress](https://www.loc.gov/item/2021687416/), national laws, YouthLaw and Simpson Western (New Zealand) | law | Facts about laws | Single ages, typed in by hand |
+| [Marik Roeder's survey](https://sukkers.de/survey/) | surveys | None stated | Totals only |
+| [Aella, Big Kink Survey](https://doi.org/10.5281/zenodo.18625249) | surveys | CC BY 4.0 | Totals only |
+| [Pornhub Insights](https://www.pornhub.com/insights/) | surveys | Not checked, because the site could not be opened | Single figures, as news reports gave them |
+| [Google Trends](https://support.google.com/trends/answer/4365538?hl=en) | surveys | May be reused with credit. Data source: Google Trends (https://www.google.com/trends) | Index values by country |
+| [International Sex Survey](https://doi.org/10.1111/add.16431), Bőthe and others 2024 | surveys | Figures quoted from a paper | One share and the number of answers per country |
+| BDSM surveys: [United States](https://doi.org/10.1371/journal.pone.0181198), [Belgium](https://doi.org/10.1016/j.jsxm.2017.07.003), Norway (University of Oslo 2020), [Finland](https://doi.org/10.1080/00224499.2021.2015745) | surveys | Figures quoted from papers | One or two shares per country |
+| [bdsaime.com](https://www.bdsaime.com/post/ranking-countries-and-professional-domination) | surveys | Not checked | Listings per person, worked out from its ranking |
+| [Ipsos LGBT+ Pride 2023](https://www.ipsos.com/en/pride-month-2023-9-percent-of-adults-identify-as-lgbt) | surveys | Its [legal page](https://www.ipsos.com/en-us/node/26226) allows polls to be quoted with credit, but not for commercial use | Shares by country |
+| [V-Dem](https://ourworldindata.org/grapher/electoral-democracy-index) | politics | CC BY-SA 4.0 | Two measures, 2015 to 2025 |
+| [World Bank](https://data.worldbank.org) | trade-and-industry | CC BY 4.0 | Trade, sectors, resource income, food production |
+| [CEPII BACI](https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html) | trade-and-industry | Etalab Open Licence 2.0 | Main exports |
+| [UCDP](https://ucdp.uu.se/downloads/) | conflict | CC BY 4.0 | Totals by conflict and year |
+
+Sources for `ethnic-groups-in-more-countries.csv` are linked in its rows.
+
+### Left out of world data
+
+| Left out | Why | Where to get it |
+|---|---|---|
+| Homicide, assault surveys and crimes recorded by police, from the UN Office on Drugs and Crime | The [UN's general website terms](https://www.unodc.org/unodc/en/legal.html) don't allow its material to be passed on, and the terms of its data portal could not be opened yet | [data.unodc.org](https://data.unodc.org/), [Our World in Data](https://ourworldindata.org/grapher/homicide-rate-unodc) |
+| Death counts from the WHO Mortality Database | WHO asks people to get the records from it. Our rates per 100 births are here | [WHO](https://platform.who.int/mortality/) |
+| Which countries recognize same-sex unions (155 rows) | [Equaldex's terms](https://www.equaldex.com/terms) don't allow copying or passing on | [Our World in Data](https://ourworldindata.org/grapher/marriage-same-sex-partners-equaldex) |
+| Any sexuality figure for under-18s, and the all-ages gender totals of the Roeder survey | Under-18s are not described here. The all-ages totals would show their answers by subtraction | Not available here |
+| Roeder answers by country and age range together, by country and gender, and any group under 10 people | Someone could be recognized, or worked out by comparing two rows | Not available here |
+| Names and descriptions of witnesses and other sources behind each UCDP conflict row | Some are private people. The main sources are in the chart 5 file | [UCDP](https://ucdp.uu.se/downloads/) |
+| Map borders | Copies of other people's maps | [CShapes 2.0](https://icr.ethz.ch/data/cshapes/), [Historical Basemaps](https://github.com/aourednik/historical-basemaps) |
+| Saved Wikipedia pages | Linked instead | The page named in each row |
+
 ## Withheld on purpose
 
-Only two sets of figures are still withheld, both from the Correlates of War project. Its terms say users agree "not to distribute the dataset to any third party without written permission", and to ask before any other posting of the data. Those terms are agreed to on download, so they apply even though a chart made from the data is a new work.
+For the charts, only two sets of figures are still withheld, both from the Correlates of War project. Its terms say users agree "not to distribute the dataset to any third party without written permission", and to ask before any other posting of the data. Those terms are agreed to on download, so they apply even though a chart made from the data is a new work.
 
 | File | Removed | Published instead | Where to get it |
 |---|---|---|---|

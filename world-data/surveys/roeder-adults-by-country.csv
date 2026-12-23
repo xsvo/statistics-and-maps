@@ -1,0 +1,24 @@
+code,country,answers_all_ages,adult_answers_rounded,adults_gay_pct,adults_bisexual_or_pansexual_pct,adults_straight_pct,adults_other_pct
+ARG,Argentina,860,470,67,31,under 10 people,under 10 people
+AUS,Australia,137,90,69,29,under 10 people,under 10 people
+AUT,Austria,173,140,64,31,under 10 people,under 10 people
+BRA,Brazil,242,180,72,25,under 10 people,under 10 people
+CAN,Canada,223,140,60,36,under 10 people,under 10 people
+CHL,Chile,619,350,68,31,under 10 people,under 10 people
+COL,Colombia,1249,750,71,27,under 10 people,under 10 people
+DEU,Germany,2740,2220,60,35,2,3
+ECU,Ecuador,212,110,65,32,under 10 people,under 10 people
+ESP,Spain,935,620,71,27,under 10 people,under 10 people
+FRA,France,200,160,72,25,under 10 people,under 10 people
+GBR,United Kingdom,357,220,73,27,under 10 people,under 10 people
+GTM,Guatemala,140,80,70,26,under 10 people,under 10 people
+ITA,Italy,149,120,75,22,under 10 people,under 10 people
+MEX,Mexico,3745,2230,67,30,2,1
+PER,Peru,678,360,52,43,3,under 10 people
+PHL,Philippines,142,90,58,39,under 10 people,under 10 people
+POL,Poland,152,100,76,23,under 10 people,under 10 people
+RUS,Russia,81,70,80,18,under 10 people,under 10 people
+USA,United States,1874,1220,68,29,1,3
+VEN,Venezuela,390,270,64,32,under 10 people,under 10 people
+,Not stated,871,410,54,40,under 10 people,5
+,Other countries,2139,1400,70,28,1,2
