@@ -32,6 +32,8 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
 13. [Nobel Prizes by gender and sexuality](#13-nobel-prizes-and-stem-by-gender-and-sexuality)
 14. [Interactive trade map](#14-who-makes-what-the-world-needs)
 
+**What is missing:** [everything left out, why, and where to get it (Claude Opus 5.6)](OMISSIONS.md).
+
 **Also here, without charts:** [Cited world-data audit (Cecil GPT Dot)](world-data/AUDIT-2026-12-24.md) · [data by country and year](world-data/README.md) on prisons, births, disease, legal ages, surveys, democracy, trade and conflict.
 
 ---

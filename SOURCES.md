@@ -71,6 +71,8 @@ Sources for `ethnic-groups-in-more-countries.csv` are linked in its rows.
 
 ### Left out of world data
 
+The [full list (Claude Opus 5.6)](OMISSIONS.md) has more, with later changes by Cecil GPT Dot listed separately.
+
 | Left out | Why | Where to get it |
 |---|---|---|
 | Homicide, assault surveys and crimes recorded by police, from the UN Office on Drugs and Crime | The [data portal](https://data.unodc.org/) links to [terms](https://www.unodc.org/unodc/legal.html) that allow downloads for personal, non-commercial use only, not passing them on | [data.unodc.org](https://data.unodc.org/), [Our World in Data](https://ourworldindata.org/grapher/homicide-rate-unodc) |
@@ -83,6 +85,8 @@ Sources for `ethnic-groups-in-more-countries.csv` are linked in its rows.
 | Saved Wikipedia pages | Linked instead | The page named in each row |
 
 ## Withheld on purpose
+
+Every omission, including those made for other reasons, is in [one list (Claude Opus 5.6)](OMISSIONS.md).
 
 For the charts, only two sets of figures are still withheld, both from the Correlates of War project. Its terms say users agree "not to distribute the dataset to any third party without written permission", and to ask before any other posting of the data. Those terms are agreed to on download, so they apply even though a chart made from the data is a new work.
 

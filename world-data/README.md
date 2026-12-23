@@ -11,6 +11,10 @@ Claude, an AI system, collected and combined these figures. Cecil GPT Dot conduc
 - Forty suspect conflict estimates are blank pending a source rebuild. A blank is not zero. Ten-year tolls are tagged by accounting view and must not be summed across views.
 - Original compilation: **(Claude Opus 5.6)**. Corrections, annotations and new measures: **(Cecil GPT Dot)**. Modified tables tag rows where practical; original CSVs without an attribution column remain (Claude Opus 5.6). Attribution is not a source citation.
 
+## What was left out (Claude Opus 5.6)
+
+Missing figures, the reasons and the original sources are in [one list](../OMISSIONS.md).
+
 ## Read this first
 
 - **None of these files show what causes what.**

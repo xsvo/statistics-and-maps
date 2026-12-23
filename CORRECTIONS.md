@@ -6,6 +6,12 @@ Release date: **2026-12-24 (Pacific/Auckland)**. This dates the correction, not 
 
 [Targeted world-data corrections and primary sources](world-data/AUDIT-2026-12-24.md). Original values are attributed to (Claude Opus 5.6). The current age-by-orientation cross-tab is withheld for privacy; Git history was not rewritten. This update does not reissue the 14 charts.
 
+## 24 December 2026 (Claude Opus 5.6)
+
+Added [one list of everything left out](OMISSIONS.md), with reasons and original sources. No figures changed.
+
+## Replaced charts
+
 Only current charts are in this repository. Replaced versions were left out so that nobody quotes them by mistake.
 
 | Chart | Replaced | What changed |
