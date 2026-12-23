@@ -5,4 +5,3 @@ __pycache__/
 **/scripts/*_data.csv
 **/scripts/vdem_*.csv
 **/scripts/ged.json
-act.json

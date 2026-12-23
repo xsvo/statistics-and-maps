@@ -1,15 +1,13 @@
 # How to rerun the charts
 
-On 23 December 2026 the raw inputs were downloaded again and the scripts rerun. "Identical" means the new data file and SVG matched the published ones exactly, before figures were withheld for publication and ignoring embedded file metadata.
+On 23 December 2026 the raw inputs were downloaded again and the scripts rerun. "Identical" means the new data file and SVG matched the published ones exactly, before some figures were withheld for publication and ignoring embedded file metadata.
 
 | Charts | Can it be rerun? | Result |
 |---|---|---|
-| 1, 2, 4, 5, 7, 8, 9 | Yes, from public downloads | Identical |
-| 3 | Yes, after adding one Pew table by hand | Identical |
-| 6 | Yes, after adding the Targeted Mass Killing figures by hand | Identical |
+| 1 to 9 | Yes, from public downloads | Identical |
 | 10, 11 | The drawing can. The numbers are typed into `draw.py`, so the gathering of them cannot | Identical |
 | 12 | Yes, from public downloads. OpenAlex changes over time, so later runs may differ | Data identical; SVG differs only in the order of pattern definitions |
-| 13 | **No.** The Wikidata query was not saved, and the list of never-married winners is withheld | Not rerun |
+| 13 | Yes, from public downloads. The original Wikidata query was not saved, so it was rewritten. Wikipedia and Wikidata change over time | Data identical after the correction listed in [CORRECTIONS.md](CORRECTIONS.md) |
 | 14 | **No.** The build scripts were not saved | Not rerun |
 
 An identical rerun shows that the files match the scripts. It does not show that the choices, hand-entered numbers or sources are right. Those are what most need checking.
@@ -21,22 +19,21 @@ The PNG files were made by taking a screenshot of each SVG in Chrome, using the 
 ```sh
 pip install -r requirements.txt
 ./fetch_raw.sh
-# charts 1 to 9 (first add the two files described below)
+# charts 1 to 9
 ./conflict-and-religion/scripts/run_all.sh
 # chart 12
 cd nobel-by-country/scripts && mkdir -p out && python3 oa.py raw/oa.json && python3 plot.py out/nobel
+# chart 13
+(cd ../../nobel-by-gender-and-sexuality/scripts && ./run_all.sh)
 # charts 10 and 11
 cd ../../ethnic-groups/scripts && mkdir -p out && python3 draw.py 1 && python3 draw.py 2
 ```
 
 Results go into an `out` folder beside the scripts. `fetch_raw.sh` downloads files under their owners' terms; see [SOURCES.md](SOURCES.md) before sharing them.
 
-## Two files to add by hand
+## Two small input files
 
-- **`raw/tmk-values.csv`** (chart 6): copy `conflict-and-religion/scripts/tmk-values-template.csv` and fill in `deaths_thousands` from the Targeted Mass Killing dataset. Each row is one government and period. The template gives the periods and labels used here.
-- **`raw/pew-2011-christian-denominations.txt`** (charts 3 to 9): one line, with countries separated by `|`. Each is a three-letter code, then Catholic, Protestant and Orthodox percentages of the population, such as `ABC 50 20 0|XYZ 10 60 1.5`. The numbers are in Pew's *Global Christianity* (2011).
-
-`run_all.sh` needs both files, because later scripts import earlier ones.
+`tmk-values.csv` (chart 6) and `pew-2011-christian-denominations.txt` (charts 3 to 9) were typed in by hand from the sources named in [SOURCES.md](SOURCES.md). Check them against the originals.
 
 ## Things to know about the scripts
 

@@ -1,0 +1,45 @@
+cow_code,first_year,last_year,deaths_thousands,label
+700,1978,1979,50,Afghanistan
+365,1979,1988,500,"Soviet war in Afghanistan, civilians"
+160,1976,1983,30,Argentina
+516,1965,1965,5,Burundi 1965
+516,1972,1972,200,Burundi 1972
+516,1988,1988,15,Burundi 1988
+811,1970,1975,5,Lon Nol
+811,1975,1979,1200,Khmer Rouge
+483,1982,1988,40,"Chad, Habre"
+155,1973,1988,4.115,Pinochet
+710,1950,1957,3500,"Mao, land reform and purges"
+710,1958,1960,2500,"Mao, Great Leap killings"
+710,1961,1965,2500,"Mao, 1961-65"
+710,1966,1975,1500,Cultural Revolution
+490,1964,1965,60,"Congo, Simba war"
+92,1980,1988,33.706,El Salvador
+411,1969,1979,50,Equatorial Guinea
+530,1976,1988,35.218,Ethiopian Red Terror
+90,1981,1988,160,Guatemala
+41,1957,1986,3,Duvalier
+850,1965,1966,500,Indonesia 1965-66
+850,1975,1988,53,East Timor
+630,1979,1987,31.2,Iran after 1979
+630,1988,1988,12,Iran 1988 prison killings
+645,1983,1983,8,Iraq 1983
+645,1987,1988,50.225,Anfal
+812,1976,1988,100,Laos
+775,1962,1988,295.952,Burma
+475,1967,1970,50,"Nigeria, Biafra"
+731,1950,1953,129,"North Korea, war"
+731,1956,1988,25,North Korea
+816,1954,1956,13,North Vietnam
+770,1971,1971,300,Bangladesh 1971
+517,1963,1964,10,Rwanda 1963
+520,1988,1988,10.234,Somalia
+732,1948,1950,16.092,South Korea 1948
+732,1950,1951,102.7,South Korea 1950
+625,1965,1972,1.476,Sudan 1965
+625,1985,1988,10.449,Sudan 1985
+652,1980,1982,26,"Syria, Hama"
+713,1947,1949,10,Taiwan 1947
+500,1966,1971,1,Uganda
+500,1981,1986,300,"Uganda, Obote"
+552,1983,1987,20,Zimbabwe

@@ -1,0 +1,6 @@
+SELECT ?nid ?ty ?s ?sLabel ?sg WHERE {
+ ?p wdt:P8024 ?nid.
+ { ?p wdt:P26 ?s. BIND("spouse" AS ?ty) } UNION { ?p wdt:P451 ?s. BIND("partner" AS ?ty) } UNION { ?p wdt:P40 ?s. BIND("child" AS ?ty) } UNION { ?p wdt:P1971 ?s. FILTER(?s>0) BIND("nchild" AS ?ty) }
+ OPTIONAL { ?s wdt:P21 ?sg }
+ OPTIONAL { ?s rdfs:label ?sLabel. FILTER(LANG(?sLabel)="en") }
+}

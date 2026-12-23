@@ -5,21 +5,21 @@ battle deaths,GMY,255,1941,1945,Fascist and Nazi,Christian,withheld,withheld,wit
 deliberate killing,JPN,740,1937,1945,Other military or authoritarian,Other,3056000,5964000,10595000,Japanese killing of civilians and prisoners,Rummel 1997
 "famine, forced labor, deportation (disputed)",RUS,365,1932,1933,Communist,Christian,5500000,5700000,7000000,Soviet famine 1932-33,Wheatcroft & Davies; Ellman; Andreev
 "famine, forced labor, deportation (disputed)",RUS,365,1921,1922,Communist,Christian,1000000,5000000,5000000,Soviet famine 1921-22,Wikipedia list of famines
-deliberate killing,CHN,710,1950,1957,Communist,Other,withheld,withheld,withheld,"Mao, land reform and purges",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,CHN,710,1950,1957,Communist,Other,1750000,3500000,7000000,"Mao, land reform and purges",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",JPN,740,1944,1945,Other military or authoritarian,Other,2000000,3500000,4400000,Famines in Java and Vietnam,Wikipedia list of famines
 battle deaths,RUS,365,1939,1945,Communist,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
-deliberate killing,CHN,710,1958,1960,Communist,Other,withheld,withheld,withheld,"Mao, Great Leap killings",Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,CHN,710,1961,1965,Communist,Other,withheld,withheld,withheld,"Mao, 1961-65",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,CHN,710,1958,1960,Communist,Other,1250000,2500000,5000000,"Mao, Great Leap killings",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,CHN,710,1961,1965,Communist,Other,1250000,2500000,5000000,"Mao, 1961-65",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",UKG,200,1943,1944,Liberal and electoral democracy,Christian,2100000,2100000,3800000,Bengal famine,Wikipedia
 "famine, forced labor, deportation (disputed)",RUS,365,1930,1953,Communist,Christian,1050000,1700000,6000000,Gulag,Healey; Ellman; high Alexopoulos
 deliberate killing,TUR,640,1915,1918,Muslim-majority countries,Muslim,900000,1500000,2700000,"Armenian, Assyrian and Greek genocides",ranges via Wikipedia
-deliberate killing,CHN,710,1966,1975,Communist,Other,withheld,withheld,withheld,Cultural Revolution,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,CHN,710,1966,1975,Communist,Other,750000,1500000,3000000,Cultural Revolution,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",CHN,710,1942,1943,Other military or authoritarian,Other,700000,1450000,3000000,Henan famine,range via Wikipedia
 "famine, forced labor, deportation (disputed)",NIG,475,1967,1970,Muslim-majority countries,Muslim,1000000,1400000,2000000,Biafra famine,Wikipedia
 battle deaths,GMY,255,1914,1918,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,JPN,740,1941,1945,Other military or authoritarian,Other,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 "famine, forced labor, deportation (disputed)",RUS,365,1946,1947,Communist,Unaffiliated,1000000,1250000,1500000,Soviet famine 1946-47,Ellman
-deliberate killing,CAM,811,1975,1979,Communist,Buddhist,withheld,withheld,withheld,Khmer Rouge,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,CAM,811,1975,1979,Communist,Buddhist,600000,1200000,2035000,Khmer Rouge,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,USA,2,1941,1945,Liberal and electoral democracy,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,GMY,255,1914,1917,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 deliberate killing,RUS,365,1923,1953,Communist,Christian,800000,1000000,6000000,Stalin-era executions,"Archives and Wheatcroft; high Snyder, counts famine as killing"
@@ -47,8 +47,8 @@ battle deaths,AUH,300,1914,1917,Ruling monarchy,Christian,withheld,withheld,with
 deliberate killing,RUS,365,1900,1917,Ruling monarchy,Christian,0,530000,1066000,Tsarist Russia,"Rummel 1997, low and mid"
 "famine, forced labor, deportation (disputed)",SUD,625,2024,2025,Muslim-majority countries,Muslim,0,522000,522000,Sudan hunger 2024-25,Wikipedia list of famines
 battle deaths,IRN,630,1980,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,Iran-Iraq,COW Inter-State War 4.0
-deliberate killing,RUS,365,1979,1988,Communist,Unaffiliated,withheld,withheld,withheld,"Soviet war in Afghanistan, civilians",Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,INS,850,1965,1966,Muslim-majority countries,Muslim,withheld,withheld,withheld,Indonesia 1965-66,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,RUS,365,1979,1988,Communist,Unaffiliated,250000,500000,1000000,"Soviet war in Afghanistan, civilians",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,INS,850,1965,1966,Muslim-majority countries,Muslim,250000,500000,1000000,Indonesia 1965-66,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",CAM,811,1975,1978,Communist,Buddhist,300000,500000,1000000,Cambodian famine,Wikipedia list of famines
 "famine, forced labor, deportation (disputed)",CHN,710,1938,1938,Other military or authoritarian,Other,400000,500000,893000,Yellow River flood,"Bi and Wang, via Wikipedia; high is a disputed 1948 count"
 "famine, forced labor, deportation (disputed)",POL,290,1945,1947,Other military or authoritarian,Christian,417000,500000,1585000,Expulsion of Germans,Rummel
@@ -65,10 +65,10 @@ deliberate killing,CHN,710,1927,1931,Other military or authoritarian,Other,10000
 battle deaths,RUS,365,1914,1917,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,ROM,360,1941,1945,Other military or authoritarian,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 deliberate killing,ROM,360,1941,1944,Other military or authoritarian,Christian,280000,300000,484000,"Romania, Holocaust",Snyder 2011; high Rummel
-deliberate killing,PAK,770,1971,1971,Muslim-majority countries,Muslim,withheld,withheld,withheld,Bangladesh 1971,Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,UGA,500,1981,1986,Other military or authoritarian,Christian,withheld,withheld,withheld,"Uganda, Obote",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,PAK,770,1971,1971,Muslim-majority countries,Muslim,150000,300000,3000000,Bangladesh 1971,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,UGA,500,1981,1986,Other military or authoritarian,Christian,150000,300000,600000,"Uganda, Obote",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",GMY,255,1941,1944,Fascist and Nazi,Christian,300000,300000,300000,Greek famine,Wikipedia list of famines
-deliberate killing,MYA,775,1962,1988,Other military or authoritarian,Buddhist,withheld,withheld,withheld,Burma,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,MYA,775,1962,1988,Other military or authoritarian,Buddhist,147976,295952,591904,Burma,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,RUS,365,1941,1944,Communist,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 deliberate killing,UKG,200,1940,1945,Liberal and electoral democracy,Christian,212000,290000,1291000,British area bombing of Germany,60% of 353-635 thousand; high Rummel all British
 battle deaths,ROK,732,1950,1953,Other military or authoritarian,Unaffiliated,withheld,withheld,withheld,Korean,COW Inter-State War 4.0
@@ -81,7 +81,7 @@ deliberate killing,ITA,325,1922,1943,Fascist and Nazi,Christian,83000,220000,229
 battle deaths,GMY,255,1939,1945,Fascist and Nazi,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,ROK,732,1950,1953,Other military or authoritarian,Unaffiliated,withheld,withheld,withheld,Korean,COW Inter-State War 4.0
 battle deaths,CHN,710,1930,1936,Other military or authoritarian,Other,withheld,withheld,withheld,Chinese Civil War phase 1 of 1930-1936,COW Intra-State War 5.1
-deliberate killing,BUI,516,1972,1972,Other military or authoritarian,Christian,withheld,withheld,withheld,Burundi 1972,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,BUI,516,1972,1972,Other military or authoritarian,Christian,100000,200000,300000,Burundi 1972,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",FRN,220,1900,1940,Liberal and electoral democracy,Christian,0,200000,200000,French colonial forced labor,"Rummel, forced labor"
 "famine, forced labor, deportation (disputed)",SUD,625,2003,2005,Muslim-majority countries,Muslim,100000,200000,300000,"Darfur, hunger and disease",Wikipedia list of famines
 battle deaths,FRN,220,1946,1954,Liberal and electoral democracy,Christian,withheld,withheld,withheld,French-Indochina,COW Extra-State War 4.0
@@ -90,7 +90,7 @@ battle deaths,UKG,200,1941,1945,Liberal and electoral democracy,Christian,withhe
 battle deaths,GMY,255,1916,1917,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,UKG,200,1914,1918,Liberal and electoral democracy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,RUS,365,1914,1917,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
-deliberate killing,GUA,90,1981,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,Guatemala,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,GUA,90,1981,1988,Other military or authoritarian,Christian,80000,160000,320000,Guatemala,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",ETH,530,1958,1973,Ruling monarchy,Christian,100000,160000,160000,Ethiopian famines under the emperor,Wikipedia list of famines
 battle deaths,HUN,310,1941,1945,Other military or authoritarian,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,JPN,740,1941,1945,Other military or authoritarian,Other,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
@@ -99,18 +99,18 @@ battle deaths,TUR,640,1914,1917,Muslim-majority countries,Muslim,withheld,withhe
 battle deaths,RUS,365,1941,1945,Communist,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,USA,2,1950,1953,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Korean,COW Inter-State War 4.0
 battle deaths,AUH,300,1916,1917,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
-deliberate killing,PRK,731,1950,1953,Communist,Unaffiliated,withheld,withheld,withheld,"North Korea, war",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,PRK,731,1950,1953,Communist,Unaffiliated,64500,129000,258000,"North Korea, war",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,SPN,230,1936,1939,Other military or authoritarian,Christian,withheld,withheld,withheld,Spanish Civil War of 1936-1939,COW Intra-State War 5.1
 deliberate killing,FRN,220,1946,1962,Liberal and electoral democracy,Christian,0,128000,167000,French colonial wars,"Rummel 1997, low and mid"
 battle deaths,FIN,375,1939,1940,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Russo-Finnish,COW Inter-State War 4.0
 battle deaths,USA,2,1965,1975,Liberal and electoral democracy,Christian,withheld,withheld,withheld,"Vietnam War, Phase 2",COW Inter-State War 4.0
 battle deaths,GMY,255,1917,1918,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 "famine, forced labor, deportation (disputed)",SAU,670,2015,2021,Muslim-majority countries,Muslim,40000,113000,113000,"Yemen, hunger and disease (half to the Saudi-led side)","UNDP 2021: 377,000 deaths, 60% indirect; split between sides is an assumption"
-deliberate killing,ROK,732,1950,1951,Other military or authoritarian,Unaffiliated,withheld,withheld,withheld,South Korea 1950,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,ROK,732,1950,1951,Other military or authoritarian,Unaffiliated,51350,102700,205400,South Korea 1950,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 deliberate killing,HUN,310,1919,1944,Other military or authoritarian,Christian,0,101000,123000,Hungary (Horthy),"Rummel 1997, low and mid"
 battle deaths,USA,2,1950,1953,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Korean,COW Inter-State War 4.0
 deliberate killing,SRB,345,1945,1948,Communist,Christian,50000,100000,585000,"Tito, after the war",Rummel; high Rummel low
-deliberate killing,LAO,812,1976,1988,Communist,Buddhist,withheld,withheld,withheld,Laos,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,LAO,812,1976,1988,Communist,Buddhist,50000,100000,200000,Laos,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 "famine, forced labor, deportation (disputed)",SUD,625,1988,1988,Muslim-majority countries,Muslim,100000,100000,100000,Sudan famine 1988,Wikipedia list of famines
 battle deaths,UKG,200,1940,1943,Liberal and electoral democracy,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,TUR,640,1914,1918,Muslim-majority countries,Muslim,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
@@ -131,7 +131,7 @@ deliberate killing,GMY,255,1904,1908,Ruling monarchy,Christian,34000,61000,11000
 battle deaths,MEX,70,1910,1914,Other military or authoritarian,Christian,withheld,withheld,withheld,Third Mexican War of 1910-1914,COW Intra-State War 5.1
 battle deaths,POL,290,1919,1920,Other military or authoritarian,Christian,withheld,withheld,withheld,Russo-Polish,COW Inter-State War 4.0
 battle deaths,MEX,70,1914,1920,Other military or authoritarian,Christian,withheld,withheld,withheld,Fourth Mexican War of 1914-1920,COW Intra-State War 5.1
-deliberate killing,DRC,490,1964,1965,Other military or authoritarian,Christian,withheld,withheld,withheld,"Congo, Simba war",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,DRC,490,1964,1965,Other military or authoritarian,Christian,30000,60000,120000,"Congo, Simba war",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,UKR,369,2022,2022,Other military or authoritarian,Christian,38117,59779,100487,Russia - Ukraine,UCDP GED 26.1
 battle deaths,DRV,816,1965,1973,Communist,Unaffiliated,withheld,withheld,withheld,"Vietnam War, Phase 2",COW Inter-State War 4.0
 battle deaths,PAR,150,1932,1935,Other military or authoritarian,Christian,withheld,withheld,withheld,Chaco,COW Inter-State War 4.0
@@ -139,19 +139,19 @@ battle deaths,RUS,365,1945,1947,Communist,Unaffiliated,withheld,withheld,withhel
 battle deaths,CAM,811,1971,1975,Other military or authoritarian,Buddhist,withheld,withheld,withheld,First Khmer Rouge War of 1971-1975,COW Intra-State War 5.1
 battle deaths,ETH,530,1982,1988,Communist,Christian,withheld,withheld,withheld,Tigrean & Eritrean War of 1982-1991,COW Intra-State War 5.1
 battle deaths,ANG,540,1976,1988,Communist,Christian,withheld,withheld,withheld,Angolan Control War of 1976-1991,COW Intra-State War 5.1
-deliberate killing,INS,850,1975,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,East Timor,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,INS,850,1975,1988,Muslim-majority countries,Muslim,26500,53000,106000,East Timor,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,AUH,300,1914,1918,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,GMY,255,1943,1945,Fascist and Nazi,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,UKR,369,2023,2023,Other military or authoritarian,Christian,46202,51227,94186,Russia - Ukraine,UCDP GED 26.1
-deliberate killing,IRQ,645,1987,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,Anfal,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,IRQ,645,1987,1988,Muslim-majority countries,Muslim,25112,50225,100450,Anfal,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,JPN,740,1931,1933,Ruling monarchy,Other,withheld,withheld,withheld,Second Sino-Japanese,COW Inter-State War 4.0
 battle deaths,GRC,350,1946,1949,Other military or authoritarian,Christian,withheld,withheld,withheld,Greek Civil War round 3 of 1946-1949,COW Intra-State War 5.1
 battle deaths,SUD,625,1963,1972,Muslim-majority countries,Muslim,withheld,withheld,withheld,First South Sudan War of 1963-1972,COW Intra-State War 5.1
 deliberate killing,BUL,355,1934,1944,Ruling monarchy,Christian,0,50000,50000,Bulgaria,"Rummel 1997, low and mid"
 deliberate killing,SPN,230,1939,1945,Other military or authoritarian,Christian,25000,50000,200000,"Franco, after the war","about 50,000, attributed to Casanova but not re-checked; range via Wikipedia"
-deliberate killing,AFG,700,1978,1979,Muslim-majority countries,Muslim,withheld,withheld,withheld,Afghanistan,Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,EQG,411,1969,1979,Other military or authoritarian,Christian,withheld,withheld,withheld,Equatorial Guinea,Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,NIG,475,1967,1970,Muslim-majority countries,Muslim,withheld,withheld,withheld,"Nigeria, Biafra",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,AFG,700,1978,1979,Muslim-majority countries,Muslim,25000,50000,100000,Afghanistan,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,EQG,411,1969,1979,Other military or authoritarian,Christian,25000,50000,100000,Equatorial Guinea,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,NIG,475,1967,1970,Muslim-majority countries,Muslim,25000,50000,100000,"Nigeria, Biafra",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,PRK,731,1950,1953,Communist,Unaffiliated,withheld,withheld,withheld,Korean,COW Inter-State War 4.0
 "famine, forced labor, deportation (disputed)",UKG,200,1900,1902,Liberal and electoral democracy,Christian,42000,48000,48000,Boer War camps,"about 28,000 Boers plus 14,154 to 20,000 Black Africans (SA History Online); Boer figure not re-checked"
 battle deaths,GMY,255,1939,1945,Fascist and Nazi,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
@@ -159,30 +159,30 @@ battle deaths,ITA,325,1939,1943,Fascist and Nazi,Christian,withheld,withheld,wit
 battle deaths,JPN,740,1939,1945,Other military or authoritarian,Other,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,RVN,817,1960,1965,Other military or authoritarian,Unaffiliated,withheld,withheld,withheld,Vietnam War phase 1 of 1960-1965,COW Intra-State War 5.1
 battle deaths,RUS,365,1919,1920,Communist,Christian,withheld,withheld,withheld,Russo-Polish,COW Inter-State War 4.0
-deliberate killing,CHA,483,1982,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,"Chad, Habre",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,CHA,483,1982,1988,Muslim-majority countries,Muslim,20000,40000,80000,"Chad, Habre",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,COL,100,1900,1902,Other military or authoritarian,Christian,withheld,withheld,withheld,Colombian War of the Thousand Days of 1899-1902,COW Intra-State War 5.1
 battle deaths,RUS,365,2022,2022,Other military or authoritarian,Christian,34416,39694,71891,Russia - Ukraine,UCDP GED 26.1
 battle deaths,BOL,145,1932,1935,Other military or authoritarian,Christian,withheld,withheld,withheld,Chaco,COW Inter-State War 4.0
-deliberate killing,ETH,530,1976,1988,Communist,Christian,withheld,withheld,withheld,Ethiopian Red Terror,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,ETH,530,1976,1988,Communist,Christian,17609,35218,70436,Ethiopian Red Terror,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,FRN,220,1915,1918,Liberal and electoral democracy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,FRN,220,1919,1921,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Franco-Turkish,COW Inter-State War 4.0
 battle deaths,ITA,325,1923,1931,Fascist and Nazi,Christian,withheld,withheld,withheld,Italian-Sanusi,COW Extra-State War 4.0
 battle deaths,MEX,70,1926,1929,Other military or authoritarian,Christian,withheld,withheld,withheld,Cristeros Revolt of 1926-1929,COW Intra-State War 5.1
 battle deaths,RUS,365,1941,1945,Communist,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
-deliberate killing,SAL,92,1980,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,El Salvador,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,SAL,92,1980,1988,Other military or authoritarian,Christian,16853,33706,67412,El Salvador,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,BUL,355,1916,1917,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,GMY,255,1915,1918,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
 battle deaths,CHN,710,1926,1928,Other military or authoritarian,Other,withheld,withheld,withheld,Chinese Northern Expedition of 1926-1928,COW Intra-State War 5.1
 battle deaths,TUR,640,1912,1913,Muslim-majority countries,Muslim,withheld,withheld,withheld,First Balkan,COW Inter-State War 4.0
 deliberate killing,FRN,220,1940,1943,Other military or authoritarian,Christian,0,32000,32000,Vichy France,"Rummel 1997, low and mid"
 battle deaths,AFG,700,2021,2021,Muslim-majority countries,Muslim,29918,31320,34285,Afghanistan: Government,UCDP GED 26.1
-deliberate killing,IRN,630,1979,1987,Muslim-majority countries,Muslim,withheld,withheld,withheld,Iran after 1979,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,IRN,630,1979,1987,Muslim-majority countries,Muslim,15600,31200,62400,Iran after 1979,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,CHN,710,1950,1953,Communist,Other,withheld,withheld,withheld,Korean,COW Inter-State War 4.0
 deliberate killing,TUR,640,1937,1938,Muslim-majority countries,Muslim,14000,31000,70000,Dersim,range via Wikipedia
 battle deaths,SYR,652,2013,2013,Muslim-majority countries,Muslim,28491,30264,32660,Syria: Government,UCDP GED 26.1
 battle deaths,TUR,640,1919,1922,Muslim-majority countries,Muslim,withheld,withheld,withheld,Second Greco-Turkish,COW Inter-State War 4.0
 battle deaths,RUS,365,1945,1949,Communist,Unaffiliated,withheld,withheld,withheld,Forest Brethren War of 1945-1949,COW Intra-State War 5.1
-deliberate killing,ARG,160,1976,1983,Other military or authoritarian,Christian,withheld,withheld,withheld,Argentina,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,ARG,160,1976,1983,Other military or authoritarian,Christian,15000,30000,60000,Argentina,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,MYA,775,1965,1988,Other military or authoritarian,Buddhist,withheld,withheld,withheld,Third Burmese War of 1965-1993,COW Intra-State War 5.1
 battle deaths,SYR,652,2014,2014,Muslim-majority countries,Muslim,27721,28374,29399,Syria: Government,UCDP GED 26.1
 battle deaths,ETH,530,2022,2022,Other military or authoritarian,Christian,27589,27572,27887,Ethiopia: Government,UCDP GED 26.1
@@ -190,13 +190,13 @@ battle deaths,ERI,531,1999,1999,Muslim-majority countries,Muslim,27116,27116,271
 deliberate killing,SPN,230,1936,1938,Other military or authoritarian,Christian,0,27000,102000,Spanish Republic side,"Rummel 1997, low and mid"
 battle deaths,YAR,678,1962,1970,Muslim-majority countries,Muslim,withheld,withheld,withheld,North Yemen War of 1962-1970,COW Intra-State War 5.1
 battle deaths,SRB,345,1915,1918,Ruling monarchy,Christian,withheld,withheld,withheld,World War I,COW Inter-State War 4.0
-deliberate killing,SYR,652,1980,1982,Muslim-majority countries,Muslim,withheld,withheld,withheld,"Syria, Hama",Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,SYR,652,1980,1982,Muslim-majority countries,Muslim,13000,26000,52000,"Syria, Hama",Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,ETH,530,2000,2000,Other military or authoritarian,Christian,25828,25828,25768,Eritrea - Ethiopia,UCDP GED 26.1
 battle deaths,RUS,365,1980,1988,Communist,Unaffiliated,withheld,withheld,withheld,Soviet Quagmire,COW Extra-State War 4.0
 battle deaths,NIC,93,1982,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,Contra War of 1982-1988,COW Intra-State War 5.1
 battle deaths,RUS,365,2023,2023,Other military or authoritarian,Christian,24863,25027,40919,Russia - Ukraine,UCDP GED 26.1
 battle deaths,POR,235,1961,1974,Other military or authoritarian,Christian,withheld,withheld,withheld,Angolan-Portuguese,COW Extra-State War 4.0
-deliberate killing,PRK,731,1956,1988,Communist,Unaffiliated,withheld,withheld,withheld,North Korea,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,PRK,731,1956,1988,Communist,Unaffiliated,12500,25000,50000,North Korea,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,RUS,365,1939,1940,Communist,Christian,withheld,withheld,withheld,Russo-Finnish,COW Inter-State War 4.0
 battle deaths,ERI,531,2000,2000,Muslim-majority countries,Muslim,24172,24172,24232,Eritrea - Ethiopia,UCDP GED 26.1
 battle deaths,RUS,365,2024,2024,Other military or authoritarian,Christian,24052,24112,24670,Russia - Ukraine,UCDP GED 26.1
@@ -211,7 +211,7 @@ battle deaths,GRC,350,1919,1922,Ruling monarchy,Christian,withheld,withheld,with
 battle deaths,INS,850,1975,1976,Muslim-majority countries,Muslim,withheld,withheld,withheld,"East Timorese, Phase 2",COW Extra-State War 4.0
 battle deaths,PHI,840,1972,1981,Other military or authoritarian,Christian,withheld,withheld,withheld,First Philippine - Moro War of 1972-1981,COW Intra-State War 5.1
 battle deaths,ETH,530,1978,1980,Communist,Christian,withheld,withheld,withheld,Second Ogaden War phase 3 of 1978-1980,COW Intra-State War 5.1
-deliberate killing,ZIM,552,1983,1987,Other military or authoritarian,Christian,withheld,withheld,withheld,Zimbabwe,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,ZIM,552,1983,1987,Other military or authoritarian,Christian,10000,20000,40000,Zimbabwe,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,SYR,652,2015,2015,Muslim-majority countries,Muslim,19062,19834,20410,Syria: Government,UCDP GED 26.1
 battle deaths,AFG,700,1980,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,Soviet Quagmire,COW Extra-State War 4.0
 battle deaths,COL,100,1948,1953,Other military or authoritarian,Christian,withheld,withheld,withheld,La Violencia first wave of 1948-1953,COW Intra-State War 5.1
@@ -229,7 +229,7 @@ battle deaths,SYR,652,2016,2016,Muslim-majority countries,Muslim,16756,17396,179
 battle deaths,UKG,200,1952,1956,Liberal and electoral democracy,Christian,withheld,withheld,withheld,British-Mau Mau,COW Extra-State War 4.0
 deliberate killing,BUI,516,1996,1996,Other military or authoritarian,Christian,8732,16301,18692,Government of Burundi - civilians,UCDP GED 26.1
 battle deaths,IRQ,645,1991,1991,Muslim-majority countries,Muslim,16119,16140,19346,Iraq - Kuwait,UCDP GED 26.1
-deliberate killing,ROK,732,1948,1950,Other military or authoritarian,Unaffiliated,withheld,withheld,withheld,South Korea 1948,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,ROK,732,1948,1950,Other military or authoritarian,Unaffiliated,8046,16092,32184,South Korea 1948,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,ITA,325,1935,1936,Fascist and Nazi,Christian,withheld,withheld,withheld,Conquest of Ethiopia,COW Inter-State War 4.0
 battle deaths,RUS,365,2025,2025,Other military or authoritarian,Christian,15445,15606,15693,Russia - Ukraine,UCDP GED 26.1
 battle deaths,CHN,710,1939,1941,Other military or authoritarian,Other,withheld,withheld,withheld,KMT-CCP Clashes of 1939-1941,COW Intra-State War 5.1
@@ -239,7 +239,7 @@ battle deaths,CHN,710,1944,1945,Other military or authoritarian,Other,withheld,w
 battle deaths,NIG,475,1967,1970,Muslim-majority countries,Muslim,withheld,withheld,withheld,Biafra War of 1967-1970,COW Intra-State War 5.1
 battle deaths,PAK,770,1971,1971,Muslim-majority countries,Muslim,withheld,withheld,withheld,Pakistan - Bengal War of 1971,COW Intra-State War 5.1
 battle deaths,SUD,625,1983,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,Second South Sudan War of 1983-2002,COW Intra-State War 5.1
-deliberate killing,BUI,516,1988,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,Burundi 1988,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,BUI,516,1988,1988,Other military or authoritarian,Christian,7500,15000,30000,Burundi 1988,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 deliberate killing,RWA,517,1996,1996,Other military or authoritarian,Christian,13497,14303,15653,Government of Rwanda - civilians,UCDP GED 26.1
 battle deaths,ITA,325,1911,1912,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Italian-Turkish,COW Inter-State War 4.0
 battle deaths,FRN,220,1954,1962,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Third Franco-Algerian,COW Extra-State War 4.0
@@ -251,7 +251,7 @@ battle deaths,GMY,255,1914,1918,Ruling monarchy,Christian,withheld,withheld,with
 battle deaths,GMY,255,1939,1945,Fascist and Nazi,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
 battle deaths,ISR,666,2023,2023,Liberal and electoral democracy,Jewish,13215,13276,13349,Israel: Palestine,UCDP GED 26.1
 battle deaths,DRV,816,1979,1979,Communist,Unaffiliated,withheld,withheld,withheld,Sino-Vietnamese Punitive,COW Inter-State War 4.0
-deliberate killing,DRV,816,1954,1956,Communist,Unaffiliated,withheld,withheld,withheld,North Vietnam,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,DRV,816,1954,1956,Communist,Unaffiliated,6500,13000,26000,North Vietnam,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,AFG,700,2016,2016,Muslim-majority countries,Muslim,11597,12834,16233,Afghanistan: Government,UCDP GED 26.1
 battle deaths,RUS,365,1939,1939,Communist,Christian,withheld,withheld,withheld,Nomonhan,COW Inter-State War 4.0
 battle deaths,GMY,255,1939,1945,Fascist and Nazi,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
@@ -259,14 +259,14 @@ battle deaths,ITA,325,1941,1943,Fascist and Nazi,Christian,withheld,withheld,wit
 battle deaths,AFG,700,2015,2015,Muslim-majority countries,Muslim,11351,12008,13678,Afghanistan: Government,UCDP GED 26.1
 battle deaths,USA,2,1900,1902,Liberal and electoral democracy,Christian,withheld,withheld,withheld,American-Philippine,COW Extra-State War 4.0
 battle deaths,INS,850,1951,1962,Muslim-majority countries,Muslim,withheld,withheld,withheld,Indonesia Darul Islam Rebellion of 1951-1962,COW Intra-State War 5.1
-deliberate killing,IRN,630,1988,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,Iran 1988 prison killings,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,IRN,630,1988,1988,Muslim-majority countries,Muslim,6000,12000,24000,Iran 1988 prison killings,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,DRV,816,1968,1973,Communist,Unaffiliated,withheld,withheld,withheld,"Second Laotian, Phase 2",COW Inter-State War 4.0
 battle deaths,NTH,210,1904,1907,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Second Dutch-Achinese,COW Extra-State War 4.0
 battle deaths,FRN,220,1947,1948,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Third Franco-Madagascan,COW Extra-State War 4.0
 battle deaths,GMY,255,1904,1906,Ruling monarchy,Christian,withheld,withheld,withheld,South West African Revolt,COW Extra-State War 4.0
 battle deaths,ISR,666,2024,2024,Liberal and electoral democracy,Jewish,10798,10840,10983,Israel: Palestine,UCDP GED 26.1
-deliberate killing,SUD,625,1985,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,Sudan 1985,Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,SOM,520,1988,1988,Muslim-majority countries,Muslim,withheld,withheld,withheld,Somalia,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,SUD,625,1985,1988,Muslim-majority countries,Muslim,5224,10449,20898,Sudan 1985,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,SOM,520,1988,1988,Muslim-majority countries,Muslim,5117,10234,20468,Somalia,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,ROK,732,1965,1975,Other military or authoritarian,Unaffiliated,withheld,withheld,withheld,"Vietnam War, Phase 2",COW Inter-State War 4.0
 battle deaths,CHN,710,1931,1933,Other military or authoritarian,Other,withheld,withheld,withheld,Second Sino-Japanese,COW Inter-State War 4.0
 battle deaths,GMY,255,1944,1945,Fascist and Nazi,Christian,withheld,withheld,withheld,World War II,COW Inter-State War 4.0
@@ -279,8 +279,8 @@ battle deaths,CHN,710,1956,1959,Communist,Other,withheld,withheld,withheld,Tibet
 battle deaths,ZIM,552,1976,1979,Other military or authoritarian,Christian,withheld,withheld,withheld,Rhodesia War of 1976-1979,COW Intra-State War 5.1
 battle deaths,SAL,92,1979,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,El Salvador War of 1979-1992,COW Intra-State War 5.1
 battle deaths,PHI,840,1981,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,First Philippines - NPA War of 1981-1992,COW Intra-State War 5.1
-deliberate killing,RWA,517,1963,1964,Other military or authoritarian,Christian,withheld,withheld,withheld,Rwanda 1963,Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,TAW,713,1947,1949,Other military or authoritarian,Other,withheld,withheld,withheld,Taiwan 1947,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,RWA,517,1963,1964,Other military or authoritarian,Christian,5000,10000,20000,Rwanda 1963,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,TAW,713,1947,1949,Other military or authoritarian,Other,5000,10000,20000,Taiwan 1947,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,PHI,840,1950,1954,Other military or authoritarian,Christian,withheld,withheld,withheld,Huk Rebellion of 1950-1954,COW Intra-State War 5.1
 battle deaths,RUS,365,1920,1921,Communist,Christian,withheld,withheld,withheld,Dagestan Rebellion of 1920-1921,COW Intra-State War 5.1
 deliberate killing,RWA,517,1997,1997,Other military or authoritarian,Christian,9606,9619,34918,Government of Rwanda - civilians,UCDP GED 26.1
@@ -297,7 +297,7 @@ battle deaths,SPN,230,1921,1926,Ruling monarchy,Christian,withheld,withheld,with
 battle deaths,SPN,230,1909,1910,Ruling monarchy,Christian,withheld,withheld,withheld,Second Spanish-Moroccan,COW Inter-State War 4.0
 battle deaths,CHN,710,1979,1979,Communist,Other,withheld,withheld,withheld,Sino-Vietnamese Punitive,COW Inter-State War 4.0
 battle deaths,FRN,220,1909,1911,Liberal and electoral democracy,Christian,withheld,withheld,withheld,French Conquest of Wadai,COW Extra-State War 4.0
-deliberate killing,IRQ,645,1983,1983,Muslim-majority countries,Muslim,withheld,withheld,withheld,Iraq 1983,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,IRQ,645,1983,1983,Muslim-majority countries,Muslim,4000,8000,16000,Iraq 1983,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,IND,750,1971,1971,Liberal and electoral democracy,Hindu,withheld,withheld,withheld,Bangladesh,COW Inter-State War 4.0
 battle deaths,SRB,345,1913,1913,Ruling monarchy,Christian,withheld,withheld,withheld,Second Balkan,COW Inter-State War 4.0
 battle deaths,ISR,666,1973,1973,Liberal and electoral democracy,Jewish,withheld,withheld,withheld,Yom Kippur War,COW Inter-State War 4.0
@@ -361,8 +361,8 @@ battle deaths,LAO,812,1960,1962,Ruling monarchy,Buddhist,withheld,withheld,withh
 battle deaths,CHN,710,1967,1968,Communist,Other,withheld,withheld,withheld,Cultural Revolution phase 2 of 1967-1968,COW Intra-State War 5.1
 battle deaths,LAO,812,1976,1979,Communist,Buddhist,withheld,withheld,withheld,Second Laotian War of 1976-1979,COW Intra-State War 5.1
 battle deaths,UGA,500,1986,1987,Other military or authoritarian,Christian,withheld,withheld,withheld,Holy Spirit Movement War of 1986-1987,COW Intra-State War 5.1
-deliberate killing,BUI,516,1965,1965,Ruling monarchy,Christian,withheld,withheld,withheld,Burundi 1965,Targeted Mass Killing dataset; range is half to double unless noted
-deliberate killing,CAM,811,1970,1975,Ruling monarchy,Buddhist,withheld,withheld,withheld,Lon Nol,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,BUI,516,1965,1965,Ruling monarchy,Christian,2500,5000,10000,Burundi 1965,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
+deliberate killing,CAM,811,1970,1975,Ruling monarchy,Buddhist,2500,5000,10000,Lon Nol,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 deliberate killing,SUD,625,2004,2004,Muslim-majority countries,Muslim,4799,4963,15410,Government of Sudan - civilians,UCDP GED 26.1
 battle deaths,SYR,652,2015,2015,Muslim-majority countries,Muslim,4697,4904,5094,Syria: Islamic State,UCDP GED 26.1
 battle deaths,AFG,700,2010,2010,Muslim-majority countries,Muslim,4634,4792,5583,Afghanistan: Government,UCDP GED 26.1
@@ -381,7 +381,7 @@ battle deaths,BOS,346,1995,1995,Other military or authoritarian,Christian,4010,4
 deliberate killing,BUI,516,1993,1993,Other military or authoritarian,Christian,4104,4170,12633,Government of Burundi - civilians,UCDP GED 26.1
 battle deaths,SYR,652,2018,2018,Muslim-majority countries,Muslim,3907,4142,4366,Syria: Government,UCDP GED 26.1
 deliberate killing,DRC,490,1997,1997,Other military or authoritarian,Christian,4120,4120,5043,Government of DR Congo (Zaire) - civilians,UCDP GED 26.1
-deliberate killing,CHL,155,1973,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,Pinochet,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,CHL,155,1973,1988,Other military or authoritarian,Christian,2058,4115,8230,Pinochet,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,AFG,700,2008,2008,Muslim-majority countries,Muslim,3699,4098,5035,Afghanistan: Government,UCDP GED 26.1
 battle deaths,NIG,475,2014,2014,Muslim-majority countries,Muslim,3996,4038,4419,Nigeria: Government,UCDP GED 26.1
 battle deaths,ETH,530,1935,1936,Ruling monarchy,Christian,withheld,withheld,withheld,Conquest of Ethiopia,COW Inter-State War 4.0
@@ -436,7 +436,7 @@ battle deaths,TUR,640,1909,1911,Muslim-majority countries,Muslim,withheld,withhe
 battle deaths,CHA,483,1968,1971,Muslim-majority countries,Muslim,withheld,withheld,withheld,First Chad Rebellion of 1968-1971,COW Intra-State War 5.1
 battle deaths,SRI,780,1983,1987,Other military or authoritarian,Buddhist,withheld,withheld,withheld,First Sri Lanka Tamil War of 1983-1987,COW Intra-State War 5.1
 battle deaths,GUA,90,1987,1988,Other military or authoritarian,Christian,withheld,withheld,withheld,Fourth Guatemala of 1987 to 1990,COW Intra-State War 5.1
-deliberate killing,HAI,41,1957,1986,Other military or authoritarian,Christian,withheld,withheld,withheld,Duvalier,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,HAI,41,1957,1986,Other military or authoritarian,Christian,1500,3000,6000,Duvalier,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 deliberate killing,SYR,652,2012,2012,Muslim-majority countries,Muslim,2505,2954,3547,Government of Syria - civilians,UCDP GED 26.1
 battle deaths,ALG,615,1995,1995,Muslim-majority countries,Muslim,2936,2948,4623,Algeria: Government,UCDP GED 26.1
 battle deaths,YAR,678,2015,2015,Muslim-majority countries,Muslim,2639,2914,3590,Yemen (North Yemen): Government,UCDP GED 26.1
@@ -603,7 +603,7 @@ battle deaths,INS,850,1950,1950,Muslim-majority countries,Muslim,withheld,withhe
 battle deaths,INS,850,1967,1968,Muslim-majority countries,Muslim,withheld,withheld,withheld,First West Papua War of 1967-1968,COW Intra-State War 5.1
 battle deaths,MZM,541,1989,1989,Communist,Other,1460,1498,2923,Mozambique: Government,UCDP GED 26.1
 battle deaths,IRQ,645,2007,2007,Muslim-majority countries,Muslim,1337,1485,1625,Iraq: Government,UCDP GED 26.1
-deliberate killing,SUD,625,1965,1972,Muslim-majority countries,Muslim,withheld,withheld,withheld,Sudan 1965,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,SUD,625,1965,1972,Muslim-majority countries,Muslim,738,1476,2952,Sudan 1965,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 deliberate killing,RWA,517,1990,1990,Other military or authoritarian,Christian,1469,1469,1973,Government of Rwanda - civilians,UCDP GED 26.1
 battle deaths,SRI,780,1999,1999,Liberal and electoral democracy,Buddhist,1468,1468,1966,Sri Lanka (Ceylon): Eelam,UCDP GED 26.1
 battle deaths,NIG,475,2023,2023,Muslim-majority countries,Muslim,1212,1466,1659,Nigeria: Islamic State,UCDP GED 26.1
@@ -733,7 +733,7 @@ battle deaths,IRQ,645,1968,1970,Muslim-majority countries,Muslim,withheld,withhe
 battle deaths,JOR,663,1970,1970,Muslim-majority countries,Muslim,withheld,withheld,withheld,Black September War of 1970,COW Intra-State War 5.1
 battle deaths,NIG,475,1980,1981,Muslim-majority countries,Muslim,withheld,withheld,withheld,Nigeria - Muslim War of 1980-1981,COW Intra-State War 5.1
 deliberate killing,SUD,625,1989,1989,Muslim-majority countries,Muslim,1000,1000,1150,Government of Sudan - civilians,UCDP GED 26.1
-deliberate killing,UGA,500,1966,1971,Other military or authoritarian,Christian,withheld,withheld,withheld,Uganda,Targeted Mass Killing dataset; range is half to double unless noted
+deliberate killing,UGA,500,1966,1971,Other military or authoritarian,Christian,500,1000,2000,Uganda,Targeted Mass Killing dataset (Butcher and others 2020); range is half to double unless noted
 battle deaths,CHN,710,1920,1921,Other military or authoritarian,Other,withheld,withheld,withheld,Conquest of Mongolia,COW Extra-State War 4.0
 battle deaths,FRN,220,1913,1915,Liberal and electoral democracy,Christian,withheld,withheld,withheld,Moroccan Berber,COW Extra-State War 4.0
 battle deaths,AFG,700,2019,2019,Muslim-majority countries,Muslim,972,994,1236,Afghanistan: Islamic State,UCDP GED 26.1

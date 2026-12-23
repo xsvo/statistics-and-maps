@@ -1,6 +1,6 @@
 from deaths import *
 GI=['Communist','Fascist','Islamic rule','Democracy','Monarchy','Other authoritarian'];GR=['Christian','Muslim','Unaffiliated','Hindu','Buddhist','Other','Jewish']
-POP[344]={y:6.3e6 for y in range(1941,1946)}
+POP[344].update({y:6.3e6 for y in range(1941,1946)})  # wartime Croatia is not in the population source; keep 1992 on
 def run(rec=REC,W0=1900,ov=None):
   D={};L={}
   per={}

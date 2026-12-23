@@ -92,7 +92,7 @@ for c,a,b,lo,be,hi,l,s in [
 (220,1946,1962,0,128,167,'French colonial wars',R_),(214,0,0,0,0,0,'','')]:
   if a:add('delib',c,a,b,lo*K,be*K,hi*K,l,s)
 # Figures from the Targeted Mass Killing dataset are not republished here; see REPRODUCE.md for how to fill this file in.
-TM=[(int(r['cow_code']),int(r['first_year']),int(r['last_year']),float(r['deaths_thousands']),r['label']) for r in csv.DictReader(open('raw/tmk-values.csv'))]
+TM=[(int(r['cow_code']),int(r['first_year']),int(r['last_year']),float(r['deaths_thousands']),r['label']) for r in csv.DictReader(open('tmk-values.csv'))]
 for c,a,b,v,l in TM:
   if a:
     hi={'Bangladesh 1971':3000,'Khmer Rouge':2035,'Burundi 1972':300,'Indonesia 1965-66':1000}.get(l,2*v);add('delib',c,a,b,v*500,v*K,hi*K,l,'Targeted Mass Killing dataset; range is half to double unless noted')

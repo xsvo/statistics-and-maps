@@ -1,6 +1,6 @@
 #!/bin/sh
 # Downloads the raw inputs that can be fetched automatically into raw/ and links them into the script folders.
-# About 1.5 GB unpacked. Two files must be added by hand; see REPRODUCE.md.
+# About 1.5 GB unpacked.
 set -e
 cd "$(dirname "$0")"
 mkdir -p raw && cd raw

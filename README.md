@@ -90,7 +90,7 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
 
 ![Deaths caused by governments by ideology and religion, evened out for time in power](conflict-and-religion/charts/deaths-by-ideology-and-religion-v3.png)
 
-- **Data:** [summary](conflict-and-religion/data/deaths-by-ideology-and-religion-v3-summary.csv), [events](conflict-and-religion/data/deaths-by-government-events-v3.csv) (some figures withheld, see [SOURCES.md](SOURCES.md)), [government types](conflict-and-religion/data/government-types-by-year-v3.csv) · **Scripts:** `ideo.py`, `deaths.py`, `calc.py`, `ideo_plot3.py`; `tests.py` tries other codings
+- **Data:** [summary](conflict-and-religion/data/deaths-by-ideology-and-religion-v3-summary.csv), [events](conflict-and-religion/data/deaths-by-government-events-v3.csv) (Correlates of War rows withheld, see [SOURCES.md](SOURCES.md)), totals from those rows [by government](conflict-and-religion/data/correlates-of-war-totals-by-government.csv) and [by group](conflict-and-religion/data/correlates-of-war-totals-by-group.csv), [government types](conflict-and-religion/data/government-types-by-year-v3.csv) · **Scripts:** `ideo.py`, `deaths.py`, `calc.py`, `ideo_plot3.py`; `tests.py` tries other codings
 - **Sources:** Correlates of War, UCDP, Targeted Mass Killing dataset, V-Dem, Pew; Snyder, Rummel, Wheatcroft and others for older tolls.
 - **Method:** deaths go to the government held responsible, not the place. Totals are divided by years in power, then scaled to 100%.
 - **Weak points:**
@@ -180,16 +180,18 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
 
 ## 13. Nobel Prizes and STEM, by gender and sexuality
 
+The 2026 prizes are not in charts 12 or 13. They will be added in 2027.
+
 ![Nobel Prizes and STEM output by gender and sexuality, per person](nobel-by-gender-and-sexuality/charts/nobel-and-stem-by-gender-and-sexuality.png)
 
 - **Data:** [bars](nobel-by-gender-and-sexuality/data/nobel-and-stem-by-gender-and-sexuality-data.csv), [documented winners, with evidence](nobel-by-gender-and-sexuality/data/nobel-and-stem-by-gender-and-sexuality-documented-winners.csv) · **Scripts:** `wiki.py`, `fam.py`, `fam2.py`, `count.py`, `plot.py`
 - **Sources:** Nobel Prize Outreach, Wikidata, Wikipedia, Ipsos 2023, Elsevier 2024, Ioannidis and others 2023, WIPO, Statistics Canada, Sansone and Carpenter 2020, Fitch and Ruggles.
 - **Weak points:**
-  - **The gender section is solid. The sexuality section is weak.** The lesbian bar is 5 winners and moves between 19% and 42% with survey rounding. Each gay, lesbian and bisexual science bar is one person.
+  - **The gender section is solid. The sexuality section is weak.** The lesbian bar is 5 winners and moves between 19% and 41% with survey rounding. Each gay, lesbian and bisexual science bar is one person.
   - The chart cannot show that gender or sexuality changes how people think or work. Women were kept out of universities, and gay people often had to hide.
-  - "Straight" means a different-sex marriage, partner or family and nothing else documented. That count is too high, partly automatic, and may contain errors. Another 125 winners are unknown and left out.
+  - "Straight" means a different-sex marriage, partner or family and nothing else documented. That count is too high, partly automatic, and may contain errors. Another 124 winners are unknown and left out.
 - **About the named people:** 12 winners are listed as gay, lesbian or bisexual only because they said so, or because published letters, diaries or biographies document it. Labels for people who never used one are historians' readings, and two are marked as disputed. The entry for Jacinto Benavente rests on a Wikipedia article and is the least well sourced. Please quote a name only together with its evidence. If you are named here, or know an entry is wrong, open an issue and it can be corrected or removed.
-- **"Asexual by action"** counts people whose biographies record no marriage and no partner. It describes a record, not an orientation, and says nothing about how anyone felt. It is published as totals only. The names are deliberately withheld.
+- **"Asexual by action"** counts people whose biographies say they never married and record no partner, including people under religious vows. It describes a record, not an orientation, and says nothing about how anyone felt. A missing record is not proof. The [19 names, each with a source](nobel-by-gender-and-sexuality/data/asexual-by-action-winners.csv), are all winners who have died. Living winners are not listed or counted here. The source for Herbert Gasser only calls him a bachelor in the 1930s, so his entry is the weakest.
 
 ## 14. Who makes what the world needs
 

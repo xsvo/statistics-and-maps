@@ -22,8 +22,11 @@ DOC=[('Selma Lagerlöf','Lesbian','Letters to Sophie Elkan and Valborg Olander, 
 ('Thomas Mann','Bisexual man','Own diaries record attraction to men; married with six children. Some biographers say gay','documented by letters or biographers, label disputed','https://en.wikipedia.org/wiki/Thomas_Mann')]
 G={}
 for n,g,*_ in DOC:G[byname[n]]=g
-# never married, no known partner. Kept as totals in every output.
-ACT=json.load(open('act.json'))
+# Never married and no partner recorded, one source each. Only winners who have died; it describes a record, not an orientation.
+import csv
+ACT={r['winner']:r for r in csv.DictReader(open('../data/asexual-by-action-winners.csv',encoding='utf-8'))}
+WP={'Francis W. Aston':'Francis William Aston','Herbert S. Gasser':'Herbert Spencer Gasser','Sir Cyril Hinshelwood':'Cyril N. Hinshelwood','Georges Pire':'Dominique Pire'}  # names as titled on Wikipedia
+ACT=[WP.get(n,n) for n in ACT]
 for n in ACT:G[byname[n]]='Asexual by action, '+('men' if L[byname[n]]['gender']=='male' else 'women')
 for i in W:
   if i not in G:G[i]=('Straight, ' if A[i] else 'Unknown, ')+('men' if L[i]['gender']=='male' else 'women')

@@ -1,0 +1,33 @@
+grouped_by,group,from,to,battle_deaths_attributed
+government type,Communist,1900,1918,111459
+government type,Communist,1919,1945,3684756
+government type,Communist,1946,1988,934689
+government type,Fascist and Nazi,1919,1945,8527157
+government type,Liberal and electoral democracy,1900,1918,2176042
+government type,Liberal and electoral democracy,1919,1945,2535258
+government type,Liberal and electoral democracy,1946,1988,674823
+government type,Muslim-majority countries,1900,1918,332308
+government type,Muslim-majority countries,1919,1945,49950
+government type,Muslim-majority countries,1946,1988,1519718
+government type,Other military or authoritarian,1900,1918,175685
+government type,Other military or authoritarian,1919,1945,4367328
+government type,Other military or authoritarian,1946,1988,1872979
+government type,Ruling monarchy,1900,1918,6563613
+government type,Ruling monarchy,1919,1945,55100
+government type,Ruling monarchy,1946,1988,11829
+largest religion,Buddhist,1919,1945,9600
+largest religion,Buddhist,1946,1988,121766
+largest religion,Christian,1900,1918,8923858
+largest religion,Christian,1919,1945,15235649
+largest religion,Christian,1946,1988,1043208
+largest religion,Folk and other religions,1900,1918,99788
+largest religion,Folk and other religions,1919,1945,3465950
+largest religion,Folk and other religions,1946,1988,645280
+largest religion,Hindu,1946,1988,18432
+largest religion,Jewish,1946,1988,43967
+largest religion,Muslim,1900,1918,332308
+largest religion,Muslim,1919,1945,49950
+largest religion,Muslim,1946,1988,1519718
+largest religion,Unaffiliated,1900,1918,3153
+largest religion,Unaffiliated,1919,1945,458400
+largest religion,Unaffiliated,1946,1988,1621669

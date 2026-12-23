@@ -22,3 +22,4 @@ python3 custody.py
 python3 hist2_csv.py
 python3 hist2_plot.py
 python3 ideo_plot3.py
+python3 cow_totals.py
