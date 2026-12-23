@@ -1,10 +1,10 @@
-age,answers,adults_gay,adults_bisexual_or_pansexual,adults_straight,adults_other
-13–17,6533,not published,not published,not published,not published
-18–20,5028,3095,1768,74,91
-21–25,3564,2318,1125,51,70
-25–29,1433,1027,364,under 10,withheld
-30–34,840,624,182,11,23
-35–39,422,312,91,under 10,withheld
-40–49,327,254,61,under 10,under 10
-50–59,108,91,14,under 10,under 10
-60 or older,53,42,under 10,under 10,under 10
+age,answers,orientation_release_status,attribution
+13–17,6533,withheld for disclosure control,(Claude)
+18–20,5028,withheld for disclosure control,(Claude)
+21–25,3564,withheld for disclosure control,(Claude)
+25–29,1433,withheld for disclosure control,(Claude)
+30–34,840,withheld for disclosure control,(Claude)
+35–39,422,withheld for disclosure control,(Claude)
+40–49,327,withheld for disclosure control,(Claude)
+50–59,108,withheld for disclosure control,(Claude)
+60 or older,53,withheld for disclosure control,(Claude)
