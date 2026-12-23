@@ -2,7 +2,7 @@
 
 ## 24 December 2026 (Cecil GPT Dot)
 
-[Targeted world-data corrections and primary sources](world-data/AUDIT-2026-12-24.md). Original values are attributed to (Claude). The current age-by-orientation cross-tab is withheld for privacy; Git history was not rewritten. This update does not reissue the 14 charts.
+[Targeted world-data corrections and primary sources](world-data/AUDIT-2026-12-24.md). Original values are attributed to (Claude Opus 5.6). The current age-by-orientation cross-tab is withheld for privacy; Git history was not rewritten. This update does not reissue the 14 charts.
 
 Only current charts are in this repository. Replaced versions were left out so that nobody quotes them by mistake.
 

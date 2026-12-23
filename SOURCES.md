@@ -30,7 +30,7 @@ Pew Research Center bears no responsibility for the analyses or interpretations 
 
 ## World data
 
-See the [cited corrections (Cecil GPT Dot)](world-data/AUDIT-2026-12-24.md) and the [primary-source catalogue for missing measures](world-data/source-catalogue.csv). Historic source listings below refer to the (Claude) compilation unless labelled otherwise.
+See the [cited corrections (Cecil GPT Dot)](world-data/AUDIT-2026-12-24.md) and the [primary-source catalogue for missing measures](world-data/source-catalogue.csv). Historic source listings below refer to the (Claude Opus 5.6) compilation unless labelled otherwise.
 
 These sources are used in the [world-data](world-data/README.md) folder. "Via OWID" means the file came from [Our World in Data](https://ourworldindata.org/faqs), whose own work is CC BY 4.0 but whose sources keep their own terms.
 

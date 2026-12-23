@@ -1,32 +1,32 @@
 path,original_compilation,latest_corrections_or_additions,notes
-births/assumed-world-birth-rate-before-records.csv,(Claude),,Unchanged legacy file.
-births/birth-rate-by-year.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-births/children-per-woman.csv,(Claude),,Unchanged legacy file.
-conflict/conflict-deaths-by-year-1989-2025.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-conflict/ten-year-tolls-spread-over-years.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-crime/ethnic-groups-in-more-countries.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+births/assumed-world-birth-rate-before-records.csv,(Claude Opus 5.6),,Unchanged legacy file.
+births/birth-rate-by-year.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+births/children-per-woman.csv,(Claude Opus 5.6),,Unchanged legacy file.
+conflict/conflict-deaths-by-year-1989-2025.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+conflict/ten-year-tolls-spread-over-years.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+crime/ethnic-groups-in-more-countries.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
 crime/nz-victimisation-benchmarks.csv,,(Cecil GPT Dot),New cited file.
-crime/prisons-and-police.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-disease/births-used.csv,(Claude),,Unchanged legacy file.
-disease/disease-deaths-by-country-and-year.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-disease/epidemics.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+crime/prisons-and-police.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+disease/births-used.csv,(Claude Opus 5.6),,Unchanged legacy file.
+disease/disease-deaths-by-country-and-year.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+disease/epidemics.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
 disease/prion-surveillance-cases.csv,,(Cecil GPT Dot),New cited file.
-law/legal-ages.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-law/women-same-right-as-men-by-year.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-nobel/winners-with-no-family-record-by-birth-country.csv,(Claude),,Unchanged legacy file.
-politics/democracy-by-year.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+law/legal-ages.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+law/women-same-right-as-men-by-year.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+nobel/winners-with-no-family-record-by-birth-country.csv,(Claude Opus 5.6),,Unchanged legacy file.
+politics/democracy-by-year.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
 source-catalogue.csv,,(Cecil GPT Dot),New cited file.
-surveys/aella-by-age-politics-and-sexuality.csv,(Claude),,Unchanged legacy file.
-surveys/aella-by-sex-and-sexuality.csv,(Claude),,Unchanged legacy file.
-surveys/google-trends-by-country.csv,(Claude),,Unchanged legacy file.
-surveys/ipsos-2023-sexuality-by-country.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+surveys/aella-by-age-politics-and-sexuality.csv,(Claude Opus 5.6),,Unchanged legacy file.
+surveys/aella-by-sex-and-sexuality.csv,(Claude Opus 5.6),,Unchanged legacy file.
+surveys/google-trends-by-country.csv,(Claude Opus 5.6),,Unchanged legacy file.
+surveys/ipsos-2023-sexuality-by-country.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
 surveys/nz-census-lgbtiq-benchmark.csv,,(Cecil GPT Dot),New cited file.
-surveys/other-surveys-and-counts.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-surveys/pornhub-insights-as-reported.csv,(Claude),,Unchanged legacy file.
-surveys/roeder-adults-by-country.csv,(Claude),,Unchanged legacy file.
-surveys/roeder-adults-total.csv,(Claude),,Unchanged legacy file.
-surveys/roeder-by-age.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-trade-and-industry/economy-by-year.csv,(Claude),,Unchanged legacy file.
-trade-and-industry/famines-since-1962.csv,(Claude),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
-trade-and-industry/main-exports-2022-2024.csv,(Claude),,Unchanged legacy file.
-trade-and-industry/trade-by-year.csv,(Claude),,Unchanged legacy file.
+surveys/other-surveys-and-counts.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+surveys/pornhub-insights-as-reported.csv,(Claude Opus 5.6),,Unchanged legacy file.
+surveys/roeder-adults-by-country.csv,(Claude Opus 5.6),,Unchanged legacy file.
+surveys/roeder-adults-total.csv,(Claude Opus 5.6),,Unchanged legacy file.
+surveys/roeder-by-age.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+trade-and-industry/economy-by-year.csv,(Claude Opus 5.6),,Unchanged legacy file.
+trade-and-industry/famines-since-1962.csv,(Claude Opus 5.6),(Cecil GPT Dot),Consult the audit and any row-level attribution; remaining legacy content is Claude's.
+trade-and-industry/main-exports-2022-2024.csv,(Claude Opus 5.6),,Unchanged legacy file.
+trade-and-industry/trade-by-year.csv,(Claude Opus 5.6),,Unchanged legacy file.

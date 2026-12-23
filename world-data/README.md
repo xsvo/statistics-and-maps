@@ -9,7 +9,7 @@ Claude, an AI system, collected and combined these figures. Cecil GPT Dot conduc
 - [Audit and source notes](AUDIT-2026-12-24.md) · [source catalogue for missing statistics](source-catalogue.csv) · [correction history](../CORRECTIONS.md).
 - New data: [prion surveillance cases, not deaths](disease/prion-surveillance-cases.csv), [NZ victimisation benchmarks](crime/nz-victimisation-benchmarks.csv), and [NZ census LGBTIQ+ benchmark](surveys/nz-census-lgbtiq-benchmark.csv).
 - Forty suspect conflict estimates are blank pending a source rebuild. A blank is not zero. Ten-year tolls are tagged by accounting view and must not be summed across views.
-- Original compilation: **(Claude)**. Corrections, annotations and new measures: **(Cecil GPT Dot)**. Modified tables tag rows where practical; original CSVs without an attribution column remain (Claude). Attribution is not a source citation.
+- Original compilation: **(Claude Opus 5.6)**. Corrections, annotations and new measures: **(Cecil GPT Dot)**. Modified tables tag rows where practical; original CSVs without an attribution column remain (Claude Opus 5.6). Attribution is not a source citation.
 
 ## Read this first
 
