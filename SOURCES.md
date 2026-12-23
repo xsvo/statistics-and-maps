@@ -71,7 +71,7 @@ Sources for `ethnic-groups-in-more-countries.csv` are linked in its rows.
 
 | Left out | Why | Where to get it |
 |---|---|---|
-| Homicide, assault surveys and crimes recorded by police, from the UN Office on Drugs and Crime | The [UN's general website terms](https://www.unodc.org/unodc/en/legal.html) don't allow its material to be passed on, and the terms of its data portal could not be opened yet | [data.unodc.org](https://data.unodc.org/), [Our World in Data](https://ourworldindata.org/grapher/homicide-rate-unodc) |
+| Homicide, assault surveys and crimes recorded by police, from the UN Office on Drugs and Crime | The [data portal](https://data.unodc.org/) links to [terms](https://www.unodc.org/unodc/legal.html) that allow downloads for personal, non-commercial use only, not passing them on | [data.unodc.org](https://data.unodc.org/), [Our World in Data](https://ourworldindata.org/grapher/homicide-rate-unodc) |
 | Death counts from the WHO Mortality Database | WHO asks people to get the records from it. Our rates per 100 births are here | [WHO](https://platform.who.int/mortality/) |
 | Which countries recognize same-sex unions (155 rows) | [Equaldex's terms](https://www.equaldex.com/terms) don't allow copying or passing on | [Our World in Data](https://ourworldindata.org/grapher/marriage-same-sex-partners-equaldex) |
 | Any sexuality figure for under-18s, and the all-ages gender totals of the Roeder survey | Under-18s are not described here. The all-ages totals would show their answers by subtraction | Not available here |
