@@ -1,0 +1,145 @@
+country_responsible,where_the_victims_were,type,low,best,high,source_strength,what,source,link
+Nigeria,Nigeria,famine,131000,340000,340000,weaker,Northeast Nigeria war 2016-19,"de Waal 2025, Disasters, table of great famines; low UNDP, equal share by year",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Ethiopia,Ethiopia,famine,29000,336000,336000,weaker,Tigray 2021-22 (disputed by Ethiopia),"de Waal 2025, Disasters, table of great famines; low McGowan study (28% of 102,000)",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Ethiopia,Ethiopia,conflict,328122,328122,328122,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Afghanistan,Afghanistan,conflict,152448,152448,152448,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Yemen,Yemen,famine,33500,111500,223000,weaker,"War famine 2016-21, half of the total","UNDP via de Waal 2025, Disasters, table of great famines; low Save the Children",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Syria,Syria,conflict,109509,109509,109509,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Mexico,Mexico,conflict,106713,106713,106713,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Sudan,Sudan,conflict,103317,103317,103317,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+South Sudan,South Sudan,famine,102000,102000,193000,weaker,War hunger and disease,"LSHTM 193,000 for Dec 2013-Apr 2018; 28 of 53 months",https://www.lshtm.ac.uk/newsevents/news/2018/war-south-sudan-estimated-have-led-almost-400000-excess-deaths
+Central African Republic,Central African Republic,famine,50000,100000,100000,weaker,"War and state collapse 2020-23, mostly disease","de Waal 2025, Disasters, table of great famines; low is half (assumption)",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Syria,Syria,famine,33000,67000,67000,weaker,"War and siege, 8 of the 12 years 2012-23","de Waal 2025, Disasters, table of great famines; low is half (assumption)",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Sudan,Sudan,famine,1159,51000,522000,weaker,Famine 2024-25,"UK government estimate of 100 a day (Aug 2024) carried to end 2025, an assumption; low local reports; high Sudanese doctors union",https://en.wikipedia.org/wiki/Famine_in_Sudan_(2024%E2%80%93present)
+Yemen,Yemen,conflict,45731,45731,45731,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Democratic Republic of Congo,Democratic Republic of Congo,conflict,44657,44657,44657,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+North Korea,North Korea,custody,24000,35000,121000,weaker,Political prison camps,"80,000-120,000 prisoners (UN inquiry) x 3-4% dying a year (former guard), my calculation; high 400,000 deaths 1981-2013 (US Congress resolution)",https://www.nkhiddengulag.org/victims.html
+Nigeria,Nigeria,conflict,34100,34100,34100,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Somalia,Somalia,conflict,25740,25740,25740,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Iraq,Iraq,conflict,25106,25106,25106,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Burkina Faso,Burkina Faso,conflict,21900,21900,21900,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+China,China,executed,10000,20200,20200,weaker,Death penalty (state secret),"Dui Hua: about 2,000 a year 2016-18, carried forward; low is half (assumption)",https://duihua.org/?p=221
+Brazil,Brazil,conflict,19432,19432,19432,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Myanmar,Myanmar,conflict,16303,16303,16303,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Mali,Mali,conflict,15610,15610,15610,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Pakistan,Pakistan,conflict,10473,10473,10473,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Philippines,Philippines,executed,6252,8600,30000,weaker,Drug war killings from July 2016,UN human rights office; low government; high ICC prosecutor,https://news.un.org/en/story/2020/06/1065582
+South Sudan,South Sudan,conflict,8405,8405,8405,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Azerbaijan,Azerbaijan,conflict,8352,8352,8352,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Central African Republic,Central African Republic,conflict,6972,6972,6972,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Venezuela,Venezuela,executed,6856,6856,18000,weaker,Killings in security operations 2018 to May 2019,"UN human rights office; high Human Rights Watch, since 2016",https://www.hrw.org/news/2019/09/18/venezuela-extrajudicial-killings-poor-areas
+Iran,Iran,executed,6698,6698,6698,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Niger,Niger,conflict,6661,6661,6661,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Libya,Libya,conflict,6618,6618,6618,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Mozambique,Mozambique,conflict,6516,6516,6516,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Cameroon,Cameroon,conflict,6502,6502,6502,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+India,India,conflict,6043,6043,6043,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Nigeria,Nigeria,custody,2500,5000,5000,weaker,Military detention,"Amnesty: 10,000 in the decade to 2020, half counted from 2016; low is half (assumption)",https://www.irishtimes.com/news/world/africa/at-least-10-000-died-in-military-detention-in-nigeria-report-1.4264068
+Haiti,Haiti,conflict,4862,4862,4862,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Philippines,Philippines,conflict,4735,4735,4735,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Colombia,Colombia,conflict,4166,4166,4166,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Egypt,Egypt,conflict,3578,3578,3578,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Turkey,Turkey,conflict,3441,3441,3441,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Syria,Syria,custody,2929,2929,2929,strong,"Deaths under torture, documented",Syrian Network for Human Rights,https://snhr.org/
+Ukraine,Ukraine,conflict,2168,2168,2168,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Chad,Chad,conflict,2063,2063,2063,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Saudi Arabia,Saudi Arabia,executed,1794,1794,1794,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Ecuador,Ecuador,conflict,1740,1740,1740,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Kenya,Kenya,conflict,1513,1513,1513,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Bangladesh,Bangladesh,executed,1439,1439,1439,weaker,Extrajudicial killings,"Odhikar: 2,699 in 15 years, equal share by year",https://www.bonikbarta.com/home/news_description/394793/2699-Extrajudicial-Killings-677-Enforced-Disappearances-in-15-Years
+Iran,Iran,conflict,1256,1256,1256,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+North Korea,North Korea,famine,1100,1230,1230,weaker,Starvation deaths,"South Korean intelligence: 110 a year on average, 240 in Jan-Jul 2023",https://www.bssnews.net/news/142519
+Vietnam,Vietnam,executed,850,1220,1470,weaker,Death penalty (state secret),"Justice minister: 122 in 2018, carried across; low 85, high 147 a year",https://www.law.ox.ac.uk/sites/default/files/2026-09/Vietnam%20Country%20Report%20DPRU.pdf
+Tanzania,Tanzania,conflict,1098,1098,1098,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Egypt,Egypt,custody,974,974,974,weaker,Prison deaths,"Human Rights Egypt: 1,266 in 2013-25, equal share by year",https://www.newarab.com/news/egypt-detainee-death-adds-mounting-rights-violations
+Burundi,Burundi,conflict,848,848,848,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Bangladesh,Bangladesh,conflict,596,596,596,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Russia,Russia,conflict,581,581,581,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Indonesia,Indonesia,conflict,559,559,559,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+El Salvador,El Salvador,custody,554,554,554,strong,Prison deaths since March 2022,Socorro Juridico Humanitario,
+Iraq,Iraq,executed,519,519,519,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Thailand,Thailand,conflict,479,479,479,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Papua New Guinea,Papua New Guinea,conflict,428,428,428,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Egypt,Egypt,executed,412,412,412,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Venezuela,Venezuela,conflict,406,406,406,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Lebanon,Lebanon,conflict,371,371,371,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Haiti,Haiti,custody,347,347,347,strong,"Prison deaths, mostly hunger and disease, 2022 to Sept 2023",UN expert via HaitiLibre; Human Rights Watch,https://www.hrw.org/world-report/2024/country-chapters/haiti
+Benin,Benin,conflict,334,334,334,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+China,China,custody,294,294,294,weaker,"Xinjiang detention 2017-18, partial",Xinjiang Victims Database from leaked files (AP),https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125
+Algeria,Algeria,conflict,280,280,280,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Togo,Togo,conflict,276,276,276,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Sri Lanka,Sri Lanka,conflict,256,256,256,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Honduras,Honduras,conflict,246,246,246,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+United States,United States,executed,232,232,232,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Myanmar,Myanmar,custody,223,223,223,strong,"Prisoners since the 2021 coup, without 59 earthquake deaths",Political Prisoners Network,
+Angola,Angola,conflict,215,215,215,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Costa Rica,Costa Rica,conflict,212,212,212,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Argentina,Argentina,conflict,209,209,209,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+South Africa,South Africa,conflict,206,206,206,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+North Korea,North Korea,executed,197,197,197,weaker,Known executions or death sentences,"Transitional Justice Working Group, documented cases only",https://www.upi.com/Top_News/World-News/2026/04/28/North-Korea-executions-pandemic-K-drama-media-Transtional-Justice-Working-Group/8601777360072/
+Somalia,Somalia,executed,190,190,190,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Tunisia,Tunisia,conflict,184,184,184,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Pakistan,Pakistan,executed,175,175,175,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Uganda,Uganda,conflict,167,167,167,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Ghana,Ghana,conflict,159,159,159,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+France,France,conflict,153,153,153,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Guatemala,Guatemala,conflict,142,142,142,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Yemen,Yemen,executed,140,140,140,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+El Salvador,El Salvador,conflict,121,121,121,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Tajikistan,Tajikistan,conflict,105,105,105,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Congo,Congo,conflict,93,93,93,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Rwanda,Rwanda,conflict,85,85,85,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Peru,Peru,conflict,72,72,72,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Singapore,Singapore,executed,71,71,71,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Yemen,Yemen,custody,68,68,68,weaker,"Houthi prisons, torture","113 for Sept 2014-Jan 2018, share by year",https://www.newarab.com/news/rights-group-113-killed-under-torture-houthi-prisons
+Eswatini,Eswatini,conflict,57,57,57,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Cote d'Ivoire,Cote d'Ivoire,conflict,52,52,52,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Guinea,Guinea,conflict,51,51,51,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Jamaica,Jamaica,conflict,51,51,51,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Kuwait,Kuwait,executed,42,42,42,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+South Sudan,South Sudan,executed,41,41,41,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Morocco,Morocco,conflict,41,41,41,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Belgium,Belgium,conflict,40,40,40,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Iran,Iran,custody,37,37,37,weaker,Deaths in custody,"Amnesty: 72 for 2010-Sept 2021, share by year",https://www.amnesty.org/en/latest/news/2021/09/iran-a-decade-of-deaths-in-custody-unpunished-amid-systemic-impunity-for-torture/
+Jordan,Jordan,conflict,37,37,37,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+United States,United States,conflict,35,35,35,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Bangladesh,Bangladesh,executed,34,34,34,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Syria,Syria,executed,34,34,34,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Japan,Japan,executed,30,30,30,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Madagascar,Madagascar,conflict,27,27,27,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Afghanistan,Afghanistan,executed,26,26,26,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Spain,Spain,conflict,18,18,18,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Palestine,Palestine,executed,16,16,16,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Jordan,Jordan,executed,15,15,15,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Palestine,Palestine,conflict,15,15,15,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Germany,Germany,conflict,15,15,15,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Senegal,Senegal,conflict,15,15,15,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Belarus,Belarus,executed,14,14,14,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Zimbabwe,Zimbabwe,conflict,14,14,14,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Malaysia,Malaysia,executed,13,13,13,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Botswana,Botswana,executed,10,10,10,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Oman,Oman,executed,9,9,9,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Djibouti,Djibouti,conflict,9,9,9,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Israel,Israel,conflict,8,8,8,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Paraguay,Paraguay,conflict,7,7,7,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Mauritania,Mauritania,conflict,7,7,7,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Bahrain,Bahrain,executed,6,6,6,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+China,China,conflict,6,6,6,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Sudan,Sudan,executed,5,5,5,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+United Arab Emirates,United Arab Emirates,executed,5,5,5,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Saudi Arabia,Saudi Arabia,conflict,5,5,5,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Sweden,Sweden,conflict,5,5,5,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Indonesia,Indonesia,executed,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Taiwan,Taiwan,executed,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+India,India,executed,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Myanmar,Myanmar,executed,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+United Kingdom,United Kingdom,conflict,4,4,4,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Liberia,Liberia,conflict,4,4,4,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Austria,Austria,conflict,4,4,4,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Nigeria,Nigeria,executed,3,3,3,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Australia,Australia,conflict,2,2,2,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Nepal,Nepal,conflict,2,2,2,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Bolivia,Bolivia,conflict,2,2,2,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",
+Thailand,Thailand,executed,1,1,1,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Qatar,Qatar,executed,1,1,1,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Sierra Leone,Sierra Leone,conflict,1,1,1,strong,"Wars, armed groups and killings of civilians at home","UCDP, minus deaths caused by foreign governments",

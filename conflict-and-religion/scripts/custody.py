@@ -1,0 +1,7 @@
+import csv
+w=csv.writer(open('out/custody-deaths-documented.csv','w',newline=''));w.writerow(['country','documented_deaths','period','source','note','url'])
+for r in [('Syria',15383,'Mar 2011-Jun 2024','Syrian Network for Human Rights','Deaths under torture, all parties (15,098 by the former government). The group separately presumes 112,414 missing detainees dead','https://snhr.org/blog/2024/06/26/on-the-international-day-in-support-of-victims-of-torture-snhr-has-documented-the-death-of-15383-syrians-under-torture-since-march-2011-with-157287-still-detained-and-or-forcibly-disappeared/'),
+('El Salvador','554+','Mar 2022-Aug 2026','Socorro Juridico Humanitario','All prison deaths under the state of emergency','https://www.ultimahora.com/la-cifra-de-muertes-en-carceles-de-el-salvador-aumenta-a-554-bajo-el-regimen-de-excepcion-segun-ong'),
+('Myanmar',282,'since the 2021 coup, reported May 2026','Political Prisoners Network Myanmar','148 lack of medical care, 75 killed, 59 earthquake','https://www.rfa.org/burmese/news/2026/06/02/myanmar-military-political-prisoners-died-in-prisons/'),
+('Israel','98+','Oct 2023-Nov 2025','Physicians for Human Rights Israel','Palestinian detainees','https://www.972mag.com/98-palestinian-deaths-israeli-custody-prison-torture/'),
+('Russia','69+','Feb 2022-Oct 2026','Memorial','Includes deaths under house arrest, in searches and after release','https://meduza.io/en/news/2026/10/29/russian-rights-group-documents-at-least-69-deaths-among-victims-of-political-persecution-since-2022')]:w.writerow(r)

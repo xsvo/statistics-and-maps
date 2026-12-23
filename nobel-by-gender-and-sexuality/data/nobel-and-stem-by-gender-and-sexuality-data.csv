@@ -1,0 +1,58 @@
+section,measure,group,share_of_bar_pct,underlying_number,underlying_unit
+Men and women,For comparison: population,Men,50.3,,% of people
+Men and women,For comparison: population,Women,49.7,,% of people
+Men and women,"Nobel Prizes, all six",Men,84.14,102,prizes
+Men and women,"Nobel Prizes, all six",Women,15.86,19,prizes
+Men and women,Nobel science prizes,Men,88.49,70,prizes
+Men and women,Nobel science prizes,Women,11.51,9,prizes
+Men and women,"Nobel Prizes, all six",Men,93.09,927,prizes
+Men and women,"Nobel Prizes, all six",Women,6.91,68,prizes
+Men and women,Active researchers,Men,58.71,59,actual % share
+Men and women,Active researchers,Women,41.29,41,actual % share
+Men and women,Most-cited scientists,Men,76.08,76.3,actual % share
+Men and women,Most-cited scientists,Women,23.92,23.7,actual % share
+Men and women,Inventors on world patents,Men,81.82,82,actual % share
+Men and women,Inventors on world patents,Women,18.18,18,actual % share
+Trans and non-binary,Working in science and tech jobs,Men,29.61,11.4,% of group in natural and applied science jobs
+Trans and non-binary,Working in science and tech jobs,Women,9.87,3.8,% of group in natural and applied science jobs
+Trans and non-binary,Working in science and tech jobs,Trans men,16.36,6.3,% of group in natural and applied science jobs
+Trans and non-binary,Working in science and tech jobs,Trans women,16.62,6.4,% of group in natural and applied science jobs
+Trans and non-binary,Working in science and tech jobs,Non-binary,27.53,10.6,% of group in natural and applied science jobs
+Sexuality,For comparison: population,Straight men,42.1,,% of adults
+Sexuality,For comparison: population,Straight women,44.01,,% of adults
+Sexuality,For comparison: population,Gay men,2.0,,% of adults
+Sexuality,For comparison: population,Lesbian women,0.5,,% of adults
+Sexuality,For comparison: population,Bisexual men,2.0,,% of adults
+Sexuality,For comparison: population,Bisexual women,2.0,,% of adults
+Sexuality,For comparison: population,"Asexual by action, men",3.9,,% of adults
+Sexuality,For comparison: population,"Asexual by action, women",3.49,,% of adults
+Sexuality,"Nobel winners, actual share",Straight men,90.64,784,winners
+Sexuality,"Nobel winners, actual share",Straight women,5.9,51,winners
+Sexuality,"Nobel winners, actual share",Gay men,0.46,4,winners
+Sexuality,"Nobel winners, actual share",Lesbian women,0.58,5,winners
+Sexuality,"Nobel winners, actual share",Bisexual men,0.35,3,winners
+Sexuality,"Nobel winners, actual share",Bisexual women,0.0,,winners
+Sexuality,"Nobel winners, actual share","Asexual by action, men",1.5,13,winners
+Sexuality,"Nobel winners, actual share","Asexual by action, women",0.58,5,winners
+Sexuality,Nobel winners per person,Straight men,48.94,18.621,winners per 1% of adults
+Sexuality,Nobel winners per person,Straight women,3.05,1.159,winners per 1% of adults
+Sexuality,Nobel winners per person,Gay men,5.26,2.0,winners per 1% of adults
+Sexuality,Nobel winners per person,Lesbian women,26.28,10.0,winners per 1% of adults
+Sexuality,Nobel winners per person,Bisexual men,3.94,1.5,winners per 1% of adults
+Sexuality,Nobel winners per person,Bisexual women,0.0,0.0,winners per 1% of adults
+Sexuality,Nobel winners per person,"Asexual by action, men",8.77,3.336,winners per 1% of adults
+Sexuality,Nobel winners per person,"Asexual by action, women",3.76,1.431,winners per 1% of adults
+Sexuality,Science winners per person,Straight men,66.66,535,winners
+Sexuality,Science winners per person,Straight women,2.26,19,winners
+Sexuality,Science winners per person,Gay men,2.63,1,winners
+Sexuality,Science winners per person,Lesbian women,10.5,1,winners
+Sexuality,Science winners per person,Bisexual men,2.63,1,winners
+Sexuality,Science winners per person,Bisexual women,0.0,,winners
+Sexuality,Science winners per person,"Asexual by action, men",12.27,9,winners
+Sexuality,Science winners per person,"Asexual by action, women",3.05,2,winners
+Sexuality,Working in STEM jobs,Straight men,26.59,8.8,% of group in STEM jobs
+Sexuality,Working in STEM jobs,Straight women,9.06,3.0,% of group in STEM jobs
+Sexuality,Working in STEM jobs,Gay men,19.64,6.5,% of group in STEM jobs
+Sexuality,Working in STEM jobs,Lesbian women,10.27,3.4,% of group in STEM jobs
+Sexuality,Working in STEM jobs,Bisexual men,23.26,7.7,% of group in STEM jobs
+Sexuality,Working in STEM jobs,Bisexual women,11.18,3.7,% of group in STEM jobs

@@ -1,0 +1,346 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1570" viewBox="0 0 1600 1570" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><title>Conflict Deaths and Killings of Civilians by Largest Religion, 1989–2025</title><rect width="1600" height="1570" fill="#F7F9FA"/><defs><pattern id="pChristian" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#CFE0F7"/><rect width="3" height="7" fill="#0B4FC4"/></pattern><pattern id="pMuslim" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#CDE9D0"/><rect width="3" height="7" fill="#08702F"/></pattern><pattern id="pJewish" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#DDD0F2"/><rect width="3" height="7" fill="#6A2BC0"/></pattern><pattern id="pBuddhist" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#FBE3C4"/><rect width="3" height="7" fill="#D95F00"/></pattern><pattern id="pHindu" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#F8D3E6"/><rect width="3" height="7" fill="#B8156F"/></pattern><pattern id="pUnaffiliated" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#E3DACB"/><rect width="3" height="7" fill="#7A6240"/></pattern><pattern id="pOther" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#C6ECEA"/><rect width="3" height="7" fill="#0B7F7A"/></pattern></defs>
+<rect x="40" y="0" width="56" height="7" fill="#E0000C"/>
+<text x="40" y="50" font-size="32" font-weight="700" fill="#15191E" letter-spacing="-0.5">Conflict Deaths and Killings of Civilians by Largest Religion, 1989–2025</text>
+<text x="40" y="79" font-size="18" fill="#5A636D">Deaths where every named source is independent of the armies, governments and rebels involved</text>
+<text x="40" y="102" font-size="14" fill="#5A636D">Starts in 1989, when event-by-event records that usually name their source begin. Older war totals mix official and unofficial counts, so they are left out.</text>
+<text x="40" y="146" font-size="20" font-weight="700" fill="#15191E">Total deaths, split by conflict</text>
+<text x="40" y="167" font-size="13.5" fill="#5A636D">Solid segments are battle deaths, one per conflict. Striped segments are killings aimed at civilians, by country. Countries are grouped by their largest religion at the time; deaths count where they happened.</text>
+<text x="40" y="210" font-size="17" font-weight="700" fill="#15191E">Christian</text>
+<text x="40" y="230" font-size="15" font-weight="600" fill="#15191E">704,700</text>
+<text x="40" y="247" font-size="12.5" fill="#5A636D">deaths</text>
+<rect x="190.00" y="190" width="486.57" height="58" fill="#0B4FC4"><title>Russia–Ukraine war (2014–): 251,056 deaths</title></rect>
+<text x="202" y="216" font-size="13.5" font-weight="700" fill="#FFFFFF">Russia–Ukraine war (2014–)</text>
+<text x="202" y="233" font-size="13" fill="#FFFFFF">251,100</text>
+<rect x="678.07" y="190" width="216.80" height="58" fill="#6FA3EA"><title>Mexican cartel wars: 112,291 deaths</title></rect>
+<text x="690.1" y="216" font-size="13.5" font-weight="700" fill="#15191E">Mexican cartel wars</text>
+<text x="690.1" y="233" font-size="13" fill="#15191E">112,300</text>
+<rect x="896.37" y="190" width="74.66" height="58" fill="#0B4FC4"><title>Bosnian war (1992–95): 39,177 deaths</title></rect>
+<text x="933.7" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">3</text>
+<rect x="972.54" y="190" width="33.79" height="58" fill="#6FA3EA"><title>DR Congo wars: 18,152 deaths</title></rect>
+<text x="989.4" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">4</text>
+<rect x="1007.83" y="190" width="26.74" height="58" fill="#0B4FC4"><title>Brazilian gang wars: 14,524 deaths</title></rect>
+<text x="1021.2" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">5</text>
+<rect x="1036.06" y="190" width="15.91" height="58" fill="#6FA3EA"><title>Colombian conflict: 8,955 deaths</title></rect>
+<text x="1044" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">6</text>
+<rect x="1053.47" y="190" width="11.70" height="58" fill="#0B4FC4"><title>Tigray war (2020–22): 6,792 deaths</title></rect>
+<text x="1059.3" y="224" font-size="10.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">7</text>
+<rect x="1066.68" y="190" width="9.59" height="58" fill="#6FA3EA"><title>Burundian civil war: 5,705 deaths</title></rect>
+<rect x="1077.77" y="190" width="6.47" height="58" fill="#0B4FC4"><title>Congo-Brazzaville civil wars: 4,099 deaths</title></rect>
+<rect x="1085.73" y="190" width="6.36" height="58" fill="#6FA3EA"><title>Ethiopia: other conflicts: 4,043 deaths</title></rect>
+<rect x="1093.59" y="190" width="5.55" height="58" fill="#0B4FC4"><title>Central African Republic conflict: 3,625 deaths</title></rect>
+<rect x="1100.64" y="190" width="5.49" height="58" fill="#6FA3EA"><title>South Sudan civil war: 3,596 deaths</title></rect>
+<rect x="1107.63" y="190" width="33.29" height="58" fill="#CFE0F7"><title>Other conflicts: 17,896 deaths</title></rect>
+<rect x="1142.42" y="190" width="215.58" height="58" fill="url(#pChristian)"><title>Killings of civilians, Rwandan genocide (1994): 111,663 deaths</title></rect>
+<rect x="1148.4" y="200.0" width="186" height="38" fill="#F7F9FA"/>
+<text x="1154.4" y="216" font-size="13.5" font-weight="700" fill="#15191E">Rwandan genocide (1994)</text>
+<text x="1154.4" y="233" font-size="13" fill="#15191E">111,700</text>
+<rect x="1359.51" y="190" width="53.15" height="58" fill="url(#pChristian)"><title>Killings of civilians, DR Congo: 28,110 deaths</title></rect>
+<rect x="1379.6" y="210.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1386.1" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">B</text>
+<rect x="1414.15" y="190" width="36.07" height="58" fill="url(#pChristian)"><title>Killings of civilians, Burundi: 19,324 deaths</title></rect>
+<rect x="1425.7" y="210.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1432.2" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">C</text>
+<rect x="1451.72" y="190" width="28.01" height="58" fill="url(#pChristian)"><title>Killings of civilians, Rwanda: other killings: 15,179 deaths</title></rect>
+<rect x="1459.2" y="210.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1465.7" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">D</text>
+<rect x="1481.23" y="190" width="22.88" height="58" fill="url(#pChristian)"><title>Killings of civilians, Colombia: 12,542 deaths</title></rect>
+<rect x="1486.2" y="210.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1492.7" y="224" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">E</text>
+<rect x="1505.61" y="190" width="52.89" height="58" fill="#CFE0F7"><title>Other killings of civilians: 27,976 deaths</title></rect>
+<text x="190" y="269" font-size="12.5" font-weight="700" fill="#0B4FC4">3</text>
+<text x="205.0" y="269" font-size="12.5" fill="#15191E">Bosnian war (1992–95) <tspan fill="#5A636D">39,200</tspan></text>
+<text x="532.5" y="269" font-size="12.5" font-weight="700" fill="#0B4FC4">4</text>
+<text x="547.5" y="269" font-size="12.5" fill="#15191E">DR Congo wars <tspan fill="#5A636D">18,200</tspan></text>
+<text x="875" y="269" font-size="12.5" font-weight="700" fill="#0B4FC4">5</text>
+<text x="890.0" y="269" font-size="12.5" fill="#15191E">Brazilian gang wars <tspan fill="#5A636D">14,500</tspan></text>
+<text x="1217.5" y="269" font-size="12.5" font-weight="700" fill="#0B4FC4">6</text>
+<text x="1232.5" y="269" font-size="12.5" fill="#15191E">Colombian conflict <tspan fill="#5A636D">9,000</tspan></text>
+<text x="190" y="288" font-size="12.5" font-weight="700" fill="#0B4FC4">7</text>
+<text x="205.0" y="288" font-size="12.5" fill="#15191E">Tigray war (2020–22) <tspan fill="#5A636D">6,800</tspan></text>
+<text x="532.5" y="288" font-size="12.5" font-weight="700" fill="#0B4FC4">8</text>
+<text x="547.5" y="288" font-size="12.5" fill="#15191E">Burundian civil war <tspan fill="#5A636D">5,700</tspan></text>
+<text x="875" y="288" font-size="12.5" font-weight="700" fill="#0B4FC4">9</text>
+<text x="890.0" y="288" font-size="12.5" fill="#15191E">Congo-Brazzaville civil wars <tspan fill="#5A636D">4,100</tspan></text>
+<text x="1217.5" y="288" font-size="12.5" font-weight="700" fill="#0B4FC4">10</text>
+<text x="1237.5" y="288" font-size="12.5" fill="#15191E">Ethiopia: other conflicts <tspan fill="#5A636D">4,000</tspan></text>
+<text x="190" y="307" font-size="12.5" font-weight="700" fill="#0B4FC4">11</text>
+<text x="210.0" y="307" font-size="12.5" fill="#15191E">Central African Republic conflict <tspan fill="#5A636D">3,600</tspan></text>
+<text x="532.5" y="307" font-size="12.5" font-weight="700" fill="#0B4FC4">12</text>
+<text x="552.5" y="307" font-size="12.5" fill="#15191E">South Sudan civil war <tspan fill="#5A636D">3,600</tspan></text>
+<rect x="875.00" y="298" width="9.00" height="9" fill="#CFE0F7"><title></title></rect>
+<text x="890.0" y="307" font-size="12.5" fill="#15191E">Other conflicts <tspan fill="#5A636D">17,900</tspan></text>
+<text x="190" y="326" font-size="12.5" font-weight="700" fill="#15191E">Killings aimed at civilians (striped):</text>
+<text x="532.5" y="326" font-size="12.5" font-weight="700" fill="#0B4FC4">B</text>
+<text x="547.5" y="326" font-size="12.5" fill="#15191E">DR Congo <tspan fill="#5A636D">28,100</tspan></text>
+<text x="875" y="326" font-size="12.5" font-weight="700" fill="#0B4FC4">C</text>
+<text x="890.0" y="326" font-size="12.5" fill="#15191E">Burundi <tspan fill="#5A636D">19,300</tspan></text>
+<text x="1217.5" y="326" font-size="12.5" font-weight="700" fill="#0B4FC4">D</text>
+<text x="1232.5" y="326" font-size="12.5" fill="#15191E">Rwanda: other killings <tspan fill="#5A636D">15,200</tspan></text>
+<text x="190" y="345" font-size="12.5" font-weight="700" fill="#0B4FC4">E</text>
+<text x="205.0" y="345" font-size="12.5" fill="#15191E">Colombia <tspan fill="#5A636D">12,500</tspan></text>
+<rect x="532.50" y="336" width="9.00" height="9" fill="#CFE0F7"><title></title></rect>
+<text x="547.5" y="345" font-size="12.5" fill="#15191E">Other killings of civilians <tspan fill="#5A636D">28,000</tspan></text>
+<text x="40" y="399" font-size="17" font-weight="700" fill="#15191E">Muslim</text>
+<text x="40" y="419" font-size="15" font-weight="600" fill="#15191E">591,700</text>
+<text x="40" y="436" font-size="12.5" fill="#5A636D">deaths</text>
+<rect x="190.00" y="379" width="744.02" height="58" fill="#08702F"><title>Syrian war (2011–): 383,485 deaths</title></rect>
+<text x="202" y="405" font-size="13.5" font-weight="700" fill="#FFFFFF">Syrian war (2011–)</text>
+<text x="202" y="422" font-size="13" fill="#FFFFFF">383,500</text>
+<rect x="935.52" y="379" width="57.43" height="58" fill="#5DBB74"><title>Israeli–Palestinian conflict: 30,311 deaths</title></rect>
+<text x="964.2" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">2</text>
+<rect x="994.45" y="379" width="34.92" height="58" fill="#08702F"><title>Sudan war (2023–): 18,733 deaths</title></rect>
+<text x="1011.9" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">3</text>
+<rect x="1030.87" y="379" width="24.86" height="58" fill="#5DBB74"><title>Somali civil war: 13,558 deaths</title></rect>
+<text x="1043.3" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">4</text>
+<rect x="1057.23" y="379" width="21.21" height="58" fill="#08702F"><title>Iraq war and insurgency (2003–): 11,683 deaths</title></rect>
+<text x="1067.8" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">5</text>
+<rect x="1079.94" y="379" width="19.32" height="58" fill="#5DBB74"><title>Yemen war (2014–): 10,711 deaths</title></rect>
+<text x="1089.6" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">6</text>
+<rect x="1100.76" y="379" width="15.94" height="58" fill="#08702F"><title>Afghanistan war (2001–): 8,973 deaths</title></rect>
+<text x="1108.7" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">7</text>
+<rect x="1118.21" y="379" width="12.36" height="58" fill="#5DBB74"><title>Pakistan insurgencies: 7,130 deaths</title></rect>
+<text x="1124.4" y="413" font-size="10.5" text-anchor="middle" font-weight="700" fill="#15191E">8</text>
+<rect x="1132.07" y="379" width="11.95" height="58" fill="#08702F"><title>Afghan civil wars (1989–2001): 6,917 deaths</title></rect>
+<text x="1138" y="413" font-size="10.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">9</text>
+<rect x="1145.52" y="379" width="8.96" height="58" fill="#5DBB74"><title>Sudan: Darfur, south and communal: 5,379 deaths</title></rect>
+<rect x="1155.97" y="379" width="7.06" height="58" fill="#08702F"><title>Libyan civil wars: 4,401 deaths</title></rect>
+<rect x="1164.53" y="379" width="6.68" height="58" fill="#5DBB74"><title>Nigerian communal conflicts: 4,207 deaths</title></rect>
+<rect x="1172.71" y="379" width="43.58" height="58" fill="#CDE9D0"><title>Other conflicts: 23,187 deaths</title></rect>
+<rect x="1217.78" y="379" width="34.97" height="58" fill="url(#pMuslim)"><title>Killings of civilians, Sudan: 18,762 deaths</title></rect>
+<rect x="1228.8" y="399.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1235.3" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">A</text>
+<rect x="1254.26" y="379" width="32.02" height="58" fill="url(#pMuslim)"><title>Killings of civilians, Syria: 17,242 deaths</title></rect>
+<rect x="1263.8" y="399.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1270.3" y="413" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">B</text>
+<rect x="1287.78" y="379" width="10.66" height="58" fill="url(#pMuslim)"><title>Killings of civilians, Iraq: 6,253 deaths</title></rect>
+<rect x="1299.94" y="379" width="8.66" height="58" fill="url(#pMuslim)"><title>Killings of civilians, Nigeria: 5,224 deaths</title></rect>
+<rect x="1310.09" y="379" width="3.50" height="58" fill="url(#pMuslim)"><title>Killings of civilians, Afghanistan: 2,571 deaths</title></rect>
+<rect x="1315.09" y="379" width="23.65" height="58" fill="#CDE9D0"><title>Other killings of civilians: 12,937 deaths</title></rect>
+<text x="190" y="458" font-size="12.5" font-weight="700" fill="#08702F">2</text>
+<text x="205.0" y="458" font-size="12.5" fill="#15191E">Israeli–Palestinian conflict <tspan fill="#5A636D">30,300</tspan></text>
+<text x="532.5" y="458" font-size="12.5" font-weight="700" fill="#08702F">3</text>
+<text x="547.5" y="458" font-size="12.5" fill="#15191E">Sudan war (2023–) <tspan fill="#5A636D">18,700</tspan></text>
+<text x="875" y="458" font-size="12.5" font-weight="700" fill="#08702F">4</text>
+<text x="890.0" y="458" font-size="12.5" fill="#15191E">Somali civil war <tspan fill="#5A636D">13,600</tspan></text>
+<text x="1217.5" y="458" font-size="12.5" font-weight="700" fill="#08702F">5</text>
+<text x="1232.5" y="458" font-size="12.5" fill="#15191E">Iraq war and insurgency (2003–) <tspan fill="#5A636D">11,700</tspan></text>
+<text x="190" y="477" font-size="12.5" font-weight="700" fill="#08702F">6</text>
+<text x="205.0" y="477" font-size="12.5" fill="#15191E">Yemen war (2014–) <tspan fill="#5A636D">10,700</tspan></text>
+<text x="532.5" y="477" font-size="12.5" font-weight="700" fill="#08702F">7</text>
+<text x="547.5" y="477" font-size="12.5" fill="#15191E">Afghanistan war (2001–) <tspan fill="#5A636D">9,000</tspan></text>
+<text x="875" y="477" font-size="12.5" font-weight="700" fill="#08702F">8</text>
+<text x="890.0" y="477" font-size="12.5" fill="#15191E">Pakistan insurgencies <tspan fill="#5A636D">7,100</tspan></text>
+<text x="1217.5" y="477" font-size="12.5" font-weight="700" fill="#08702F">9</text>
+<text x="1232.5" y="477" font-size="12.5" fill="#15191E">Afghan civil wars (1989–2001) <tspan fill="#5A636D">6,900</tspan></text>
+<text x="190" y="496" font-size="12.5" font-weight="700" fill="#08702F">10</text>
+<text x="210.0" y="496" font-size="12.5" fill="#15191E">Sudan: Darfur, south and communal <tspan fill="#5A636D">5,400</tspan></text>
+<text x="532.5" y="496" font-size="12.5" font-weight="700" fill="#08702F">11</text>
+<text x="552.5" y="496" font-size="12.5" fill="#15191E">Libyan civil wars <tspan fill="#5A636D">4,400</tspan></text>
+<text x="875" y="496" font-size="12.5" font-weight="700" fill="#08702F">12</text>
+<text x="895.0" y="496" font-size="12.5" fill="#15191E">Nigerian communal conflicts <tspan fill="#5A636D">4,200</tspan></text>
+<rect x="1217.50" y="487" width="9.00" height="9" fill="#CDE9D0"><title></title></rect>
+<text x="1232.5" y="496" font-size="12.5" fill="#15191E">Other conflicts <tspan fill="#5A636D">23,200</tspan></text>
+<text x="190" y="515" font-size="12.5" font-weight="700" fill="#15191E">Killings aimed at civilians (striped):</text>
+<text x="532.5" y="515" font-size="12.5" font-weight="700" fill="#08702F">A</text>
+<text x="547.5" y="515" font-size="12.5" fill="#15191E">Sudan <tspan fill="#5A636D">18,800</tspan></text>
+<text x="875" y="515" font-size="12.5" font-weight="700" fill="#08702F">B</text>
+<text x="890.0" y="515" font-size="12.5" fill="#15191E">Syria <tspan fill="#5A636D">17,200</tspan></text>
+<text x="1217.5" y="515" font-size="12.5" font-weight="700" fill="#08702F">C</text>
+<text x="1232.5" y="515" font-size="12.5" fill="#15191E">Iraq <tspan fill="#5A636D">6,300</tspan></text>
+<text x="190" y="534" font-size="12.5" font-weight="700" fill="#08702F">D</text>
+<text x="205.0" y="534" font-size="12.5" fill="#15191E">Nigeria <tspan fill="#5A636D">5,200</tspan></text>
+<text x="532.5" y="534" font-size="12.5" font-weight="700" fill="#08702F">E</text>
+<text x="547.5" y="534" font-size="12.5" fill="#15191E">Afghanistan <tspan fill="#5A636D">2,600</tspan></text>
+<rect x="875.00" y="525" width="9.00" height="9" fill="#CDE9D0"><title></title></rect>
+<text x="890.0" y="534" font-size="12.5" fill="#15191E">Other killings of civilians <tspan fill="#5A636D">12,900</tspan></text>
+<line x1="40" y1="556" x2="1560" y2="556" stroke="#CBD3DA"/>
+<text x="40" y="584" font-size="20" font-weight="700" fill="#15191E">The five smaller totals, each stretched to full width</text>
+<text x="40" y="605" font-size="13.5" fill="#5A636D">Together they are 26,987 deaths, about 4% of the longest bar above, so bar length cannot be compared between rows here. With so few deaths, treat the splits as rough.</text>
+<text x="40" y="643" font-size="16" font-weight="700" fill="#15191E">Buddhist</text>
+<text x="40" y="661" font-size="13" fill="#5A636D">12,100 deaths</text>
+<rect x="190.00" y="626" width="365.68" height="36" fill="#D95F00"><title>Myanmar: ethnic conflicts: 3,254 deaths</title></rect>
+<text x="202.0" y="649.0" font-size="13.5" font-weight="700" fill="#FFFFFF">Myanmar: ethnic conflicts <tspan font-weight="400">3,300</tspan></text>
+<rect x="557.18" y="626" width="291.55" height="36" fill="#F3AC5A"><title>Myanmar: post-2021 civil war: 2,597 deaths</title></rect>
+<text x="569.2" y="649.0" font-size="13.5" font-weight="700" fill="#15191E">Myanmar: post-2021 civil war <tspan font-weight="400">2,600</tspan></text>
+<rect x="850.23" y="626" width="159.52" height="36" fill="#D95F00"><title>Sri Lankan civil war: 1,427 deaths</title></rect>
+<text x="930" y="649" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">3</text>
+<rect x="1011.26" y="626" width="24.90" height="36" fill="#F3AC5A"><title>Laos insurgency: 234 deaths</title></rect>
+<text x="1023.7" y="649" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">4</text>
+<rect x="1037.66" y="626" width="22.87" height="36" fill="#D95F00"><title>Cambodian civil war: 216 deaths</title></rect>
+<text x="1049.1" y="649" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">5</text>
+<rect x="1062.03" y="626" width="17.12" height="36" fill="#FBE3C4"><title>Other conflicts: 165 deaths</title></rect>
+<rect x="1080.65" y="626" width="359.82" height="36" fill="url(#pBuddhist)"><title>Killings of civilians, Myanmar: 3,202 deaths</title></rect>
+<rect x="1086.7" y="633.0" width="110" height="22" fill="#F7F9FA"/>
+<text x="1092.7" y="649.0" font-size="13.5" font-weight="700" fill="#15191E">Myanmar <tspan font-weight="400">3,200</tspan></text>
+<rect x="1441.97" y="626" width="73.09" height="36" fill="url(#pBuddhist)"><title>Killings of civilians, Sri Lanka: 661 deaths</title></rect>
+<rect x="1472.0" y="635.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1478.5" y="649" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">B</text>
+<rect x="1516.56" y="626" width="36.75" height="36" fill="url(#pBuddhist)"><title>Killings of civilians, Cambodia: 339 deaths</title></rect>
+<rect x="1528.4" y="635.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1534.9" y="649" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">C</text>
+<rect x="1554.81" y="626" width="3.69" height="36" fill="#FBE3C4"><title>Other killings of civilians: 46 deaths</title></rect>
+<text x="190" y="683" font-size="12.5" font-weight="700" fill="#D95F00">3</text>
+<text x="205.0" y="683" font-size="12.5" fill="#15191E">Sri Lankan civil war <tspan fill="#5A636D">1,400</tspan></text>
+<text x="532.5" y="683" font-size="12.5" font-weight="700" fill="#D95F00">4</text>
+<text x="547.5" y="683" font-size="12.5" fill="#15191E">Laos insurgency <tspan fill="#5A636D">234</tspan></text>
+<text x="875" y="683" font-size="12.5" font-weight="700" fill="#D95F00">5</text>
+<text x="890.0" y="683" font-size="12.5" fill="#15191E">Cambodian civil war <tspan fill="#5A636D">216</tspan></text>
+<rect x="1217.50" y="674" width="9.00" height="9" fill="#FBE3C4"><title></title></rect>
+<text x="1232.5" y="683" font-size="12.5" fill="#15191E">Other conflicts <tspan fill="#5A636D">165</tspan></text>
+<text x="190" y="702" font-size="12.5" font-weight="700" fill="#D95F00">B</text>
+<text x="205.0" y="702" font-size="12.5" fill="#15191E">Killings: Sri Lanka <tspan fill="#5A636D">661</tspan></text>
+<text x="532.5" y="702" font-size="12.5" font-weight="700" fill="#D95F00">C</text>
+<text x="547.5" y="702" font-size="12.5" fill="#15191E">Killings: Cambodia <tspan fill="#5A636D">339</tspan></text>
+<rect x="875.00" y="693" width="9.00" height="9" fill="#FBE3C4"><title></title></rect>
+<text x="890.0" y="702" font-size="12.5" fill="#15191E">Other killings of civilians <tspan fill="#5A636D">46</tspan></text>
+<text x="40" y="743" font-size="16" font-weight="700" fill="#15191E">Hindu</text>
+<text x="40" y="761" font-size="13" fill="#5A636D">7,500 deaths</text>
+<rect x="190.00" y="726" width="314.35" height="36" fill="#B8156F"><title>Naxalite–Maoist insurgency: 1,736 deaths</title></rect>
+<text x="202.0" y="749.0" font-size="13.5" font-weight="700" fill="#FFFFFF">Naxalite–Maoist insurgency <tspan font-weight="400">1,700</tspan></text>
+<rect x="505.85" y="726" width="303.61" height="36" fill="#E87FB5"><title>Northeast India conflicts: 1,677 deaths</title></rect>
+<text x="517.8" y="749.0" font-size="13.5" font-weight="700" fill="#15191E">Northeast India conflicts <tspan font-weight="400">1,700</tspan></text>
+<rect x="810.96" y="726" width="267.95" height="36" fill="#B8156F"><title>Kashmir conflict: 1,481 deaths</title></rect>
+<text x="823.0" y="749.0" font-size="13.5" font-weight="700" fill="#FFFFFF">Kashmir conflict <tspan font-weight="400">1,500</tspan></text>
+<rect x="1080.41" y="726" width="0.73" height="36" fill="#E87FB5"><title>Nepalese civil war: 4 deaths</title></rect>
+<rect x="1081.14" y="726" width="0.40" height="36" fill="#B8156F"><title>Punjab insurgency: 2 deaths</title></rect>
+<rect x="1081.50" y="726" width="6.51" height="36" fill="#F8D3E6"><title>Other conflicts: 44 deaths</title></rect>
+<rect x="1089.51" y="726" width="467.72" height="36" fill="url(#pHindu)"><title>Killings of civilians, India: 2,579 deaths</title></rect>
+<rect x="1095.5" y="733.0" width="96" height="22" fill="#F7F9FA"/>
+<text x="1101.5" y="749.0" font-size="13.5" font-weight="700" fill="#15191E">India <tspan font-weight="400">2,600</tspan></text>
+<rect x="1558.73" y="726" width="1.27" height="36" fill="url(#pHindu)"><title>Killings of civilians, Nepal: 7 deaths</title></rect>
+<text x="190" y="783" font-size="12.5" font-weight="700" fill="#B8156F">4</text>
+<text x="205.0" y="783" font-size="12.5" fill="#15191E">Nepalese civil war <tspan fill="#5A636D">4</tspan></text>
+<text x="532.5" y="783" font-size="12.5" font-weight="700" fill="#B8156F">5</text>
+<text x="547.5" y="783" font-size="12.5" fill="#15191E">Punjab insurgency <tspan fill="#5A636D">2</tspan></text>
+<rect x="875.00" y="774" width="9.00" height="9" fill="#F8D3E6"><title></title></rect>
+<text x="890.0" y="783" font-size="12.5" fill="#15191E">Other conflicts <tspan fill="#5A636D">44</tspan></text>
+<text x="1217.5" y="783" font-size="12.5" font-weight="700" fill="#B8156F">B</text>
+<text x="1232.5" y="783" font-size="12.5" fill="#15191E">Killings: Nepal <tspan fill="#5A636D">7</tspan></text>
+<text x="40" y="824" font-size="16" font-weight="700" fill="#15191E">Other religions</text>
+<text x="40" y="842" font-size="13" fill="#5A636D">6,300 deaths</text>
+<rect x="190.00" y="807" width="88.28" height="36" fill="#0B7F7A"><title>Liberian civil wars: 416 deaths</title></rect>
+<text x="234.1" y="830" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">1</text>
+<rect x="279.78" y="807" width="76.19" height="36" fill="#5CC0BC"><title>Guinea-Bissau civil war: 360 deaths</title></rect>
+<text x="317.9" y="830" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">2</text>
+<rect x="357.47" y="807" width="64.97" height="36" fill="#0B7F7A"><title>Mozambican civil war: 308 deaths</title></rect>
+<text x="390" y="830" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">3</text>
+<rect x="423.94" y="807" width="1021.25" height="36" fill="url(#pOther)"><title>Killings of civilians, Liberia: 4,739 deaths</title></rect>
+<rect x="429.9" y="814.0" width="110" height="22" fill="#F7F9FA"/>
+<text x="435.9" y="830.0" font-size="13.5" font-weight="700" fill="#15191E">Liberia <tspan font-weight="400">4,700</tspan></text>
+<rect x="1446.70" y="807" width="99.72" height="36" fill="url(#pOther)"><title>Killings of civilians, Mozambique: 469 deaths</title></rect>
+<rect x="1490.1" y="816.0" width="13" height="18" fill="#F7F9FA"/>
+<text x="1496.6" y="830" font-size="12" text-anchor="middle" font-weight="700" fill="#15191E">B</text>
+<rect x="1547.91" y="807" width="9.72" height="36" fill="url(#pOther)"><title>Killings of civilians, China: 52 deaths</title></rect>
+<rect x="1559.14" y="807" width="0.86" height="36" fill="#C6ECEA"><title>Other killings of civilians: 4 deaths</title></rect>
+<text x="190" y="864" font-size="12.5" font-weight="700" fill="#0B7F7A">1</text>
+<text x="205.0" y="864" font-size="12.5" fill="#15191E">Liberian civil wars <tspan fill="#5A636D">416</tspan></text>
+<text x="532.5" y="864" font-size="12.5" font-weight="700" fill="#0B7F7A">2</text>
+<text x="547.5" y="864" font-size="12.5" fill="#15191E">Guinea-Bissau civil war <tspan fill="#5A636D">360</tspan></text>
+<text x="875" y="864" font-size="12.5" font-weight="700" fill="#0B7F7A">3</text>
+<text x="890.0" y="864" font-size="12.5" fill="#15191E">Mozambican civil war <tspan fill="#5A636D">308</tspan></text>
+<text x="1217.5" y="864" font-size="12.5" font-weight="700" fill="#0B7F7A">B</text>
+<text x="1232.5" y="864" font-size="12.5" fill="#15191E">Killings: Mozambique <tspan fill="#5A636D">469</tspan></text>
+<text x="190" y="883" font-size="12.5" font-weight="700" fill="#0B7F7A">C</text>
+<text x="205.0" y="883" font-size="12.5" fill="#15191E">Killings: China <tspan fill="#5A636D">52</tspan></text>
+<rect x="532.50" y="874" width="9.00" height="9" fill="#C6ECEA"><title></title></rect>
+<text x="547.5" y="883" font-size="12.5" fill="#15191E">Other killings of civilians <tspan fill="#5A636D">4</tspan></text>
+<text x="40" y="924" font-size="16" font-weight="700" fill="#15191E">Unaffiliated</text>
+<text x="40" y="942" font-size="13" fill="#5A636D">810 deaths</text>
+<rect x="190.00" y="907" width="932.13" height="36" fill="#7A6240"><title>Chechen wars: 552 deaths</title></rect>
+<text x="202.0" y="930.0" font-size="13.5" font-weight="700" fill="#FFFFFF">Chechen wars <tspan font-weight="400">552</tspan></text>
+<rect x="1123.63" y="907" width="140.57" height="36" fill="#E3DACB"><title>Other conflicts: 84 deaths</title></rect>
+<rect x="1265.70" y="907" width="292.80" height="36" fill="url(#pUnaffiliated)"><title>Killings of civilians, Russia: 174 deaths</title></rect>
+<rect x="1271.7" y="914.0" width="103" height="22" fill="#F7F9FA"/>
+<text x="1277.7" y="930.0" font-size="13.5" font-weight="700" fill="#15191E">Russia <tspan font-weight="400">174</tspan></text>
+<rect x="190.00" y="955" width="9.00" height="9" fill="#E3DACB"><title></title></rect>
+<text x="205.0" y="964" font-size="12.5" fill="#15191E">Other conflicts <tspan fill="#5A636D">84</tspan></text>
+<text x="40" y="1005" font-size="16" font-weight="700" fill="#15191E">Jewish</text>
+<text x="40" y="1023" font-size="13" fill="#5A636D">158 deaths</text>
+<rect x="190.00" y="988" width="397.36" height="36" fill="#6A2BC0"><title>Israeli–Palestinian conflict: 46 deaths</title></rect>
+<text x="202.0" y="1011.0" font-size="13.5" font-weight="700" fill="#FFFFFF">Israeli–Palestinian conflict <tspan font-weight="400">46</tspan></text>
+<rect x="588.86" y="988" width="275.97" height="36" fill="#A47FE0"><title>Israel–Lebanon conflict: 32 deaths</title></rect>
+<text x="600.9" y="1011.0" font-size="13.5" font-weight="700" fill="#15191E">Israel–Lebanon conflict <tspan font-weight="400">32</tspan></text>
+<rect x="866.33" y="988" width="93.88" height="36" fill="#6A2BC0"><title>Iran–Israel conflict: 11 deaths</title></rect>
+<text x="913.3" y="1011" font-size="12" text-anchor="middle" font-weight="700" fill="#FFFFFF">3</text>
+<rect x="961.71" y="988" width="15.84" height="36" fill="#DDD0F2"><title>Other conflicts: 2 deaths</title></rect>
+<rect x="979.05" y="988" width="579.45" height="36" fill="url(#pJewish)"><title>Killings of civilians, Israel: 67 deaths</title></rect>
+<rect x="985.1" y="995.0" width="103" height="22" fill="#F7F9FA"/>
+<text x="991.1" y="1011.0" font-size="13.5" font-weight="700" fill="#15191E">Israel <tspan font-weight="400">67</tspan></text>
+<text x="190" y="1045" font-size="12.5" font-weight="700" fill="#6A2BC0">3</text>
+<text x="205.0" y="1045" font-size="12.5" fill="#15191E">Iran–Israel conflict <tspan fill="#5A636D">11</tspan></text>
+<rect x="532.50" y="1036" width="9.00" height="9" fill="#DDD0F2"><title></title></rect>
+<text x="547.5" y="1045" font-size="12.5" fill="#15191E">Other conflicts <tspan fill="#5A636D">2</tspan></text>
+<line x1="40" y1="1061" x2="1560" y2="1061" stroke="#CBD3DA"/>
+<text x="40" y="1091" font-size="20" font-weight="700" fill="#15191E">Does the order hold up?</text>
+<text x="40" y="1112" font-size="13.5" fill="#5A636D">Deaths per 100,000 people a year, counted three ways, and the share of all recorded deaths that passed the source test</text>
+<text x="190" y="1141" font-size="13.5" font-weight="700" fill="#15191E">Independent sources, 1989–2025</text>
+<text x="560" y="1141" font-size="13.5" font-weight="700" fill="#15191E">Independent sources, 2012–2025</text>
+<text x="930" y="1141" font-size="13.5" font-weight="700" fill="#15191E">All UCDP records, 1989–2025</text>
+<text x="1310" y="1141" font-size="13.5" font-weight="700" fill="#15191E">Passed the source test</text>
+<text x="40" y="1168" font-size="14" font-weight="600" fill="#15191E">Christian</text>
+<rect x="190.00" y="1155" width="74.09" height="17" fill="#0B4FC4"><title>Christian: 0.851</title></rect>
+<text x="272.1" y="1168" font-size="13" fill="#15191E">0.85</text>
+<rect x="560.00" y="1155" width="106.04" height="17" fill="#0B4FC4"><title>Christian: 1.218</title></rect>
+<text x="674" y="1168" font-size="13" fill="#15191E">1.22</text>
+<rect x="930.00" y="1155" width="252.10" height="17" fill="#0B4FC4"><title>Christian: 2.895</title></rect>
+<text x="1190.1" y="1168" font-size="13" fill="#15191E">2.89</text>
+<text x="1310" y="1168" font-size="13" fill="#15191E">29% of 2,398,000</text>
+<text x="40" y="1195" font-size="14" font-weight="600" fill="#15191E">Muslim</text>
+<rect x="190.00" y="1182" width="95.84" height="17" fill="#08702F"><title>Muslim: 1.100</title></rect>
+<text x="293.8" y="1195" font-size="13" fill="#15191E">1.10</text>
+<rect x="560.00" y="1182" width="182.40" height="17" fill="#08702F"><title>Muslim: 2.094</title></rect>
+<text x="750.4" y="1195" font-size="13" fill="#15191E">2.09</text>
+<rect x="930.00" y="1182" width="265.27" height="17" fill="#08702F"><title>Muslim: 3.046</title></rect>
+<text x="1203.3" y="1195" font-size="13" fill="#15191E">3.05</text>
+<text x="1310" y="1195" font-size="13" fill="#15191E">36% of 1,637,600</text>
+<text x="40" y="1222" font-size="14" font-weight="600" fill="#15191E">Buddhist</text>
+<rect x="190.00" y="1209" width="15.36" height="17" fill="#D95F00"><title>Buddhist: 0.176</title></rect>
+<text x="213.4" y="1222" font-size="13" fill="#15191E">0.18</text>
+<rect x="560.00" y="1209" width="28.56" height="17" fill="#D95F00"><title>Buddhist: 0.328</title></rect>
+<text x="596.6" y="1222" font-size="13" fill="#15191E">0.33</text>
+<rect x="930.00" y="1209" width="138.52" height="17" fill="#D95F00"><title>Buddhist: 1.590</title></rect>
+<text x="1076.5" y="1222" font-size="13" fill="#15191E">1.59</text>
+<text x="1310" y="1222" font-size="13" fill="#15191E">11% of 109,500</text>
+<text x="40" y="1249" font-size="14" font-weight="600" fill="#15191E">Hindu</text>
+<rect x="190.00" y="1236" width="1.50" height="17" fill="#B8156F"><title>Hindu: 0.017</title></rect>
+<text x="199.5" y="1249" font-size="13" fill="#15191E">0.02</text>
+<rect x="560.00" y="1236" width="1.50" height="17" fill="#B8156F"><title>Hindu: 0.010</title></rect>
+<text x="569.5" y="1249" font-size="13" fill="#15191E">0.01</text>
+<rect x="930.00" y="1236" width="14.46" height="17" fill="#B8156F"><title>Hindu: 0.166</title></rect>
+<text x="952.5" y="1249" font-size="13" fill="#15191E">0.17</text>
+<text x="1310" y="1249" font-size="13" fill="#15191E">10% of 74,000</text>
+<text x="40" y="1276" font-size="14" font-weight="600" fill="#15191E">Other religions</text>
+<rect x="190.00" y="1263" width="1.85" height="17" fill="#0B7F7A"><title>Other religions: 0.021</title></rect>
+<text x="199.8" y="1276" font-size="13" fill="#15191E">0.02</text>
+<text x="560" y="1276" font-size="13" fill="#15191E">0</text>
+<rect x="930.00" y="1263" width="8.72" height="17" fill="#0B7F7A"><title>Other religions: 0.100</title></rect>
+<text x="946.7" y="1276" font-size="13" fill="#15191E">0.10</text>
+<text x="1310" y="1276" font-size="13" fill="#15191E">21% of 29,900</text>
+<text x="40" y="1303" font-size="14" font-weight="600" fill="#15191E">Unaffiliated</text>
+<rect x="190.00" y="1290" width="1.50" height="17" fill="#7A6240"><title>Unaffiliated: 0.003</title></rect>
+<text x="199.5" y="1303" font-size="13" fill="#15191E">under 0.01</text>
+<rect x="560.00" y="1290" width="1.50" height="17" fill="#7A6240"><title>Unaffiliated: 0.000</title></rect>
+<text x="569.5" y="1303" font-size="13" fill="#15191E">under 0.01</text>
+<rect x="930.00" y="1290" width="1.72" height="17" fill="#7A6240"><title>Unaffiliated: 0.020</title></rect>
+<text x="939.7" y="1303" font-size="13" fill="#15191E">0.02</text>
+<text x="1310" y="1303" font-size="13" fill="#15191E">13% of 6,200</text>
+<text x="40" y="1330" font-size="14" font-weight="600" fill="#15191E">Jewish</text>
+<rect x="190.00" y="1317" width="5.11" height="17" fill="#6A2BC0"><title>Jewish: 0.059</title></rect>
+<text x="203.1" y="1330" font-size="13" fill="#15191E">0.06</text>
+<rect x="560.00" y="1317" width="7.20" height="17" fill="#6A2BC0"><title>Jewish: 0.083</title></rect>
+<text x="575.2" y="1330" font-size="13" fill="#15191E">0.08</text>
+<rect x="930.00" y="1317" width="84.54" height="17" fill="#6A2BC0"><title>Jewish: 0.971</title></rect>
+<text x="1022.5" y="1330" font-size="13" fill="#15191E">0.97</text>
+<text x="1310" y="1330" font-size="13" fill="#15191E">6% of 2,600</text>
+<line x1="40" y1="1350" x2="1560" y2="1350" stroke="#CBD3DA"/>
+<text x="40" y="1372" font-size="11.5" fill="#5A636D">Rwanda 1994: only 111,700 of the 759,600 deaths UCDP records pass, because most local counts come from the Rwandan government’s own memorial commission. UCDP’s range is 344,700 to 1,589,400. Human Rights Watch puts the toll at 500,000 or more.</text>
+<text x="40" y="1390" font-size="11.5" fill="#5A636D">What changed: on battle deaths alone the Muslim-majority total was larger (528,700 to 489,900). With killings of civilians the Christian-majority total is larger (704,700 to 591,700), mainly because of Rwanda. Per person, Muslim-majority countries</text>
+<text x="40" y="1405.5" font-size="11.5" fill="#5A636D">stay first in all three counts.</text>
+<text x="40" y="1423.5" font-size="11.5" fill="#5A636D">Killings aimed at civilians are UCDP’s “one-sided violence”: deliberate killings by a government or organized group with at least 25 victims in a year. Killings of prisoners inside state facilities are excluded by UCDP, and no source covers them for</text>
+<text x="40" y="1439" font-size="11.5" fill="#5A636D">every country, so they are not in these totals.</text>
+<text x="40" y="1457" font-size="11.5" fill="#5A636D">Set aside: any record that cites an army, government or rebel group, or names no source. Source names were sorted by keyword rules, so a few may be misfiled. Ranges for every conflict are in the data file. This does not show that religion caused a</text>
+<text x="40" y="1472.5" font-size="11.5" fill="#5A636D">conflict.</text>
+<text x="40" y="1490.5" font-size="11.5" fill="#5A636D">Deaths count where they happened. Bosnia counts as Christian-majority during its war (Orthodox and Catholic together, 51% to 40% in 1995). Russia counts as unaffiliated until 1997. “Other” is mainly traditional religions. Most of the Syria count comes</text>
+<text x="40" y="1506" font-size="11.5" fill="#5A636D">from one monitor, the Syrian Observatory for Human Rights.</text>
+<text x="40" y="1524" font-size="11.5" fill="#5A636D">Starts in 1989, the first year UCDP records exist. Religion: Correlates of War World Religion Project (1989–2009), Pew Research Center (from 2010). Deaths: UCDP Georeferenced Event Dataset 26.1. Population: World Bank.</text>
+<text x="1560" y="1548" font-size="13" text-anchor="end" font-weight="600" fill="#15191E">Sources: UCDP, Correlates of War &amp; Pew Research Center</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMjFhMzM2My1iYWU2LTQ0OGMtOThkYS0xZDAzMTAzOWQ4MGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEOoBsIJLWhO0mYesRtQ0RcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMDAwZTlmZi1lMmVhLTQ4OWMtYjUyYy1kZGZiNmNjMWZiZDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoyAMNOv90TwWqL+BZ9fTZ9QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggltsCajhWoU7fTCSOzDiUsm37AThqqg8TTPInY1pcQ6GkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBkmxN43Py/IKgQOI6QF1PwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHq2EjagttxPxpggQRRIBxf6lGWO8kpMBfZVp93k0dsZZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GZjoZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIyMWEzMzYzLWJhZTYtNDQ4Yy05OGRhLTFkMDMxMDM5ZDgwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVkNDMyY2VlLTkwODktNDM2OS05ZGI0LTM1ZWMzMGMwZWU2Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCW2wJqOFahTt9MJI7MOJSybfsBOGqqDxNM8idjWlxDoaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgggAnXNg842GhGpjJ1RJBZVaDx/FurP2eLNxlMG5PffZiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggmiSOf8euNSKehSuL/AcBR4kIS7fstfBbJXxbURuLpDR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJ8AuHSOleJIzzx+kW2KoeBMwv5MYY+NBknQ8aV5RiatEFulkI7HHoX6t+EDIcTejKzZXbi+a95axuSpF16FAfM=</c2pa:manifest></metadata></svg>

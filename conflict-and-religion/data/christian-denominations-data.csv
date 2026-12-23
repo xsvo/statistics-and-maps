@@ -1,0 +1,120 @@
+code,country,larger_denomination,nearly_even,christian_pct_2020,battle_related_deaths_2016_2025,deaths_per_100k_per_year,conflict_class
+MEX,Mexico,Catholic,no,89.17,106276,8.381,High
+SSD,South Sudan,Catholic,no,60.5,7344,6.865,High
+HTI,Haiti,Catholic,no,88.72,1850,1.645,High
+CMR,Cameroon,Catholic,yes,69.83,4278,1.632,High
+MOZ,Mozambique,Catholic,yes,61.34,3340,1.085,High
+ECU,Ecuador,Catholic,no,88.52,1738,0.991,Moderate
+BRA,Brazil,Catholic,no,80.66,18721,0.897,Moderate
+COL,Colombia,Catholic,no,86.25,2253,0.445,Moderate
+CRI,Costa Rica,Catholic,no,87.86,212,0.421,Moderate
+PHL,Philippines,Catholic,no,91.46,4406,0.393,Moderate
+TGO,Togo,Catholic,no,56.88,178,0.229,Moderate
+BEN,Benin,Catholic,no,53.23,296,0.226,Moderate
+BDI,Burundi,Catholic,no,94.98,238,0.189,Moderate
+HND,Honduras,Catholic,no,88.47,166,0.164,Moderate
+AGO,Angola,Catholic,no,93.04,167,0.05,Low
+GTM,Guatemala,Catholic,no,91.95,65,0.037,Low
+RWA,Rwanda,Catholic,yes,97.03,48,0.037,Low
+SLV,El Salvador,Catholic,no,87.11,13,0.021,Low
+PER,Peru,Catholic,no,94.49,67,0.02,Low
+TZA,Tanzania,Catholic,yes,64.69,41,0.007,Low
+VEN,Venezuela,Catholic,no,88.12,17,0.006,Low
+BEL,Belgium,Catholic,no,50.97,5,0.004,Low
+BOL,Bolivia,Catholic,no,88.93,2,0.002,Low
+PRY,Paraguay,Catholic,no,93.53,1,0.002,Low
+POL,Poland,Catholic,no,91.19,2,0.001,Low
+ESP,Spain,Catholic,no,69.46,2,0.0,Low
+ARG,Argentina,Catholic,no,88.45,0,0.0,Low
+ABW,Aruba,Catholic,no,81.42,0,0.0,Low
+AUT,Austria,Catholic,no,68.19,0,0.0,Low
+BLZ,Belize,Catholic,no,74.37,0,0.0,Low
+CAN,Canada,Catholic,no,53.32,0,0.0,Low
+CPV,Cape Verde,Catholic,no,78.3,0,0.0,Low
+CHL,Chile,Catholic,no,68.33,0,0.0,Low
+HRV,Croatia,Catholic,no,90.86,0,0.0,Low
+CUB,Cuba,Catholic,no,60.65,0,0.0,Low
+CUW,Curacao,Catholic,no,90.62,0,0.0,Low
+DOM,Dominican Republic,Catholic,no,77.64,0,0.0,Low
+TLS,East Timor,Catholic,no,99.54,0,0.0,Low
+GNQ,Equatorial Guinea,Catholic,no,88.68,0,0.0,Low
+GUF,French Guiana,Catholic,no,84.2,0,0.0,Low
+GAB,Gabon,Catholic,no,83.74,0,0.0,Low
+GRD,Grenada,Catholic,yes,87.47,0,0.0,Low
+GLP,Guadeloupe,Catholic,no,95.87,0,0.0,Low
+GUM,Guam,Catholic,no,94.02,0,0.0,Low
+HUN,Hungary,Catholic,no,72.37,0,0.0,Low
+IRL,Ireland,Catholic,no,81.22,0,0.0,Low
+ITA,Italy,Catholic,no,80.47,0,0.0,Low
+KIR,Kiribati,Catholic,no,97.57,0,0.0,Low
+LTU,Lithuania,Catholic,no,92.15,0,0.0,Low
+LUX,Luxembourg,Catholic,no,65.89,0,0.0,Low
+MLT,Malta,Catholic,no,88.6,0,0.0,Low
+MTQ,Martinique,Catholic,no,96.04,0,0.0,Low
+FSM,Micronesia (country),Catholic,no,98.8,0,0.0,Low
+NCL,New Caledonia,Catholic,no,85.1,0,0.0,Low
+NIC,Nicaragua,Catholic,no,84.81,0,0.0,Low
+PAN,Panama,Catholic,no,91.16,0,0.0,Low
+PRT,Portugal,Catholic,no,85.07,0,0.0,Low
+PRI,Puerto Rico,Catholic,no,88.84,0,0.0,Low
+REU,Reunion,Catholic,no,87.53,0,0.0,Low
+LCA,Saint Lucia,Catholic,no,91.73,0,0.0,Low
+STP,Sao Tome and Principe,Catholic,no,84.44,0,0.0,Low
+SYC,Seychelles,Catholic,no,93.95,0,0.0,Low
+SVK,Slovakia,Catholic,no,73.75,0,0.0,Low
+SVN,Slovenia,Catholic,no,65.42,0,0.0,Low
+SUR,Suriname,Catholic,no,52.79,0,0.0,Low
+CHE,Switzerland,Catholic,yes,61.58,0,0.0,Low
+UKR,Ukraine,Orthodox,no,83.43,359815,80.532,High
+ETH,Ethiopia,Orthodox,no,61.58,320432,26.946,High
+RUS,Russia,Orthodox,no,69.93,15368,1.05,High
+ARM,Armenia,Orthodox,no,97.31,201,0.695,Moderate
+BLR,Belarus,Orthodox,no,85.13,0,0.0,Low
+BGR,Bulgaria,Orthodox,no,79.5,0,0.0,Low
+CYP,Cyprus,Orthodox,no,67.75,0,0.0,Low
+GEO,Georgia,Orthodox,no,88.17,0,0.0,Low
+GRC,Greece,Orthodox,no,89.48,0,0.0,Low
+MDA,Moldova,Orthodox,no,99.53,0,0.0,Low
+MNE,Montenegro,Orthodox,no,76.05,0,0.0,Low
+MKD,North Macedonia,Orthodox,no,64.69,0,0.0,Low
+ROU,Romania,Orthodox,no,98.54,0,0.0,Low
+SRB,Serbia,Orthodox,no,91.54,0,0.0,Low
+CAF,Central African Republic,Protestant,no,90.68,4878,9.704,High
+COD,Democratic Republic of Congo,Protestant,yes,96.26,24574,2.56,High
+PNG,Papua New Guinea,Protestant,no,99.09,391,0.398,Moderate
+KEN,Kenya,Protestant,no,85.67,1228,0.235,Moderate
+JAM,Jamaica,Protestant,no,68.61,51,0.18,Moderate
+COG,Congo,Protestant,no,92.23,96,0.167,Moderate
+GHA,Ghana,Protestant,no,71.29,159,0.05,Low
+ZAF,South Africa,Protestant,no,85.26,192,0.032,Low
+UGA,Uganda,Protestant,yes,87.74,103,0.023,Low
+USA,United States,Protestant,no,64.01,15,0.0,Low
+BHS,Bahamas,Protestant,no,97.59,0,0.0,Low
+BRB,Barbados,Protestant,no,77.35,0,0.0,Low
+BWA,Botswana,Protestant,no,82.29,0,0.0,Low
+DNK,Denmark,Protestant,no,76.91,0,0.0,Low
+SWZ,Eswatini,Protestant,no,93.23,0,0.0,Low
+FJI,Fiji,Protestant,no,69.52,0,0.0,Low
+FIN,Finland,Protestant,no,72.28,0,0.0,Low
+PYF,French Polynesia,Protestant,yes,93.45,0,0.0,Low
+DEU,Germany,Protestant,yes,56.23,0,0.0,Low
+GUY,Guyana,Protestant,no,65.88,0,0.0,Low
+ISL,Iceland,Protestant,no,74.92,0,0.0,Low
+LVA,Latvia,Protestant,yes,77.27,0,0.0,Low
+LSO,Lesotho,Protestant,yes,97.32,0,0.0,Low
+LBR,Liberia,Protestant,no,85.17,0,0.0,Low
+MDG,Madagascar,Protestant,yes,74.21,0,0.0,Low
+MWI,Malawi,Protestant,no,87.36,0,0.0,Low
+NAM,Namibia,Protestant,no,90.54,0,0.0,Low
+NOR,Norway,Protestant,no,71.42,0,0.0,Low
+VCT,Saint Vincent and the Grenadines,Protestant,no,86.31,0,0.0,Low
+WSM,Samoa,Protestant,no,97.63,0,0.0,Low
+SLB,Solomon Islands,Protestant,no,95.02,0,0.0,Low
+SWE,Sweden,Protestant,no,60.77,0,0.0,Low
+TON,Tonga,Protestant,no,97.76,0,0.0,Low
+TTO,Trinidad and Tobago,Protestant,no,70.02,0,0.0,Low
+VIR,United States Virgin Islands,Protestant,no,94.48,0,0.0,Low
+VUT,Vanuatu,Protestant,no,83.5,0,0.0,Low
+ZMB,Zambia,Protestant,no,98.28,0,0.0,Low
+ZWE,Zimbabwe,Protestant,no,87.2,0,0.0,Low
+EST,Estonia,Protestant,yes,52.61,0,0.0,Low

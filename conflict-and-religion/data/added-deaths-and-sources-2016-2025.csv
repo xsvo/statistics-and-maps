@@ -1,0 +1,60 @@
+country,code,type,low,best,high,source_strength,what,source,link
+Nigeria,NGA,Man-made famine,131000,340000,340000,weaker,Northeast Nigeria war 2016-19,"de Waal 2025, Disasters, table of great famines; low UNDP, equal share by year",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Ethiopia,ETH,Man-made famine,29000,336000,336000,weaker,Tigray 2021-22 (disputed by Ethiopia),"de Waal 2025, Disasters, table of great famines; low McGowan study (28% of 102,000)",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Yemen,YEM,Man-made famine,67000,223000,223000,weaker,War famine 2016-21,"UNDP via de Waal 2025, Disasters, table of great famines; low Save the Children",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+South Sudan,SSD,Man-made famine,102000,102000,193000,weaker,War hunger and disease,"LSHTM 193,000 for Dec 2013-Apr 2018; 28 of 53 months",https://www.lshtm.ac.uk/newsevents/news/2018/war-south-sudan-estimated-have-led-almost-400000-excess-deaths
+Central African Republic,CAF,Man-made famine,50000,100000,100000,weaker,"War and state collapse 2020-23, mostly disease","de Waal 2025, Disasters, table of great famines; low is half (assumption)",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Syria,SYR,Man-made famine,33000,67000,67000,weaker,"War and siege, 8 of the 12 years 2012-23","de Waal 2025, Disasters, table of great famines; low is half (assumption)",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Sudan,SDN,Man-made famine,1159,51000,522000,weaker,Famine 2024-25,"UK government estimate of 100 a day (Aug 2024) carried to end 2025, an assumption; low local reports; high Sudanese doctors union",https://en.wikipedia.org/wiki/Famine_in_Sudan_(2024%E2%80%93present)
+North Korea,PRK,Camps and prisons,24000,35000,121000,weaker,Political prison camps,"80,000-120,000 prisoners (UN inquiry) x 3-4% dying a year (former guard), my calculation; high 400,000 deaths 1981-2013 (US Congress resolution)",https://www.nkhiddengulag.org/victims.html
+China,CHN,Executions,10000,20200,20200,weaker,Death penalty (state secret),"Dui Hua: about 2,000 a year 2016-18, carried forward; low is half (assumption)",https://duihua.org/?p=221
+Palestine,PSE,Man-made famine,269,12675,51510,weaker,"Gaza, hunger and disease to Aug 2025","Spagat et al. survey extended, via World Peace Foundation; low certified malnutrition deaths",https://worldpeacefoundation.org/blog/how-many-people-have-died-of-famine-in-gaza-updated/
+Philippines,PHL,Executions,6252,8600,30000,weaker,Drug war killings from July 2016,UN human rights office; low government; high ICC prosecutor,https://news.un.org/en/story/2020/06/1065582
+Venezuela,VEN,Executions,6856,6856,18000,weaker,Killings in security operations 2018 to May 2019,"UN human rights office; high Human Rights Watch, since 2016",https://www.hrw.org/news/2019/09/18/venezuela-extrajudicial-killings-poor-areas
+Iran,IRN,Executions,6698,6698,6698,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Nigeria,NGA,Camps and prisons,2500,5000,5000,weaker,Military detention,"Amnesty: 10,000 in the decade to 2020, half counted from 2016; low is half (assumption)",https://www.irishtimes.com/news/world/africa/at-least-10-000-died-in-military-detention-in-nigeria-report-1.4264068
+Syria,SYR,Camps and prisons,2929,2929,2929,strong,"Deaths under torture, documented",Syrian Network for Human Rights,https://snhr.org/
+Saudi Arabia,SAU,Executions,1794,1794,1794,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Bangladesh,BGD,Executions,1439,1439,1439,weaker,Extrajudicial killings,"Odhikar: 2,699 in 15 years, equal share by year",https://www.bonikbarta.com/home/news_description/394793/2699-Extrajudicial-Killings-677-Enforced-Disappearances-in-15-Years
+North Korea,PRK,Man-made famine,1100,1230,1230,weaker,Starvation deaths,"South Korean intelligence: 110 a year on average, 240 in Jan-Jul 2023",https://www.bssnews.net/news/142519
+Vietnam,VNM,Executions,850,1220,1470,weaker,Death penalty (state secret),"Justice minister: 122 in 2018, carried across; low 85, high 147 a year",https://www.law.ox.ac.uk/sites/default/files/2026-09/Vietnam%20Country%20Report%20DPRU.pdf
+Egypt,EGY,Camps and prisons,974,974,974,weaker,Prison deaths,"Human Rights Egypt: 1,266 in 2013-25, equal share by year",https://www.newarab.com/news/egypt-detainee-death-adds-mounting-rights-violations
+Saudi Arabia,SAU,Executions,655,655,655,weaker,Ethiopian migrants killed at the border 2022-23,Human Rights Watch,https://www.hrw.org/news/2023/08/21/saudi-arabia-mass-killings-migrants-yemen-border
+El Salvador,SLV,Camps and prisons,554,554,554,strong,Prison deaths since March 2022,Socorro Juridico Humanitario,
+Iraq,IRQ,Executions,519,519,519,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Egypt,EGY,Executions,412,412,412,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Haiti,HTI,Camps and prisons,347,347,347,strong,"Prison deaths, mostly hunger and disease, 2022 to Sept 2023",UN expert via HaitiLibre; Human Rights Watch,https://www.hrw.org/world-report/2024/country-chapters/haiti
+China,CHN,Camps and prisons,294,294,294,weaker,"Xinjiang detention 2017-18, partial",Xinjiang Victims Database from leaked files (AP),https://abcnews.com/International/wireStory/research-group-releases-new-partial-count-deaths-custody-138848125
+United States,USA,Executions,232,232,232,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Myanmar,MMR,Camps and prisons,223,223,223,strong,"Prisoners since the 2021 coup, without 59 earthquake deaths",Political Prisoners Network,
+North Korea,PRK,Executions,197,197,197,weaker,Known executions or death sentences,"Transitional Justice Working Group, documented cases only",https://www.upi.com/Top_News/World-News/2026/04/28/North-Korea-executions-pandemic-K-drama-media-Transtional-Justice-Working-Group/8601777360072/
+Somalia,SOM,Executions,190,190,190,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Pakistan,PAK,Executions,175,175,175,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Russia,RUS,Camps and prisons,170,170,170,strong,Ukrainian prisoners of war and civilians held by Russia,"OHCHR: 42 POWs, 38 civilians, 90 detained civilians executed",https://ukraine.ohchr.org/
+Yemen,YEM,Executions,140,140,140,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Israel,ISR,Camps and prisons,98,98,98,strong,"Palestinian detainees, Oct 2023 to late 2025",Physicians for Human Rights Israel,
+Singapore,SGP,Executions,71,71,71,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Yemen,YEM,Camps and prisons,68,68,68,weaker,"Houthi prisons, torture","113 for Sept 2014-Jan 2018, share by year",https://www.newarab.com/news/rights-group-113-killed-under-torture-houthi-prisons
+Kuwait,KWT,Executions,42,42,42,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+South Sudan,SSD,Executions,41,41,41,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Iran,IRN,Camps and prisons,37,37,37,weaker,Deaths in custody,"Amnesty: 72 for 2010-Sept 2021, share by year",https://www.amnesty.org/en/latest/news/2021/09/iran-a-decade-of-deaths-in-custody-unpunished-amid-systemic-impunity-for-torture/
+Bangladesh,BGD,Executions,34,34,34,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Syria,SYR,Executions,34,34,34,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Japan,JPN,Executions,30,30,30,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Afghanistan,AFG,Executions,26,26,26,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Palestine,PSE,Executions,16,16,16,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Jordan,JOR,Executions,15,15,15,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Belarus,BLR,Executions,14,14,14,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Malaysia,MYS,Executions,13,13,13,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Botswana,BWA,Executions,10,10,10,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Oman,OMN,Executions,9,9,9,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Bahrain,BHR,Executions,6,6,6,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Sudan,SDN,Executions,5,5,5,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+United Arab Emirates,ARE,Executions,5,5,5,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Indonesia,IDN,Executions,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Taiwan,TWN,Executions,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+India,IND,Executions,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Myanmar,MMR,Executions,4,4,4,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Nigeria,NGA,Executions,3,3,3,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Thailand,THA,Executions,1,1,1,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/
+Qatar,QAT,Executions,1,1,1,strong,"Death penalty, confirmed cases",Amnesty International yearly reports 2016-2025 (minimums),https://www.amnesty.org/

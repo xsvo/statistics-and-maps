@@ -1,0 +1,8 @@
+**/raw
+**/out/
+__pycache__/
+*.pkl
+**/scripts/*_data.csv
+**/scripts/vdem_*.csv
+**/scripts/ged.json
+act.json

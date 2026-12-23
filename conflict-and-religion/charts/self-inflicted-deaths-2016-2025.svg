@@ -1,0 +1,1174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2084" viewBox="0 0 1600 2084" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><title>Deaths Countries Cause at Home, by Political System and Religion</title><rect width="1600" height="2084" fill="#F7F9FA"/><defs><pattern id="hfamine" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#C98A00"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="hcustody" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#0B7F7A"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="hexecuted" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#6A2BC0"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="hbattle" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#15191E"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="hciv" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#C2188A"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="hHigh" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#B8101C"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="hModerate" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#EF7F56"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="hLow" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#F9D2BE"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern></defs>
+<rect x="40.00" y="0" width="56.00" height="7" fill="#E0000C"></rect>
+<text x="40" y="50" font-size="32" font-weight="700" fill="#15191E" letter-spacing="-0.5">Deaths Countries Cause at Home, by Political System and Religion</text>
+<text x="40" y="79" font-size="18" fill="#5A636D">Civil wars, killings, man-made famine, camps and executions, 2016–2025. Every country counts equally, whatever its population.</text>
+<text x="230" y="126" font-size="15.5" font-weight="700" fill="#15191E">Countries by death rate</text>
+<text x="230" y="145" font-size="12" fill="#5A636D">Each bar is 100% of the group’s countries; each slice is one country</text>
+<text x="705" y="126" font-size="15.5" font-weight="700" fill="#15191E">Average death rate</text>
+<text x="705" y="145" font-size="12" fill="#5A636D">Deaths per 100,000 people a year</text>
+<text x="1010" y="126" font-size="15.5" font-weight="700" fill="#15191E">Political terror</text>
+<text x="1010" y="145" font-size="12" fill="#5A636D">1 (rule of law) to 5 (terror</text>
+<text x="1010" y="161" font-size="12" fill="#5A636D">on whole population)</text>
+<text x="1200" y="126" font-size="15.5" font-weight="700" fill="#15191E">Torture by the state</text>
+<text x="1200" y="145" font-size="12" fill="#5A636D">0 (none) to 4 (systematic)</text>
+<text x="1390" y="126" font-size="15.5" font-weight="700" fill="#15191E">People displaced</text>
+<text x="1390" y="145" font-size="12" fill="#5A636D">Refugees and internally</text>
+<text x="1390" y="161" font-size="12" fill="#5A636D">displaced, % of population</text>
+<rect x="230.00" y="170" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="247" y="180" font-size="11.5" font-weight="600" fill="#15191E">High</text>
+<text x="279" y="180" font-size="11" fill="#5A636D">over 1</text>
+<rect x="325.20" y="170" width="12.00" height="12" fill="#EF7F56"></rect>
+<text x="342.2" y="180" font-size="11.5" font-weight="600" fill="#15191E">Moderate</text>
+<text x="402.2" y="180" font-size="11" fill="#5A636D">0.1 to 1</text>
+<rect x="459.80" y="170" width="12.00" height="12" fill="#F9D2BE"></rect>
+<text x="476.8" y="180" font-size="11.5" font-weight="600" fill="#15191E">Low</text>
+<text x="501.8" y="180" font-size="11" fill="#5A636D">under 0.1</text>
+<rect x="565.10" y="170" width="12.00" height="12" fill="#DDE3E8"></rect>
+<text x="582.1" y="180" font-size="11.5" font-weight="600" fill="#15191E">None</text>
+<text x="614.1" y="180" font-size="11" fill="#5A636D">no deaths</text>
+<rect x="705.00" y="170" width="12.00" height="12" fill="#15191E"></rect>
+<text x="722" y="180" font-size="11.5" fill="#15191E">Battle deaths</text>
+<rect x="816.30" y="170" width="12.00" height="12" fill="#C2188A"></rect>
+<text x="833.3" y="180" font-size="11.5" fill="#15191E">Killings of civilians</text>
+<rect x="705.00" y="189" width="12.00" height="12" fill="#C98A00"></rect>
+<text x="721" y="199" font-size="11.5" fill="#15191E">Man-made famine</text>
+<rect x="822.50" y="189" width="12.00" height="12" fill="#0B7F7A"></rect>
+<text x="838.5" y="199" font-size="11.5" fill="#15191E">Camps and prisons</text>
+<rect x="952.20" y="189" width="12.00" height="12" fill="#6A2BC0"></rect>
+<text x="968.2" y="199" font-size="11.5" fill="#15191E">Executions</text>
+<rect x="230.00" y="189" width="30.00" height="12" fill="url(#hHigh)"></rect>
+<text x="267" y="199" font-size="11.5" fill="#15191E">Diagonal lines: weaker source (estimated, not counted one by one)</text>
+<line x1="40" y1="214" x2="1560" y2="214" stroke="#CBD3DA"/>
+<rect x="40.00" y="215" width="1520.00" height="34" fill="#E9EEF2"></rect>
+<text x="52" y="238" font-size="17" font-weight="700" fill="#15191E">By political system</text>
+<text x="242.7" y="238" font-size="13" fill="#5A636D">Each country is in one group. Muslim-majority countries form their own group and are taken out of the others.</text>
+<line x1="40" y1="249" x2="1560" y2="249" stroke="#CBD3DA"/>
+<text x="40" y="280" font-size="14" font-weight="700" fill="#5A636D">1</text>
+<text x="60" y="278" font-size="16" font-weight="700" fill="#15191E">Other authoritarian</text>
+<text x="60" y="295" font-size="12" fill="#5A636D">37 countries</text>
+<rect x="230.00" y="262" width="11.09" height="32" fill="url(#hHigh)"><title>Central African Republic: 212.81 deaths per 100,000 a year, 13.87 of them conflict</title></rect>
+<rect x="241.89" y="262" width="11.09" height="32" fill="url(#hHigh)"><title>South Sudan: 103.24 deaths per 100,000 a year, 7.86 of them conflict</title></rect>
+<rect x="253.78" y="262" width="11.09" height="32" fill="url(#hHigh)"><title>Ethiopia: 55.85 deaths per 100,000 a year, 27.59 of them conflict</title></rect>
+<rect x="265.68" y="262" width="11.09" height="32" fill="#B8101C"><title>Democratic Republic of Congo: 4.65 deaths per 100,000 a year, 4.65 of them conflict</title></rect>
+<rect x="277.57" y="262" width="11.09" height="32" fill="#B8101C"><title>Haiti: 4.63 deaths per 100,000 a year, 4.32 of them conflict</title></rect>
+<rect x="289.46" y="262" width="11.09" height="32" fill="#B8101C"><title>Myanmar: 3.12 deaths per 100,000 a year, 3.08 of them conflict</title></rect>
+<rect x="301.35" y="262" width="11.09" height="32" fill="url(#hHigh)"><title>Venezuela: 2.55 deaths per 100,000 a year, 0.14 of them conflict</title></rect>
+<rect x="313.24" y="262" width="11.09" height="32" fill="#B8101C"><title>Cameroon: 2.48 deaths per 100,000 a year, 2.48 of them conflict</title></rect>
+<rect x="325.14" y="262" width="11.09" height="32" fill="#B8101C"><title>Mozambique: 2.12 deaths per 100,000 a year, 2.12 of them conflict</title></rect>
+<rect x="337.03" y="262" width="11.09" height="32" fill="url(#hHigh)"><title>Philippines: 1.19 deaths per 100,000 a year, 0.42 of them conflict</title></rect>
+<rect x="348.92" y="262" width="11.09" height="32" fill="#B8101C"><title>El Salvador: 1.08 deaths per 100,000 a year, 0.19 of them conflict</title></rect>
+<rect x="360.81" y="262" width="11.09" height="32" fill="#EF7F56"><title>Burundi: 0.67 deaths per 100,000 a year, 0.67 of them conflict</title></rect>
+<rect x="372.70" y="262" width="11.09" height="32" fill="#EF7F56"><title>Ukraine: 0.49 deaths per 100,000 a year, 0.49 of them conflict</title></rect>
+<rect x="384.59" y="262" width="11.09" height="32" fill="#EF7F56"><title>Papua New Guinea: 0.44 deaths per 100,000 a year, 0.44 of them conflict</title></rect>
+<rect x="396.49" y="262" width="11.09" height="32" fill="#EF7F56"><title>Togo: 0.35 deaths per 100,000 a year, 0.35 of them conflict</title></rect>
+<rect x="408.38" y="262" width="11.09" height="32" fill="#EF7F56"><title>Benin: 0.26 deaths per 100,000 a year, 0.26 of them conflict</title></rect>
+<rect x="420.27" y="262" width="11.09" height="32" fill="#EF7F56"><title>Honduras: 0.24 deaths per 100,000 a year, 0.24 of them conflict</title></rect>
+<rect x="432.16" y="262" width="11.09" height="32" fill="#EF7F56"><title>Tanzania: 0.18 deaths per 100,000 a year, 0.18 of them conflict</title></rect>
+<rect x="444.05" y="262" width="11.09" height="32" fill="#EF7F56"><title>Congo: 0.16 deaths per 100,000 a year, 0.16 of them conflict</title></rect>
+<rect x="455.95" y="262" width="11.09" height="32" fill="#EF7F56"><title>Singapore: 0.13 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="467.84" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Thailand: 0.07 deaths per 100,000 a year, 0.07 of them conflict</title></rect>
+<rect x="479.73" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Rwanda: 0.07 deaths per 100,000 a year, 0.07 of them conflict</title></rect>
+<rect x="491.62" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Angola: 0.06 deaths per 100,000 a year, 0.06 of them conflict</title></rect>
+<rect x="503.51" y="262" width="11.09" height="32" fill="#F9D2BE"><title>India: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="515.41" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Russia: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="527.30" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Uganda: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="539.19" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Belarus: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="551.08" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Madagascar: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="562.97" y="262" width="11.09" height="32" fill="#F9D2BE"><title>Zimbabwe: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="574.86" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Fiji: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="586.76" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Gabon: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="598.65" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Equatorial Guinea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="610.54" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Hungary: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="622.43" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Cambodia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="634.32" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Nicaragua: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="646.22" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Serbia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="658.11" y="262" width="11.09" height="32" fill="#DDE3E8"><title>Zambia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="274.41" y="268" width="42.00" height="20" fill="#B8101C"></rect>
+<text x="295.4" y="283" font-size="13.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">30%</text>
+<rect x="393.32" y="268" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="414.3" y="283" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">24%</text>
+<rect x="500.35" y="268" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="521.4" y="283" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">24%</text>
+<rect x="601.43" y="268" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="622.4" y="283" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">22%</text>
+<rect x="705.00" y="269" width="27.52" height="18" fill="#15191E"><title>Fighting and strikes 1.485</title></rect>
+<rect x="732.52" y="269" width="7.47" height="18" fill="#C2188A"><title>Killings of civilians 0.403</title></rect>
+<rect x="739.99" y="269" width="161.57" height="18" fill="url(#hfamine)"><title>Man-made famine (weaker source) 8.717</title></rect>
+<rect x="901.56" y="269" width="0.62" height="18" fill="#0B7F7A"><title>Camps and prisons 0.033</title></rect>
+<rect x="902.18" y="269" width="1.59" height="18" fill="url(#hexecuted)"><title>Executions (weaker source) 0.086</title></rect>
+<text x="911.8" y="283" font-size="14" fill="#15191E" font-weight="700">10.7</text>
+<rect x="1010.00" y="269" width="61.38" height="18" fill="#4A6FA5"><title>3.232</title></rect>
+<text x="1078.4" y="283" font-size="14" fill="#15191E" font-weight="700">3.2</text>
+<rect x="1200.00" y="269" width="61.79" height="18" fill="#4A6FA5"><title>2.247</title></rect>
+<text x="1268.8" y="283" font-size="14" fill="#15191E" font-weight="700">2.2</text>
+<rect x="1390.00" y="269" width="34.93" height="18" fill="#4A6FA5"><title>3.493</title></rect>
+<text x="1431.9" y="283" font-size="14" fill="#15191E" font-weight="700">3.5%</text>
+<text x="230" y="311" font-size="12" fill="#5A636D">Central African Republic and South Sudan make up 80% of the average. Low to high estimates: 7.3 to 13.2</text>
+<line x1="40" y1="323" x2="1560" y2="323" stroke="#CBD3DA"/>
+<text x="40" y="354" font-size="14" font-weight="700" fill="#5A636D">2</text>
+<text x="60" y="352" font-size="16" font-weight="700" fill="#15191E">Muslim-majority</text>
+<text x="60" y="369" font-size="12" fill="#5A636D">54 countries</text>
+<rect x="230.00" y="336" width="7.35" height="32" fill="#B8101C"><title>Syria: 85.26 deaths per 100,000 a year, 52.02 of them conflict</title></rect>
+<rect x="238.15" y="336" width="7.35" height="32" fill="url(#hHigh)"><title>Yemen: 43.57 deaths per 100,000 a year, 12.66 of them conflict</title></rect>
+<rect x="246.30" y="336" width="7.35" height="32" fill="#B8101C"><title>Afghanistan: 39.03 deaths per 100,000 a year, 39.02 of them conflict</title></rect>
+<rect x="254.44" y="336" width="7.35" height="32" fill="#B8101C"><title>Sudan: 32.98 deaths per 100,000 a year, 22.08 of them conflict</title></rect>
+<rect x="262.59" y="336" width="7.35" height="32" fill="url(#hHigh)"><title>Nigeria: 17.72 deaths per 100,000 a year, 1.59 of them conflict</title></rect>
+<rect x="270.74" y="336" width="7.35" height="32" fill="#B8101C"><title>Somalia: 15.57 deaths per 100,000 a year, 15.46 of them conflict</title></rect>
+<rect x="278.89" y="336" width="7.35" height="32" fill="#B8101C"><title>Burkina Faso: 10.20 deaths per 100,000 a year, 10.20 of them conflict</title></rect>
+<rect x="287.04" y="336" width="7.35" height="32" fill="#B8101C"><title>Libya: 9.39 deaths per 100,000 a year, 9.39 of them conflict</title></rect>
+<rect x="295.19" y="336" width="7.35" height="32" fill="#B8101C"><title>Azerbaijan: 8.20 deaths per 100,000 a year, 8.20 of them conflict</title></rect>
+<rect x="303.33" y="336" width="7.35" height="32" fill="#B8101C"><title>Mali: 7.19 deaths per 100,000 a year, 7.19 of them conflict</title></rect>
+<rect x="311.48" y="336" width="7.35" height="32" fill="#B8101C"><title>Iraq: 6.08 deaths per 100,000 a year, 5.96 of them conflict</title></rect>
+<rect x="319.63" y="336" width="7.35" height="32" fill="#B8101C"><title>Niger: 2.81 deaths per 100,000 a year, 2.81 of them conflict</title></rect>
+<rect x="327.78" y="336" width="7.35" height="32" fill="#B8101C"><title>Chad: 1.20 deaths per 100,000 a year, 1.20 of them conflict</title></rect>
+<rect x="335.93" y="336" width="7.35" height="32" fill="#EF7F56"><title>Iran: 0.91 deaths per 100,000 a year, 0.14 of them conflict</title></rect>
+<rect x="344.07" y="336" width="7.35" height="32" fill="#EF7F56"><title>Lebanon: 0.65 deaths per 100,000 a year, 0.65 of them conflict</title></rect>
+<rect x="352.22" y="336" width="7.35" height="32" fill="#EF7F56"><title>Saudi Arabia: 0.58 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="360.37" y="336" width="7.35" height="32" fill="#EF7F56"><title>Egypt: 0.45 deaths per 100,000 a year, 0.33 of them conflict</title></rect>
+<rect x="368.52" y="336" width="7.35" height="32" fill="#EF7F56"><title>Pakistan: 0.45 deaths per 100,000 a year, 0.45 of them conflict</title></rect>
+<rect x="376.67" y="336" width="7.35" height="32" fill="#EF7F56"><title>Turkey: 0.40 deaths per 100,000 a year, 0.40 of them conflict</title></rect>
+<rect x="384.81" y="336" width="7.35" height="32" fill="#EF7F56"><title>Tunisia: 0.15 deaths per 100,000 a year, 0.15 of them conflict</title></rect>
+<rect x="392.96" y="336" width="7.35" height="32" fill="url(#hModerate)"><title>Bangladesh: 0.12 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="401.11" y="336" width="7.35" height="32" fill="#EF7F56"><title>Tajikistan: 0.11 deaths per 100,000 a year, 0.11 of them conflict</title></rect>
+<rect x="409.26" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Kuwait: 0.10 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="417.41" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Djibouti: 0.08 deaths per 100,000 a year, 0.08 of them conflict</title></rect>
+<rect x="425.56" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Algeria: 0.06 deaths per 100,000 a year, 0.06 of them conflict</title></rect>
+<rect x="433.70" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Palestine: 0.06 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="441.85" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Jordan: 0.05 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="450.00" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Bahrain: 0.04 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="458.15" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Guinea: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="466.30" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Indonesia: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="474.44" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Oman: 0.02 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="482.59" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Cote d'Ivoire: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="490.74" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Mauritania: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="498.89" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Morocco: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="507.04" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Senegal: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="515.19" y="336" width="7.35" height="32" fill="#F9D2BE"><title>United Arab Emirates: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="523.33" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Malaysia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="531.48" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Qatar: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="539.63" y="336" width="7.35" height="32" fill="#F9D2BE"><title>Sierra Leone: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="547.78" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Albania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="555.93" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Bosnia and Herzegovina: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="564.07" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Brunei: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="572.22" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Comoros: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="580.37" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Eritrea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="588.52" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Western Sahara: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="596.67" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Gambia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="604.81" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Guinea-Bissau: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="612.96" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Kazakhstan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="621.11" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Kyrgyzstan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="629.26" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Maldives: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="637.41" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Mayotte: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="645.56" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Kosovo: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="653.70" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Turkmenistan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="661.85" y="336" width="7.35" height="32" fill="#DDE3E8"><title>Uzbekistan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="261.96" y="342" width="42.00" height="20" fill="#B8101C"></rect>
+<text x="283" y="357" font-size="13.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">24%</text>
+<rect x="351.59" y="342" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="372.6" y="357" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">17%</text>
+<rect x="457.52" y="342" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="478.5" y="357" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">31%</text>
+<rect x="587.89" y="342" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="608.9" y="357" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">28%</text>
+<rect x="705.00" y="343" width="56.21" height="18" fill="#15191E"><title>Fighting and strikes 3.033</title></rect>
+<rect x="761.21" y="343" width="9.13" height="18" fill="#C2188A"><title>Killings of civilians 0.492</title></rect>
+<rect x="770.34" y="343" width="30.71" height="18" fill="url(#hfamine)"><title>Man-made famine (weaker source) 1.657</title></rect>
+<rect x="801.05" y="343" width="0.48" height="18" fill="#0B7F7A"><title>Camps and prisons 0.026</title></rect>
+<rect x="801.53" y="343" width="0.65" height="18" fill="#6A2BC0"><title>Executions 0.035</title></rect>
+<text x="810.2" y="357" font-size="14" fill="#15191E" font-weight="700">5.3</text>
+<rect x="1010.00" y="343" width="57.89" height="18" fill="#4A6FA5"><title>3.105</title></rect>
+<text x="1074.9" y="357" font-size="14" fill="#15191E" font-weight="700">3.1</text>
+<rect x="1200.00" y="343" width="61.97" height="18" fill="#4A6FA5"><title>2.253</title></rect>
+<text x="1269" y="357" font-size="14" fill="#15191E" font-weight="700">2.3</text>
+<rect x="1390.00" y="343" width="41.64" height="18" fill="#4A6FA5"><title>4.164</title></rect>
+<text x="1438.6" y="357" font-size="14" fill="#15191E" font-weight="700">4.2%</text>
+<text x="230" y="385" font-size="12" fill="#5A636D">Syria and Yemen make up 45% of the average. Low to high estimates: 4.2 to 7.7</text>
+<line x1="40" y1="397" x2="1560" y2="397" stroke="#CBD3DA"/>
+<text x="40" y="428" font-size="14" font-weight="700" fill="#5A636D">3</text>
+<text x="60" y="426" font-size="16" font-weight="700" fill="#15191E">Communist</text>
+<text x="60" y="443" font-size="12" fill="#5A636D">7 countries</text>
+<rect x="230.00" y="410" width="62.06" height="32" fill="url(#hHigh)"><title>North Korea: 13.94 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="292.86" y="410" width="62.06" height="32" fill="url(#hModerate)"><title>China: 0.14 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="355.71" y="410" width="62.06" height="32" fill="url(#hModerate)"><title>Vietnam: 0.12 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="418.57" y="410" width="62.06" height="32" fill="#DDE3E8"><title>Cuba: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="481.43" y="410" width="62.06" height="32" fill="#DDE3E8"><title>Hong Kong: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="544.29" y="410" width="62.06" height="32" fill="#DDE3E8"><title>Laos: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="607.14" y="410" width="62.06" height="32" fill="#DDE3E8"><title>Macao: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="240.43" y="416" width="42.00" height="20" fill="#B8101C"></rect>
+<text x="261.4" y="431" font-size="13.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">14%</text>
+<rect x="334.71" y="416" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="355.7" y="431" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">29%</text>
+<rect x="523.29" y="416" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="544.3" y="431" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">57%</text>
+<rect x="705.00" y="417" width="1.25" height="18" fill="url(#hfamine)"><title>Man-made famine (weaker source) 0.067</title></rect>
+<rect x="706.25" y="417" width="35.46" height="18" fill="url(#hcustody)"><title>Camps and prisons (weaker source) 1.913</title></rect>
+<rect x="741.71" y="417" width="0.90" height="18" fill="url(#hexecuted)"><title>Executions (weaker source) 0.049</title></rect>
+<text x="750.6" y="431" font-size="14" fill="#15191E" font-weight="700">2.0</text>
+<rect x="1010.00" y="417" width="68.08" height="18" fill="#4A6FA5"><title>3.476</title></rect>
+<text x="1085.1" y="431" font-size="14" fill="#15191E" font-weight="700">3.5</text>
+<rect x="1200.00" y="417" width="76.33" height="18" fill="#4A6FA5"><title>2.775</title></rect>
+<text x="1283.3" y="431" font-size="14" fill="#15191E" font-weight="700">2.8</text>
+<rect x="1390.00" y="417" width="2.51" height="18" fill="#4A6FA5"><title>0.251</title></rect>
+<text x="1399.5" y="431" font-size="14" fill="#15191E" font-weight="700">0.25%</text>
+<text x="230" y="459" font-size="12" fill="#5A636D">North Korea makes up 98% of the average. Low to high estimates: 1.4 to 6.7</text>
+<line x1="40" y1="471" x2="1560" y2="471" stroke="#CBD3DA"/>
+<text x="40" y="502" font-size="14" font-weight="700" fill="#5A636D">4</text>
+<text x="60" y="500" font-size="16" font-weight="700" fill="#15191E">Ruling monarchy</text>
+<text x="60" y="517" font-size="12" fill="#5A636D">1 country</text>
+<rect x="230.00" y="484" width="440.00" height="32" fill="#EF7F56"><title>Eswatini: 0.48 deaths per 100,000 a year, 0.48 of them conflict</title></rect>
+<rect x="429.00" y="490" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="450" y="505" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">100%</text>
+<rect x="705.00" y="491" width="8.86" height="18" fill="#C2188A"><title>Killings of civilians 0.478</title></rect>
+<text x="721.9" y="505" font-size="14" fill="#15191E" font-weight="700">0.48</text>
+<rect x="1010.00" y="491" width="40.33" height="18" fill="#4A6FA5"><title>2.467</title></rect>
+<text x="1057.3" y="505" font-size="14" fill="#15191E" font-weight="700">2.5</text>
+<rect x="1200.00" y="491" width="94.85" height="18" fill="#4A6FA5"><title>3.449</title></rect>
+<text x="1301.9" y="505" font-size="14" fill="#15191E" font-weight="700">3.4</text>
+<rect x="1390.00" y="491" width="1.00" height="18" fill="#4A6FA5"><title>0.032</title></rect>
+<text x="1398" y="505" font-size="14" fill="#15191E" font-weight="700">0.03%</text>
+<text x="230" y="533" font-size="12" fill="#5A636D">Eswatini only. Other ruling monarchies, such as Saudi Arabia, are in the Muslim-majority group</text>
+<line x1="40" y1="545" x2="1560" y2="545" stroke="#CBD3DA"/>
+<text x="40" y="576" font-size="14" font-weight="700" fill="#5A636D">5</text>
+<text x="60" y="574" font-size="16" font-weight="700" fill="#15191E">Democracy</text>
+<text x="60" y="591" font-size="12" fill="#5A636D">101 countries</text>
+<rect x="230.00" y="558" width="3.56" height="32" fill="#B8101C"><title>Mexico: 8.42 deaths per 100,000 a year, 8.42 of them conflict</title></rect>
+<rect x="234.36" y="558" width="3.56" height="32" fill="#EF7F56"><title>Ecuador: 0.99 deaths per 100,000 a year, 0.99 of them conflict</title></rect>
+<rect x="238.71" y="558" width="3.56" height="32" fill="#EF7F56"><title>Brazil: 0.93 deaths per 100,000 a year, 0.93 of them conflict</title></rect>
+<rect x="243.07" y="558" width="3.56" height="32" fill="#EF7F56"><title>Colombia: 0.82 deaths per 100,000 a year, 0.82 of them conflict</title></rect>
+<rect x="247.43" y="558" width="3.56" height="32" fill="#EF7F56"><title>Costa Rica: 0.42 deaths per 100,000 a year, 0.42 of them conflict</title></rect>
+<rect x="251.78" y="558" width="3.56" height="32" fill="#EF7F56"><title>Kenya: 0.29 deaths per 100,000 a year, 0.29 of them conflict</title></rect>
+<rect x="256.14" y="558" width="3.56" height="32" fill="#EF7F56"><title>Jamaica: 0.18 deaths per 100,000 a year, 0.18 of them conflict</title></rect>
+<rect x="260.50" y="558" width="3.56" height="32" fill="#EF7F56"><title>Sri Lanka: 0.11 deaths per 100,000 a year, 0.11 of them conflict</title></rect>
+<rect x="264.85" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Guatemala: 0.08 deaths per 100,000 a year, 0.08 of them conflict</title></rect>
+<rect x="269.21" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Ghana: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="273.56" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Argentina: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="277.92" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Botswana: 0.04 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="282.28" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Belgium: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="286.63" y="558" width="3.56" height="32" fill="#F9D2BE"><title>South Africa: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="290.99" y="558" width="3.56" height="32" fill="#F9D2BE"><title>France: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="295.35" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Peru: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="299.70" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Paraguay: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="304.06" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Israel: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="308.42" y="558" width="3.56" height="32" fill="#F9D2BE"><title>United States: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="312.77" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Liberia: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="317.13" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Sweden: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="321.49" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Austria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="325.84" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Spain: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="330.20" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Japan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="334.55" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Germany: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="338.91" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Bolivia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="343.27" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Taiwan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="347.62" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Australia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="351.98" y="558" width="3.56" height="32" fill="#F9D2BE"><title>Nepal: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="356.34" y="558" width="3.56" height="32" fill="#F9D2BE"><title>United Kingdom: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="360.69" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Aruba: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="365.05" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Armenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="369.41" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Bulgaria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="373.76" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Bahamas: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="378.12" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Belize: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="382.48" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Barbados: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="386.83" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Bhutan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="391.19" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Canada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="395.54" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Switzerland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="399.90" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Chile: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="404.26" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Cape Verde: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="408.61" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Curacao: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="412.97" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Cyprus: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="417.33" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Czechia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="421.68" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Denmark: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="426.04" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Dominican Republic: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="430.40" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Estonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="434.75" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Finland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="439.11" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Micronesia (country): 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="443.47" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Georgia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="447.82" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Guadeloupe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="452.18" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Greece: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="456.53" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Grenada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="460.89" y="558" width="3.56" height="32" fill="#DDE3E8"><title>French Guiana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="465.25" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Guam: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="469.60" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Guyana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="473.96" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Croatia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="478.32" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Ireland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="482.67" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Iceland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="487.03" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Italy: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="491.39" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Kiribati: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="495.74" y="558" width="3.56" height="32" fill="#DDE3E8"><title>South Korea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="500.10" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Saint Lucia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="504.46" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Lesotho: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="508.81" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Lithuania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="513.17" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Luxembourg: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="517.52" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Latvia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="521.88" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Moldova: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="526.24" y="558" width="3.56" height="32" fill="#DDE3E8"><title>North Macedonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="530.59" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Malta: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="534.95" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Montenegro: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="539.31" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Mongolia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="543.66" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Martinique: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="548.02" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Mauritius: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="552.38" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Malawi: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="556.73" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Namibia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="561.09" y="558" width="3.56" height="32" fill="#DDE3E8"><title>New Caledonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="565.45" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Netherlands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="569.80" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Norway: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="574.16" y="558" width="3.56" height="32" fill="#DDE3E8"><title>New Zealand: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="578.51" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Panama: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="582.87" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Poland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="587.23" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Puerto Rico: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="591.58" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Portugal: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="595.94" y="558" width="3.56" height="32" fill="#DDE3E8"><title>French Polynesia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="600.30" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Reunion: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="604.65" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Romania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="609.01" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Solomon Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="613.37" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Sao Tome and Principe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="617.72" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Suriname: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="622.08" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Slovakia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="626.44" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Slovenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="630.79" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Seychelles: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="635.15" y="558" width="3.56" height="32" fill="#DDE3E8"><title>East Timor: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="639.50" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Tonga: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="643.86" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Trinidad and Tobago: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="648.22" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Uruguay: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="652.57" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Saint Vincent and the Grenadines: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="656.93" y="558" width="3.56" height="32" fill="#DDE3E8"><title>United States Virgin Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="661.29" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Vanuatu: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="665.64" y="558" width="3.56" height="32" fill="#DDE3E8"><title>Samoa: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="291.77" y="564" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="312.8" y="579" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">22%</text>
+<rect x="494.35" y="564" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="515.3" y="579" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">70%</text>
+<rect x="705.00" y="565" width="2.15" height="18" fill="#15191E"><title>Fighting and strikes 0.116</title></rect>
+<text x="715.1" y="579" font-size="14" fill="#15191E" font-weight="700">0.12</text>
+<rect x="1010.00" y="565" width="19.67" height="18" fill="#4A6FA5"><title>1.715</title></rect>
+<text x="1036.7" y="579" font-size="14" fill="#15191E" font-weight="700">1.7</text>
+<rect x="1200.00" y="565" width="19.31" height="18" fill="#4A6FA5"><title>0.702</title></rect>
+<text x="1226.3" y="579" font-size="14" fill="#15191E" font-weight="700">0.7</text>
+<rect x="1390.00" y="565" width="5.25" height="18" fill="#4A6FA5"><title>0.525</title></rect>
+<text x="1402.2" y="579" font-size="14" fill="#15191E" font-weight="700">0.52%</text>
+<text x="230" y="607" font-size="12" fill="#5A636D">Mexico and Ecuador make up 75% of the average.</text>
+<text x="60" y="631" font-size="12" fill="#15191E">Presidential</text>
+<text x="218" y="631" font-size="12" text-anchor="end" fill="#5A636D">26</text>
+<rect x="230.00" y="619" width="16.12" height="15" fill="#B8101C"><title>Mexico: 8.42 deaths per 100,000 a year, 8.42 of them conflict</title></rect>
+<rect x="246.92" y="619" width="16.12" height="15" fill="#EF7F56"><title>Ecuador: 0.99 deaths per 100,000 a year, 0.99 of them conflict</title></rect>
+<rect x="263.85" y="619" width="16.12" height="15" fill="#EF7F56"><title>Brazil: 0.93 deaths per 100,000 a year, 0.93 of them conflict</title></rect>
+<rect x="280.77" y="619" width="16.12" height="15" fill="#EF7F56"><title>Colombia: 0.82 deaths per 100,000 a year, 0.82 of them conflict</title></rect>
+<rect x="297.69" y="619" width="16.12" height="15" fill="#EF7F56"><title>Costa Rica: 0.42 deaths per 100,000 a year, 0.42 of them conflict</title></rect>
+<rect x="314.62" y="619" width="16.12" height="15" fill="#EF7F56"><title>Kenya: 0.29 deaths per 100,000 a year, 0.29 of them conflict</title></rect>
+<rect x="331.54" y="619" width="16.12" height="15" fill="#F9D2BE"><title>Guatemala: 0.08 deaths per 100,000 a year, 0.08 of them conflict</title></rect>
+<rect x="348.46" y="619" width="16.12" height="15" fill="#F9D2BE"><title>Ghana: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="365.38" y="619" width="16.12" height="15" fill="#F9D2BE"><title>Argentina: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="382.31" y="619" width="16.12" height="15" fill="#F9D2BE"><title>Peru: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="399.23" y="619" width="16.12" height="15" fill="#F9D2BE"><title>Paraguay: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="416.15" y="619" width="16.12" height="15" fill="#F9D2BE"><title>United States: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="433.08" y="619" width="16.12" height="15" fill="#F9D2BE"><title>Liberia: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="450.00" y="619" width="16.12" height="15" fill="#F9D2BE"><title>Bolivia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="466.92" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Chile: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="483.85" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Cyprus: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="500.77" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Dominican Republic: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="517.69" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Guam: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="534.62" y="619" width="16.12" height="15" fill="#DDE3E8"><title>South Korea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="551.54" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Malawi: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="568.46" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Namibia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="585.38" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Panama: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="602.31" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Puerto Rico: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="619.23" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Seychelles: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="636.15" y="619" width="16.12" height="15" fill="#DDE3E8"><title>Uruguay: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="653.08" y="619" width="16.12" height="15" fill="#DDE3E8"><title>United States Virgin Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="619" width="8.18" height="15" fill="#15191E"><title>Fighting and strikes 0.442</title></rect>
+<rect x="713.18" y="619" width="0.44" height="15" fill="#C2188A"><title>Killings of civilians 0.024</title></rect>
+<text x="721.6" y="631.5" font-size="12" fill="#15191E" font-weight="400">0.47</text>
+<rect x="1010.00" y="619" width="33.89" height="15" fill="#4A6FA5"><title>2.232</title></rect>
+<text x="1050.9" y="631.5" font-size="12" fill="#15191E" font-weight="400">2.2</text>
+<rect x="1200.00" y="619" width="26.29" height="15" fill="#4A6FA5"><title>0.956</title></rect>
+<text x="1233.3" y="631.5" font-size="12" fill="#15191E" font-weight="400">1.0</text>
+<rect x="1390.00" y="619" width="13.76" height="15" fill="#4A6FA5"><title>1.376</title></rect>
+<text x="1410.8" y="631.5" font-size="12" fill="#15191E" font-weight="400">1.4%</text>
+<text x="60" y="654" font-size="12" fill="#15191E">Constitutional monarchy</text>
+<text x="218" y="654" font-size="12" text-anchor="end" fill="#5A636D">25</text>
+<rect x="230.00" y="642" width="16.80" height="15" fill="#EF7F56"><title>Jamaica: 0.18 deaths per 100,000 a year, 0.18 of them conflict</title></rect>
+<rect x="247.60" y="642" width="16.80" height="15" fill="#F9D2BE"><title>Belgium: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="265.20" y="642" width="16.80" height="15" fill="#F9D2BE"><title>Sweden: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="282.80" y="642" width="16.80" height="15" fill="#F9D2BE"><title>Spain: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="300.40" y="642" width="16.80" height="15" fill="#F9D2BE"><title>Japan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="318.00" y="642" width="16.80" height="15" fill="#F9D2BE"><title>Australia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="335.60" y="642" width="16.80" height="15" fill="#F9D2BE"><title>United Kingdom: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="353.20" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Aruba: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="370.80" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Bahamas: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="388.40" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Belize: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="406.00" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Barbados: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="423.60" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Bhutan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="441.20" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Canada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="458.80" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Curacao: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="476.40" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Denmark: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="494.00" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Grenada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="511.60" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Saint Lucia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="529.20" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Lesotho: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="546.80" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Luxembourg: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="564.40" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Netherlands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="582.00" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Norway: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="599.60" y="642" width="16.80" height="15" fill="#DDE3E8"><title>New Zealand: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="617.20" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Solomon Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="634.80" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Tonga: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="652.40" y="642" width="16.80" height="15" fill="#DDE3E8"><title>Saint Vincent and the Grenadines: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="642" width="1.00" height="15" fill="#15191E"></rect>
+<text x="713" y="654.5" font-size="12" fill="#15191E" font-weight="400">under 0.01</text>
+<rect x="1010.00" y="642" width="9.31" height="15" fill="#4A6FA5"><title>1.339</title></rect>
+<text x="1026.3" y="654.5" font-size="12" fill="#15191E" font-weight="400">1.3</text>
+<rect x="1200.00" y="642" width="13.57" height="15" fill="#4A6FA5"><title>0.494</title></rect>
+<text x="1220.6" y="654.5" font-size="12" fill="#15191E" font-weight="400">0.5</text>
+<rect x="1390.00" y="642" width="1.70" height="15" fill="#4A6FA5"><title>0.170</title></rect>
+<text x="1398.7" y="654.5" font-size="12" fill="#15191E" font-weight="400">0.17%</text>
+<text x="60" y="677" font-size="12" fill="#15191E">Semi-presidential</text>
+<text x="218" y="677" font-size="12" text-anchor="end" fill="#5A636D">17</text>
+<rect x="230.00" y="665" width="25.08" height="15" fill="#EF7F56"><title>Sri Lanka: 0.11 deaths per 100,000 a year, 0.11 of them conflict</title></rect>
+<rect x="255.88" y="665" width="25.08" height="15" fill="#F9D2BE"><title>France: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="281.76" y="665" width="25.08" height="15" fill="#F9D2BE"><title>Taiwan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="307.65" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Cape Verde: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="333.53" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Georgia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="359.41" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Guadeloupe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="385.29" y="665" width="25.08" height="15" fill="#DDE3E8"><title>French Guiana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="411.18" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Lithuania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="437.06" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Mongolia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="462.94" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Martinique: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="488.82" y="665" width="25.08" height="15" fill="#DDE3E8"><title>New Caledonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="514.71" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Portugal: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="540.59" y="665" width="25.08" height="15" fill="#DDE3E8"><title>French Polynesia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="566.47" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Reunion: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="592.35" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Romania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="618.24" y="665" width="25.08" height="15" fill="#DDE3E8"><title>Sao Tome and Principe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="644.12" y="665" width="25.08" height="15" fill="#DDE3E8"><title>East Timor: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="665" width="1.00" height="15" fill="#15191E"></rect>
+<text x="713" y="677.5" font-size="12" fill="#15191E" font-weight="400">under 0.01</text>
+<rect x="1010.00" y="665" width="19.83" height="15" fill="#4A6FA5"><title>1.721</title></rect>
+<text x="1036.8" y="677.5" font-size="12" fill="#15191E" font-weight="400">1.7</text>
+<rect x="1200.00" y="665" width="18.68" height="15" fill="#4A6FA5"><title>0.679</title></rect>
+<text x="1225.7" y="677.5" font-size="12" fill="#15191E" font-weight="400">0.7</text>
+<rect x="1390.00" y="665" width="5.59" height="15" fill="#4A6FA5"><title>0.559</title></rect>
+<text x="1402.6" y="677.5" font-size="12" fill="#15191E" font-weight="400">0.56%</text>
+<text x="60" y="700" font-size="12" fill="#15191E">Parliamentary republic</text>
+<text x="218" y="700" font-size="12" text-anchor="end" fill="#5A636D">33</text>
+<rect x="230.00" y="688" width="12.53" height="15" fill="#F9D2BE"><title>Botswana: 0.04 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="243.33" y="688" width="12.53" height="15" fill="#F9D2BE"><title>South Africa: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="256.67" y="688" width="12.53" height="15" fill="#F9D2BE"><title>Israel: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="270.00" y="688" width="12.53" height="15" fill="#F9D2BE"><title>Austria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="283.33" y="688" width="12.53" height="15" fill="#F9D2BE"><title>Germany: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="296.67" y="688" width="12.53" height="15" fill="#F9D2BE"><title>Nepal: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="310.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Armenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="323.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Bulgaria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="336.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Switzerland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="350.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Czechia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="363.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Estonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="376.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Finland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="390.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Micronesia (country): 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="403.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Greece: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="416.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Guyana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="430.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Croatia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="443.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Ireland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="456.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Iceland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="470.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Italy: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="483.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Kiribati: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="496.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Latvia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="510.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Moldova: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="523.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>North Macedonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="536.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Malta: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="550.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Montenegro: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="563.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Mauritius: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="576.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Poland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="590.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Suriname: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="603.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Slovakia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="616.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Slovenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="630.00" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Trinidad and Tobago: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="643.33" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Vanuatu: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="656.67" y="688" width="12.53" height="15" fill="#DDE3E8"><title>Samoa: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="688" width="1.00" height="15" fill="#15191E"></rect>
+<text x="713" y="700.5" font-size="12" fill="#15191E" font-weight="400">under 0.01</text>
+<rect x="1010.00" y="688" width="16.49" height="15" fill="#4A6FA5"><title>1.599</title></rect>
+<text x="1033.5" y="700.5" font-size="12" fill="#15191E" font-weight="400">1.6</text>
+<rect x="1200.00" y="688" width="17.45" height="15" fill="#4A6FA5"><title>0.635</title></rect>
+<text x="1224.4" y="700.5" font-size="12" fill="#15191E" font-weight="400">0.6</text>
+<rect x="1390.00" y="688" width="1.05" height="15" fill="#4A6FA5"><title>0.105</title></rect>
+<text x="1398.1" y="700.5" font-size="12" fill="#15191E" font-weight="400">0.11%</text>
+<line x1="40" y1="717" x2="1560" y2="717" stroke="#CBD3DA"/>
+<text x="40" y="742" font-size="14" font-weight="700" fill="#5A636D">–</text>
+<text x="60" y="742" font-size="16" font-weight="700" fill="#15191E">Fascist</text>
+<text x="230" y="742" font-size="13" fill="#5A636D">No country was under fascist rule in 2016–2025, so there is nothing to measure. This is not a score of zero.</text>
+<line x1="40" y1="775" x2="1560" y2="775" stroke="#CBD3DA"/>
+<rect x="40.00" y="776" width="1520.00" height="34" fill="#E9EEF2"></rect>
+<text x="52" y="799" font-size="17" font-weight="700" fill="#15191E">By largest religion</text>
+<text x="242.7" y="799" font-size="13" fill="#5A636D">The same countries sorted again, so do not add the two sections together.</text>
+<line x1="40" y1="810" x2="1560" y2="810" stroke="#CBD3DA"/>
+<text x="40" y="841" font-size="14" font-weight="700" fill="#5A636D">1</text>
+<text x="60" y="839" font-size="16" font-weight="700" fill="#15191E">Muslim</text>
+<text x="60" y="856" font-size="12" fill="#5A636D">54 countries</text>
+<rect x="230.00" y="823" width="7.35" height="32" fill="#B8101C"><title>Syria: 85.26 deaths per 100,000 a year, 52.02 of them conflict</title></rect>
+<rect x="238.15" y="823" width="7.35" height="32" fill="url(#hHigh)"><title>Yemen: 43.57 deaths per 100,000 a year, 12.66 of them conflict</title></rect>
+<rect x="246.30" y="823" width="7.35" height="32" fill="#B8101C"><title>Afghanistan: 39.03 deaths per 100,000 a year, 39.02 of them conflict</title></rect>
+<rect x="254.44" y="823" width="7.35" height="32" fill="#B8101C"><title>Sudan: 32.98 deaths per 100,000 a year, 22.08 of them conflict</title></rect>
+<rect x="262.59" y="823" width="7.35" height="32" fill="url(#hHigh)"><title>Nigeria: 17.72 deaths per 100,000 a year, 1.59 of them conflict</title></rect>
+<rect x="270.74" y="823" width="7.35" height="32" fill="#B8101C"><title>Somalia: 15.57 deaths per 100,000 a year, 15.46 of them conflict</title></rect>
+<rect x="278.89" y="823" width="7.35" height="32" fill="#B8101C"><title>Burkina Faso: 10.20 deaths per 100,000 a year, 10.20 of them conflict</title></rect>
+<rect x="287.04" y="823" width="7.35" height="32" fill="#B8101C"><title>Libya: 9.39 deaths per 100,000 a year, 9.39 of them conflict</title></rect>
+<rect x="295.19" y="823" width="7.35" height="32" fill="#B8101C"><title>Azerbaijan: 8.20 deaths per 100,000 a year, 8.20 of them conflict</title></rect>
+<rect x="303.33" y="823" width="7.35" height="32" fill="#B8101C"><title>Mali: 7.19 deaths per 100,000 a year, 7.19 of them conflict</title></rect>
+<rect x="311.48" y="823" width="7.35" height="32" fill="#B8101C"><title>Iraq: 6.08 deaths per 100,000 a year, 5.96 of them conflict</title></rect>
+<rect x="319.63" y="823" width="7.35" height="32" fill="#B8101C"><title>Niger: 2.81 deaths per 100,000 a year, 2.81 of them conflict</title></rect>
+<rect x="327.78" y="823" width="7.35" height="32" fill="#B8101C"><title>Chad: 1.20 deaths per 100,000 a year, 1.20 of them conflict</title></rect>
+<rect x="335.93" y="823" width="7.35" height="32" fill="#EF7F56"><title>Iran: 0.91 deaths per 100,000 a year, 0.14 of them conflict</title></rect>
+<rect x="344.07" y="823" width="7.35" height="32" fill="#EF7F56"><title>Lebanon: 0.65 deaths per 100,000 a year, 0.65 of them conflict</title></rect>
+<rect x="352.22" y="823" width="7.35" height="32" fill="#EF7F56"><title>Saudi Arabia: 0.58 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="360.37" y="823" width="7.35" height="32" fill="#EF7F56"><title>Egypt: 0.45 deaths per 100,000 a year, 0.33 of them conflict</title></rect>
+<rect x="368.52" y="823" width="7.35" height="32" fill="#EF7F56"><title>Pakistan: 0.45 deaths per 100,000 a year, 0.45 of them conflict</title></rect>
+<rect x="376.67" y="823" width="7.35" height="32" fill="#EF7F56"><title>Turkey: 0.40 deaths per 100,000 a year, 0.40 of them conflict</title></rect>
+<rect x="384.81" y="823" width="7.35" height="32" fill="#EF7F56"><title>Tunisia: 0.15 deaths per 100,000 a year, 0.15 of them conflict</title></rect>
+<rect x="392.96" y="823" width="7.35" height="32" fill="url(#hModerate)"><title>Bangladesh: 0.12 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="401.11" y="823" width="7.35" height="32" fill="#EF7F56"><title>Tajikistan: 0.11 deaths per 100,000 a year, 0.11 of them conflict</title></rect>
+<rect x="409.26" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Kuwait: 0.10 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="417.41" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Djibouti: 0.08 deaths per 100,000 a year, 0.08 of them conflict</title></rect>
+<rect x="425.56" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Algeria: 0.06 deaths per 100,000 a year, 0.06 of them conflict</title></rect>
+<rect x="433.70" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Palestine: 0.06 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="441.85" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Jordan: 0.05 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="450.00" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Bahrain: 0.04 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="458.15" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Guinea: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="466.30" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Indonesia: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="474.44" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Oman: 0.02 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="482.59" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Cote d'Ivoire: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="490.74" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Mauritania: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="498.89" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Morocco: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="507.04" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Senegal: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="515.19" y="823" width="7.35" height="32" fill="#F9D2BE"><title>United Arab Emirates: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="523.33" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Malaysia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="531.48" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Qatar: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="539.63" y="823" width="7.35" height="32" fill="#F9D2BE"><title>Sierra Leone: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="547.78" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Albania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="555.93" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Bosnia and Herzegovina: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="564.07" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Brunei: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="572.22" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Comoros: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="580.37" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Eritrea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="588.52" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Western Sahara: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="596.67" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Gambia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="604.81" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Guinea-Bissau: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="612.96" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Kazakhstan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="621.11" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Kyrgyzstan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="629.26" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Maldives: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="637.41" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Mayotte: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="645.56" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Kosovo: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="653.70" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Turkmenistan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="661.85" y="823" width="7.35" height="32" fill="#DDE3E8"><title>Uzbekistan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="261.96" y="829" width="42.00" height="20" fill="#B8101C"></rect>
+<text x="283" y="844" font-size="13.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">24%</text>
+<rect x="351.59" y="829" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="372.6" y="844" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">17%</text>
+<rect x="457.52" y="829" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="478.5" y="844" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">31%</text>
+<rect x="587.89" y="829" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="608.9" y="844" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">28%</text>
+<rect x="705.00" y="830" width="56.21" height="18" fill="#15191E"><title>Fighting and strikes 3.033</title></rect>
+<rect x="761.21" y="830" width="9.13" height="18" fill="#C2188A"><title>Killings of civilians 0.492</title></rect>
+<rect x="770.34" y="830" width="30.71" height="18" fill="url(#hfamine)"><title>Man-made famine (weaker source) 1.657</title></rect>
+<rect x="801.05" y="830" width="0.48" height="18" fill="#0B7F7A"><title>Camps and prisons 0.026</title></rect>
+<rect x="801.53" y="830" width="0.65" height="18" fill="#6A2BC0"><title>Executions 0.035</title></rect>
+<text x="810.2" y="844" font-size="14" fill="#15191E" font-weight="700">5.3</text>
+<rect x="1010.00" y="830" width="57.89" height="18" fill="#4A6FA5"><title>3.105</title></rect>
+<text x="1074.9" y="844" font-size="14" fill="#15191E" font-weight="700">3.1</text>
+<rect x="1200.00" y="830" width="61.97" height="18" fill="#4A6FA5"><title>2.253</title></rect>
+<text x="1269" y="844" font-size="14" fill="#15191E" font-weight="700">2.3</text>
+<rect x="1390.00" y="830" width="41.64" height="18" fill="#4A6FA5"><title>4.164</title></rect>
+<text x="1438.6" y="844" font-size="14" fill="#15191E" font-weight="700">4.2%</text>
+<text x="230" y="872" font-size="12" fill="#5A636D">Syria and Yemen make up 45% of the average. Low to high estimates: 4.2 to 7.7</text>
+<text x="76" y="896" font-size="13" fill="#15191E">Sunni</text>
+<text x="216" y="896" font-size="12" text-anchor="end" fill="#5A636D">47</text>
+<rect x="230.00" y="884" width="8.56" height="15" fill="#B8101C"><title>Syria: 85.26 deaths per 100,000 a year, 52.02 of them conflict</title></rect>
+<rect x="239.36" y="884" width="8.56" height="15" fill="url(#hHigh)"><title>Yemen: 43.57 deaths per 100,000 a year, 12.66 of them conflict</title></rect>
+<rect x="248.72" y="884" width="8.56" height="15" fill="#B8101C"><title>Afghanistan: 39.03 deaths per 100,000 a year, 39.02 of them conflict</title></rect>
+<rect x="258.09" y="884" width="8.56" height="15" fill="#B8101C"><title>Sudan: 32.98 deaths per 100,000 a year, 22.08 of them conflict</title></rect>
+<rect x="267.45" y="884" width="8.56" height="15" fill="url(#hHigh)"><title>Nigeria: 17.72 deaths per 100,000 a year, 1.59 of them conflict</title></rect>
+<rect x="276.81" y="884" width="8.56" height="15" fill="#B8101C"><title>Somalia: 15.57 deaths per 100,000 a year, 15.46 of them conflict</title></rect>
+<rect x="286.17" y="884" width="8.56" height="15" fill="#B8101C"><title>Burkina Faso: 10.20 deaths per 100,000 a year, 10.20 of them conflict</title></rect>
+<rect x="295.53" y="884" width="8.56" height="15" fill="#B8101C"><title>Libya: 9.39 deaths per 100,000 a year, 9.39 of them conflict</title></rect>
+<rect x="304.89" y="884" width="8.56" height="15" fill="#B8101C"><title>Mali: 7.19 deaths per 100,000 a year, 7.19 of them conflict</title></rect>
+<rect x="314.26" y="884" width="8.56" height="15" fill="#B8101C"><title>Niger: 2.81 deaths per 100,000 a year, 2.81 of them conflict</title></rect>
+<rect x="323.62" y="884" width="8.56" height="15" fill="#B8101C"><title>Chad: 1.20 deaths per 100,000 a year, 1.20 of them conflict</title></rect>
+<rect x="332.98" y="884" width="8.56" height="15" fill="#EF7F56"><title>Saudi Arabia: 0.58 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="342.34" y="884" width="8.56" height="15" fill="#EF7F56"><title>Egypt: 0.45 deaths per 100,000 a year, 0.33 of them conflict</title></rect>
+<rect x="351.70" y="884" width="8.56" height="15" fill="#EF7F56"><title>Pakistan: 0.45 deaths per 100,000 a year, 0.45 of them conflict</title></rect>
+<rect x="361.06" y="884" width="8.56" height="15" fill="#EF7F56"><title>Turkey: 0.40 deaths per 100,000 a year, 0.40 of them conflict</title></rect>
+<rect x="370.43" y="884" width="8.56" height="15" fill="#EF7F56"><title>Tunisia: 0.15 deaths per 100,000 a year, 0.15 of them conflict</title></rect>
+<rect x="379.79" y="884" width="8.56" height="15" fill="url(#hModerate)"><title>Bangladesh: 0.12 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="389.15" y="884" width="8.56" height="15" fill="#EF7F56"><title>Tajikistan: 0.11 deaths per 100,000 a year, 0.11 of them conflict</title></rect>
+<rect x="398.51" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Kuwait: 0.10 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="407.87" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Djibouti: 0.08 deaths per 100,000 a year, 0.08 of them conflict</title></rect>
+<rect x="417.23" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Algeria: 0.06 deaths per 100,000 a year, 0.06 of them conflict</title></rect>
+<rect x="426.60" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Palestine: 0.06 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="435.96" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Jordan: 0.05 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="445.32" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Guinea: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="454.68" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Indonesia: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="464.04" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Mauritania: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="473.40" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Morocco: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="482.77" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Senegal: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="492.13" y="884" width="8.56" height="15" fill="#F9D2BE"><title>United Arab Emirates: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="501.49" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Malaysia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="510.85" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Qatar: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="520.21" y="884" width="8.56" height="15" fill="#F9D2BE"><title>Sierra Leone: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="529.57" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Albania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="538.94" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Bosnia and Herzegovina: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="548.30" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Brunei: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="557.66" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Comoros: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="567.02" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Eritrea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="576.38" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Western Sahara: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="585.74" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Gambia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="595.11" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Guinea-Bissau: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="604.47" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Kazakhstan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="613.83" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Kyrgyzstan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="623.19" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Maldives: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="632.55" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Mayotte: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="641.91" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Kosovo: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="651.28" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Turkmenistan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="660.64" y="884" width="8.56" height="15" fill="#DDE3E8"><title>Uzbekistan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="884" width="59.11" height="15" fill="#15191E"><title>Fighting and strikes 3.189</title></rect>
+<rect x="764.11" y="884" width="10.06" height="15" fill="#C2188A"><title>Killings of civilians 0.543</title></rect>
+<rect x="774.17" y="884" width="35.28" height="15" fill="url(#hfamine)"><title>Man-made famine (weaker source) 1.904</title></rect>
+<rect x="809.45" y="884" width="0.55" height="15" fill="#0B7F7A"><title>Camps and prisons 0.030</title></rect>
+<rect x="810.00" y="884" width="0.38" height="15" fill="#6A2BC0"><title>Executions 0.020</title></rect>
+<text x="818.4" y="896.5" font-size="12" fill="#15191E" font-weight="400">5.7</text>
+<rect x="1010.00" y="884" width="57.54" height="15" fill="#4A6FA5"><title>3.092</title></rect>
+<text x="1074.5" y="896.5" font-size="12" fill="#15191E" font-weight="400">3.1</text>
+<rect x="1200.00" y="884" width="61.35" height="15" fill="#4A6FA5"><title>2.231</title></rect>
+<text x="1268.3" y="896.5" font-size="12" fill="#15191E" font-weight="400">2.2</text>
+<rect x="1390.00" y="884" width="44.48" height="15" fill="#4A6FA5"><title>4.448</title></rect>
+<text x="1441.5" y="896.5" font-size="12" fill="#15191E" font-weight="400">4.4%</text>
+<text x="76" y="919" font-size="13" fill="#15191E">Shia</text>
+<text x="216" y="919" font-size="12" text-anchor="end" fill="#5A636D">4</text>
+<rect x="230.00" y="907" width="109.20" height="15" fill="#B8101C"><title>Azerbaijan: 8.20 deaths per 100,000 a year, 8.20 of them conflict</title></rect>
+<rect x="340.00" y="907" width="109.20" height="15" fill="#B8101C"><title>Iraq: 6.08 deaths per 100,000 a year, 5.96 of them conflict</title></rect>
+<rect x="450.00" y="907" width="109.20" height="15" fill="#EF7F56"><title>Iran: 0.91 deaths per 100,000 a year, 0.14 of them conflict</title></rect>
+<rect x="560.00" y="907" width="109.20" height="15" fill="#F9D2BE"><title>Bahrain: 0.04 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="907" width="61.33" height="15" fill="#15191E"><title>Fighting and strikes 3.309</title></rect>
+<rect x="766.33" y="907" width="4.96" height="15" fill="#C2188A"><title>Killings of civilians 0.268</title></rect>
+<rect x="771.29" y="907" width="4.30" height="15" fill="#6A2BC0"><title>Executions 0.232</title></rect>
+<text x="783.6" y="919.5" font-size="12" fill="#15191E" font-weight="400">3.8</text>
+<rect x="1010.00" y="907" width="74.25" height="15" fill="#4A6FA5"><title>3.700</title></rect>
+<text x="1091.2" y="919.5" font-size="12" fill="#15191E" font-weight="400">3.7</text>
+<rect x="1200.00" y="907" width="83.75" height="15" fill="#4A6FA5"><title>3.045</title></rect>
+<text x="1290.7" y="919.5" font-size="12" fill="#15191E" font-weight="400">3.0</text>
+<rect x="1390.00" y="907" width="31.30" height="15" fill="#4A6FA5"><title>3.130</title></rect>
+<text x="1428.3" y="919.5" font-size="12" fill="#15191E" font-weight="400">3.1%</text>
+<line x1="40" y1="936" x2="1560" y2="936" stroke="#CBD3DA"/>
+<text x="40" y="967" font-size="14" font-weight="700" fill="#5A636D">2</text>
+<text x="60" y="965" font-size="16" font-weight="700" fill="#15191E">Christian</text>
+<text x="60" y="982" font-size="12" fill="#5A636D">122 countries</text>
+<rect x="230.00" y="949" width="2.81" height="32" fill="url(#hHigh)"><title>Central African Republic: 212.81 deaths per 100,000 a year, 13.87 of them conflict</title></rect>
+<rect x="233.61" y="949" width="2.81" height="32" fill="url(#hHigh)"><title>South Sudan: 103.24 deaths per 100,000 a year, 7.86 of them conflict</title></rect>
+<rect x="237.21" y="949" width="2.81" height="32" fill="url(#hHigh)"><title>Ethiopia: 55.85 deaths per 100,000 a year, 27.59 of them conflict</title></rect>
+<rect x="240.82" y="949" width="2.81" height="32" fill="#B8101C"><title>Mexico: 8.42 deaths per 100,000 a year, 8.42 of them conflict</title></rect>
+<rect x="244.43" y="949" width="2.81" height="32" fill="#B8101C"><title>Democratic Republic of Congo: 4.65 deaths per 100,000 a year, 4.65 of them conflict</title></rect>
+<rect x="248.03" y="949" width="2.81" height="32" fill="#B8101C"><title>Haiti: 4.63 deaths per 100,000 a year, 4.32 of them conflict</title></rect>
+<rect x="251.64" y="949" width="2.81" height="32" fill="url(#hHigh)"><title>Venezuela: 2.55 deaths per 100,000 a year, 0.14 of them conflict</title></rect>
+<rect x="255.25" y="949" width="2.81" height="32" fill="#B8101C"><title>Cameroon: 2.48 deaths per 100,000 a year, 2.48 of them conflict</title></rect>
+<rect x="258.85" y="949" width="2.81" height="32" fill="#B8101C"><title>Mozambique: 2.12 deaths per 100,000 a year, 2.12 of them conflict</title></rect>
+<rect x="262.46" y="949" width="2.81" height="32" fill="url(#hHigh)"><title>Philippines: 1.19 deaths per 100,000 a year, 0.42 of them conflict</title></rect>
+<rect x="266.07" y="949" width="2.81" height="32" fill="#B8101C"><title>El Salvador: 1.08 deaths per 100,000 a year, 0.19 of them conflict</title></rect>
+<rect x="269.67" y="949" width="2.81" height="32" fill="#EF7F56"><title>Ecuador: 0.99 deaths per 100,000 a year, 0.99 of them conflict</title></rect>
+<rect x="273.28" y="949" width="2.81" height="32" fill="#EF7F56"><title>Brazil: 0.93 deaths per 100,000 a year, 0.93 of them conflict</title></rect>
+<rect x="276.89" y="949" width="2.81" height="32" fill="#EF7F56"><title>Colombia: 0.82 deaths per 100,000 a year, 0.82 of them conflict</title></rect>
+<rect x="280.49" y="949" width="2.81" height="32" fill="#EF7F56"><title>Burundi: 0.67 deaths per 100,000 a year, 0.67 of them conflict</title></rect>
+<rect x="284.10" y="949" width="2.81" height="32" fill="#EF7F56"><title>Ukraine: 0.49 deaths per 100,000 a year, 0.49 of them conflict</title></rect>
+<rect x="287.70" y="949" width="2.81" height="32" fill="#EF7F56"><title>Eswatini: 0.48 deaths per 100,000 a year, 0.48 of them conflict</title></rect>
+<rect x="291.31" y="949" width="2.81" height="32" fill="#EF7F56"><title>Papua New Guinea: 0.44 deaths per 100,000 a year, 0.44 of them conflict</title></rect>
+<rect x="294.92" y="949" width="2.81" height="32" fill="#EF7F56"><title>Costa Rica: 0.42 deaths per 100,000 a year, 0.42 of them conflict</title></rect>
+<rect x="298.52" y="949" width="2.81" height="32" fill="#EF7F56"><title>Togo: 0.35 deaths per 100,000 a year, 0.35 of them conflict</title></rect>
+<rect x="302.13" y="949" width="2.81" height="32" fill="#EF7F56"><title>Kenya: 0.29 deaths per 100,000 a year, 0.29 of them conflict</title></rect>
+<rect x="305.74" y="949" width="2.81" height="32" fill="#EF7F56"><title>Benin: 0.26 deaths per 100,000 a year, 0.26 of them conflict</title></rect>
+<rect x="309.34" y="949" width="2.81" height="32" fill="#EF7F56"><title>Honduras: 0.24 deaths per 100,000 a year, 0.24 of them conflict</title></rect>
+<rect x="312.95" y="949" width="2.81" height="32" fill="#EF7F56"><title>Jamaica: 0.18 deaths per 100,000 a year, 0.18 of them conflict</title></rect>
+<rect x="316.56" y="949" width="2.81" height="32" fill="#EF7F56"><title>Tanzania: 0.18 deaths per 100,000 a year, 0.18 of them conflict</title></rect>
+<rect x="320.16" y="949" width="2.81" height="32" fill="#EF7F56"><title>Congo: 0.16 deaths per 100,000 a year, 0.16 of them conflict</title></rect>
+<rect x="323.77" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Guatemala: 0.08 deaths per 100,000 a year, 0.08 of them conflict</title></rect>
+<rect x="327.38" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Rwanda: 0.07 deaths per 100,000 a year, 0.07 of them conflict</title></rect>
+<rect x="330.98" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Angola: 0.06 deaths per 100,000 a year, 0.06 of them conflict</title></rect>
+<rect x="334.59" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Ghana: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="338.20" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Argentina: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="341.80" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Botswana: 0.04 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="345.41" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Russia: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="349.02" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Uganda: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="352.62" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Belgium: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="356.23" y="949" width="2.81" height="32" fill="#F9D2BE"><title>South Africa: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="359.84" y="949" width="2.81" height="32" fill="#F9D2BE"><title>France: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="363.44" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Peru: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="367.05" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Belarus: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="370.66" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Paraguay: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="374.26" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Madagascar: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="377.87" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Zimbabwe: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="381.48" y="949" width="2.81" height="32" fill="#F9D2BE"><title>United States: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="385.08" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Liberia: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="388.69" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Sweden: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="392.30" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Austria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="395.90" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Spain: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="399.51" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Germany: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="403.11" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Bolivia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="406.72" y="949" width="2.81" height="32" fill="#F9D2BE"><title>Australia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="410.33" y="949" width="2.81" height="32" fill="#F9D2BE"><title>United Kingdom: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="413.93" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Aruba: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="417.54" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Armenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="421.15" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Bulgaria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="424.75" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Bahamas: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="428.36" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Belize: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="431.97" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Barbados: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="435.57" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Canada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="439.18" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Switzerland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="442.79" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Chile: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="446.39" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Cape Verde: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="450.00" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Cuba: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="453.61" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Curacao: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="457.21" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Cyprus: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="460.82" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Denmark: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="464.43" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Dominican Republic: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="468.03" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Estonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="471.64" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Finland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="475.25" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Fiji: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="478.85" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Micronesia (country): 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="482.46" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Gabon: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="486.07" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Georgia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="489.67" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Guadeloupe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="493.28" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Equatorial Guinea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="496.89" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Greece: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="500.49" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Grenada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="504.10" y="949" width="2.81" height="32" fill="#DDE3E8"><title>French Guiana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="507.70" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Guam: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="511.31" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Guyana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="514.92" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Croatia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="518.52" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Hungary: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="522.13" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Ireland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="525.74" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Iceland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="529.34" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Italy: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="532.95" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Kiribati: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="536.56" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Saint Lucia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="540.16" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Lesotho: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="543.77" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Lithuania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="547.38" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Luxembourg: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="550.98" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Latvia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="554.59" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Moldova: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="558.20" y="949" width="2.81" height="32" fill="#DDE3E8"><title>North Macedonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="561.80" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Malta: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="565.41" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Montenegro: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="569.02" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Martinique: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="572.62" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Malawi: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="576.23" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Namibia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="579.84" y="949" width="2.81" height="32" fill="#DDE3E8"><title>New Caledonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="583.44" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Nicaragua: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="587.05" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Norway: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="590.66" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Panama: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="594.26" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Poland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="597.87" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Puerto Rico: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="601.48" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Portugal: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="605.08" y="949" width="2.81" height="32" fill="#DDE3E8"><title>French Polynesia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="608.69" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Reunion: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="612.30" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Romania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="615.90" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Solomon Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="619.51" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Serbia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="623.11" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Sao Tome and Principe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="626.72" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Suriname: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="630.33" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Slovakia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="633.93" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Slovenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="637.54" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Seychelles: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="641.15" y="949" width="2.81" height="32" fill="#DDE3E8"><title>East Timor: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="644.75" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Tonga: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="648.36" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Trinidad and Tobago: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="651.97" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Saint Vincent and the Grenadines: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="655.57" y="949" width="2.81" height="32" fill="#DDE3E8"><title>United States Virgin Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="659.18" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Vanuatu: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="662.79" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Samoa: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="666.39" y="949" width="2.81" height="32" fill="#DDE3E8"><title>Zambia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="231.00" y="955" width="42.00" height="20" fill="#B8101C"></rect>
+<text x="252" y="970" font-size="13.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">9%</text>
+<rect x="275.72" y="955" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="296.7" y="970" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">12%</text>
+<rect x="347.85" y="955" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="368.9" y="970" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">20%</text>
+<rect x="520.97" y="955" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="542" y="970" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">58%</text>
+<rect x="705.00" y="956" width="9.78" height="18" fill="#15191E"><title>Fighting and strikes 0.528</title></rect>
+<rect x="714.78" y="956" width="2.30" height="18" fill="#C2188A"><title>Killings of civilians 0.124</title></rect>
+<rect x="717.08" y="956" width="49.00" height="18" fill="url(#hfamine)"><title>Man-made famine (weaker source) 2.644</title></rect>
+<rect x="766.08" y="956" width="0.48" height="18" fill="url(#hexecuted)"><title>Executions (weaker source) 0.026</title></rect>
+<text x="774.6" y="970" font-size="14" fill="#15191E" font-weight="700">3.3</text>
+<rect x="1010.00" y="956" width="32.05" height="18" fill="#4A6FA5"><title>2.165</title></rect>
+<text x="1049.1" y="970" font-size="14" fill="#15191E" font-weight="700">2.2</text>
+<rect x="1200.00" y="956" width="34.24" height="18" fill="#4A6FA5"><title>1.245</title></rect>
+<text x="1241.2" y="970" font-size="14" fill="#15191E" font-weight="700">1.2</text>
+<rect x="1390.00" y="956" width="14.40" height="18" fill="#4A6FA5"><title>1.440</title></rect>
+<text x="1411.4" y="970" font-size="14" fill="#15191E" font-weight="700">1.4%</text>
+<text x="230" y="998" font-size="12" fill="#5A636D">Central African Republic and South Sudan make up 78% of the average. Low to high estimates: 2.3 to 4.1</text>
+<text x="76" y="1022" font-size="13" fill="#15191E">Protestant</text>
+<text x="216" y="1022" font-size="12" text-anchor="end" fill="#5A636D">39</text>
+<rect x="230.00" y="1010" width="10.48" height="15" fill="url(#hHigh)"><title>Central African Republic: 212.81 deaths per 100,000 a year, 13.87 of them conflict</title></rect>
+<rect x="241.28" y="1010" width="10.48" height="15" fill="#B8101C"><title>Democratic Republic of Congo: 4.65 deaths per 100,000 a year, 4.65 of them conflict</title></rect>
+<rect x="252.56" y="1010" width="10.48" height="15" fill="#EF7F56"><title>Eswatini: 0.48 deaths per 100,000 a year, 0.48 of them conflict</title></rect>
+<rect x="263.85" y="1010" width="10.48" height="15" fill="#EF7F56"><title>Papua New Guinea: 0.44 deaths per 100,000 a year, 0.44 of them conflict</title></rect>
+<rect x="275.13" y="1010" width="10.48" height="15" fill="#EF7F56"><title>Kenya: 0.29 deaths per 100,000 a year, 0.29 of them conflict</title></rect>
+<rect x="286.41" y="1010" width="10.48" height="15" fill="#EF7F56"><title>Jamaica: 0.18 deaths per 100,000 a year, 0.18 of them conflict</title></rect>
+<rect x="297.69" y="1010" width="10.48" height="15" fill="#EF7F56"><title>Congo: 0.16 deaths per 100,000 a year, 0.16 of them conflict</title></rect>
+<rect x="308.97" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Ghana: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="320.26" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Botswana: 0.04 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="331.54" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Uganda: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="342.82" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>South Africa: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="354.10" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Madagascar: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="365.38" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Zimbabwe: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="376.67" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>United States: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="387.95" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Liberia: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="399.23" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Sweden: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="410.51" y="1010" width="10.48" height="15" fill="#F9D2BE"><title>Germany: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="421.79" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Bahamas: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="433.08" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Barbados: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="444.36" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Denmark: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="455.64" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Estonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="466.92" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Finland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="478.21" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Fiji: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="489.49" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Guyana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="500.77" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Iceland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="512.05" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Lesotho: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="523.33" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Latvia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="534.62" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Malawi: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="545.90" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Namibia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="557.18" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Norway: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="568.46" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>French Polynesia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="579.74" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Solomon Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="591.03" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Tonga: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="602.31" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Trinidad and Tobago: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="613.59" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Saint Vincent and the Grenadines: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="624.87" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>United States Virgin Islands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="636.15" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Vanuatu: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="647.44" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Samoa: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="658.72" y="1010" width="10.48" height="15" fill="#DDE3E8"><title>Zambia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="1010" width="6.26" height="15" fill="#15191E"><title>Fighting and strikes 0.338</title></rect>
+<rect x="711.26" y="1010" width="3.35" height="15" fill="#C2188A"><title>Killings of civilians 0.181</title></rect>
+<rect x="714.61" y="1010" width="94.55" height="15" fill="url(#hfamine)"><title>Man-made famine (weaker source) 5.101</title></rect>
+<text x="817.2" y="1022.5" font-size="12" fill="#15191E" font-weight="400">5.6</text>
+<rect x="1010.00" y="1010" width="29.01" height="15" fill="#4A6FA5"><title>2.055</title></rect>
+<text x="1046" y="1022.5" font-size="12" fill="#15191E" font-weight="400">2.1</text>
+<rect x="1200.00" y="1010" width="32.40" height="15" fill="#4A6FA5"><title>1.178</title></rect>
+<text x="1239.4" y="1022.5" font-size="12" fill="#15191E" font-weight="400">1.2</text>
+<rect x="1390.00" y="1010" width="9.45" height="15" fill="#4A6FA5"><title>0.945</title></rect>
+<text x="1406.4" y="1022.5" font-size="12" fill="#15191E" font-weight="400">0.94%</text>
+<text x="76" y="1045" font-size="13" fill="#15191E">Orthodox</text>
+<text x="216" y="1045" font-size="12" text-anchor="end" fill="#5A636D">14</text>
+<rect x="230.00" y="1033" width="30.63" height="15" fill="url(#hHigh)"><title>Ethiopia: 55.85 deaths per 100,000 a year, 27.59 of them conflict</title></rect>
+<rect x="261.43" y="1033" width="30.63" height="15" fill="#EF7F56"><title>Ukraine: 0.49 deaths per 100,000 a year, 0.49 of them conflict</title></rect>
+<rect x="292.86" y="1033" width="30.63" height="15" fill="#F9D2BE"><title>Russia: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="324.29" y="1033" width="30.63" height="15" fill="#F9D2BE"><title>Belarus: 0.01 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="355.71" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Armenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="387.14" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Bulgaria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="418.57" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Cyprus: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="450.00" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Georgia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="481.43" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Greece: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="512.86" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Moldova: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="544.29" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>North Macedonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="575.71" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Montenegro: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="607.14" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Romania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="638.57" y="1033" width="30.63" height="15" fill="#DDE3E8"><title>Serbia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="1033" width="36.35" height="15" fill="#15191E"><title>Fighting and strikes 1.961</title></rect>
+<rect x="741.35" y="1033" width="0.87" height="15" fill="#C2188A"><title>Killings of civilians 0.047</title></rect>
+<rect x="742.22" y="1033" width="37.41" height="15" fill="url(#hfamine)"><title>Man-made famine (weaker source) 2.018</title></rect>
+<text x="787.6" y="1045.5" font-size="12" fill="#15191E" font-weight="400">4.0</text>
+<rect x="1010.00" y="1033" width="40.88" height="15" fill="#4A6FA5"><title>2.487</title></rect>
+<text x="1057.9" y="1045.5" font-size="12" fill="#15191E" font-weight="400">2.5</text>
+<rect x="1200.00" y="1033" width="36.72" height="15" fill="#4A6FA5"><title>1.335</title></rect>
+<text x="1243.7" y="1045.5" font-size="12" fill="#15191E" font-weight="400">1.3</text>
+<rect x="1390.00" y="1033" width="30.94" height="15" fill="#4A6FA5"><title>3.094</title></rect>
+<text x="1427.9" y="1045.5" font-size="12" fill="#15191E" font-weight="400">3.1%</text>
+<text x="76" y="1068" font-size="13" fill="#15191E">Catholic</text>
+<text x="216" y="1068" font-size="12" text-anchor="end" fill="#5A636D">66</text>
+<rect x="230.00" y="1056" width="5.87" height="15" fill="url(#hHigh)"><title>South Sudan: 103.24 deaths per 100,000 a year, 7.86 of them conflict</title></rect>
+<rect x="236.67" y="1056" width="5.87" height="15" fill="#B8101C"><title>Mexico: 8.42 deaths per 100,000 a year, 8.42 of them conflict</title></rect>
+<rect x="243.33" y="1056" width="5.87" height="15" fill="#B8101C"><title>Haiti: 4.63 deaths per 100,000 a year, 4.32 of them conflict</title></rect>
+<rect x="250.00" y="1056" width="5.87" height="15" fill="url(#hHigh)"><title>Venezuela: 2.55 deaths per 100,000 a year, 0.14 of them conflict</title></rect>
+<rect x="256.67" y="1056" width="5.87" height="15" fill="#B8101C"><title>Cameroon: 2.48 deaths per 100,000 a year, 2.48 of them conflict</title></rect>
+<rect x="263.33" y="1056" width="5.87" height="15" fill="#B8101C"><title>Mozambique: 2.12 deaths per 100,000 a year, 2.12 of them conflict</title></rect>
+<rect x="270.00" y="1056" width="5.87" height="15" fill="url(#hHigh)"><title>Philippines: 1.19 deaths per 100,000 a year, 0.42 of them conflict</title></rect>
+<rect x="276.67" y="1056" width="5.87" height="15" fill="#B8101C"><title>El Salvador: 1.08 deaths per 100,000 a year, 0.19 of them conflict</title></rect>
+<rect x="283.33" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Ecuador: 0.99 deaths per 100,000 a year, 0.99 of them conflict</title></rect>
+<rect x="290.00" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Brazil: 0.93 deaths per 100,000 a year, 0.93 of them conflict</title></rect>
+<rect x="296.67" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Colombia: 0.82 deaths per 100,000 a year, 0.82 of them conflict</title></rect>
+<rect x="303.33" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Burundi: 0.67 deaths per 100,000 a year, 0.67 of them conflict</title></rect>
+<rect x="310.00" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Costa Rica: 0.42 deaths per 100,000 a year, 0.42 of them conflict</title></rect>
+<rect x="316.67" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Togo: 0.35 deaths per 100,000 a year, 0.35 of them conflict</title></rect>
+<rect x="323.33" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Benin: 0.26 deaths per 100,000 a year, 0.26 of them conflict</title></rect>
+<rect x="330.00" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Honduras: 0.24 deaths per 100,000 a year, 0.24 of them conflict</title></rect>
+<rect x="336.67" y="1056" width="5.87" height="15" fill="#EF7F56"><title>Tanzania: 0.18 deaths per 100,000 a year, 0.18 of them conflict</title></rect>
+<rect x="343.33" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Guatemala: 0.08 deaths per 100,000 a year, 0.08 of them conflict</title></rect>
+<rect x="350.00" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Rwanda: 0.07 deaths per 100,000 a year, 0.07 of them conflict</title></rect>
+<rect x="356.67" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Angola: 0.06 deaths per 100,000 a year, 0.06 of them conflict</title></rect>
+<rect x="363.33" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Argentina: 0.05 deaths per 100,000 a year, 0.05 of them conflict</title></rect>
+<rect x="370.00" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Belgium: 0.03 deaths per 100,000 a year, 0.03 of them conflict</title></rect>
+<rect x="376.67" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Peru: 0.02 deaths per 100,000 a year, 0.02 of them conflict</title></rect>
+<rect x="383.33" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Paraguay: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="390.00" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Austria: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="396.67" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Spain: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="403.33" y="1056" width="5.87" height="15" fill="#F9D2BE"><title>Bolivia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="410.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Aruba: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="416.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Belize: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="423.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Canada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="430.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Switzerland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="436.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Chile: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="443.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Cape Verde: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="450.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Cuba: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="456.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Curacao: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="463.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Dominican Republic: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="470.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Micronesia (country): 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="476.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Gabon: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="483.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Guadeloupe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="490.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Equatorial Guinea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="496.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Grenada: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="503.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>French Guiana: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="510.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Guam: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="516.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Croatia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="523.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Hungary: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="530.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Ireland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="536.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Italy: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="543.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Kiribati: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="550.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Saint Lucia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="556.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Lithuania: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="563.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Luxembourg: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="570.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Malta: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="576.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Martinique: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="583.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>New Caledonia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="590.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Nicaragua: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="596.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Panama: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="603.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Poland: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="610.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Puerto Rico: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="616.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Portugal: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="623.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Reunion: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="630.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Sao Tome and Principe: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="636.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Suriname: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="643.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Slovakia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="650.00" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Slovenia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="656.67" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>Seychelles: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="663.33" y="1056" width="5.87" height="15" fill="#DDE3E8"><title>East Timor: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="705.00" y="1056" width="6.66" height="15" fill="#15191E"><title>Fighting and strikes 0.360</title></rect>
+<rect x="711.66" y="1056" width="2.09" height="15" fill="#C2188A"><title>Killings of civilians 0.113</title></rect>
+<rect x="713.75" y="1056" width="26.77" height="15" fill="url(#hfamine)"><title>Man-made famine (weaker source) 1.445</title></rect>
+<rect x="740.52" y="1056" width="0.34" height="15" fill="#0B7F7A"><title>Camps and prisons 0.018</title></rect>
+<rect x="740.86" y="1056" width="0.89" height="15" fill="url(#hexecuted)"><title>Executions (weaker source) 0.048</title></rect>
+<text x="749.8" y="1068.5" font-size="12" fill="#15191E" font-weight="400">2.0</text>
+<rect x="1010.00" y="1056" width="32.92" height="15" fill="#4A6FA5"><title>2.197</title></rect>
+<text x="1049.9" y="1068.5" font-size="12" fill="#15191E" font-weight="400">2.2</text>
+<rect x="1200.00" y="1056" width="35.66" height="15" fill="#4A6FA5"><title>1.297</title></rect>
+<text x="1242.7" y="1068.5" font-size="12" fill="#15191E" font-weight="400">1.3</text>
+<rect x="1390.00" y="1056" width="14.47" height="15" fill="#4A6FA5"><title>1.447</title></rect>
+<text x="1411.5" y="1068.5" font-size="12" fill="#15191E" font-weight="400">1.4%</text>
+<line x1="40" y1="1085" x2="1560" y2="1085" stroke="#CBD3DA"/>
+<text x="40" y="1116" font-size="14" font-weight="700" fill="#5A636D">3</text>
+<text x="60" y="1114" font-size="16" font-weight="700" fill="#15191E">Unaffiliated</text>
+<text x="60" y="1131" font-size="12" fill="#5A636D">11 countries</text>
+<rect x="230.00" y="1098" width="39.20" height="32" fill="url(#hHigh)"><title>North Korea: 13.94 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="270.00" y="1098" width="39.20" height="32" fill="url(#hModerate)"><title>China: 0.14 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="310.00" y="1098" width="39.20" height="32" fill="url(#hModerate)"><title>Vietnam: 0.12 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="350.00" y="1098" width="39.20" height="32" fill="#F9D2BE"><title>Japan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="390.00" y="1098" width="39.20" height="32" fill="#DDE3E8"><title>Czechia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="430.00" y="1098" width="39.20" height="32" fill="#DDE3E8"><title>Hong Kong: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="470.00" y="1098" width="39.20" height="32" fill="#DDE3E8"><title>South Korea: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="510.00" y="1098" width="39.20" height="32" fill="#DDE3E8"><title>Macao: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="550.00" y="1098" width="39.20" height="32" fill="#DDE3E8"><title>Netherlands: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="590.00" y="1098" width="39.20" height="32" fill="#DDE3E8"><title>New Zealand: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="630.00" y="1098" width="39.20" height="32" fill="#DDE3E8"><title>Uruguay: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="231.00" y="1104" width="42.00" height="20" fill="#B8101C"></rect>
+<text x="252" y="1119" font-size="13.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">9%</text>
+<rect x="289.00" y="1104" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="310" y="1119" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">18%</text>
+<rect x="349.00" y="1104" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="370" y="1119" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">9%</text>
+<rect x="509.00" y="1104" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="530" y="1119" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">64%</text>
+<rect x="705.00" y="1105" width="0.79" height="18" fill="url(#hfamine)"><title>Man-made famine (weaker source) 0.043</title></rect>
+<rect x="705.79" y="1105" width="22.57" height="18" fill="url(#hcustody)"><title>Camps and prisons (weaker source) 1.218</title></rect>
+<rect x="728.36" y="1105" width="0.58" height="18" fill="url(#hexecuted)"><title>Executions (weaker source) 0.031</title></rect>
+<text x="736.9" y="1119" font-size="14" fill="#15191E" font-weight="700">1.3</text>
+<rect x="1010.00" y="1105" width="30.00" height="18" fill="#4A6FA5"><title>2.091</title></rect>
+<text x="1047" y="1119" font-size="14" fill="#15191E" font-weight="700">2.1</text>
+<rect x="1200.00" y="1105" width="33.30" height="18" fill="#4A6FA5"><title>1.211</title></rect>
+<text x="1240.3" y="1119" font-size="14" fill="#15191E" font-weight="700">1.2</text>
+<rect x="1390.00" y="1105" width="1.00" height="18" fill="#4A6FA5"><title>0.026</title></rect>
+<text x="1398" y="1119" font-size="14" fill="#15191E" font-weight="700">0.03%</text>
+<text x="230" y="1147" font-size="12" fill="#5A636D">North Korea makes up 98% of the average. Low to high estimates: 0.89 to 4.3</text>
+<line x1="40" y1="1159" x2="1560" y2="1159" stroke="#CBD3DA"/>
+<text x="40" y="1190" font-size="14" font-weight="700" fill="#5A636D">4</text>
+<text x="60" y="1188" font-size="16" font-weight="700" fill="#15191E">Buddhist</text>
+<text x="60" y="1205" font-size="12" fill="#5A636D">8 countries</text>
+<rect x="230.00" y="1172" width="54.20" height="32" fill="#B8101C"><title>Myanmar: 3.12 deaths per 100,000 a year, 3.08 of them conflict</title></rect>
+<rect x="285.00" y="1172" width="54.20" height="32" fill="#EF7F56"><title>Singapore: 0.13 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="340.00" y="1172" width="54.20" height="32" fill="#EF7F56"><title>Sri Lanka: 0.11 deaths per 100,000 a year, 0.11 of them conflict</title></rect>
+<rect x="395.00" y="1172" width="54.20" height="32" fill="#F9D2BE"><title>Thailand: 0.07 deaths per 100,000 a year, 0.07 of them conflict</title></rect>
+<rect x="450.00" y="1172" width="54.20" height="32" fill="#DDE3E8"><title>Bhutan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="505.00" y="1172" width="54.20" height="32" fill="#DDE3E8"><title>Cambodia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="560.00" y="1172" width="54.20" height="32" fill="#DDE3E8"><title>Laos: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="615.00" y="1172" width="54.20" height="32" fill="#DDE3E8"><title>Mongolia: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="236.50" y="1178" width="42.00" height="20" fill="#B8101C"></rect>
+<text x="257.5" y="1193" font-size="13.5" text-anchor="middle" font-weight="700" fill="#FFFFFF">12.5%</text>
+<rect x="319.00" y="1178" width="42.00" height="20" fill="#EF7F56"></rect>
+<text x="340" y="1193" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">25%</text>
+<rect x="401.50" y="1178" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="422.5" y="1193" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">12.5%</text>
+<rect x="539.00" y="1178" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="560" y="1193" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">50%</text>
+<rect x="705.00" y="1179" width="5.19" height="18" fill="#15191E"><title>Fighting and strikes 0.280</title></rect>
+<rect x="710.19" y="1179" width="2.36" height="18" fill="#C2188A"><title>Killings of civilians 0.127</title></rect>
+<rect x="712.54" y="1179" width="0.29" height="18" fill="#6A2BC0"><title>Executions 0.016</title></rect>
+<text x="720.8" y="1193" font-size="14" fill="#15191E" font-weight="700">0.43</text>
+<rect x="1010.00" y="1179" width="45.22" height="18" fill="#4A6FA5"><title>2.644</title></rect>
+<text x="1062.2" y="1193" font-size="14" fill="#15191E" font-weight="700">2.6</text>
+<rect x="1200.00" y="1179" width="54.59" height="18" fill="#4A6FA5"><title>1.985</title></rect>
+<text x="1261.6" y="1193" font-size="14" fill="#15191E" font-weight="700">2.0</text>
+<rect x="1390.00" y="1179" width="9.48" height="18" fill="#4A6FA5"><title>0.948</title></rect>
+<text x="1406.5" y="1193" font-size="14" fill="#15191E" font-weight="700">0.95%</text>
+<text x="230" y="1221" font-size="12" fill="#5A636D">Myanmar makes up 91% of the average.</text>
+<line x1="40" y1="1233" x2="1560" y2="1233" stroke="#CBD3DA"/>
+<text x="40" y="1264" font-size="14" font-weight="700" fill="#5A636D">5</text>
+<text x="60" y="1262" font-size="16" font-weight="700" fill="#15191E">Hindu</text>
+<text x="60" y="1279" font-size="12" fill="#5A636D">3 countries</text>
+<rect x="230.00" y="1246" width="145.87" height="32" fill="#F9D2BE"><title>India: 0.04 deaths per 100,000 a year, 0.04 of them conflict</title></rect>
+<rect x="376.67" y="1246" width="145.87" height="32" fill="#F9D2BE"><title>Nepal: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="523.33" y="1246" width="145.87" height="32" fill="#DDE3E8"><title>Mauritius: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="355.67" y="1252" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="376.7" y="1267" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">67%</text>
+<rect x="575.67" y="1252" width="42.00" height="20" fill="#DDE3E8"></rect>
+<text x="596.7" y="1267" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">33%</text>
+<rect x="705.00" y="1253" width="1.00" height="18" fill="#15191E"></rect>
+<text x="713" y="1267" font-size="14" fill="#15191E" font-weight="700">0.01</text>
+<rect x="1010.00" y="1253" width="49.65" height="18" fill="#4A6FA5"><title>2.806</title></rect>
+<text x="1066.7" y="1267" font-size="14" fill="#15191E" font-weight="700">2.8</text>
+<rect x="1200.00" y="1253" width="34.87" height="18" fill="#4A6FA5"><title>1.268</title></rect>
+<text x="1241.9" y="1267" font-size="14" fill="#15191E" font-weight="700">1.3</text>
+<rect x="1390.00" y="1253" width="1.00" height="18" fill="#4A6FA5"><title>0.061</title></rect>
+<text x="1398" y="1267" font-size="14" fill="#15191E" font-weight="700">0.06%</text>
+<text x="230" y="1295" font-size="12" fill="#5A636D">India makes up 98% of the average.</text>
+<line x1="40" y1="1307" x2="1560" y2="1307" stroke="#CBD3DA"/>
+<text x="40" y="1338" font-size="14" font-weight="700" fill="#5A636D">6</text>
+<text x="60" y="1336" font-size="16" font-weight="700" fill="#15191E">Jewish</text>
+<text x="60" y="1353" font-size="12" fill="#5A636D">1 country</text>
+<rect x="230.00" y="1320" width="440.00" height="32" fill="#F9D2BE"><title>Israel: 0.01 deaths per 100,000 a year, 0.01 of them conflict</title></rect>
+<rect x="429.00" y="1326" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="450" y="1341" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">100%</text>
+<rect x="705.00" y="1327" width="1.00" height="18" fill="#15191E"></rect>
+<text x="713" y="1341" font-size="14" fill="#15191E" font-weight="700">under 0.01</text>
+<rect x="1010.00" y="1327" width="71.04" height="18" fill="#4A6FA5"><title>3.583</title></rect>
+<text x="1088" y="1341" font-size="14" fill="#15191E" font-weight="700">3.6</text>
+<rect x="1200.00" y="1327" width="26.69" height="18" fill="#4A6FA5"><title>0.970</title></rect>
+<text x="1233.7" y="1341" font-size="14" fill="#15191E" font-weight="700">1.0</text>
+<rect x="1390.00" y="1327" width="3.58" height="18" fill="#4A6FA5"><title>0.358</title></rect>
+<text x="1400.6" y="1341" font-size="14" fill="#15191E" font-weight="700">0.36%</text>
+<text x="230" y="1369" font-size="12" fill="#5A636D">Israel is the only country, so this is not a pattern.</text>
+<line x1="40" y1="1381" x2="1560" y2="1381" stroke="#CBD3DA"/>
+<text x="40" y="1412" font-size="14" font-weight="700" fill="#5A636D">7</text>
+<text x="60" y="1410" font-size="16" font-weight="700" fill="#15191E">Other religions</text>
+<text x="60" y="1427" font-size="12" fill="#5A636D">1 country</text>
+<rect x="230.00" y="1394" width="440.00" height="32" fill="#F9D2BE"><title>Taiwan: 0.00 deaths per 100,000 a year, 0.00 of them conflict</title></rect>
+<rect x="429.00" y="1400" width="42.00" height="20" fill="#F9D2BE"></rect>
+<text x="450" y="1415" font-size="13.5" text-anchor="middle" font-weight="700" fill="#15191E">100%</text>
+<rect x="705.00" y="1401" width="1.00" height="18" fill="#15191E"></rect>
+<text x="713" y="1415" font-size="14" fill="#15191E" font-weight="700">under 0.01</text>
+<rect x="1010.00" y="1401" width="1.00" height="18" fill="#4A6FA5"><title>1.000</title></rect>
+<text x="1018" y="1415" font-size="14" fill="#15191E" font-weight="700">1.0</text>
+<rect x="1200.00" y="1401" width="9.27" height="18" fill="#4A6FA5"><title>0.337</title></rect>
+<text x="1216.3" y="1415" font-size="14" fill="#15191E" font-weight="700">0.3</text>
+<rect x="1390.00" y="1401" width="1.00" height="18" fill="#4A6FA5"><title>0.000</title></rect>
+<text x="1398" y="1415" font-size="14" fill="#15191E" font-weight="700">0%</text>
+<text x="230" y="1443" font-size="12" fill="#5A636D">Taiwan is the only country, so this is not a pattern.</text>
+<line x1="40" y1="1455" x2="1560" y2="1455" stroke="#CBD3DA"/>
+<text x="40" y="1487" font-size="20" font-weight="700" fill="#15191E">What it shows</text>
+<text x="700" y="1487" font-size="20" font-weight="700" fill="#15191E">The countries with the highest rates</text>
+<text x="700" y="1512" font-size="11.5" fill="#5A636D">Country</text>
+<text x="1010" y="1512" font-size="11.5" text-anchor="end" fill="#5A636D">Rate</text>
+<text x="1110" y="1512" font-size="11.5" text-anchor="end" fill="#5A636D">Deaths</text>
+<text x="1130" y="1512" font-size="11.5" fill="#5A636D">Mostly from</text>
+<text x="40" y="1512" font-size="13" fill="#15191E">Other authoritarian countries have the highest rate at home (10.7), twice the</text>
+<text x="40" y="1531" font-size="13" fill="#15191E">Muslim-majority average (5.3). Communist countries follow at 2.0, and democracies</text>
+<text x="40" y="1550" font-size="13" fill="#15191E">are at 0.12.</text>
+<text x="40" y="1569" font-size="13" fill="#15191E">The top spot depends on one estimate: the Central African Republic is 54% of that average,</text>
+<text x="40" y="1588" font-size="13" fill="#15191E">mostly deaths from disease as the state collapsed. Counting only its other deaths,</text>
+<text x="40" y="1607" font-size="13" fill="#15191E">the two groups would be about level (5.4 and 5.3).</text>
+<text x="40" y="1626" font-size="13" fill="#15191E">Among religions, Muslim-majority countries come first and Christian ones second.</text>
+<text x="40" y="1645" font-size="13" fill="#15191E">Palestine, Ukraine and Israel drop sharply here, because nearly all</text>
+<text x="40" y="1664" font-size="13" fill="#15191E">deaths on their soil were caused by another side. They are in the other chart.</text>
+<rect x="700.00" y="1521" width="12.00" height="12" fill="url(#hHigh)"></rect>
+<text x="719" y="1531" font-size="13" font-weight="700" fill="#15191E">Central African Republic</text>
+<text x="1010" y="1531" font-size="13" text-anchor="end" fill="#15191E">212.8</text>
+<text x="1110" y="1531" font-size="13" text-anchor="end" fill="#15191E">106,972</text>
+<text x="1130" y="1531" font-size="12.5" fill="#15191E">Hunger and disease as the state collapsed, 2020–23</text>
+<rect x="700.00" y="1540" width="12.00" height="12" fill="url(#hHigh)"></rect>
+<text x="719" y="1550" font-size="13" font-weight="700" fill="#15191E">South Sudan</text>
+<text x="1010" y="1550" font-size="13" text-anchor="end" fill="#15191E">103.2</text>
+<text x="1110" y="1550" font-size="13" text-anchor="end" fill="#15191E">110,446</text>
+<text x="1130" y="1550" font-size="12.5" fill="#15191E">War hunger and disease</text>
+<rect x="700.00" y="1559" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1569" font-size="13" font-weight="700" fill="#15191E">Syria</text>
+<text x="1010" y="1569" font-size="13" text-anchor="end" fill="#15191E">85.3</text>
+<text x="1110" y="1569" font-size="13" text-anchor="end" fill="#15191E">179,472</text>
+<text x="1130" y="1569" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<rect x="700.00" y="1578" width="12.00" height="12" fill="url(#hHigh)"></rect>
+<text x="719" y="1588" font-size="13" font-weight="700" fill="#15191E">Ethiopia</text>
+<text x="1010" y="1588" font-size="13" text-anchor="end" fill="#15191E">55.8</text>
+<text x="1110" y="1588" font-size="13" text-anchor="end" fill="#15191E">664,122</text>
+<text x="1130" y="1588" font-size="12.5" fill="#15191E">Tigray famine, 2021–22 (disputed by Ethiopia)</text>
+<rect x="700.00" y="1597" width="12.00" height="12" fill="url(#hHigh)"></rect>
+<text x="719" y="1607" font-size="13" font-weight="700" fill="#15191E">Yemen</text>
+<text x="1010" y="1607" font-size="13" text-anchor="end" fill="#15191E">43.6</text>
+<text x="1110" y="1607" font-size="13" text-anchor="end" fill="#15191E">157,439</text>
+<text x="1130" y="1607" font-size="12.5" fill="#15191E">War famine, 2016–21, half of the total</text>
+<rect x="700.00" y="1616" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1626" font-size="13" font-weight="700" fill="#15191E">Afghanistan</text>
+<text x="1010" y="1626" font-size="13" text-anchor="end" fill="#15191E">39.0</text>
+<text x="1110" y="1626" font-size="13" text-anchor="end" fill="#15191E">152,474</text>
+<text x="1130" y="1626" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<rect x="700.00" y="1635" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1645" font-size="13" font-weight="700" fill="#15191E">Sudan</text>
+<text x="1010" y="1645" font-size="13" text-anchor="end" fill="#15191E">33.0</text>
+<text x="1110" y="1645" font-size="13" text-anchor="end" fill="#15191E">154,322</text>
+<text x="1130" y="1645" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<rect x="700.00" y="1654" width="12.00" height="12" fill="url(#hHigh)"></rect>
+<text x="719" y="1664" font-size="13" font-weight="700" fill="#15191E">Nigeria</text>
+<text x="1010" y="1664" font-size="13" text-anchor="end" fill="#15191E">17.7</text>
+<text x="1110" y="1664" font-size="13" text-anchor="end" fill="#15191E">379,103</text>
+<text x="1130" y="1664" font-size="12.5" fill="#15191E">War famine in the northeast, 2016–19</text>
+<rect x="700.00" y="1673" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1683" font-size="13" font-weight="700" fill="#15191E">Somalia</text>
+<text x="1010" y="1683" font-size="13" text-anchor="end" fill="#15191E">15.6</text>
+<text x="1110" y="1683" font-size="13" text-anchor="end" fill="#15191E">25,930</text>
+<text x="1130" y="1683" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<rect x="700.00" y="1692" width="12.00" height="12" fill="url(#hHigh)"></rect>
+<text x="719" y="1702" font-size="13" font-weight="700" fill="#15191E">North Korea</text>
+<text x="1010" y="1702" font-size="13" text-anchor="end" fill="#15191E">13.9</text>
+<text x="1110" y="1702" font-size="13" text-anchor="end" fill="#15191E">36,427</text>
+<text x="1130" y="1702" font-size="12.5" fill="#15191E">Political prison camps</text>
+<rect x="700.00" y="1711" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1721" font-size="13" font-weight="700" fill="#15191E">Burkina Faso</text>
+<text x="1010" y="1721" font-size="13" text-anchor="end" fill="#15191E">10.2</text>
+<text x="1110" y="1721" font-size="13" text-anchor="end" fill="#15191E">21,900</text>
+<text x="1130" y="1721" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<rect x="700.00" y="1730" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1740" font-size="13" font-weight="700" fill="#15191E">Libya</text>
+<text x="1010" y="1740" font-size="13" text-anchor="end" fill="#15191E">9.4</text>
+<text x="1110" y="1740" font-size="13" text-anchor="end" fill="#15191E">6,618</text>
+<text x="1130" y="1740" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<rect x="700.00" y="1749" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1759" font-size="13" font-weight="700" fill="#15191E">Mexico</text>
+<text x="1010" y="1759" font-size="13" text-anchor="end" fill="#15191E">8.4</text>
+<text x="1110" y="1759" font-size="13" text-anchor="end" fill="#15191E">106,713</text>
+<text x="1130" y="1759" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<rect x="700.00" y="1768" width="12.00" height="12" fill="#B8101C"></rect>
+<text x="719" y="1778" font-size="13" font-weight="700" fill="#15191E">Azerbaijan</text>
+<text x="1010" y="1778" font-size="13" text-anchor="end" fill="#15191E">8.2</text>
+<text x="1110" y="1778" font-size="13" text-anchor="end" fill="#15191E">8,352</text>
+<text x="1130" y="1778" font-size="12.5" fill="#15191E">Wars and armed groups at home</text>
+<text x="40" y="1815" font-size="11.5" fill="#5A636D">What counts: civil wars, fights between armed groups, killings of civilians, famine linked to war or state policy, deaths in camps and prisons, and executions, when the country’s own government or groups on its soil caused them. Attacks by stateless</text>
+<text x="40" y="1830.5" font-size="11.5" fill="#5A636D">groups such as Islamic State count where they happened.</text>
+<text x="40" y="1848.5" font-size="11.5" fill="#5A636D">Taken out: deaths caused by foreign governments. For Syria, Iraq, Afghanistan, Somalia and Yemen the event records do not name the foreign forces, so estimates of their strikes were subtracted: 31,067 in Syria, 6,206 in Yemen, 2,957 in Afghanistan,</text>
+<text x="40" y="1864" font-size="11.5" fill="#5A636D">1,731 in Iraq and 1,129 in Somalia. The real numbers may be higher.</text>
+<text x="40" y="1882" font-size="11.5" fill="#5A636D">Yemen’s war famine (223,000) is split evenly between Yemen’s own side and Saudi Arabia, an assumption for this chart. Gaza’s famine counts for Israel. North Korea’s camp figure is 80,000–120,000 prisoners multiplied by a former guard’s report of</text>
+<text x="40" y="1897.5" font-size="11.5" fill="#5A636D">3–4% dying each year. Karabakh counts as fighting inside Azerbaijan.</text>
+<text x="40" y="1915.5" font-size="11.5" fill="#5A636D">Rates: deaths over the ten years, per 100,000 people of the country responsible, per year. Weaker sources, with diagonal lines, are estimates, rights-group and media tallies, or totals divided for this chart; they are not counted one by one.</text>
+<text x="40" y="1933.5" font-size="11.5" fill="#5A636D">Left out of both charts: 239,040 soldiers and fighters killed on another country’s land, or while attacking it, of which 234,508 are Russian soldiers killed in Ukraine. Counting them would make a country defending itself look like an attacker.</text>
+<text x="40" y="1951.5" font-size="11.5" fill="#5A636D">Not separated, because no reliable count exists: deaths caused by France and the UK in Syria, Iraq and the Sahel, by the United Arab Emirates in Yemen, and by Eritrean troops in battle. Support for armed groups abroad is not counted either: UN</text>
+<text x="40" y="1967" font-size="11.5" fill="#5A636D">experts say Rwanda directs the M23 rebels in Congo, and Russia backed fighters in eastern Ukraine before 2022. Those deaths stay in the country where they happened.</text>
+<text x="40" y="1985" font-size="11.5" fill="#5A636D">Political system: V-Dem yearly ratings, type held in most of the ten years; communist states listed by hand; democracy types follow Wikipedia’s lists. India counts as authoritarian because V-Dem has rated it an electoral autocracy since 2017.</text>
+<text x="40" y="2000.5" font-size="11.5" fill="#5A636D">Religion: Pew 2020; denominations: Pew 2009 and 2010.</text>
+<text x="40" y="2018.5" font-size="11.5" fill="#5A636D">Political terror: Political Terror Scale 2026 (187 of 200 countries). Torture: V-Dem expert ratings, reversed so higher is worse (176 of 200). Displacement: UNHCR and IDMC. These show conditions in the country, whoever caused them.</text>
+<text x="40" y="2036.5" font-size="11.5" fill="#5A636D">This compares averages. It does not show that a political system or religion caused the deaths.</text>
+<text x="1560" y="2062.5" font-size="13" text-anchor="end" font-weight="600" fill="#15191E">Sources: UCDP, Amnesty International, World Peace Foundation, UN, SOHR, ACLED, Airwars, V-Dem, UNHCR, IDMC &amp; Pew</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2NzNhZjE4My1kNmZkLTRkYjMtYWIxYS1hM2U3ZGJmNmE0M2IAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGeh9FKNWyyKQvob4bn1AnAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxZWJjMmE2MC02ZTY4LTQ2ODktYWJjMS1lODVkNzY5NGU0ZWNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIPzUnlcX8o8HcoZ0vMhiSwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVvkdver5xy3nQXl0llHoYTB0R7M03UFi4QaLAybILHykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHlNInfip5QUrzjkTV2PmlYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCAVksjZxaf2GtNRzMFte5LZR3qKyiJUi+WzGq7fSBW3s2RuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAAlPZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjY3M2FmMTgzLWQ2ZmQtNGRiMy1hYjFhLWEzZTdkYmY2YTQzYi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ2ZGFkNTE5LTM2ODktNDIyYy1hNzFiLThhMGU3OGVhYjczZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBW+R296vnHLedBeXSWUehhMHRHszTdQWLhBosDJsgsfKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggZPNPJIj+ia9Kr3oNJpvSNpgFzBT0eGyQ9Sj7CpWy1O2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgggbG8wPF0W64QRaqZqYO5PSWoiZcl83tsNaOWsIVtvix0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJYkhdVgfuhdlrqH6Xepb1A7udyhzU0yzLgZ2N8iY/qKNC0kqSzQPM3n2uJkeGHCEnU3bPJu2hdnfQNsmmt/J/g=</c2pa:manifest></metadata></svg>

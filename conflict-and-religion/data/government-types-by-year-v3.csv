@@ -1,0 +1,468 @@
+country,cow_code,from,to,ideology
+USA,2,1900,2025,Liberal and electoral democracy
+CAN,20,1920,2025,Liberal and electoral democracy
+BHM,31,1973,2025,Other military or authoritarian
+CUB,40,1902,1906,Other military or authoritarian
+CUB,40,1909,1959,Other military or authoritarian
+CUB,40,1960,2025,Communist
+HAI,41,1900,1915,Other military or authoritarian
+HAI,41,1934,2025,Other military or authoritarian
+DOM,42,1900,1916,Other military or authoritarian
+DOM,42,1924,1981,Other military or authoritarian
+DOM,42,1982,1989,Liberal and electoral democracy
+DOM,42,1990,1995,Other military or authoritarian
+DOM,42,1996,2025,Liberal and electoral democracy
+JAM,51,1962,1976,Liberal and electoral democracy
+JAM,51,1977,1983,Other military or authoritarian
+JAM,51,1984,2025,Liberal and electoral democracy
+TRI,52,1962,2025,Liberal and electoral democracy
+BAR,53,1966,2025,Liberal and electoral democracy
+DMA,54,1978,2025,Other military or authoritarian
+GRN,55,1974,2025,Other military or authoritarian
+SLU,56,1979,2025,Other military or authoritarian
+SVG,57,1979,2025,Other military or authoritarian
+AAB,58,1981,2025,Other military or authoritarian
+SKN,60,1983,2025,Other military or authoritarian
+MEX,70,1900,1995,Other military or authoritarian
+MEX,70,1996,2023,Liberal and electoral democracy
+MEX,70,2024,2025,Other military or authoritarian
+BLZ,80,1981,2025,Other military or authoritarian
+GUA,90,1900,1999,Other military or authoritarian
+GUA,90,2000,2025,Liberal and electoral democracy
+HON,91,1900,1993,Other military or authoritarian
+HON,91,1994,2008,Liberal and electoral democracy
+HON,91,2009,2021,Other military or authoritarian
+HON,91,2022,2025,Liberal and electoral democracy
+SAL,92,1900,1998,Other military or authoritarian
+SAL,92,1999,2020,Liberal and electoral democracy
+SAL,92,2021,2025,Other military or authoritarian
+NIC,93,1900,1989,Other military or authoritarian
+NIC,93,1990,2006,Liberal and electoral democracy
+NIC,93,2007,2025,Other military or authoritarian
+COS,94,1920,1949,Other military or authoritarian
+COS,94,1950,2025,Liberal and electoral democracy
+PAN,95,1903,1990,Other military or authoritarian
+PAN,95,1991,2025,Liberal and electoral democracy
+COL,100,1900,1990,Other military or authoritarian
+COL,100,1991,2025,Liberal and electoral democracy
+VEN,101,1900,1958,Other military or authoritarian
+VEN,101,1959,2001,Liberal and electoral democracy
+VEN,101,2002,2025,Other military or authoritarian
+GUY,110,1966,1997,Other military or authoritarian
+GUY,110,1998,2020,Liberal and electoral democracy
+GUY,110,2021,2024,Other military or authoritarian
+GUY,110,2025,2025,Liberal and electoral democracy
+SUR,115,1975,1975,Other military or authoritarian
+SUR,115,1976,1979,Liberal and electoral democracy
+SUR,115,1980,1987,Other military or authoritarian
+SUR,115,1988,1990,Liberal and electoral democracy
+SUR,115,1991,1991,Other military or authoritarian
+SUR,115,1992,2025,Liberal and electoral democracy
+ECU,130,1900,1979,Other military or authoritarian
+ECU,130,1980,2025,Liberal and electoral democracy
+PER,135,1900,1980,Other military or authoritarian
+PER,135,1981,1991,Liberal and electoral democracy
+PER,135,1992,2000,Other military or authoritarian
+PER,135,2001,2025,Liberal and electoral democracy
+BRA,140,1900,1986,Other military or authoritarian
+BRA,140,1987,2025,Liberal and electoral democracy
+BOL,145,1900,1985,Other military or authoritarian
+BOL,145,1986,2018,Liberal and electoral democracy
+BOL,145,2019,2020,Other military or authoritarian
+BOL,145,2021,2025,Liberal and electoral democracy
+PAR,150,1900,1992,Other military or authoritarian
+PAR,150,1993,2025,Liberal and electoral democracy
+CHL,155,1900,1958,Other military or authoritarian
+CHL,155,1959,1972,Liberal and electoral democracy
+CHL,155,1973,1989,Other military or authoritarian
+CHL,155,1990,2025,Liberal and electoral democracy
+ARG,160,1900,1963,Other military or authoritarian
+ARG,160,1964,1965,Liberal and electoral democracy
+ARG,160,1966,1973,Other military or authoritarian
+ARG,160,1974,1975,Liberal and electoral democracy
+ARG,160,1976,1983,Other military or authoritarian
+ARG,160,1984,2025,Liberal and electoral democracy
+URU,165,1900,1922,Other military or authoritarian
+URU,165,1923,1932,Liberal and electoral democracy
+URU,165,1933,1938,Other military or authoritarian
+URU,165,1939,1971,Liberal and electoral democracy
+URU,165,1972,1984,Other military or authoritarian
+URU,165,1985,2025,Liberal and electoral democracy
+UKG,200,1900,2025,Liberal and electoral democracy
+IRE,205,1922,2025,Liberal and electoral democracy
+NTH,210,1900,1940,Liberal and electoral democracy
+NTH,210,1945,2025,Liberal and electoral democracy
+BEL,211,1900,1940,Liberal and electoral democracy
+BEL,211,1945,2025,Liberal and electoral democracy
+LUX,212,1920,1939,Liberal and electoral democracy
+LUX,212,1940,1940,Other military or authoritarian
+LUX,212,1944,1945,Other military or authoritarian
+LUX,212,1946,2025,Liberal and electoral democracy
+FRN,220,1900,1939,Liberal and electoral democracy
+FRN,220,1940,1942,Other military or authoritarian
+FRN,220,1944,2025,Liberal and electoral democracy
+MNC,221,1993,2025,Other military or authoritarian
+LIE,223,1990,2025,Other military or authoritarian
+SWZ,225,1900,2025,Liberal and electoral democracy
+SPN,230,1900,1930,Ruling monarchy
+SPN,230,1931,1931,Other military or authoritarian
+SPN,230,1932,1935,Liberal and electoral democracy
+SPN,230,1936,1977,Other military or authoritarian
+SPN,230,1978,2025,Liberal and electoral democracy
+AND,232,1993,2025,Other military or authoritarian
+POR,235,1900,1910,Ruling monarchy
+POR,235,1911,1975,Other military or authoritarian
+POR,235,1976,2025,Liberal and electoral democracy
+GMY,255,1900,1918,Ruling monarchy
+GMY,255,1919,1932,Liberal and electoral democracy
+GMY,255,1933,1945,Fascist and Nazi
+GMY,255,1990,2025,Liberal and electoral democracy
+GFR,260,1955,1990,Liberal and electoral democracy
+GDR,265,1954,1990,Communist
+POL,290,1918,1919,Other military or authoritarian
+POL,290,1920,1925,Liberal and electoral democracy
+POL,290,1926,1939,Other military or authoritarian
+POL,290,1945,1946,Other military or authoritarian
+POL,290,1947,1989,Communist
+POL,290,1990,2025,Liberal and electoral democracy
+AUH,300,1900,1918,Ruling monarchy
+AUS,305,1919,1920,Other military or authoritarian
+AUS,305,1921,1932,Liberal and electoral democracy
+AUS,305,1933,1938,Other military or authoritarian
+AUS,305,1955,2025,Liberal and electoral democracy
+HUN,310,1918,1947,Other military or authoritarian
+HUN,310,1948,1989,Communist
+HUN,310,1990,2017,Liberal and electoral democracy
+HUN,310,2018,2025,Other military or authoritarian
+CZE,315,1918,1919,Other military or authoritarian
+CZE,315,1920,1938,Liberal and electoral democracy
+CZE,315,1939,1939,Other military or authoritarian
+CZE,315,1945,1947,Other military or authoritarian
+CZE,315,1948,1989,Communist
+CZE,315,1990,1992,Liberal and electoral democracy
+CZR,316,1993,2025,Liberal and electoral democracy
+SLO,317,1993,1993,Other military or authoritarian
+SLO,317,1994,2025,Liberal and electoral democracy
+ITA,325,1900,1921,Liberal and electoral democracy
+ITA,325,1922,1943,Fascist and Nazi
+ITA,325,1944,1946,Other military or authoritarian
+ITA,325,1947,2025,Liberal and electoral democracy
+SNM,331,1992,2025,Other military or authoritarian
+MLT,338,1964,2025,Liberal and electoral democracy
+ALB,339,1914,1939,Muslim-majority countries
+ALB,339,1944,2025,Muslim-majority countries
+MNG,341,2006,2006,Liberal and electoral democracy
+MNG,341,2007,2007,Other military or authoritarian
+MNG,341,2008,2012,Liberal and electoral democracy
+MNG,341,2013,2020,Other military or authoritarian
+MNG,341,2021,2025,Liberal and electoral democracy
+MAC,343,1993,1997,Other military or authoritarian
+MAC,343,1998,1998,Liberal and electoral democracy
+MAC,343,1999,2001,Other military or authoritarian
+MAC,343,2002,2010,Liberal and electoral democracy
+MAC,343,2011,2016,Other military or authoritarian
+MAC,343,2017,2025,Liberal and electoral democracy
+CRO,344,1941,1945,Fascist and Nazi
+SRB,345,1900,1941,Ruling monarchy
+SRB,345,1944,1944,Other military or authoritarian
+SRB,345,1945,1991,Communist
+SRB,345,1992,2000,Other military or authoritarian
+SRB,345,2001,2013,Liberal and electoral democracy
+SRB,345,2014,2025,Other military or authoritarian
+BOS,346,1992,1996,Other military or authoritarian
+BOS,346,1997,2009,Liberal and electoral democracy
+BOS,346,2010,2025,Muslim-majority countries
+KOS,347,2008,2025,Muslim-majority countries
+SLV,349,1992,2025,Liberal and electoral democracy
+GRC,350,1900,1923,Ruling monarchy
+GRC,350,1924,1934,Other military or authoritarian
+GRC,350,1935,1941,Ruling monarchy
+GRC,350,1944,1974,Other military or authoritarian
+GRC,350,1975,2025,Liberal and electoral democracy
+CYP,352,1960,1974,Other military or authoritarian
+CYP,352,1975,2025,Liberal and electoral democracy
+BUL,355,1908,1944,Ruling monarchy
+BUL,355,1945,1945,Other military or authoritarian
+BUL,355,1946,1989,Communist
+BUL,355,1990,2025,Liberal and electoral democracy
+MLD,359,1991,1991,Other military or authoritarian
+MLD,359,1992,1992,Liberal and electoral democracy
+MLD,359,1993,1993,Other military or authoritarian
+MLD,359,1994,2004,Liberal and electoral democracy
+MLD,359,2005,2009,Other military or authoritarian
+MLD,359,2010,2025,Liberal and electoral democracy
+ROM,360,1900,1940,Ruling monarchy
+ROM,360,1941,1946,Other military or authoritarian
+ROM,360,1947,1989,Communist
+ROM,360,1990,2025,Liberal and electoral democracy
+RUS,365,1900,1917,Ruling monarchy
+RUS,365,1918,1991,Communist
+RUS,365,1992,2025,Other military or authoritarian
+EST,366,1918,1919,Other military or authoritarian
+EST,366,1920,1933,Liberal and electoral democracy
+EST,366,1934,1940,Other military or authoritarian
+EST,366,1991,1991,Liberal and electoral democracy
+EST,366,1992,1992,Other military or authoritarian
+EST,366,1993,2025,Liberal and electoral democracy
+LAT,367,1918,1922,Other military or authoritarian
+LAT,367,1923,1933,Liberal and electoral democracy
+LAT,367,1934,1940,Other military or authoritarian
+LAT,367,1991,2025,Liberal and electoral democracy
+LIT,368,1918,1920,Other military or authoritarian
+LIT,368,1921,1926,Liberal and electoral democracy
+LIT,368,1927,1940,Other military or authoritarian
+LIT,368,1991,2025,Liberal and electoral democracy
+UKR,369,1991,1993,Other military or authoritarian
+UKR,369,1994,1997,Liberal and electoral democracy
+UKR,369,1998,2005,Other military or authoritarian
+UKR,369,2006,2009,Liberal and electoral democracy
+UKR,369,2010,2018,Other military or authoritarian
+UKR,369,2019,2021,Liberal and electoral democracy
+UKR,369,2022,2025,Other military or authoritarian
+BLR,370,1991,1991,Other military or authoritarian
+BLR,370,1992,1995,Liberal and electoral democracy
+BLR,370,1996,2025,Other military or authoritarian
+ARM,371,1991,1994,Liberal and electoral democracy
+ARM,371,1995,2017,Other military or authoritarian
+ARM,371,2018,2025,Liberal and electoral democracy
+GRG,372,1991,2003,Other military or authoritarian
+GRG,372,2004,2007,Liberal and electoral democracy
+GRG,372,2008,2011,Other military or authoritarian
+GRG,372,2012,2023,Liberal and electoral democracy
+GRG,372,2024,2025,Other military or authoritarian
+AZE,373,1991,2025,Muslim-majority countries
+FIN,375,1917,1917,Other military or authoritarian
+FIN,375,1918,1941,Liberal and electoral democracy
+FIN,375,1942,1944,Other military or authoritarian
+FIN,375,1945,2025,Liberal and electoral democracy
+SWD,380,1900,1920,Liberal and electoral democracy
+SWD,380,1921,1921,Other military or authoritarian
+SWD,380,1922,2025,Liberal and electoral democracy
+NOR,385,1905,1940,Liberal and electoral democracy
+NOR,385,1945,2025,Liberal and electoral democracy
+DEN,390,1900,1940,Liberal and electoral democracy
+DEN,390,1945,2025,Liberal and electoral democracy
+ICE,395,1944,2025,Liberal and electoral democracy
+CAP,402,1975,1990,Other military or authoritarian
+CAP,402,1991,2025,Liberal and electoral democracy
+STP,403,1975,1990,Other military or authoritarian
+STP,403,1991,2025,Liberal and electoral democracy
+GNB,404,1974,2009,Other military or authoritarian
+GNB,404,2010,2025,Muslim-majority countries
+EQG,411,1968,2025,Other military or authoritarian
+GAM,420,1965,2025,Muslim-majority countries
+MLI,432,1960,2025,Muslim-majority countries
+SEN,433,1960,2025,Muslim-majority countries
+BEN,434,1960,1974,Other military or authoritarian
+BEN,434,1975,1989,Communist
+BEN,434,1990,1991,Other military or authoritarian
+BEN,434,1992,2018,Liberal and electoral democracy
+BEN,434,2019,2025,Other military or authoritarian
+MAA,435,1960,2025,Muslim-majority countries
+NIR,436,1960,2025,Muslim-majority countries
+CDI,437,1960,1987,Other military or authoritarian
+CDI,437,1988,2007,Muslim-majority countries
+CDI,437,2008,2009,Other military or authoritarian
+CDI,437,2010,2025,Muslim-majority countries
+GUI,438,1958,2025,Muslim-majority countries
+BFO,439,1960,2025,Muslim-majority countries
+LBR,450,1920,2005,Other military or authoritarian
+LBR,450,2006,2025,Liberal and electoral democracy
+SIE,451,1961,1987,Other military or authoritarian
+SIE,451,1988,2025,Muslim-majority countries
+GHA,452,1957,1979,Other military or authoritarian
+GHA,452,1980,1980,Liberal and electoral democracy
+GHA,452,1981,1995,Other military or authoritarian
+GHA,452,1996,2025,Liberal and electoral democracy
+TOG,461,1960,2025,Other military or authoritarian
+CAO,471,1960,2025,Other military or authoritarian
+NIG,475,1960,1987,Muslim-majority countries
+NIG,475,1988,1992,Other military or authoritarian
+NIG,475,1993,2025,Muslim-majority countries
+GAB,481,1960,2025,Other military or authoritarian
+CEN,482,1960,2025,Other military or authoritarian
+CHA,483,1960,2025,Muslim-majority countries
+CON,484,1960,1969,Other military or authoritarian
+CON,484,1970,1991,Communist
+CON,484,1992,2025,Other military or authoritarian
+DRC,490,1960,2025,Other military or authoritarian
+UGA,500,1962,2025,Other military or authoritarian
+KEN,501,1963,2002,Other military or authoritarian
+KEN,501,2003,2006,Liberal and electoral democracy
+KEN,501,2007,2012,Other military or authoritarian
+KEN,501,2013,2016,Liberal and electoral democracy
+KEN,501,2017,2021,Other military or authoritarian
+KEN,501,2022,2025,Liberal and electoral democracy
+TAZ,510,1961,2025,Other military or authoritarian
+ZAN,511,1963,1964,Other military or authoritarian
+BUI,516,1962,1966,Ruling monarchy
+BUI,516,1967,2025,Other military or authoritarian
+RWA,517,1962,2025,Other military or authoritarian
+SOM,520,1960,2025,Muslim-majority countries
+DJI,522,1977,2025,Muslim-majority countries
+ETH,530,1900,1936,Ruling monarchy
+ETH,530,1941,1974,Ruling monarchy
+ETH,530,1975,1990,Communist
+ETH,530,1991,2025,Other military or authoritarian
+ERI,531,1993,2007,Muslim-majority countries
+ERI,531,2008,2009,Other military or authoritarian
+ERI,531,2010,2025,Muslim-majority countries
+ANG,540,1975,1991,Communist
+ANG,540,1992,2025,Other military or authoritarian
+MZM,541,1975,1990,Communist
+MZM,541,1991,2025,Other military or authoritarian
+ZAM,551,1964,2006,Other military or authoritarian
+ZAM,551,2007,2012,Liberal and electoral democracy
+ZAM,551,2013,2021,Other military or authoritarian
+ZAM,551,2022,2024,Liberal and electoral democracy
+ZAM,551,2025,2025,Other military or authoritarian
+ZIM,552,1965,2025,Other military or authoritarian
+MAW,553,1964,1994,Other military or authoritarian
+MAW,553,1995,1999,Liberal and electoral democracy
+MAW,553,2000,2009,Other military or authoritarian
+MAW,553,2010,2018,Liberal and electoral democracy
+MAW,553,2019,2019,Other military or authoritarian
+MAW,553,2020,2025,Liberal and electoral democracy
+SAF,560,1920,1994,Other military or authoritarian
+SAF,560,1995,2025,Liberal and electoral democracy
+NAM,565,1990,2025,Liberal and electoral democracy
+LES,570,1966,1992,Other military or authoritarian
+LES,570,1993,1993,Liberal and electoral democracy
+LES,570,1994,2002,Other military or authoritarian
+LES,570,2003,2025,Liberal and electoral democracy
+BOT,571,1966,1966,Other military or authoritarian
+BOT,571,1967,2025,Liberal and electoral democracy
+SWA,572,1968,2025,Ruling monarchy
+MAG,580,1960,1993,Other military or authoritarian
+MAG,580,1994,1999,Liberal and electoral democracy
+MAG,580,2000,2007,Other military or authoritarian
+MAG,580,2008,2008,Liberal and electoral democracy
+MAG,580,2009,2025,Other military or authoritarian
+COM,581,1975,2025,Muslim-majority countries
+MAS,590,1968,2022,Liberal and electoral democracy
+MAS,590,2023,2024,Other military or authoritarian
+MAS,590,2025,2025,Liberal and electoral democracy
+SEY,591,1976,2014,Other military or authoritarian
+SEY,591,2015,2025,Liberal and electoral democracy
+MOR,600,1900,1912,Muslim-majority countries
+MOR,600,1956,2025,Muslim-majority countries
+ALG,615,1962,2025,Muslim-majority countries
+TUN,616,1956,2025,Muslim-majority countries
+LIB,620,1951,2025,Muslim-majority countries
+SUD,625,1956,2025,Muslim-majority countries
+SSD,626,2011,2025,Other military or authoritarian
+IRN,630,1900,2025,Muslim-majority countries
+TUR,640,1900,2025,Muslim-majority countries
+IRQ,645,1932,2025,Muslim-majority countries
+EGY,651,1937,2025,Muslim-majority countries
+SYR,652,1946,1958,Muslim-majority countries
+SYR,652,1961,2025,Muslim-majority countries
+LEB,660,1946,1987,Other military or authoritarian
+LEB,660,1988,2025,Muslim-majority countries
+JOR,663,1946,2025,Muslim-majority countries
+ISR,666,1948,2025,Liberal and electoral democracy
+SAU,670,1927,2025,Muslim-majority countries
+YAR,678,1926,1990,Muslim-majority countries
+YEM,679,1990,2025,Muslim-majority countries
+YPR,680,1967,1990,Muslim-majority countries
+KUW,690,1961,2025,Muslim-majority countries
+BAH,692,1971,2025,Muslim-majority countries
+QAT,694,1971,2025,Muslim-majority countries
+UAE,696,1971,2025,Muslim-majority countries
+OMA,698,1971,2025,Muslim-majority countries
+AFG,700,1919,2025,Muslim-majority countries
+TKM,701,1991,2025,Muslim-majority countries
+TAJ,702,1991,2025,Muslim-majority countries
+KYR,703,1991,2025,Muslim-majority countries
+UZB,704,1991,2025,Muslim-majority countries
+KZK,705,1991,2025,Muslim-majority countries
+CHN,710,1900,1911,Ruling monarchy
+CHN,710,1912,1949,Other military or authoritarian
+CHN,710,1950,2025,Communist
+MON,712,1921,1923,Other military or authoritarian
+MON,712,1924,1990,Communist
+MON,712,1991,2023,Liberal and electoral democracy
+MON,712,2024,2024,Other military or authoritarian
+MON,712,2025,2025,Liberal and electoral democracy
+TAW,713,1949,1995,Other military or authoritarian
+TAW,713,1996,2025,Liberal and electoral democracy
+KOR,730,1900,1905,Ruling monarchy
+PRK,731,1948,2025,Communist
+ROK,732,1949,1987,Other military or authoritarian
+ROK,732,1988,2025,Liberal and electoral democracy
+JPN,740,1900,1931,Ruling monarchy
+JPN,740,1932,1945,Other military or authoritarian
+JPN,740,1952,2025,Liberal and electoral democracy
+IND,750,1947,1974,Liberal and electoral democracy
+IND,750,1975,1977,Other military or authoritarian
+IND,750,1978,2016,Liberal and electoral democracy
+IND,750,2017,2025,Other military or authoritarian
+BHU,760,1971,2007,Ruling monarchy
+BHU,760,2008,2008,Other military or authoritarian
+BHU,760,2009,2025,Liberal and electoral democracy
+PAK,770,1947,2025,Muslim-majority countries
+BNG,771,1971,2025,Muslim-majority countries
+MYA,775,1948,2025,Other military or authoritarian
+SRI,780,1948,1982,Liberal and electoral democracy
+SRI,780,1983,1994,Other military or authoritarian
+SRI,780,1995,1999,Liberal and electoral democracy
+SRI,780,2000,2001,Other military or authoritarian
+SRI,780,2002,2004,Liberal and electoral democracy
+SRI,780,2005,2014,Other military or authoritarian
+SRI,780,2015,2025,Liberal and electoral democracy
+MAD,781,1965,2025,Muslim-majority countries
+NEP,790,1920,1990,Ruling monarchy
+NEP,790,1991,2001,Other military or authoritarian
+NEP,790,2002,2006,Ruling monarchy
+NEP,790,2007,2008,Other military or authoritarian
+NEP,790,2009,2011,Liberal and electoral democracy
+NEP,790,2012,2013,Other military or authoritarian
+NEP,790,2014,2025,Liberal and electoral democracy
+THI,800,1900,1932,Ruling monarchy
+THI,800,1933,1997,Other military or authoritarian
+THI,800,1998,2005,Liberal and electoral democracy
+THI,800,2006,2025,Other military or authoritarian
+CAM,811,1953,1970,Ruling monarchy
+CAM,811,1971,1974,Other military or authoritarian
+CAM,811,1975,1991,Communist
+CAM,811,1992,2025,Other military or authoritarian
+LAO,812,1953,1975,Ruling monarchy
+LAO,812,1976,2025,Communist
+DRV,816,1954,2025,Communist
+RVN,817,1954,1975,Other military or authoritarian
+MAL,820,1957,2025,Muslim-majority countries
+SIN,830,1965,2025,Other military or authoritarian
+BRU,835,1984,2025,Muslim-majority countries
+PHI,840,1946,1987,Other military or authoritarian
+PHI,840,1988,2003,Liberal and electoral democracy
+PHI,840,2004,2009,Other military or authoritarian
+PHI,840,2010,2015,Liberal and electoral democracy
+PHI,840,2016,2025,Other military or authoritarian
+INS,850,1949,2025,Muslim-majority countries
+ETM,860,2002,2025,Liberal and electoral democracy
+AUL,900,1920,2025,Liberal and electoral democracy
+PNG,910,1975,2007,Liberal and electoral democracy
+PNG,910,2008,2025,Other military or authoritarian
+NEW,920,1920,2025,Liberal and electoral democracy
+VAN,935,1981,2025,Liberal and electoral democracy
+SOL,940,1978,1978,Other military or authoritarian
+SOL,940,1979,1999,Liberal and electoral democracy
+SOL,940,2000,2001,Other military or authoritarian
+SOL,940,2002,2005,Liberal and electoral democracy
+SOL,940,2006,2006,Other military or authoritarian
+SOL,940,2007,2025,Liberal and electoral democracy
+KIR,946,1999,2025,Other military or authoritarian
+TUV,947,2000,2025,Other military or authoritarian
+FIJ,950,1970,1986,Liberal and electoral democracy
+FIJ,950,1987,1992,Other military or authoritarian
+FIJ,950,1993,1999,Liberal and electoral democracy
+FIJ,950,2000,2002,Other military or authoritarian
+FIJ,950,2003,2005,Liberal and electoral democracy
+FIJ,950,2006,2022,Other military or authoritarian
+FIJ,950,2023,2025,Liberal and electoral democracy
+TON,955,1999,2025,Other military or authoritarian
+NAU,970,1999,2025,Other military or authoritarian
+MSI,983,1991,2025,Other military or authoritarian
+PAL,986,1994,2025,Other military or authoritarian
+FSM,987,1991,2025,Other military or authoritarian
+WSM,990,1976,2025,Other military or authoritarian

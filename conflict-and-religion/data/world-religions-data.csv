@@ -1,0 +1,201 @@
+code,country,largest_religious_group,largest_group_share_pct,denomination,battle_related_deaths_2016_2025,population_2020,deaths_per_100k_per_year,conflict_class
+PSE,Palestine,Muslim,98.97,Sunni,62626,5069692,123.5302,High
+UKR,Ukraine,Christian,83.43,Orthodox,359815,44680008,80.5315,High
+SYR,Syria,Muslim,94.17,Sunni,138526,21049431,65.8099,High
+AFG,Afghanistan,Muslim,99.86,Sunni,152633,39068977,39.0676,High
+ETH,Ethiopia,Christian,61.58,Orthodox,320432,118917670,26.9457,High
+SOM,Somalia,Muslim,99.83,Sunni,26082,16651200,15.6637,High
+YEM,Yemen,Muslim,99.86,Sunni,52850,36134867,14.6258,High
+CAF,Central African Republic,Christian,90.68,Protestant,4878,5026629,9.7043,High
+LBY,Libya,Muslim,98.99,Sunni,6589,7045403,9.3522,High
+LBN,Lebanon,Muslim,67.78,Other Muslim,5179,5702400,9.0821,High
+MEX,Mexico,Christian,89.17,Catholic,106276,126799053,8.3815,High
+AZE,Azerbaijan,Muslim,94.73,Shia,8352,10181736,8.2029,High
+SDN,Sudan,Muslim,98.86,Sunni,34897,46789237,7.4583,High
+BFA,Burkina Faso,Muslim,67.41,Sunni,14761,21478691,6.8724,High
+SSD,South Sudan,Christian,60.5,Catholic,7344,10698471,6.8645,High
+IRQ,Iraq,Muslim,99.5,Shia,25846,42116602,6.1368,High
+MLI,Mali,Muslim,94.13,Sunni,10946,21713837,5.041,High
+COD,Democratic Republic of Congo,Christian,96.26,Protestant,24574,95990000,2.5601,High
+MMR,Myanmar,Buddhist,89.05,,11592,53016525,2.1865,High
+NER,Niger,Muslim,98.13,Sunni,4656,23717615,1.9631,High
+HTI,Haiti,Christian,88.72,Catholic,1850,11243846,1.6453,High
+CMR,Cameroon,Christian,69.83,Catholic,4278,26210566,1.6322,High
+NGA,Nigeria,Muslim,56.07,Sunni,29130,213996185,1.3612,High
+TCD,Chad,Muslim,56.36,Sunni,1886,17224686,1.0949,High
+MOZ,Mozambique,Christian,61.34,Catholic,3340,30783685,1.085,High
+RUS,Russia,Christian,69.93,Orthodox,15368,146371295,1.0499,High
+ECU,Ecuador,Christian,88.52,Catholic,1738,17546058,0.9905,Moderate
+BRA,Brazil,Christian,80.66,Catholic,18721,208660845,0.8972,Moderate
+ISR,Israel,Jewish,77.05,,788,8800380,0.8954,Moderate
+ARM,Armenia,Christian,97.31,Orthodox,201,2890893,0.6953,Moderate
+COL,Colombia,Christian,86.25,Catholic,2253,50629997,0.445,Moderate
+CRI,Costa Rica,Christian,87.86,Catholic,212,5034323,0.4211,Moderate
+PAK,Pakistan,Muslim,96.54,Sunni,9501,235001745,0.4043,Moderate
+PNG,Papua New Guinea,Christian,99.09,Protestant,391,9815743,0.3983,Moderate
+PHL,Philippines,Christian,91.46,Catholic,4406,112081270,0.3931,Moderate
+TUR,Turkey,Muslim,97.11,Sunni,3237,86091691,0.376,Moderate
+EGY,Egypt,Muslim,95.17,Sunni,3056,109315118,0.2796,Moderate
+KEN,Kenya,Christian,85.67,Protestant,1228,52217327,0.2352,Moderate
+IRN,Iran,Muslim,99.77,Shia,2011,87723448,0.2292,Moderate
+TGO,Togo,Christian,56.88,Catholic,178,7788058,0.2286,Moderate
+BEN,Benin,Christian,53.23,Catholic,296,13070169,0.2265,Moderate
+TJK,Tajikistan,Muslim,98.91,Sunni,208,9749312,0.2133,Moderate
+BDI,Burundi,Christian,94.98,Catholic,238,12617041,0.1886,Moderate
+JAM,Jamaica,Christian,68.61,Protestant,51,2830745,0.1802,Moderate
+COG,Congo,Christian,92.23,Protestant,96,5752792,0.1669,Moderate
+HND,Honduras,Christian,88.47,Catholic,166,10119638,0.164,Moderate
+KGZ,Kyrgyzstan,Muslim,91.72,Sunni,103,6664143,0.1546,Moderate
+TUN,Tunisia,Muslim,99.3,Sunni,183,11974058,0.1528,Moderate
+KHM,Cambodia,Buddhist,97.09,,175,16725484,0.1046,Moderate
+ERI,Eritrea,Muslim,51.67,Sunni,29,3291277,0.0881,Low
+DJI,Djibouti,Muslim,97.67,Sunni,9,1105193,0.0814,Low
+THA,Thailand,Buddhist,94.39,,474,71641484,0.0662,Low
+SAU,Saudi Arabia,Muslim,92.69,Sunni,201,30991206,0.0649,Low
+DZA,Algeria,Muslim,98.38,Sunni,277,44042094,0.0629,Low
+AGO,Angola,Christian,93.04,Catholic,167,33451139,0.0499,Low
+GHA,Ghana,Christian,71.29,Protestant,159,31887802,0.0499,Low
+IND,India,Hindu,79.37,,5538,1402617694,0.0395,Low
+GTM,Guatemala,Christian,91.95,Catholic,65,17357331,0.0374,Low
+GIN,Guinea,Muslim,86.81,Sunni,50,13371185,0.0374,Low
+JOR,Jordan,Muslim,97.09,Sunni,40,10865232,0.0368,Low
+RWA,Rwanda,Christian,97.03,Catholic,48,13065838,0.0367,Low
+ZAF,South Africa,Christian,85.26,Protestant,192,60562374,0.0317,Low
+BGD,Bangladesh,Muslim,91.07,Sunni,511,166298024,0.0307,Low
+UGA,Uganda,Christian,87.74,Protestant,103,44457148,0.0232,Low
+QAT,Qatar,Muslim,75.89,Sunni,6,2803375,0.0214,Low
+SLV,El Salvador,Christian,87.11,Catholic,13,6234679,0.0209,Low
+PER,Peru,Christian,94.49,Catholic,67,32838577,0.0204,Low
+MRT,Mauritania,Muslim,99.19,Sunni,9,4600136,0.0196,Low
+IDN,Indonesia,Muslim,86.96,Sunni,413,274814861,0.015,Low
+CIV,Cote d'Ivoire,Muslim,46.32,,33,28915452,0.0114,Low
+MAR,Morocco,Muslim,99.68,Sunni,41,36584208,0.0112,Low
+FRA,France,Christian,46.47,,56,65905273,0.0085,Low
+TZA,Tanzania,Christian,64.69,Catholic,41,60972803,0.0067,Low
+VEN,Venezuela,Christian,88.12,Catholic,17,28444080,0.006,Low
+BEL,Belgium,Christian,50.97,Catholic,5,11540102,0.0043,Low
+ARE,United Arab Emirates,Muslim,72.94,Sunni,3,9448529,0.0032,Low
+BOL,Bolivia,Christian,88.93,Catholic,2,11816301,0.0017,Low
+PRY,Paraguay,Christian,93.53,Catholic,1,6603741,0.0015,Low
+POL,Poland,Christian,91.19,Catholic,2,38171005,0.0005,Low
+USA,United States,Christian,64.01,Protestant,15,339436156,0.0004,Low
+ESP,Spain,Christian,69.46,Catholic,2,47679482,0.0004,Low
+AUS,Australia,Christian,46.75,,1,25743787,0.0004,Low
+GBR,United Kingdom,Christian,49.37,,2,67351860,0.0003,Low
+MYS,Malaysia,Muslim,64.12,Sunni,1,33889554,0.0003,Low
+CHN,China,Unaffiliated,89.62,,7,1426106093,0.0,Low
+ABW,Aruba,Christian,81.42,Catholic,0,107411,0.0,Low
+ALB,Albania,Muslim,74.51,Sunni,0,2871950,0.0,Low
+ARG,Argentina,Christian,88.45,Catholic,0,45191960,0.0,Low
+AUT,Austria,Christian,68.19,Catholic,0,8921402,0.0,Low
+BGR,Bulgaria,Christian,79.5,Orthodox,0,6933656,0.0,Low
+BHR,Bahrain,Muslim,74.02,Shia,0,1483081,0.0,Low
+BHS,Bahamas,Christian,97.59,Protestant,0,395874,0.0,Low
+BIH,Bosnia and Herzegovina,Muslim,53.65,Sunni,0,3299352,0.0,Low
+BLR,Belarus,Christian,85.13,Orthodox,0,9350943,0.0,Low
+BLZ,Belize,Christian,74.37,Catholic,0,390819,0.0,Low
+BRB,Barbados,Christian,77.35,Protestant,0,281706,0.0,Low
+BRN,Brunei,Muslim,82.15,Sunni,0,447411,0.0,Low
+BTN,Bhutan,Buddhist,74.74,,0,770013,0.0,Low
+BWA,Botswana,Christian,82.29,Protestant,0,2365895,0.0,Low
+CAN,Canada,Christian,53.32,Catholic,0,38171903,0.0,Low
+CHE,Switzerland,Christian,61.58,Catholic,0,8640582,0.0,Low
+CHL,Chile,Christian,68.33,Catholic,0,19370621,0.0,Low
+COM,Comoros,Muslim,98.3,Sunni,0,802172,0.0,Low
+CPV,Cape Verde,Christian,78.3,Catholic,0,514683,0.0,Low
+CUB,Cuba,Christian,60.65,Catholic,0,11176349,0.0,Low
+CUW,Curacao,Christian,90.62,Catholic,0,185029,0.0,Low
+CYP,Cyprus,Christian,67.75,Orthodox,0,1302250,0.0,Low
+CZE,Czechia,Unaffiliated,72.81,,0,10550129,0.0,Low
+DEU,Germany,Christian,56.23,Protestant,0,83628711,0.0,Low
+DNK,Denmark,Christian,76.91,Protestant,0,5831529,0.0,Low
+DOM,Dominican Republic,Christian,77.64,Catholic,0,11008298,0.0,Low
+ESH,Western Sahara,Muslim,99.55,Sunni,0,549374,0.0,Low
+EST,Estonia,Christian,52.61,Protestant,0,1329675,0.0,Low
+FIN,Finland,Christian,72.28,Protestant,0,5529616,0.0,Low
+FJI,Fiji,Christian,69.52,Protestant,0,914971,0.0,Low
+FSM,Micronesia (country),Christian,98.8,Catholic,0,110930,0.0,Low
+GAB,Gabon,Christian,83.74,Catholic,0,2322538,0.0,Low
+GEO,Georgia,Christian,88.17,Orthodox,0,3795680,0.0,Low
+GLP,Guadeloupe,Christian,95.87,Catholic,0,407401,0.0,Low
+GMB,Gambia,Muslim,97.0,Sunni,0,2515744,0.0,Low
+GNB,Guinea-Bissau,Muslim,55.98,Sunni,0,2013259,0.0,Low
+GNQ,Equatorial Guinea,Christian,88.68,Catholic,0,1716479,0.0,Low
+GRC,Greece,Christian,89.48,Orthodox,0,10699370,0.0,Low
+GRD,Grenada,Christian,87.47,Catholic,0,116353,0.0,Low
+GUF,French Guiana,Christian,84.2,Catholic,0,289063,0.0,Low
+GUM,Guam,Christian,94.02,Catholic,0,162167,0.0,Low
+GUY,Guyana,Christian,65.88,Protestant,0,807486,0.0,Low
+HKG,Hong Kong,Unaffiliated,71.35,,0,7490240,0.0,Low
+HRV,Croatia,Christian,90.86,Catholic,0,3953956,0.0,Low
+HUN,Hungary,Christian,72.37,Catholic,0,9749459,0.0,Low
+IRL,Ireland,Christian,81.22,Catholic,0,4982602,0.0,Low
+ISL,Iceland,Christian,74.92,Protestant,0,366626,0.0,Low
+ITA,Italy,Christian,80.47,Catholic,0,59912763,0.0,Low
+JPN,Japan,Unaffiliated,57.46,,0,126304533,0.0,Low
+KAZ,Kazakhstan,Muslim,77.9,Sunni,0,19482116,0.0,Low
+KIR,Kiribati,Christian,97.57,Catholic,0,126110,0.0,Low
+KOR,South Korea,Unaffiliated,48.26,,0,51858481,0.0,Low
+KWT,Kuwait,Muslim,80.24,Sunni,0,4400146,0.0,Low
+LAO,Laos,Buddhist,64.16,,0,7346534,0.0,Low
+LBR,Liberia,Christian,85.17,Protestant,0,5149470,0.0,Low
+LCA,Saint Lucia,Christian,91.73,Catholic,0,178261,0.0,Low
+LKA,Sri Lanka,Buddhist,69.6,,0,22561808,0.0,Low
+LSO,Lesotho,Christian,97.32,Protestant,0,2235727,0.0,Low
+LTU,Lithuania,Christian,92.15,Catholic,0,2795766,0.0,Low
+LUX,Luxembourg,Christian,65.89,Catholic,0,630597,0.0,Low
+LVA,Latvia,Christian,77.27,Protestant,0,1901119,0.0,Low
+MAC,Macao,Unaffiliated,67.61,,0,683069,0.0,Low
+MDA,Moldova,Christian,99.53,Orthodox,0,3069135,0.0,Low
+MDG,Madagascar,Christian,74.21,Protestant,0,28953560,0.0,Low
+MDV,Maldives,Muslim,94.07,Sunni,0,502127,0.0,Low
+MKD,North Macedonia,Christian,64.69,Orthodox,0,1872021,0.0,Low
+MLT,Malta,Christian,88.6,Catholic,0,518212,0.0,Low
+MNE,Montenegro,Christian,76.05,Orthodox,0,607934,0.0,Low
+MNG,Mongolia,Buddhist,51.14,,0,3290786,0.0,Low
+MTQ,Martinique,Christian,96.04,Catholic,0,356625,0.0,Low
+MUS,Mauritius,Hindu,48.29,,0,1283231,0.0,Low
+MWI,Malawi,Christian,87.36,Protestant,0,19533885,0.0,Low
+MYT,Mayotte,Muslim,98.84,Sunni,0,284381,0.0,Low
+NAM,Namibia,Christian,90.54,Protestant,0,2728760,0.0,Low
+NCL,New Caledonia,Christian,85.1,Catholic,0,284187,0.0,Low
+NIC,Nicaragua,Christian,84.81,Catholic,0,6565267,0.0,Low
+NLD,Netherlands,Unaffiliated,54.12,,0,17636732,0.0,Low
+NOR,Norway,Christian,71.42,Protestant,0,5379275,0.0,Low
+NPL,Nepal,Hindu,81.18,,0,28966580,0.0,Low
+NZL,New Zealand,Unaffiliated,51.35,,0,5069895,0.0,Low
+OMN,Oman,Muslim,81.79,Other Muslim,0,4522502,0.0,Low
+XKX,Kosovo,Muslim,94.26,Sunni,0,1751413,0.0,Low
+PAN,Panama,Christian,91.16,Catholic,0,4293258,0.0,Low
+PRI,Puerto Rico,Christian,88.84,Catholic,0,3275800,0.0,Low
+PRK,North Korea,Unaffiliated,72.87,,0,26136312,0.0,Low
+PRT,Portugal,Christian,85.07,Catholic,0,10370519,0.0,Low
+PYF,French Polynesia,Christian,93.45,Protestant,0,279218,0.0,Low
+REU,Reunion,Christian,87.53,Catholic,0,861452,0.0,Low
+ROU,Romania,Christian,98.54,Orthodox,0,19392467,0.0,Low
+SEN,Senegal,Muslim,97.56,Sunni,0,16789217,0.0,Low
+SGP,Singapore,Buddhist,30.8,,0,5620151,0.0,Low
+SLB,Solomon Islands,Christian,95.02,Protestant,0,744505,0.0,Low
+SLE,Sierra Leone,Muslim,80.15,Sunni,0,7912557,0.0,Low
+SRB,Serbia,Christian,91.54,Orthodox,0,6907814,0.0,Low
+STP,Sao Tome and Principe,Christian,84.44,Catholic,0,217450,0.0,Low
+SUR,Suriname,Christian,52.79,Catholic,0,612320,0.0,Low
+SVK,Slovakia,Christian,73.75,Catholic,0,5455028,0.0,Low
+SVN,Slovenia,Christian,65.42,Catholic,0,2102421,0.0,Low
+SWE,Sweden,Christian,60.77,Protestant,0,10353682,0.0,Low
+SWZ,Eswatini,Christian,93.23,Protestant,0,1192734,0.0,Low
+SYC,Seychelles,Christian,93.95,Catholic,0,120299,0.0,Low
+TKM,Turkmenistan,Muslim,94.29,Sunni,0,6949915,0.0,Low
+TLS,East Timor,Christian,99.54,Catholic,0,1326051,0.0,Low
+TON,Tonga,Christian,97.76,Protestant,0,105721,0.0,Low
+TTO,Trinidad and Tobago,Christian,70.02,Protestant,0,1481026,0.0,Low
+TWN,Taiwan,Other,51.68,,0,23663461,0.0,Low
+URY,Uruguay,Unaffiliated,52.41,,0,3398966,0.0,Low
+UZB,Uzbekistan,Muslim,95.62,Sunni,0,33586373,0.0,Low
+VCT,Saint Vincent and the Grenadines,Christian,86.31,Protestant,0,103540,0.0,Low
+VIR,United States Virgin Islands,Christian,94.48,Protestant,0,87724,0.0,Low
+VNM,Vietnam,Unaffiliated,67.67,,0,98079196,0.0,Low
+VUT,Vanuatu,Christian,83.5,Protestant,0,298867,0.0,Low
+WSM,Samoa,Christian,97.63,Protestant,0,211957,0.0,Low
+ZMB,Zambia,Christian,98.28,Protestant,0,19059394,0.0,Low
+ZWE,Zimbabwe,Christian,87.2,Protestant,0,15526887,0.0,Low

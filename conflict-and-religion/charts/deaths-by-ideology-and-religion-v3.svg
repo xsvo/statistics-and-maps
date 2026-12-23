@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1452" viewBox="0 0 1600 1452" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><title>Deaths Under Religions and Political Ideologies, 1900–2025</title><rect width="1600" height="1452" fill="#F7F9FA"/><rect x="40.00" y="0" width="56.00" height="7" fill="#E0000C"><title></title></rect>
+<text x="40" y="50" font-size="32" font-weight="700" fill="#15191E" letter-spacing="-0.5">Deaths Under Religions and Political Ideologies, 1900–2025</text>
+<text x="40" y="79" font-size="18" fill="#5A636D">Deaths caused by governments, evened out for how long each type was in power. Each bar adds up to 100%.</text>
+<text x="40" y="102" font-size="13.5" fill="#5A636D">Deaths count under the government held responsible, not where they happened, and each is counted once. A long bar segment shows what governments of that type did. It does not show that the ideology or religion was the reason.</text>
+<text x="40" y="140" font-size="21" font-weight="700" fill="#15191E">By ideology, with all Muslim-majority countries as one group</text>
+<text x="40" y="160" font-size="13.5" fill="#5A636D">Every country where Islam is the largest religion is in the Muslim-majority group, whatever type of government it had: 53 states over the period, including the Ottoman Empire, Iran, Pakistan, Indonesia and Nigeria.</text>
+<text x="40" y="180" font-size="13.5" fill="#5A636D">The other groups hold all remaining countries, so no death is counted twice in this panel. Colonies count with the empire that ruled them.</text>
+<rect x="40.00" y="193" width="12.00" height="12" fill="#C8102E"><title></title></rect>
+<text x="58" y="204" font-size="13" font-weight="600" fill="#15191E">Communist</text>
+<rect x="150.60" y="193" width="12.00" height="12" fill="#4A2C1A"><title></title></rect>
+<text x="168.6" y="204" font-size="13" font-weight="600" fill="#15191E">Fascist and Nazi</text>
+<rect x="313.00" y="193" width="12.00" height="12" fill="#0E8A4B"><title></title></rect>
+<text x="331" y="204" font-size="13" font-weight="600" fill="#15191E">Muslim-majority countries</text>
+<rect x="542.00" y="193" width="12.00" height="12" fill="#1387B8"><title></title></rect>
+<text x="560" y="204" font-size="13" font-weight="600" fill="#15191E">Liberal and electoral democracy</text>
+<rect x="815.40" y="193" width="12.00" height="12" fill="#7B3FBF"><title></title></rect>
+<text x="833.4" y="204" font-size="13" font-weight="600" fill="#15191E">Ruling monarchy</text>
+<rect x="970.40" y="193" width="12.00" height="12" fill="#9AA4AE"><title></title></rect>
+<text x="988.4" y="204" font-size="13" font-weight="600" fill="#15191E">Other military or authoritarian</text>
+<text x="40" y="239" font-size="14.5" font-weight="700" fill="#15191E">Per year in power</text>
+<text x="40" y="256" font-size="12" fill="#5A636D">battle deaths and deliberate killing</text>
+<rect x="290.00" y="220" width="820.61" height="44" fill="#4A2C1A"><title>Fascist and Nazi: 64.7%</title></rect>
+<text x="299" y="239" font-size="13.5" font-weight="700" fill="#FFFFFF">Fascist</text>
+<text x="299" y="256" font-size="13.5" fill="#FFFFFF">65%</text>
+<rect x="1112.11" y="220" width="161.86" height="44" fill="#C8102E"><title>Communist: 12.9%</title></rect>
+<text x="1121.1" y="239" font-size="13.5" font-weight="700" fill="#FFFFFF">Communist</text>
+<text x="1121.1" y="256" font-size="13.5" fill="#FFFFFF">13%</text>
+<rect x="1275.47" y="220" width="128.60" height="44" fill="#9AA4AE"><title>Other military or authoritarian: 10.2%</title></rect>
+<text x="1339.8" y="247" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">10%</text>
+<rect x="1405.57" y="220" width="55.20" height="44" fill="#7B3FBF"><title>Ruling monarchy: 4.5%</title></rect>
+<text x="1433.2" y="247" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">4%</text>
+<rect x="1462.27" y="220" width="49.22" height="44" fill="#1387B8"><title>Liberal and electoral democracy: 4.0%</title></rect>
+<text x="1486.9" y="247" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">4%</text>
+<rect x="1512.99" y="220" width="45.51" height="44" fill="#0E8A4B"><title>Muslim-majority countries: 3.7%</title></rect>
+<text x="1535.8" y="247" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">4%</text>
+<text x="40" y="295" font-size="14.5" font-weight="700" fill="#15191E">Per year, adding famine</text>
+<text x="40" y="312" font-size="12" fill="#5A636D">plus forced labor and deportation</text>
+<rect x="290.00" y="276" width="584.73" height="44" fill="#4A2C1A"><title>Fascist and Nazi: 46.2%</title></rect>
+<text x="299" y="295" font-size="13.5" font-weight="700" fill="#FFFFFF">Fascist</text>
+<text x="299" y="312" font-size="13.5" fill="#FFFFFF">46%</text>
+<rect x="876.23" y="276" width="401.33" height="44" fill="#C8102E"><title>Communist: 31.7%</title></rect>
+<text x="885.2" y="295" font-size="13.5" font-weight="700" fill="#FFFFFF">Communist</text>
+<text x="885.2" y="312" font-size="13.5" fill="#FFFFFF">32%</text>
+<rect x="1279.06" y="276" width="128.99" height="44" fill="#9AA4AE"><title>Other military or authoritarian: 10.3%</title></rect>
+<text x="1343.6" y="303" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">10%</text>
+<rect x="1409.55" y="276" width="61.52" height="44" fill="#1387B8"><title>Liberal and electoral democracy: 5.0%</title></rect>
+<text x="1440.4" y="303" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">5%</text>
+<rect x="1472.57" y="276" width="44.68" height="44" fill="#0E8A4B"><title>Muslim-majority countries: 3.6%</title></rect>
+<text x="1495" y="303" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">4%</text>
+<rect x="1518.75" y="276" width="39.75" height="44" fill="#7B3FBF"><title>Ruling monarchy: 3.2%</title></rect>
+<text x="1538.7" y="303" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">3%</text>
+<text x="40" y="351" font-size="14.5" font-weight="700" fill="#15191E">Death rates per person, compared</text>
+<text x="40" y="368" font-size="12" fill="#5A636D">a rate, not a share of all deaths</text>
+<rect x="290.00" y="332" width="1165.05" height="44" fill="#4A2C1A"><title>Fascist and Nazi: 91.9%</title></rect>
+<text x="299" y="351" font-size="13.5" font-weight="700" fill="#FFFFFF">Fascist</text>
+<text x="299" y="368" font-size="13.5" fill="#FFFFFF">92%</text>
+<rect x="1456.55" y="332" width="49.12" height="44" fill="#7B3FBF"><title>Ruling monarchy: 4.0%</title></rect>
+<text x="1481.2" y="359" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">4%</text>
+<rect x="1507.17" y="332" width="18.58" height="44" fill="#9AA4AE"><title>Other military or authoritarian: 1.6%</title></rect>
+<rect x="1527.25" y="332" width="17.38" height="44" fill="#C8102E"><title>Communist: 1.5%</title></rect>
+<rect x="1546.13" y="332" width="7.68" height="44" fill="#0E8A4B"><title>Muslim-majority countries: 0.7%</title></rect>
+<rect x="1555.30" y="332" width="3.20" height="44" fill="#1387B8"><title>Liberal and electoral democracy: 0.4%</title></rect>
+<text x="40" y="402" font-size="12" text-anchor="start" font-weight="700" fill="#15191E">Group</text>
+<text x="385" y="402" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Years in power</text>
+<text x="475" y="402" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Battle deaths</text>
+<text x="570" y="402" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Deliberate</text>
+<text x="672" y="402" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Famine, forced</text>
+<text x="800" y="402" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Deaths per year</text>
+<text x="975" y="402" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Per 100,000 people</text>
+<text x="1000" y="402" font-size="12" text-anchor="start" font-weight="700" fill="#15191E">What drives it</text>
+<text x="1360" y="402" font-size="12" text-anchor="start" font-weight="700" fill="#15191E">Largest famine or labor toll</text>
+<text x="570" y="417" font-size="11.5" text-anchor="end" fill="#5A636D">killing</text>
+<text x="672" y="417" font-size="11.5" text-anchor="end" fill="#5A636D">labor (disputed)</text>
+<text x="800" y="417" font-size="11.5" text-anchor="end" fill="#5A636D">in power</text>
+<text x="975" y="417" font-size="11.5" text-anchor="end" fill="#5A636D">governed, a year (low–high)</text>
+<line x1="40" y1="426" x2="1560" y2="426" stroke="#CBD3DA"/>
+<rect x="40.00" y="439" width="12.00" height="12" fill="#4A2C1A"><title></title></rect>
+<text x="59" y="450" font-size="13.5" font-weight="600" fill="#15191E">Fascist and Nazi</text>
+<text x="385" y="450" font-size="13" text-anchor="end" fill="#15191E">24</text>
+<text x="475" y="450" font-size="13" text-anchor="end" fill="#15191E">8.5M</text>
+<text x="570" y="450" font-size="13" text-anchor="end" fill="#15191E">11.6M</text>
+<text x="672" y="450" font-size="13" text-anchor="end" fill="#15191E">0.30M</text>
+<text x="800" y="450" font-size="13" text-anchor="end" fill="#15191E">838,000</text>
+<text x="975" y="450" font-size="13" text-anchor="end" fill="#15191E">1,018<tspan fill="#5A636D"> (823–1,531)</tspan></text>
+<text x="1000" y="450" font-size="12" fill="#15191E">Nazi Germany: 11.0M killed, 8.4M in WWII battles</text>
+<text x="1360" y="450" font-size="12" fill="#5A636D">Greece 1941–44</text>
+<line x1="40" y1="458" x2="1560" y2="458" stroke="#CBD3DA"/>
+<rect x="40.00" y="471" width="12.00" height="12" fill="#C8102E"><title></title></rect>
+<text x="59" y="482" font-size="13.5" font-weight="600" fill="#15191E">Communist</text>
+<text x="385" y="482" font-size="13" text-anchor="end" fill="#15191E">108</text>
+<text x="475" y="482" font-size="13" text-anchor="end" fill="#15191E">4.7M</text>
+<text x="570" y="482" font-size="13" text-anchor="end" fill="#15191E">13.2M</text>
+<text x="672" y="482" font-size="13" text-anchor="end" fill="#15191E">45.1M</text>
+<text x="800" y="482" font-size="13" text-anchor="end" fill="#15191E">167,000</text>
+<text x="975" y="482" font-size="13" text-anchor="end" fill="#15191E">16<tspan fill="#5A636D"> (11–33)</tspan></text>
+<text x="1000" y="482" font-size="12" fill="#15191E">Mao’s China 10.0M, Eastern Front 3.3M, Khmer Rouge 1.2M</text>
+<text x="1360" y="482" font-size="12" fill="#5A636D">China 1959–61: 28.7M</text>
+<line x1="40" y1="490" x2="1560" y2="490" stroke="#CBD3DA"/>
+<rect x="40.00" y="503" width="12.00" height="12" fill="#9AA4AE"><title></title></rect>
+<text x="59" y="514" font-size="13.5" font-weight="600" fill="#15191E">Other military or authoritarian</text>
+<text x="385" y="514" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="514" font-size="13" text-anchor="end" fill="#15191E">7.1M</text>
+<text x="570" y="514" font-size="13" text-anchor="end" fill="#15191E">9.6M</text>
+<text x="672" y="514" font-size="13" text-anchor="end" fill="#15191E">7.1M</text>
+<text x="800" y="514" font-size="13" text-anchor="end" fill="#15191E">133,000</text>
+<text x="975" y="514" font-size="13" text-anchor="end" fill="#15191E">18<tspan fill="#5A636D"> (12–33)</tspan></text>
+<text x="1000" y="514" font-size="12" fill="#15191E">Imperial Japan 6.0M, WWII, Rwanda 0.8M</text>
+<text x="1360" y="514" font-size="12" fill="#5A636D">Java, Vietnam, Henan</text>
+<line x1="40" y1="522" x2="1560" y2="522" stroke="#CBD3DA"/>
+<rect x="40.00" y="535" width="12.00" height="12" fill="#7B3FBF"><title></title></rect>
+<text x="59" y="546" font-size="13.5" font-weight="600" fill="#15191E">Ruling monarchy</text>
+<text x="385" y="546" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="546" font-size="13" text-anchor="end" fill="#15191E">6.6M</text>
+<text x="570" y="546" font-size="13" text-anchor="end" fill="#15191E">0.65M</text>
+<text x="672" y="546" font-size="13" text-anchor="end" fill="#15191E">0.26M</text>
+<text x="800" y="546" font-size="13" text-anchor="end" fill="#15191E">58,000</text>
+<text x="975" y="546" font-size="13" text-anchor="end" fill="#15191E">44<tspan fill="#5A636D"> (40–48)</tspan></text>
+<text x="1000" y="546" font-size="12" fill="#15191E">WWI 6.3M, Tsarist Russia 0.5M</text>
+<text x="1360" y="546" font-size="12" fill="#5A636D">Ethiopia, Portugal</text>
+<line x1="40" y1="554" x2="1560" y2="554" stroke="#CBD3DA"/>
+<rect x="40.00" y="567" width="12.00" height="12" fill="#1387B8"><title></title></rect>
+<text x="59" y="578" font-size="13.5" font-weight="600" fill="#15191E">Liberal and electoral democracy</text>
+<text x="385" y="578" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="578" font-size="13" text-anchor="end" fill="#15191E">5.5M</text>
+<text x="570" y="578" font-size="13" text-anchor="end" fill="#15191E">1.0M</text>
+<text x="672" y="578" font-size="13" text-anchor="end" fill="#15191E">5.0M</text>
+<text x="800" y="578" font-size="13" text-anchor="end" fill="#15191E">52,000</text>
+<text x="975" y="578" font-size="13" text-anchor="end" fill="#15191E">4.1<tspan fill="#5A636D"> (3.9–5.4)</tspan></text>
+<text x="1000" y="578" font-size="12" fill="#15191E">WWII 2.3M, WWI 2.1M, bombing 0.9M</text>
+<text x="1360" y="578" font-size="12" fill="#5A636D">India under Britain, Congo</text>
+<line x1="40" y1="586" x2="1560" y2="586" stroke="#CBD3DA"/>
+<rect x="40.00" y="599" width="12.00" height="12" fill="#0E8A4B"><title></title></rect>
+<text x="59" y="610" font-size="13.5" font-weight="600" fill="#15191E">Muslim-majority countries</text>
+<text x="385" y="610" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="610" font-size="13" text-anchor="end" fill="#15191E">2.6M</text>
+<text x="570" y="610" font-size="13" text-anchor="end" fill="#15191E">3.4M</text>
+<text x="672" y="610" font-size="13" text-anchor="end" fill="#15191E">2.4M</text>
+<text x="800" y="610" font-size="13" text-anchor="end" fill="#15191E">48,000</text>
+<text x="975" y="610" font-size="13" text-anchor="end" fill="#15191E">8.0<tspan fill="#5A636D"> (5.5–15)</tspan></text>
+<text x="1000" y="610" font-size="12" fill="#15191E">Turkey 1915–23, Iran–Iraq war, Indonesia 1965–66</text>
+<text x="1360" y="610" font-size="12" fill="#5A636D">Biafra, Sudan</text>
+<line x1="40" y1="618" x2="1560" y2="618" stroke="#CBD3DA"/>
+<text x="40" y="664" font-size="21" font-weight="700" fill="#15191E">By largest religion in the governing country</text>
+<text x="40" y="684" font-size="13.5" fill="#5A636D">All the large groups were in power for the whole period, so evening out time changes little here and the per-person bar says more. Many of these governments were not religious, and several were hostile to religion.</text>
+<rect x="40.00" y="697" width="12.00" height="12" fill="#0B4FC4"><title></title></rect>
+<text x="58" y="708" font-size="13" font-weight="600" fill="#15191E">Christian</text>
+<rect x="150.60" y="697" width="12.00" height="12" fill="#08702F"><title></title></rect>
+<text x="168.6" y="708" font-size="13" font-weight="600" fill="#15191E">Muslim</text>
+<rect x="239.00" y="697" width="12.00" height="12" fill="#9C8455"><title></title></rect>
+<text x="257" y="708" font-size="13" font-weight="600" fill="#15191E">Unaffiliated</text>
+<rect x="371.80" y="697" width="12.00" height="12" fill="#B8156F"><title></title></rect>
+<text x="389.8" y="708" font-size="13" font-weight="600" fill="#15191E">Hindu</text>
+<rect x="452.80" y="697" width="12.00" height="12" fill="#D95F00"><title></title></rect>
+<text x="470.8" y="708" font-size="13" font-weight="600" fill="#15191E">Buddhist</text>
+<rect x="556.00" y="697" width="12.00" height="12" fill="#2BA5A0"><title></title></rect>
+<text x="574" y="708" font-size="13" font-weight="600" fill="#15191E">Folk and other religions</text>
+<rect x="777.60" y="697" width="12.00" height="12" fill="#6A2BC0"><title></title></rect>
+<text x="795.6" y="708" font-size="13" font-weight="600" fill="#15191E">Jewish</text>
+<text x="40" y="743" font-size="14.5" font-weight="700" fill="#15191E">Per year in power</text>
+<text x="40" y="760" font-size="12" fill="#5A636D">battle deaths and deliberate killing</text>
+<rect x="290.00" y="724" width="711.94" height="44" fill="#0B4FC4"><title>Christian: 56.2%</title></rect>
+<text x="299" y="743" font-size="13.5" font-weight="700" fill="#FFFFFF">Christian</text>
+<text x="299" y="760" font-size="13.5" fill="#FFFFFF">56%</text>
+<rect x="1003.44" y="724" width="355.01" height="44" fill="#2BA5A0"><title>Folk and other religions: 28.1%</title></rect>
+<text x="1012.4" y="743" font-size="13.5" font-weight="700" fill="#15191E">Folk and other</text>
+<text x="1012.4" y="760" font-size="13.5" fill="#15191E">28%</text>
+<rect x="1359.94" y="724" width="100.22" height="44" fill="#08702F"><title>Muslim: 8.0%</title></rect>
+<text x="1368.9" y="743" font-size="13.5" font-weight="700" fill="#FFFFFF">Muslim</text>
+<text x="1368.9" y="760" font-size="13.5" fill="#FFFFFF">8%</text>
+<rect x="1461.67" y="724" width="63.03" height="44" fill="#9C8455"><title>Unaffiliated: 5.1%</title></rect>
+<text x="1493.2" y="751" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">5%</text>
+<rect x="1526.20" y="724" width="28.78" height="44" fill="#D95F00"><title>Buddhist: 2.4%</title></rect>
+<text x="1540.6" y="751" font-size="12.5" text-anchor="middle" font-weight="600" fill="#FFFFFF">2%</text>
+<rect x="1556.48" y="724" width="2.40" height="44" fill="#6A2BC0"><title>Jewish: 0.2%</title></rect>
+<rect x="1558.89" y="724" width="1.11" height="44" fill="#B8156F"><title>Hindu: 0.1%</title></rect>
+<text x="40" y="799" font-size="14.5" font-weight="700" fill="#15191E">Per year, adding famine</text>
+<text x="40" y="816" font-size="12" fill="#5A636D">plus forced labor and deportation</text>
+<rect x="290.00" y="780" width="581.92" height="44" fill="#0B4FC4"><title>Christian: 45.9%</title></rect>
+<text x="299" y="799" font-size="13.5" font-weight="700" fill="#FFFFFF">Christian</text>
+<text x="299" y="816" font-size="13.5" fill="#FFFFFF">46%</text>
+<rect x="873.42" y="780" width="513.99" height="44" fill="#2BA5A0"><title>Folk and other religions: 40.6%</title></rect>
+<text x="882.4" y="799" font-size="13.5" font-weight="700" fill="#15191E">Folk and other</text>
+<text x="882.4" y="816" font-size="13.5" fill="#15191E">41%</text>
+<rect x="1388.91" y="780" width="77.19" height="44" fill="#08702F"><title>Muslim: 6.2%</title></rect>
+<text x="1397.9" y="799" font-size="13.5" font-weight="700" fill="#FFFFFF">Muslim</text>
+<text x="1397.9" y="816" font-size="13.5" fill="#FFFFFF">6%</text>
+<rect x="1467.60" y="780" width="67.54" height="44" fill="#9C8455"><title>Unaffiliated: 5.4%</title></rect>
+<text x="1501.4" y="807" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">5%</text>
+<rect x="1536.64" y="780" width="19.91" height="44" fill="#D95F00"><title>Buddhist: 1.7%</title></rect>
+<rect x="1558.05" y="780" width="1.33" height="44" fill="#6A2BC0"><title>Jewish: 0.1%</title></rect>
+<rect x="1559.38" y="780" width="0.62" height="44" fill="#B8156F"><title>Hindu: 0.0%</title></rect>
+<text x="40" y="855" font-size="14.5" font-weight="700" fill="#15191E">Death rates per person, compared</text>
+<text x="40" y="872" font-size="12" fill="#5A636D">a rate, not a share of all deaths</text>
+<rect x="290.00" y="836" width="315.47" height="44" fill="#0B4FC4"><title>Christian: 25.0%</title></rect>
+<text x="299" y="855" font-size="13.5" font-weight="700" fill="#FFFFFF">Christian</text>
+<text x="299" y="872" font-size="13.5" fill="#FFFFFF">25%</text>
+<rect x="606.97" y="836" width="288.11" height="44" fill="#6A2BC0"><title>Jewish: 22.8%</title></rect>
+<text x="616" y="855" font-size="13.5" font-weight="700" fill="#FFFFFF">Jewish</text>
+<text x="616" y="872" font-size="13.5" fill="#FFFFFF">23%</text>
+<rect x="896.58" y="836" width="274.76" height="44" fill="#2BA5A0"><title>Folk and other religions: 21.8%</title></rect>
+<text x="905.6" y="855" font-size="13.5" font-weight="700" fill="#15191E">Folk and other</text>
+<text x="905.6" y="872" font-size="13.5" fill="#15191E">22%</text>
+<rect x="1172.84" y="836" width="200.03" height="44" fill="#D95F00"><title>Buddhist: 15.9%</title></rect>
+<text x="1181.8" y="855" font-size="13.5" font-weight="700" fill="#FFFFFF">Buddhist</text>
+<text x="1181.8" y="872" font-size="13.5" fill="#FFFFFF">16%</text>
+<rect x="1374.37" y="836" width="97.08" height="44" fill="#08702F"><title>Muslim: 7.8%</title></rect>
+<text x="1383.4" y="855" font-size="13.5" font-weight="700" fill="#FFFFFF">Muslim</text>
+<text x="1383.4" y="872" font-size="13.5" fill="#FFFFFF">8%</text>
+<rect x="1472.95" y="836" width="84.52" height="44" fill="#9C8455"><title>Unaffiliated: 6.8%</title></rect>
+<text x="1515.3" y="863" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">7%</text>
+<rect x="1558.97" y="836" width="1.03" height="44" fill="#B8156F"><title>Hindu: 0.1%</title></rect>
+<text x="40" y="906" font-size="12" text-anchor="start" font-weight="700" fill="#15191E">Group</text>
+<text x="385" y="906" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Years in power</text>
+<text x="475" y="906" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Battle deaths</text>
+<text x="570" y="906" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Deliberate</text>
+<text x="672" y="906" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Famine, forced</text>
+<text x="800" y="906" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Deaths per year</text>
+<text x="975" y="906" font-size="12" text-anchor="end" font-weight="700" fill="#15191E">Per 100,000 people</text>
+<text x="1000" y="906" font-size="12" text-anchor="start" font-weight="700" fill="#15191E">What drives it</text>
+<text x="1360" y="906" font-size="12" text-anchor="start" font-weight="700" fill="#15191E">Largest famine or labor toll</text>
+<text x="570" y="921" font-size="11.5" text-anchor="end" fill="#5A636D">killing</text>
+<text x="672" y="921" font-size="11.5" text-anchor="end" fill="#5A636D">labor (disputed)</text>
+<text x="800" y="921" font-size="11.5" text-anchor="end" fill="#5A636D">in power</text>
+<text x="975" y="921" font-size="11.5" text-anchor="end" fill="#5A636D">governed, a year (low–high)</text>
+<line x1="40" y1="930" x2="1560" y2="930" stroke="#CBD3DA"/>
+<rect x="40.00" y="943" width="12.00" height="12" fill="#0B4FC4"><title></title></rect>
+<text x="59" y="954" font-size="13.5" font-weight="600" fill="#15191E">Christian</text>
+<text x="385" y="954" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="954" font-size="13" text-anchor="end" fill="#15191E">25.9M</text>
+<text x="570" y="954" font-size="13" text-anchor="end" fill="#15191E">16.5M</text>
+<text x="672" y="954" font-size="13" text-anchor="end" fill="#15191E">20.3M</text>
+<text x="800" y="954" font-size="13" text-anchor="end" fill="#15191E">336,000</text>
+<text x="975" y="954" font-size="13" text-anchor="end" fill="#15191E">26<tspan fill="#5A636D"> (22–38)</tspan></text>
+<text x="1000" y="954" font-size="12" fill="#15191E">Nazi Germany, WWI, Soviet Union to 1944, Rwanda</text>
+<text x="1360" y="954" font-size="12" fill="#5A636D">Soviet famines, British India</text>
+<line x1="40" y1="962" x2="1560" y2="962" stroke="#CBD3DA"/>
+<rect x="40.00" y="975" width="12.00" height="12" fill="#2BA5A0"><title></title></rect>
+<text x="59" y="986" font-size="13.5" font-weight="600" fill="#15191E">Folk and other religions</text>
+<text x="385" y="986" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="986" font-size="13" text-anchor="end" fill="#15191E">4.2M</text>
+<text x="570" y="986" font-size="13" text-anchor="end" fill="#15191E">16.9M</text>
+<text x="672" y="986" font-size="13" text-anchor="end" fill="#15191E">34.1M</text>
+<text x="800" y="986" font-size="13" text-anchor="end" fill="#15191E">168,000</text>
+<text x="975" y="986" font-size="13" text-anchor="end" fill="#15191E">22<tspan fill="#5A636D"> (13–45)</tspan></text>
+<text x="1000" y="986" font-size="12" fill="#15191E">China to 2009 (Mao 10.0M), Imperial Japan 6.0M</text>
+<text x="1360" y="986" font-size="12" fill="#5A636D">China 1959–61: 28.7M</text>
+<line x1="40" y1="994" x2="1560" y2="994" stroke="#CBD3DA"/>
+<rect x="40.00" y="1007" width="12.00" height="12" fill="#08702F"><title></title></rect>
+<text x="59" y="1018" font-size="13.5" font-weight="600" fill="#15191E">Muslim</text>
+<text x="385" y="1018" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="1018" font-size="13" text-anchor="end" fill="#15191E">2.6M</text>
+<text x="570" y="1018" font-size="13" text-anchor="end" fill="#15191E">3.4M</text>
+<text x="672" y="1018" font-size="13" text-anchor="end" fill="#15191E">2.4M</text>
+<text x="800" y="1018" font-size="13" text-anchor="end" fill="#15191E">48,000</text>
+<text x="975" y="1018" font-size="13" text-anchor="end" fill="#15191E">8.0<tspan fill="#5A636D"> (5.5–15)</tspan></text>
+<text x="1000" y="1018" font-size="12" fill="#15191E">Turkey 1915–23, Iran–Iraq war, Indonesia 1965–66</text>
+<text x="1360" y="1018" font-size="12" fill="#5A636D">Biafra, Sudan</text>
+<line x1="40" y1="1026" x2="1560" y2="1026" stroke="#CBD3DA"/>
+<rect x="40.00" y="1039" width="12.00" height="12" fill="#9C8455"><title></title></rect>
+<text x="59" y="1050" font-size="13.5" font-weight="600" fill="#15191E">Unaffiliated</text>
+<text x="385" y="1050" font-size="13" text-anchor="end" fill="#15191E">104</text>
+<text x="475" y="1050" font-size="13" text-anchor="end" fill="#15191E">2.1M</text>
+<text x="570" y="1050" font-size="13" text-anchor="end" fill="#15191E">1.1M</text>
+<text x="672" y="1050" font-size="13" text-anchor="end" fill="#15191E">3.0M</text>
+<text x="800" y="1050" font-size="13" text-anchor="end" fill="#15191E">30,000</text>
+<text x="975" y="1050" font-size="13" text-anchor="end" fill="#15191E">7.0<tspan fill="#5A636D"> (6.0–12)</tspan></text>
+<text x="1000" y="1050" font-size="12" fill="#15191E">Vietnam and Korean wars, Soviet Union from 1945</text>
+<text x="1360" y="1050" font-size="12" fill="#5A636D">North Korea, USSR 1946–47</text>
+<line x1="40" y1="1058" x2="1560" y2="1058" stroke="#CBD3DA"/>
+<rect x="40.00" y="1071" width="12.00" height="12" fill="#D95F00"><title></title></rect>
+<text x="59" y="1082" font-size="13.5" font-weight="600" fill="#15191E">Buddhist</text>
+<text x="385" y="1082" font-size="13" text-anchor="end" fill="#15191E">126</text>
+<text x="475" y="1082" font-size="13" text-anchor="end" fill="#15191E">0.19M</text>
+<text x="570" y="1082" font-size="13" text-anchor="end" fill="#15191E">1.6M</text>
+<text x="672" y="1082" font-size="13" text-anchor="end" fill="#15191E">0.50M</text>
+<text x="800" y="1082" font-size="13" text-anchor="end" fill="#15191E">14,000</text>
+<text x="975" y="1082" font-size="13" text-anchor="end" fill="#15191E">16<tspan fill="#5A636D"> (9.1–28)</tspan></text>
+<text x="1000" y="1082" font-size="12" fill="#15191E">Khmer Rouge 1.2M, Burma 0.3M</text>
+<text x="1360" y="1082" font-size="12" fill="#5A636D">Cambodia</text>
+<line x1="40" y1="1090" x2="1560" y2="1090" stroke="#CBD3DA"/>
+<rect x="40.00" y="1103" width="12.00" height="12" fill="#6A2BC0"><title></title></rect>
+<text x="59" y="1114" font-size="13.5" font-weight="600" fill="#15191E">Jewish</text>
+<text x="385" y="1114" font-size="13" text-anchor="end" fill="#15191E">78</text>
+<text x="475" y="1114" font-size="13" text-anchor="end" fill="#15191E">0.09M</text>
+<text x="570" y="1114" font-size="13" text-anchor="end" fill="#15191E">600</text>
+<text x="672" y="1114" font-size="13" text-anchor="end" fill="#15191E">0</text>
+<text x="800" y="1114" font-size="13" text-anchor="end" fill="#15191E">1,100</text>
+<text x="975" y="1114" font-size="13" text-anchor="end" fill="#15191E">24<tspan fill="#5A636D"> (23–24)</tspan></text>
+<text x="1000" y="1114" font-size="12" fill="#15191E">Israel only: wars with neighbors, Gaza</text>
+<text x="1360" y="1114" font-size="12" fill="#5A636D">none recorded</text>
+<line x1="40" y1="1122" x2="1560" y2="1122" stroke="#CBD3DA"/>
+<rect x="40.00" y="1135" width="12.00" height="12" fill="#B8156F"><title></title></rect>
+<text x="59" y="1146" font-size="13.5" font-weight="600" fill="#15191E">Hindu</text>
+<text x="385" y="1146" font-size="13" text-anchor="end" fill="#15191E">106</text>
+<text x="475" y="1146" font-size="13" text-anchor="end" fill="#15191E">0.05M</text>
+<text x="570" y="1146" font-size="13" text-anchor="end" fill="#15191E">1,500</text>
+<text x="672" y="1146" font-size="13" text-anchor="end" fill="#15191E">0</text>
+<text x="800" y="1146" font-size="13" text-anchor="end" fill="#15191E">500</text>
+<text x="975" y="1146" font-size="13" text-anchor="end" fill="#15191E">0.1<tspan fill="#5A636D"></tspan></text>
+<text x="1000" y="1146" font-size="12" fill="#15191E">India (Kashmir, Punjab) and Nepal</text>
+<text x="1360" y="1146" font-size="12" fill="#5A636D">none recorded</text>
+<line x1="40" y1="1154" x2="1560" y2="1154" stroke="#CBD3DA"/>
+<text x="40" y="1186" font-size="11.5" fill="#5A636D">How to read it: the two panels sort the same deaths in two ways, so never add them together. “Years in power” counts years when at least one such government existed. Fascist rule leads because it lasted 24 years and includes most of World War II in</text>
+<text x="40" y="1201.5" font-size="11.5" fill="#5A636D">Europe. Its per-person figure is overstated, since occupied countries are not in its population.</text>
+<text x="40" y="1220" font-size="11.5" fill="#5A636D">Why 1900: records of who killed civilians, government by government, start there. Earlier centuries have wars listed from 1816 but no comparable record of civilian killings, so including them would favor older rulers. These are best scholarly</text>
+<text x="40" y="1235.5" font-size="11.5" fill="#5A636D">estimates, a looser rule than the independent-source test in the 1989–2025 chart.</text>
+<text x="40" y="1254" font-size="11.5" fill="#5A636D">Battle deaths: each side’s losses are assigned to the governments they were fighting. The two world wars are split by front, which is an approximation. From 1989 they include civilians caught in the fighting, split evenly between the two sides</text>
+<text x="40" y="1269.5" font-size="11.5" fill="#5A636D">because UCDP does not say who killed them, so Israel’s toll in Gaza is probably too low; before 1989 most are missing. Deaths caused by rebels and militias, about 5 million, are left out.</text>
+<text x="40" y="1288" font-size="11.5" fill="#5A636D">Weakest parts: China under Mao, Imperial Japan and the famines, where estimates differ by two to four times. Famine and forced labor are shown apart because historians disagree on intent, for communist and colonial rule alike. Starvation of Soviet</text>
+<text x="40" y="1303.5" font-size="11.5" fill="#5A636D">prisoners and Leningrad is counted as Nazi killing. The low and high ranges cover civilian tolls more than battle deaths.</text>
+<text x="40" y="1322" font-size="11.5" fill="#5A636D">Tests on ideology: fascist rule stays first per year at low, best and high figures. Communist rule is second at every estimate, by a wide margin once famine is added. Imperial Japan is not counted as fascist here; counting it would raise fascist</text>
+<text x="40" y="1337.5" font-size="11.5" fill="#5A636D">rule from 65% to about 75%. Governments run by Islamic religious authority, such as Iran since 1979, caused about 0.6M of the Muslim-majority group’s 6.0M deaths, or 11 per 100,000 people a year.</text>
+<text x="40" y="1356" font-size="11.5" fill="#5A636D">Tests on religion: the Soviet Union counts as Christian-majority to 1944 and unaffiliated after. Counting it as unaffiliated from 1918 lowers Christian from 56% to 50%, and with famine added puts folk and other religions first. The per-person order</text>
+<text x="40" y="1371.5" font-size="11.5" fill="#5A636D">changes between low and high estimates. The Jewish group is one small country, and would rank first per person if all civilians in its wars since 1989 were assigned to Israel.</text>
+<text x="40" y="1390" font-size="11.5" fill="#5A636D">Records: Correlates of War (wars to 1988, population, religion to 2009); UCDP (1989–2025); Targeted Mass Killing (1946–88); V-Dem; Pew (religion from 2010). Before 1946 and for famines: Snyder, Rummel, Wheatcroft, Ellman and others, several taken</text>
+<text x="40" y="1405.5" font-size="11.5" fill="#5A636D">from Wikipedia summaries. Communist, fascist and monarchy lists were coded by hand; see the data files.</text>
+<text x="1560" y="1430" font-size="13" text-anchor="end" font-weight="600" fill="#15191E">Sources: Correlates of War, UCDP, Targeted Mass Killing, V-Dem &amp; Pew Research Center</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplYzVlMjNmZC0yYWQ4LTQxZTQtYWFhZS02ZmQ4MDRhYWE5NmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaO9d8ZrbPees6U5mXiIR56wAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplN2E5MTFlNC1jYjI2LTQ5ZTctOTdjYy1iNjIwNTU3ZWZjOGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNogYcASzQMjfvg3CkRXHSjAgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggu3FnAf03X0uJ0DTsoEwSvl1PIAvts2ekwMjV4Z4zhtWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLaofgiDENxjWYAgK/GsbXoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIIBwRCDRy73kmxjzEKKSW0/T3yiGwhNtG2f5zFrY/RsfZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GYDQZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmVjNWUyM2ZkLTJhZDgtNDFlNC1hYWFlLTZmZDgwNGFhYTk2YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNlMDc1ZmQ1LWI4YjMtNGMyZS1iYjc0LTFiNWQ3Y2VlNTVlOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC7cWcB/TdfS4nQNOygTBK+XU8gC+2zZ6TAyNXhnjOG1aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggVJBhuZvdAuwSlbsGXYlC6H6wSoeoxR0nuMtmUI26dkiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghSI84t5kr+JnEIzRGOHbykUk22W1m/4ybGoERS6L33F0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQL3KpHsTG+qmzYhY2r3UdTIx4nWGF2KlmQAoi8rbmbnDgEp+PCsYGtK/d2AxsyPjiavAc37FiyvmOTHv6jymfQk=</c2pa:manifest></metadata></svg>

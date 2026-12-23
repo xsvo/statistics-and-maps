@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2335" viewBox="0 0 1600 2335" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><title>Nobel Prizes and useful science by political system and religion</title><rect width="1600" height="2335" fill="#F7F9FA"/><defs><pattern id="hec4647" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ec4647"/><rect width="2" height="7" fill="#FFFFFF"/></pattern><pattern id="hf2a600" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#f2a600"/><rect width="2" height="7" fill="#FFFFFF"/></pattern><pattern id="h00b894" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#00b894"/><rect width="2" height="7" fill="#FFFFFF"/></pattern><pattern id="h6a4ce2" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#6a4ce2"/><rect width="2" height="7" fill="#FFFFFF"/></pattern><pattern id="h5F6B7A" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#5F6B7A"/><rect width="2" height="7" fill="#FFFFFF"/></pattern><pattern id="h257de0" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#257de0"/><rect width="2" height="7" fill="#FFFFFF"/></pattern><pattern id="h008a17" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#008a17"/><rect width="2" height="7" fill="#FFFFFF"/></pattern><pattern id="hee7fac" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ee7fac"/><rect width="2" height="7" fill="#FFFFFF"/></pattern></defs>
+<rect x="40.00" y="0" width="56.00" height="7" fill="#E0000C"></rect>
+<text x="40" y="52" font-size="32" font-weight="700" fill="#15191E" letter-spacing="-0.5">Nobel Prizes and Useful Science, by Political System and Religion</text>
+<text x="40" y="82" font-size="18" fill="#5A636D">Bars add up to 100% and are worked out per person, as if every group had the same number of people. 2016–2025 unless marked.</text>
+<text x="40" y="108" font-size="14" fill="#15191E">How to read it: 80% means that if all the groups were the same size, that group would produce 80 of every 100 prizes, top studies or dollars earned.</text>
+<rect x="40.00" y="121" width="30.00" height="13" fill="url(#h257de0)"></rect>
+<text x="78" y="132" font-size="13" fill="#15191E">Diagonal lines: weaker measure, or too few winners to trust</text>
+<line x1="40" y1="150" x2="1560" y2="150" stroke="#CBD3DA"/>
+<rect x="40.00" y="151" width="1520.00" height="36" fill="#E9EEF2"></rect>
+<text x="52" y="175" font-size="18" font-weight="700" fill="#15191E">By political system</text>
+<text x="254.2" y="175" font-size="13.5" fill="#5A636D">Muslim-majority countries are their own group and are taken out of the others.</text>
+<rect x="430.00" y="196" width="13.00" height="13" fill="#257de0"></rect>
+<text x="448" y="207.5" font-size="13" fill="#15191E" font-weight="600">Democracy</text>
+<rect x="538.60" y="196" width="13.00" height="13" fill="#ec4647"></rect>
+<text x="556.6" y="207.5" font-size="13" fill="#15191E" font-weight="600">Communist</text>
+<rect x="647.20" y="196" width="13.00" height="13" fill="#f2a600"></rect>
+<text x="665.2" y="207.5" font-size="13" fill="#15191E" font-weight="600">Ruling monarchy (Eswatini)</text>
+<rect x="881.60" y="196" width="13.00" height="13" fill="#008a17"></rect>
+<text x="899.6" y="207.5" font-size="13" fill="#15191E" font-weight="600">Muslim-majority</text>
+<rect x="1034.60" y="196" width="13.00" height="13" fill="#ee7fac"></rect>
+<text x="1052.6" y="207.5" font-size="13" fill="#15191E" font-weight="600">Other authoritarian</text>
+<rect x="1217.20" y="196" width="13.00" height="13" fill="#6a4ce2"></rect>
+<text x="1235.2" y="207.5" font-size="13" fill="#15191E" font-weight="600">Fascist (1901–1945 only)</text>
+<line x1="40" y1="220" x2="1560" y2="220" stroke="#CBD3DA"/>
+<text x="40" y="249" font-size="16" font-weight="700" fill="#15191E">For comparison: population</text>
+<text x="40" y="268" font-size="12.5" fill="#5A636D">Actual share of the world’s people, 2020</text>
+<rect x="430.00" y="234" width="279.24" height="36" fill="#257de0"><title>Democracy: 24.9%</title></rect>
+<text x="569.6" y="257" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">25%</text>
+<rect x="711.24" y="234" width="224.01" height="36" fill="#ec4647"><title>Communist: 20.0%</title></rect>
+<text x="823.2" y="257" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">20%</text>
+<rect x="937.25" y="234" width="0.60" height="36" fill="#f2a600"><title>Ruling monarchy: 0.0%</title></rect>
+<rect x="937.42" y="234" width="262.51" height="36" fill="#008a17"><title>Muslim-majority: 23.4%</title></rect>
+<text x="1068.7" y="257" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">23%</text>
+<rect x="1201.93" y="234" width="356.07" height="36" fill="#ee7fac"><title>Other authoritarian: 31.7%</title></rect>
+<text x="1380" y="257" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">32%</text>
+<text x="430" y="288" font-size="12.5" fill="#5A636D">Democracy 1,962 million · Communist 1,577 million · Ruling monarchy 1.2 million · Muslim-majority 1,846 million · Other authoritarian 2,498 million</text>
+<line x1="40" y1="306" x2="1560" y2="306" stroke="#CBD3DA"/>
+<text x="40" y="335" font-size="16" font-weight="700" fill="#15191E">Nobel Prizes, all six</text>
+<text x="40" y="354" font-size="12.5" fill="#5A636D">By country of birth</text>
+<rect x="430.00" y="320" width="977.67" height="36" fill="#257de0"><title>Democracy: 86.7%</title></rect>
+<text x="918.8" y="343" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">87%</text>
+<rect x="1409.67" y="320" width="58.68" height="36" fill="#008a17"><title>Muslim-majority: 5.4%</title></rect>
+<text x="1439" y="343" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">5%</text>
+<rect x="1470.35" y="320" width="87.65" height="36" fill="#ee7fac"><title>Other authoritarian: 7.9%</title></rect>
+<text x="1514.2" y="343" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">8%</text>
+<text x="430" y="374" font-size="12.5" fill="#5A636D">Winners: Democracy 103 · Communist 0 · Ruling monarchy 0 · Muslim-majority 6 · Other authoritarian 12</text>
+<line x1="40" y1="392" x2="1560" y2="392" stroke="#CBD3DA"/>
+<text x="40" y="421" font-size="16" font-weight="700" fill="#15191E">Nobel science prizes</text>
+<text x="40" y="440" font-size="12.5" fill="#5A636D">By country where the winner worked</text>
+<rect x="430.00" y="406" width="1122.37" height="36" fill="#257de0"><title>Democracy: 99.5%</title></rect>
+<text x="991.2" y="429" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">99.5%</text>
+<rect x="1554.37" y="406" width="3.63" height="36" fill="#ee7fac"><title>Other authoritarian: 0.5%</title></rect>
+<text x="430" y="460" font-size="12.5" fill="#5A636D">Winners: Democracy 78.5 · Communist 0 · Ruling monarchy 0 · Muslim-majority 0 · Other authoritarian 0.5</text>
+<line x1="40" y1="478" x2="1560" y2="478" stroke="#CBD3DA"/>
+<text x="40" y="507" font-size="16" font-weight="700" fill="#15191E">Nobel science prizes, 1901–2025</text>
+<text x="40" y="526" font-size="12.5" fill="#5A636D">By government in charge that year</text>
+<rect x="430.00" y="492" width="486.71" height="36" fill="#257de0"><title>Democracy: 43.2%</title></rect>
+<text x="673.4" y="515" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">43%</text>
+<rect x="918.71" y="492" width="9.76" height="36" fill="#ec4647"><title>Communist: 1.0%</title></rect>
+<rect x="930.46" y="492" width="119.53" height="36" fill="url(#hf2a600)"><title>Ruling monarchy: 10.8%</title></rect>
+<rect x="971.23" y="500" width="38.00" height="20" fill="#f2a600"></rect>
+<text x="990.2" y="515" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">11%</text>
+<rect x="1052.00" y="492" width="9.18" height="36" fill="#ee7fac"><title>Other authoritarian: 1.0%</title></rect>
+<rect x="1063.17" y="492" width="494.83" height="36" fill="url(#h6a4ce2)"><title>Fascist: 44.0%</title></rect>
+<rect x="1291.59" y="500" width="38.00" height="20" fill="#6a4ce2"></rect>
+<text x="1310.6" y="515" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">44%</text>
+<text x="430" y="546" font-size="12.5" fill="#5A636D">Winners: Democracy 607.5 · Communist 10.5 · Ruling monarchy 20 · Muslim-majority 0 · Other authoritarian 8.5 · Fascist 8</text>
+<text x="430" y="562" font-size="12.5" fill="#5A636D">Fascist is only 8 winners, in Germany and Italy. Germany already had 31 before the Nazis took power, so this doesn’t show that fascism helped science.</text>
+<text x="430" y="578" font-size="12.5" fill="#5A636D">Ruling monarchy in this row is mostly Germany before 1919, not Eswatini.</text>
+<line x1="40" y1="596" x2="1560" y2="596" stroke="#CBD3DA"/>
+<text x="40" y="625" font-size="16" font-weight="700" fill="#15191E">Research others build on most</text>
+<text x="40" y="644" font-size="12.5" fill="#5A636D">STEM and medical studies in the top 1% for citations</text>
+<rect x="430.00" y="610" width="746.98" height="36" fill="#257de0"><title>Democracy: 66.3%</title></rect>
+<text x="803.5" y="633" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">66%</text>
+<rect x="1178.98" y="610" width="211.15" height="36" fill="#ec4647"><title>Communist: 18.9%</title></rect>
+<text x="1284.6" y="633" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">19%</text>
+<rect x="1392.14" y="610" width="33.19" height="36" fill="#f2a600"><title>Ruling monarchy: 3.1%</title></rect>
+<text x="1408.7" y="633" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">3%</text>
+<rect x="1427.33" y="610" width="83.89" height="36" fill="#008a17"><title>Muslim-majority: 7.6%</title></rect>
+<text x="1469.3" y="633" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">8%</text>
+<rect x="1513.22" y="610" width="44.78" height="36" fill="#ee7fac"><title>Other authoritarian: 4.1%</title></rect>
+<text x="1535.6" y="633" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">4%</text>
+<text x="430" y="664" font-size="12.5" fill="#5A636D">Studies a year per million people: Democracy 29 · Communist 8.1 · Ruling monarchy 1.3 · Muslim-majority 3.3 · Other authoritarian 1.8</text>
+<line x1="40" y1="682" x2="1560" y2="682" stroke="#CBD3DA"/>
+<text x="40" y="711" font-size="16" font-weight="700" fill="#15191E">Money earned from inventions</text>
+<text x="40" y="730" font-size="12.5" fill="#5A636D">Fees other countries pay to use patents,</text>
+<text x="40" y="746" font-size="12.5" fill="#5A636D">designs and brands</text>
+<rect x="430.00" y="696" width="1051.96" height="36" fill="#257de0"><title>Democracy: 93.3%</title></rect>
+<text x="956" y="719" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">93%</text>
+<rect x="1483.96" y="696" width="26.98" height="36" fill="#ec4647"><title>Communist: 2.6%</title></rect>
+<rect x="1512.95" y="696" width="0.96" height="36" fill="#f2a600"><title>Ruling monarchy: 0.1%</title></rect>
+<rect x="1513.91" y="696" width="12.86" height="36" fill="#008a17"><title>Muslim-majority: 1.3%</title></rect>
+<rect x="1528.76" y="696" width="29.24" height="36" fill="#ee7fac"><title>Other authoritarian: 2.8%</title></rect>
+<text x="430" y="750" font-size="12.5" fill="#5A636D">US dollars a year per person: Democracy 228 · Communist 6.3 · Ruling monarchy 0.21 · Muslim-majority 3.2 · Other authoritarian 6.8</text>
+<line x1="40" y1="768" x2="1560" y2="768" stroke="#CBD3DA"/>
+<text x="40" y="797" font-size="16" font-weight="700" fill="#15191E">Patents applied for at home</text>
+<text x="40" y="816" font-size="12.5" fill="#5A636D">Weaker: counts applications, not whether</text>
+<text x="40" y="832" font-size="12.5" fill="#5A636D">they were granted or used</text>
+<rect x="430.00" y="782" width="352.98" height="36" fill="url(#h257de0)"><title>Democracy: 31.4%</title></rect>
+<rect x="587.49" y="790" width="38.00" height="20" fill="#257de0"></rect>
+<text x="606.5" y="805" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">31%</text>
+<rect x="784.98" y="782" width="736.91" height="36" fill="url(#hec4647)"><title>Communist: 65.4%</title></rect>
+<rect x="1134.44" y="790" width="38.00" height="20" fill="#ec4647"></rect>
+<text x="1153.4" y="805" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">65%</text>
+<rect x="1523.90" y="782" width="13.11" height="36" fill="url(#h008a17)"><title>Muslim-majority: 1.3%</title></rect>
+<rect x="1539.01" y="782" width="18.99" height="36" fill="url(#hee7fac)"><title>Other authoritarian: 1.9%</title></rect>
+<text x="430" y="836" font-size="12.5" fill="#5A636D">Applications a year per million people: Democracy 426 · Communist 888 · Ruling monarchy no data · Muslim-majority 18 · Other authoritarian 25</text>
+<line x1="40" y1="872" x2="1560" y2="872" stroke="#CBD3DA"/>
+<rect x="40.00" y="873" width="1520.00" height="36" fill="#E9EEF2"></rect>
+<text x="52" y="897" font-size="18" font-weight="700" fill="#15191E">By largest religion of the country</text>
+<text x="401.2" y="897" font-size="13.5" fill="#5A636D">The same countries sorted again. This is the country’s religion, not the winner’s own.</text>
+<rect x="430.00" y="918" width="13.00" height="13" fill="#257de0"></rect>
+<text x="448" y="929.5" font-size="13" fill="#15191E" font-weight="600">Christian</text>
+<rect x="538.60" y="918" width="13.00" height="13" fill="#00b894"></rect>
+<text x="556.6" y="929.5" font-size="13" fill="#15191E" font-weight="600">Jewish (Israel only)</text>
+<rect x="728.60" y="918" width="13.00" height="13" fill="#f2a600"></rect>
+<text x="746.6" y="929.5" font-size="13" fill="#15191E" font-weight="600">No religion</text>
+<rect x="852.00" y="918" width="13.00" height="13" fill="#6a4ce2"></rect>
+<text x="870" y="929.5" font-size="13" fill="#15191E" font-weight="600">Buddhist</text>
+<rect x="953.20" y="918" width="13.00" height="13" fill="#008a17"></rect>
+<text x="971.2" y="929.5" font-size="13" fill="#15191E" font-weight="600">Muslim</text>
+<rect x="1039.60" y="918" width="13.00" height="13" fill="#ee7fac"></rect>
+<text x="1057.6" y="929.5" font-size="13" fill="#15191E" font-weight="600">Hindu</text>
+<rect x="1118.60" y="918" width="13.00" height="13" fill="#5F6B7A"></rect>
+<text x="1136.6" y="929.5" font-size="13" fill="#15191E" font-weight="600">Folk religions (Taiwan only)</text>
+<line x1="40" y1="942" x2="1560" y2="942" stroke="#CBD3DA"/>
+<text x="40" y="971" font-size="16" font-weight="700" fill="#15191E">For comparison: population</text>
+<text x="40" y="990" font-size="12.5" fill="#5A636D">Actual share of the world’s people, 2020</text>
+<rect x="430.00" y="956" width="373.41" height="36" fill="#257de0"><title>Christian: 33.2%</title></rect>
+<text x="616.7" y="979" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">33%</text>
+<rect x="805.41" y="956" width="1.26" height="36" fill="#00b894"><title>Jewish: 0.1%</title></rect>
+<rect x="806.67" y="956" width="252.14" height="36" fill="#f2a600"><title>No religion: 22.5%</title></rect>
+<text x="932.7" y="979" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">22%</text>
+<rect x="1060.81" y="956" width="23.94" height="36" fill="#6a4ce2"><title>Buddhist: 2.3%</title></rect>
+<rect x="1086.75" y="956" width="262.51" height="36" fill="#008a17"><title>Muslim: 23.4%</title></rect>
+<text x="1218" y="979" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">23%</text>
+<rect x="1351.26" y="956" width="203.35" height="36" fill="#ee7fac"><title>Hindu: 18.2%</title></rect>
+<text x="1452.9" y="979" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">18%</text>
+<rect x="1556.61" y="956" width="3.39" height="36" fill="#5F6B7A"><title>Folk religions: 0.3%</title></rect>
+<text x="430" y="1010" font-size="12.5" fill="#5A636D">Christian 2,619 million · Jewish 8.8 million · No religion 1,773 million · Buddhist 181 million · Muslim 1,846 million · Hindu 1,433 million · Folk religions 24 million</text>
+<line x1="40" y1="1028" x2="1560" y2="1028" stroke="#CBD3DA"/>
+<text x="40" y="1057" font-size="16" font-weight="700" fill="#15191E">Nobel Prizes, all six</text>
+<text x="40" y="1076" font-size="12.5" fill="#5A636D">By country of birth</text>
+<rect x="430.00" y="1042" width="896.12" height="36" fill="#257de0"><title>Christian: 79.5%</title></rect>
+<text x="878.1" y="1065" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">79%</text>
+<rect x="1328.12" y="1042" width="139.68" height="36" fill="#f2a600"><title>No religion: 12.5%</title></rect>
+<text x="1398" y="1065" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">13%</text>
+<rect x="1469.81" y="1042" width="72.25" height="36" fill="#008a17"><title>Muslim: 6.6%</title></rect>
+<text x="1505.9" y="1065" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">7%</text>
+<rect x="1544.06" y="1042" width="13.94" height="36" fill="#ee7fac"><title>Hindu: 1.4%</title></rect>
+<text x="430" y="1096" font-size="12.5" fill="#5A636D">Winners: Christian 103 · Jewish 0 · No religion 11 · Buddhist 0 · Muslim 6 · Hindu 1 · Folk religions 0</text>
+<line x1="40" y1="1114" x2="1560" y2="1114" stroke="#CBD3DA"/>
+<text x="40" y="1143" font-size="16" font-weight="700" fill="#15191E">Nobel science prizes</text>
+<text x="40" y="1162" font-size="12.5" fill="#5A636D">By country where the winner worked</text>
+<rect x="430.00" y="1128" width="995.85" height="36" fill="#257de0"><title>Christian: 88.3%</title></rect>
+<text x="927.9" y="1151" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">88%</text>
+<rect x="1427.85" y="1128" width="130.15" height="36" fill="#f2a600"><title>No religion: 11.7%</title></rect>
+<text x="1492.9" y="1151" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">12%</text>
+<text x="430" y="1182" font-size="12.5" fill="#5A636D">Winners: Christian 72.5 · Jewish 0 · No religion 6.5 · Buddhist 0 · Muslim 0 · Hindu 0 · Folk religions 0</text>
+<line x1="40" y1="1200" x2="1560" y2="1200" stroke="#CBD3DA"/>
+<text x="40" y="1229" font-size="16" font-weight="700" fill="#15191E">Nobel science prizes, 1901–2025</text>
+<text x="40" y="1248" font-size="12.5" fill="#5A636D">By country’s largest religion today</text>
+<rect x="430.00" y="1214" width="269.63" height="36" fill="#257de0"><title>Christian: 24.0%</title></rect>
+<text x="564.8" y="1237" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">24%</text>
+<rect x="701.63" y="1214" width="835.80" height="36" fill="url(#h00b894)"><title>Jewish: 74.1%</title></rect>
+<rect x="1100.53" y="1222" width="38.00" height="20" fill="#00b894"></rect>
+<text x="1119.5" y="1237" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">74%</text>
+<rect x="1539.43" y="1214" width="16.73" height="36" fill="#f2a600"><title>No religion: 1.7%</title></rect>
+<rect x="1558.16" y="1214" width="0.89" height="36" fill="#008a17"><title>Muslim: 0.1%</title></rect>
+<rect x="1559.05" y="1214" width="0.95" height="36" fill="#ee7fac"><title>Hindu: 0.1%</title></rect>
+<text x="430" y="1268" font-size="12.5" fill="#5A636D">Winners: Christian 624 · Jewish 4 · No religion 32 · Buddhist 0 · Muslim 1 · Hindu 1 · Folk religions 0</text>
+<text x="430" y="1284" font-size="12.5" fill="#5A636D">Israel’s share comes from 4 winners in a country of about 9 million people, so it is less certain than Christian countries’ 624.</text>
+<line x1="40" y1="1302" x2="1560" y2="1302" stroke="#CBD3DA"/>
+<text x="40" y="1331" font-size="16" font-weight="700" fill="#15191E">Research others build on most</text>
+<text x="40" y="1350" font-size="12.5" fill="#5A636D">STEM and medical studies in the top 1% for citations</text>
+<rect x="430.00" y="1316" width="174.04" height="36" fill="#257de0"><title>Christian: 15.6%</title></rect>
+<text x="517" y="1339" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">16%</text>
+<rect x="606.04" y="1316" width="551.16" height="36" fill="#00b894"><title>Jewish: 49.0%</title></rect>
+<text x="881.6" y="1339" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">49%</text>
+<rect x="1159.20" y="1316" width="92.40" height="36" fill="#f2a600"><title>No religion: 8.4%</title></rect>
+<text x="1205.4" y="1339" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">8%</text>
+<rect x="1253.59" y="1316" width="57.94" height="36" fill="#6a4ce2"><title>Buddhist: 5.3%</title></rect>
+<text x="1282.6" y="1339" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">5%</text>
+<rect x="1313.53" y="1316" width="27.70" height="36" fill="#008a17"><title>Muslim: 2.6%</title></rect>
+<rect x="1343.23" y="1316" width="8.94" height="36" fill="#ee7fac"><title>Hindu: 1.0%</title></rect>
+<rect x="1354.17" y="1316" width="203.83" height="36" fill="#5F6B7A"><title>Folk religions: 18.2%</title></rect>
+<text x="1456.1" y="1339" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">18%</text>
+<text x="430" y="1370" font-size="12.5" fill="#5A636D">Studies a year per million people: Christian 19 · Jewish 61 · No religion 10 · Buddhist 6.6 · Muslim 3.3 · Hindu 1.2 · Folk religions 23</text>
+<line x1="40" y1="1388" x2="1560" y2="1388" stroke="#CBD3DA"/>
+<text x="40" y="1417" font-size="16" font-weight="700" fill="#15191E">Money earned from inventions</text>
+<text x="40" y="1436" font-size="12.5" fill="#5A636D">Fees other countries pay to use patents,</text>
+<text x="40" y="1452" font-size="12.5" fill="#5A636D">designs and brands</text>
+<rect x="430.00" y="1402" width="280.26" height="36" fill="#257de0"><title>Christian: 25.0%</title></rect>
+<text x="570.1" y="1425" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">25%</text>
+<rect x="712.26" y="1402" width="552.71" height="36" fill="#00b894"><title>Jewish: 49.1%</title></rect>
+<text x="988.6" y="1425" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">49%</text>
+<rect x="1266.97" y="1402" width="144.30" height="36" fill="#f2a600"><title>No religion: 12.9%</title></rect>
+<text x="1339.1" y="1425" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">13%</text>
+<rect x="1413.28" y="1402" width="136.53" height="36" fill="#6a4ce2"><title>Buddhist: 12.3%</title></rect>
+<text x="1481.5" y="1425" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">12%</text>
+<rect x="1551.81" y="1402" width="4.59" height="36" fill="#008a17"><title>Muslim: 0.6%</title></rect>
+<rect x="1558.40" y="1402" width="1.60" height="36" fill="#ee7fac"><title>Hindu: 0.1%</title></rect>
+<text x="430" y="1456" font-size="12.5" fill="#5A636D">US dollars a year per person: Christian 138 · Jewish 271 · No religion 71 · Buddhist 68 · Muslim 3.2 · Hindu 0.78 · Folk religions no data</text>
+<line x1="40" y1="1474" x2="1560" y2="1474" stroke="#CBD3DA"/>
+<text x="40" y="1503" font-size="16" font-weight="700" fill="#15191E">Patents applied for at home</text>
+<text x="40" y="1522" font-size="12.5" fill="#5A636D">Weaker: counts applications, not whether</text>
+<text x="40" y="1538" font-size="12.5" fill="#5A636D">they were granted or used</text>
+<rect x="430.00" y="1488" width="135.32" height="36" fill="url(#h257de0)"><title>Christian: 12.2%</title></rect>
+<rect x="478.66" y="1496" width="38.00" height="20" fill="#257de0"></rect>
+<text x="497.7" y="1511" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">12%</text>
+<rect x="567.32" y="1488" width="130.32" height="36" fill="url(#h00b894)"><title>Jewish: 11.7%</title></rect>
+<rect x="613.48" y="1496" width="38.00" height="20" fill="#00b894"></rect>
+<text x="632.5" y="1511" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">12%</text>
+<rect x="699.64" y="1488" width="809.24" height="36" fill="url(#hf2a600)"><title>No religion: 71.8%</title></rect>
+<rect x="1085.26" y="1496" width="38.00" height="20" fill="#f2a600"></rect>
+<text x="1104.3" y="1511" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">72%</text>
+<rect x="1510.88" y="1488" width="16.51" height="36" fill="url(#h6a4ce2)"><title>Buddhist: 1.6%</title></rect>
+<rect x="1529.39" y="1488" width="12.35" height="36" fill="url(#h008a17)"><title>Muslim: 1.3%</title></rect>
+<rect x="1543.74" y="1488" width="14.26" height="36" fill="url(#hee7fac)"><title>Hindu: 1.4%</title></rect>
+<text x="430" y="1542" font-size="12.5" fill="#5A636D">Applications a year per million people: Christian 174 · Jewish 167 · No religion 1,026 · Buddhist 23 · Muslim 18 · Hindu 21 · Folk religions no data</text>
+<line x1="40" y1="1578" x2="1560" y2="1578" stroke="#CBD3DA"/>
+<rect x="40.00" y="1579" width="1520.00" height="36" fill="#E9EEF2"></rect>
+<text x="52" y="1603" font-size="18" font-weight="700" fill="#15191E">By the winner’s own religion or family background</text>
+<text x="548.2" y="1603" font-size="13.5" fill="#5A636D">All Nobel Prizes, 1901–2000. Counts people, not countries.</text>
+<rect x="430.00" y="1624" width="13.00" height="13" fill="#257de0"></rect>
+<text x="448" y="1635.5" font-size="13" fill="#15191E" font-weight="600">Christian</text>
+<rect x="538.60" y="1624" width="13.00" height="13" fill="#00b894"></rect>
+<text x="556.6" y="1635.5" font-size="13" fill="#15191E" font-weight="600">Jewish</text>
+<rect x="625.00" y="1624" width="13.00" height="13" fill="#f2a600"></rect>
+<text x="643" y="1635.5" font-size="13" fill="#15191E" font-weight="600">No religion</text>
+<rect x="748.40" y="1624" width="13.00" height="13" fill="#6a4ce2"></rect>
+<text x="766.4" y="1635.5" font-size="13" fill="#15191E" font-weight="600">Buddhist</text>
+<rect x="849.60" y="1624" width="13.00" height="13" fill="#008a17"></rect>
+<text x="867.6" y="1635.5" font-size="13" fill="#15191E" font-weight="600">Muslim</text>
+<rect x="936.00" y="1624" width="13.00" height="13" fill="#ee7fac"></rect>
+<text x="954" y="1635.5" font-size="13" fill="#15191E" font-weight="600">Hindu</text>
+<rect x="1015.00" y="1624" width="13.00" height="13" fill="#5F6B7A"></rect>
+<text x="1033" y="1635.5" font-size="13" fill="#15191E" font-weight="600">Other religions</text>
+<line x1="40" y1="1648" x2="1560" y2="1648" stroke="#CBD3DA"/>
+<text x="40" y="1677" font-size="16" font-weight="700" fill="#15191E">World population</text>
+<text x="40" y="1696" font-size="12.5" fill="#5A636D">Actual share, 2020</text>
+<rect x="430.00" y="1662" width="323.44" height="36" fill="#257de0"><title>Christian: 28.8%</title></rect>
+<text x="591.7" y="1685" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">29%</text>
+<rect x="755.44" y="1662" width="2.26" height="36" fill="#00b894"><title>Jewish: 0.2%</title></rect>
+<rect x="757.70" y="1662" width="271.46" height="36" fill="#f2a600"><title>No religion: 24.2%</title></rect>
+<text x="893.4" y="1685" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">24%</text>
+<rect x="1031.16" y="1662" width="44.33" height="36" fill="#6a4ce2"><title>Buddhist: 4.1%</title></rect>
+<text x="1053.3" y="1685" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">4%</text>
+<rect x="1077.49" y="1662" width="287.28" height="36" fill="#008a17"><title>Muslim: 25.6%</title></rect>
+<text x="1221.1" y="1685" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">26%</text>
+<rect x="1366.77" y="1662" width="166.37" height="36" fill="#ee7fac"><title>Hindu: 14.9%</title></rect>
+<text x="1450" y="1685" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">15%</text>
+<rect x="1535.14" y="1662" width="22.86" height="36" fill="#5F6B7A"><title>Other religions: 2.2%</title></rect>
+<text x="430" y="1716" font-size="12.5" fill="#5A636D">Christian 28.8% · Jewish 0.2% · No religion 24.2% · Buddhist 4.1% · Muslim 25.6% · Hindu 14.9% · Other religions 2.2%</text>
+<line x1="40" y1="1734" x2="1560" y2="1734" stroke="#CBD3DA"/>
+<text x="40" y="1763" font-size="16" font-weight="700" fill="#15191E">Nobel winners</text>
+<text x="40" y="1782" font-size="12.5" fill="#5A636D">Actual share of the 654 winners</text>
+<rect x="430.00" y="1748" width="737.02" height="36" fill="#257de0"><title>Christian: 65.4%</title></rect>
+<text x="798.5" y="1771" font-size="14" text-anchor="middle" font-weight="700" fill="#FFFFFF">65%</text>
+<rect x="1169.02" y="1748" width="236.44" height="36" fill="#00b894"><title>Jewish: 21.1%</title></rect>
+<text x="1287.2" y="1771" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">21%</text>
+<rect x="1407.46" y="1748" width="116.65" height="36" fill="#f2a600"><title>No religion: 10.5%</title></rect>
+<text x="1465.8" y="1771" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">10%</text>
+<rect x="1526.11" y="1748" width="10.09" height="36" fill="#6a4ce2"><title>Buddhist: 1.1%</title></rect>
+<rect x="1538.21" y="1748" width="6.64" height="36" fill="#008a17"><title>Muslim: 0.8%</title></rect>
+<rect x="1546.84" y="1748" width="3.18" height="36" fill="#ee7fac"><title>Hindu: 0.5%</title></rect>
+<rect x="1552.03" y="1748" width="5.97" height="36" fill="#5F6B7A"><title>Other religions: 0.7%</title></rect>
+<text x="430" y="1802" font-size="12.5" fill="#5A636D">Christian 65.4% · Jewish 21.1% · No religion 10.5% · Buddhist 1.1% · Muslim 0.8% · Hindu 0.5% · Other religions 0.7%</text>
+<line x1="40" y1="1820" x2="1560" y2="1820" stroke="#CBD3DA"/>
+<text x="40" y="1849" font-size="16" font-weight="700" fill="#15191E">Nobel winners per person</text>
+<text x="40" y="1868" font-size="12.5" fill="#5A636D">Same scale as the bars above</text>
+<rect x="430.00" y="1834" width="21.57" height="36" fill="url(#h257de0)"><title>Christian: 2.1%</title></rect>
+<rect x="453.57" y="1834" width="1093.25" height="36" fill="url(#h00b894)"><title>Jewish: 96.9%</title></rect>
+<rect x="981.20" y="1842" width="38.00" height="20" fill="#00b894"></rect>
+<text x="1000.2" y="1857" font-size="14" text-anchor="middle" font-weight="700" fill="#15191E">97%</text>
+<rect x="1548.83" y="1834" width="2.50" height="36" fill="url(#hf2a600)"><title>No religion: 0.4%</title></rect>
+<rect x="1553.33" y="1834" width="2.71" height="36" fill="url(#h6a4ce2)"><title>Buddhist: 0.2%</title></rect>
+<rect x="1556.04" y="1834" width="0.60" height="36" fill="url(#h008a17)"><title>Muslim: 0.0%</title></rect>
+<rect x="1556.35" y="1834" width="0.60" height="36" fill="url(#hee7fac)"><title>Hindu: 0.0%</title></rect>
+<rect x="1556.67" y="1834" width="3.33" height="36" fill="url(#h5F6B7A)"><title>Other religions: 0.3%</title></rect>
+<text x="430" y="1888" font-size="12.5" fill="#5A636D">Jewish winners include people with Jewish family who may not have been religious. The Jewish share of the world was larger before the Holocaust, so this bar is too high,</text>
+<text x="430" y="1904" font-size="12.5" fill="#5A636D">but Jewish winners are far above their population share on any reasonable figure.</text>
+<line x1="40" y1="1922" x2="1560" y2="1922" stroke="#CBD3DA"/>
+<text x="40" y="1956" font-size="20" font-weight="700" fill="#15191E">What it shows</text>
+<text x="820" y="1956" font-size="20" font-weight="700" fill="#15191E">What it doesn’t show</text>
+<text x="40" y="1982" font-size="13" fill="#15191E">Democracies lead on every 2016–2025 measure except patents: 99.5% of science prizes, 66% of</text>
+<text x="40" y="2001" font-size="13" fill="#15191E">top research and 93% of invention income, per person.</text>
+<text x="40" y="2020" font-size="13" fill="#15191E">Communist countries lead only on patents, almost all from China. They are second on top research.</text>
+<text x="40" y="2039" font-size="13" fill="#15191E">Three science winners were born in Muslim-majority countries (Jordan, Lebanon, Tunisia).</text>
+<text x="40" y="2058" font-size="13" fill="#15191E">All three were working in the United States when they won.</text>
+<text x="40" y="2077" font-size="13" fill="#15191E">The United States alone hosted 47.5 of the 79 science winners.</text>
+<text x="820" y="1982" font-size="13" fill="#15191E">It doesn’t show that religion or politics caused the results. Money matters a lot: richer countries</text>
+<text x="820" y="2001" font-size="13" fill="#15191E">produce far more top research per person (correlation 0.83 across 184 countries).</text>
+<text x="820" y="2020" font-size="13" fill="#15191E">Israel, Taiwan and Eswatini are each a whole group on their own. Israel beats the Christian average</text>
+<text x="820" y="2039" font-size="13" fill="#15191E">on top research, but Switzerland (213 studies a year per million people), Denmark (177) and</text>
+<text x="820" y="2058" font-size="13" fill="#15191E">Singapore (149) all beat Israel (61).</text>
+<text x="820" y="2077" font-size="13" fill="#15191E">Nobel Prizes often reward work done decades earlier, sometimes in another country.</text>
+<text x="40" y="2114" font-size="11.5" fill="#5A636D">Method: each group’s total is divided by its population, then the results are scaled to add up to 100%. The 1901–2025 rows compare each group’s winners with the number expected from its share of the world’s people in each award year,</text>
+<text x="40" y="2129.5" font-size="11.5" fill="#5A636D">because the world had far fewer people in 1901. Prizes split between countries are divided equally. Birthplaces follow today’s borders.</text>
+<text x="40" y="2148.5" font-size="11.5" fill="#5A636D">Nobel: official Nobel Prize records, 995 awards to people and 31 to organizations up to 2025 (organizations are left out). 2026 prizes are left out to match the other charts. Seven and a half science prizes won in colonies, occupied</text>
+<text x="40" y="2164" font-size="11.5" fill="#5A636D">countries or years with no rated government (such as Germany and Japan just after 1945) are not in the political 1901–2025 row.</text>
+<text x="40" y="2183" font-size="11.5" fill="#5A636D">Useful science: no source measures usefulness directly, so three stand-ins are used. Top 1% research (OpenAlex) is what other scientists build on most; a study with authors in several countries counts once for each, which favors small</text>
+<text x="40" y="2198.5" font-size="11.5" fill="#5A636D">countries. Invention income (World Bank) includes brands as well as patents, and is inflated in tax havens such as Ireland, Luxembourg and the Netherlands. Patent applications (World Bank, WIPO) are swollen by subsidies in China.</text>
+<text x="40" y="2217.5" font-size="11.5" fill="#5A636D">Missing data: Taiwan has no World Bank patent or income data, so it is absent from those bars. Countries with no data are left out of both sides of the sum, including North Korea, Iran and Nigeria for income and several poor African</text>
+<text x="40" y="2233" font-size="11.5" fill="#5A636D">countries for patents. That slightly flatters their groups.</text>
+<text x="40" y="2252" font-size="11.5" fill="#5A636D">Groups are the same as in the earlier charts: political type held in most of 2016–2025 (V-Dem), largest religion in 2020 (Pew). India and Hungary count as other authoritarian. The Netherlands and Japan count as no religion. Lebanon</text>
+<text x="40" y="2267.5" font-size="11.5" fill="#5A636D">counts as Muslim-majority. Government by year since 1901 follows the earlier 1900–2025 chart.</text>
+<text x="40" y="2286.5" font-size="11.5" fill="#5A636D">Winners’ own religion: Baruch Shalev, 100 Years of Nobel Prizes (2003), quoted from secondary summaries, not checked in the book. “No religion” means atheists, agnostics and freethinkers. World shares: Pew, 2020.</text>
+<text x="1560" y="2313.5" font-size="13" text-anchor="end" font-weight="600" fill="#15191E">Sources: Nobel Prize Outreach, OpenAlex, World Bank, Our World in Data, V-Dem, Pew, Shalev</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1OTFjNWRkOC0zOTUxLTRlMDktOGMzNS0yZGZlNjJhNDNhZWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLHcU8innrpVcGtBJInYPzYAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmMzY1YWZkNi00NmRlLTQzNDctOWI2OC05NjVkNDMxMWY4MmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoIHCFwYEt6tBqG0P+8vnPCgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggVTeDcCWHVsIk0ulpUwXVcqDD2uONNK1yKnAZ/o9lmL+kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLkHOXEQmDQwYeZYabHXHwAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIAhZhwngyZVnxR/7DL3GBItugXT8A8KQOYbv38lnryJcZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GY4PZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU5MWM1ZGQ4LTM5NTEtNGUwOS04YzM1LTJkZmU2MmE0M2FlZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE4NTcyMWYxLTE4YjAtNGViOS05ZTkyLWU3YzgxZGJhY2I3MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBVN4NwJYdWwiTS6WlTBdVyoMPa4400rXIqcBn+j2WYv6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqhGq+dIFrvUn6TjhYea7+qJzitot+Ws9e3BNK3qQUrSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggAmDzrOFF2+IUxjmv7X4mSLO9YxT6amqAStp/oAbhBrt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEfWvMpeU80L9cAa+f6dOStTxrDvHWFPYYLYbrwOkh/8hWUmhxAsg7o/9j1/CkgYGVuZuzSDrsULJvy2Dpo8ljA=</c2pa:manifest></metadata></svg>

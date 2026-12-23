@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1330" width="1600" height="1330" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Battle Deaths in Muslim-Majority Countries, by Larger Denomination</title>
+<rect width="1600" height="1330" fill="#F7F9FA"/>
+<rect x="40" y="0" width="56" height="7" fill="#E0000C"/>
+<text x="40" y="50" font-size="32" font-weight="700" fill="#15191E" letter-spacing="-0.5">Battle Deaths in Muslim-Majority Countries, by Larger Denomination</text>
+<text x="40" y="79" font-size="18" fill="#5A636D">Where Sunni or Shia Muslims are the larger group, recent decade</text>
+<text x="40" y="124" font-size="20" font-weight="700" fill="#15191E">Each dot is a country</text>
+<text x="40" y="146" font-size="13.5" fill="#5A636D">Battle-related deaths per 100,000 people a year (log scale). Vertical position within a row has no meaning.</text>
+<line x1="390.0" y1="172.0" x2="390.0" y2="618.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="390" y="638" font-size="12" text-anchor="middle" fill="#5A636D">0.001</text>
+<line x1="624.0" y1="172.0" x2="624.0" y2="618.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="624" y="638" font-size="12" text-anchor="middle" fill="#5A636D">0.01</text>
+<line x1="858.0" y1="172.0" x2="858.0" y2="618.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="858" y="638" font-size="12" text-anchor="middle" fill="#5A636D">0.1</text>
+<line x1="1092.0" y1="172.0" x2="1092.0" y2="618.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="1092" y="638" font-size="12" text-anchor="middle" fill="#5A636D">1</text>
+<line x1="1326.0" y1="172.0" x2="1326.0" y2="618.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="1326" y="638" font-size="12" text-anchor="middle" fill="#5A636D">10</text>
+<line x1="1560.0" y1="172.0" x2="1560.0" y2="618.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="1560" y="638" font-size="12" text-anchor="middle" fill="#5A636D">100</text>
+<text x="301" y="638" font-size="12" text-anchor="middle" fill="#5A636D">None or under 0.001</text>
+<rect x="230" y="172" width="142" height="250" fill="#ECF0F3"/>
+<circle cx="46" cy="282.0" r="6" fill="#1F78E0"/>
+<text x="60" y="287" font-size="15" font-weight="700" fill="#15191E">Sunni larger</text>
+<text x="60" y="305" font-size="12.5" fill="#5A636D">47 countries</text>
+<line x1="756.4" y1="172.0" x2="756.4" y2="420.0" stroke="#15191E" stroke-width="1.6"/>
+<line x1="1278.3" y1="172.0" x2="1278.3" y2="420.0" stroke="#15191E" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="749.449" y="184" font-size="12.5" text-anchor="end" font-weight="700" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Median 0.04</text>
+<text x="1271.29" y="184" font-size="12.5" text-anchor="end" font-weight="700" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Mean 6.3</text>
+<circle cx="1581.5" cy="206.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Palestine: 123.53 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1571.47" y="210" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Palestine</text>
+<circle cx="1517.5" cy="308.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Syria: 65.81 battle-related deaths per 100,000 a year; Shia share of Muslims 15–20%</title></circle>
+<text x="1507.48" y="312" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Syria</text>
+<circle cx="1464.5" cy="410.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Afghanistan: 39.07 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<text x="1454.49" y="414" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Afghanistan</text>
+<circle cx="1371.6" cy="282.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Somalia: 15.66 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1361.61" y="286.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Somalia</text>
+<circle cx="1364.6" cy="384.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Yemen: 14.63 battle-related deaths per 100,000 a year; Shia share of Muslims 35–40%</title></circle>
+<text x="1354.64" y="388.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Yemen</text>
+<circle cx="1319.2" cy="257.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Libya: 9.35 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1309.19" y="261" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Libya</text>
+<circle cx="1296.2" cy="359.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Sudan: 7.46 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1286.2" y="363" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Sudan</text>
+<circle cx="1287.9" cy="231.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Burkina Faso: 6.87 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1277.88" y="235.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Burkina Faso</text>
+<circle cx="1256.4" cy="333.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Mali: 5.04 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1246.39" y="337.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Mali</text>
+<circle cx="1160.5" cy="206.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Niger: 1.96 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1150.55" y="210" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Niger</text>
+<circle cx="1123.3" cy="308.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Nigeria: 1.36 battle-related deaths per 100,000 a year; Shia share of Muslims 0–5%</title></circle>
+<text x="1113.34" y="312" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Nigeria</text>
+<circle cx="1101.2" cy="410.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Chad: 1.09 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="1091.22" y="414" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Chad</text>
+<circle cx="1000.0" cy="282.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Pakistan: 0.40 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<text x="989.967" y="286.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Pakistan</text>
+<circle cx="992.6" cy="384.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Turkey: 0.38 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<text x="982.592" y="388.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Turkey</text>
+<circle cx="962.5" cy="257.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Egypt: 0.28 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="952.475" y="261" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Egypt</text>
+<circle cx="935.0" cy="359.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Tajikistan: 0.21 battle-related deaths per 100,000 a year; Shia share of Muslims 7–7%</title></circle>
+<text x="925.007" y="363" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Tajikistan</text>
+<circle cx="902.2" cy="231.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kyrgyzstan: 0.15 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="892.248" y="235.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Kyrgyzstan</text>
+<circle cx="901.1" cy="333.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Tunisia: 0.15 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="891.105" y="337.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Tunisia</text>
+<circle cx="845.1" cy="206.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Eritrea: 0.09 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="835.138" y="210" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Eritrea</text>
+<circle cx="837.1" cy="308.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Djibouti: 0.08 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="827.128" y="312" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Djibouti</text>
+<circle cx="814.0" cy="410.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Saudi Arabia: 0.06 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<text x="803.998" y="414" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Saudi Arabia</text>
+<circle cx="810.9" cy="282.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Algeria: 0.06 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="800.875" y="286.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Algeria</text>
+<circle cx="758.0" cy="384.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Guinea: 0.04 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="748.035" y="388.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Guinea</text>
+<circle cx="756.4" cy="257.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Jordan: 0.04 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="746.449" y="261" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Jordan</text>
+<circle cx="738.1" cy="359.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Bangladesh: 0.03 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="728.083" y="363" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Bangladesh</text>
+<circle cx="701.3" cy="231.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Qatar: 0.02 battle-related deaths per 100,000 a year; Shia share of Muslims 10–10%</title></circle>
+<text x="691.33" y="235.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Qatar</text>
+<circle cx="692.2" cy="333.5" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Mauritania: 0.02 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="682.204" y="337.5" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Mauritania</text>
+<circle cx="665.4" cy="206.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Indonesia: 0.02 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="655.397" y="210" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Indonesia</text>
+<circle cx="635.6" cy="308.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Morocco: 0.01 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<text x="625.581" y="312" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Morocco</text>
+<circle cx="507.4" cy="410.0" r="6" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>United Arab Emirates: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 10–10%</title></circle>
+<text x="497.411" y="414" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">United Arab Emirates</text>
+<circle cx="252.0" cy="266.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Albania: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 0–5%</title></circle>
+<circle cx="272.0" cy="266.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Bosnia and Herzegovina: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="292.0" cy="266.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Brunei: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="312.0" cy="266.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Comoros: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="332.0" cy="266.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Gambia: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="352.0" cy="266.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Guinea-Bissau: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="252.0" cy="288.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kazakhstan: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="272.0" cy="288.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kosovo: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="292.0" cy="288.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kuwait: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 20–25%</title></circle>
+<circle cx="312.0" cy="288.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Malaysia: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 0–2%</title></circle>
+<circle cx="332.0" cy="288.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Maldives: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="352.0" cy="288.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Mayotte: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="252.0" cy="310.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Senegal: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="272.0" cy="310.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Sierra Leone: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="292.0" cy="310.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Turkmenistan: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 1–1%</title></circle>
+<circle cx="312.0" cy="310.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Uzbekistan: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 1–1%</title></circle>
+<circle cx="332.0" cy="310.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Western Sahara: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<rect x="230" y="430" width="142" height="96" fill="#ECF0F3"/>
+<line x1="40.0" y1="426.0" x2="1560.0" y2="426.0" stroke="#CBD3DA" stroke-width="1"/>
+<circle cx="46" cy="463.0" r="6" fill="#0B5D4E"/>
+<text x="60" y="468" font-size="15" font-weight="700" fill="#15191E">Shia larger</text>
+<text x="60" y="486" font-size="12.5" fill="#5A636D">4 countries</text>
+<line x1="1209.7" y1="430.0" x2="1209.7" y2="524.0" stroke="#15191E" stroke-width="1.6"/>
+<line x1="1223.4" y1="430.0" x2="1223.4" y2="524.0" stroke="#15191E" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="1202.66" y="442" font-size="12.5" text-anchor="end" font-weight="700" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Median 3.2</text>
+<text x="1230.36" y="442" font-size="12.5" font-weight="700" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Mean 3.6</text>
+<circle cx="1305.9" cy="468.0" r="6" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Azerbaijan: 8.20 battle-related deaths per 100,000 a year; Shia share of Muslims 65–75%</title></circle>
+<text x="1295.87" y="472" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Azerbaijan</text>
+<circle cx="1276.4" cy="496.0" r="6" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Iraq: 6.14 battle-related deaths per 100,000 a year; Shia share of Muslims 65–70%</title></circle>
+<text x="1266.38" y="500" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Iraq</text>
+<circle cx="942.3" cy="468.0" r="6" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Iran: 0.23 battle-related deaths per 100,000 a year; Shia share of Muslims 90–95%</title></circle>
+<text x="932.309" y="472" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Iran</text>
+<circle cx="250.0" cy="478.0" r="6" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Bahrain: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 65–75%</title></circle>
+<text x="262" y="482" font-size="11.5" fill="#15191E">Bahrain</text>
+<rect x="230" y="534" width="142" height="84" fill="#ECF0F3"/>
+<line x1="40.0" y1="530.0" x2="1560.0" y2="530.0" stroke="#CBD3DA" stroke-width="1"/>
+<circle cx="46" cy="561.0" r="6" fill="#929CA5"/>
+<text x="60" y="566" font-size="15" font-weight="700" fill="#15191E">No clear fit</text>
+<text x="60" y="584" font-size="12.5" fill="#5A636D">2 countries</text>
+<circle cx="1316.2" cy="562.0" r="6" fill="#929CA5" stroke="#FFFFFF" stroke-width="1"><title>Lebanon: 9.08 battle-related deaths per 100,000 a year; Shia share of Muslims 45–55%</title></circle>
+<text x="1306.22" y="566" font-size="11.5" text-anchor="end" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Lebanon</text>
+<circle cx="250.0" cy="576.0" r="6" fill="#929CA5" stroke="#FFFFFF" stroke-width="1"><title>Oman: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 5–10%</title></circle>
+<text x="262" y="580" font-size="11.5" fill="#15191E">Oman</text>
+<text x="40" y="664" font-size="11.5" fill="#5A636D">Sunni-larger countries with none or under 0.001: Albania, Bosnia and Herzegovina, Brunei, Comoros, Gambia, Guinea-Bissau, Kazakhstan, Kosovo, Kuwait, Malaysia, Maldives, Mayotte,</text>
+<text x="40" y="680" font-size="11.5" fill="#5A636D">Senegal, Sierra Leone, Turkmenistan, Uzbekistan, Western Sahara.</text>
+<line x1="40.0" y1="704.0" x2="1560.0" y2="704.0" stroke="#CBD3DA" stroke-width="1"/>
+<text x="40" y="736" font-size="20" font-weight="700" fill="#15191E">Does conflict rise with the Shia share?</text>
+<text x="40" y="758" font-size="13.5" fill="#5A636D">Shia share of Muslims (middle of Pew’s range) against the same death rate</text>
+<line x1="112.0" y1="1120.0" x2="900.0" y2="1120.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="102" y="1124" font-size="12" text-anchor="end" fill="#5A636D">0.001</text>
+<line x1="112.0" y1="1052.0" x2="900.0" y2="1052.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="102" y="1056" font-size="12" text-anchor="end" fill="#5A636D">0.01</text>
+<line x1="112.0" y1="984.0" x2="900.0" y2="984.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="102" y="988" font-size="12" text-anchor="end" fill="#5A636D">0.1</text>
+<line x1="112.0" y1="916.0" x2="900.0" y2="916.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="102" y="920" font-size="12" text-anchor="end" fill="#5A636D">1</text>
+<line x1="112.0" y1="848.0" x2="900.0" y2="848.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="102" y="852" font-size="12" text-anchor="end" fill="#5A636D">10</text>
+<line x1="112.0" y1="780.0" x2="900.0" y2="780.0" stroke="#DCE2E7" stroke-width="1"/>
+<text x="102" y="784" font-size="12" text-anchor="end" fill="#5A636D">100</text>
+<rect x="112" y="1130" width="788" height="42" fill="#ECF0F3"/>
+<text x="102" y="1155" font-size="12" text-anchor="end" fill="#5A636D">None</text>
+<line x1="510.0" y1="780.0" x2="510.0" y2="1172.0" stroke="#AAB4BD" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="120" y="1190" font-size="12" text-anchor="middle" fill="#5A636D">0%</text>
+<text x="315" y="1190" font-size="12" text-anchor="middle" fill="#5A636D">25%</text>
+<text x="510" y="1190" font-size="12" text-anchor="middle" fill="#5A636D">50%</text>
+<text x="705" y="1190" font-size="12" text-anchor="middle" fill="#5A636D">75%</text>
+<text x="900" y="1190" font-size="12" text-anchor="middle" fill="#5A636D">100%</text>
+<text x="506" y="1212" font-size="13" text-anchor="middle" font-weight="600" fill="#15191E">Shia share of the Muslim population</text>
+<line x1="198.0" y1="807.8" x2="237.0" y2="807.8" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="217.5" cy="807.8" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Afghanistan: 39.07 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<text x="244" y="811.756" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Afghanistan</text>
+<line x1="120.0" y1="1151.0" x2="159.0" y2="1151.0" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="139.5" cy="1151.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Albania: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 0–5%</title></circle>
+<circle cx="198.0" cy="1085.9" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>United Arab Emirates: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 10–10%</title></circle>
+<line x1="627.0" y1="853.9" x2="705.0" y2="853.9" stroke="#0B5D4E" stroke-width="1.2"/>
+<circle cx="666.0" cy="853.9" r="5" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Azerbaijan: 8.20 battle-related deaths per 100,000 a year; Shia share of Muslims 65–75%</title></circle>
+<text x="712" y="857.85" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Azerbaijan</text>
+<circle cx="123.9" cy="859.1" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Burkina Faso: 6.87 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1018.8" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Bangladesh: 0.03 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="627.0" y1="1151.0" x2="705.0" y2="1151.0" stroke="#0B5D4E" stroke-width="1.2"/>
+<circle cx="666.0" cy="1151.0" r="5" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Bahrain: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 65–75%</title></circle>
+<text x="712" y="1155" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Bahrain</text>
+<circle cx="123.9" cy="1151.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Bosnia and Herzegovina: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1143.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Brunei: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1159.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Comoros: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="990.1" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Djibouti: 0.08 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="997.7" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Algeria: 0.06 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="953.6" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Egypt: 0.28 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="987.7" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Eritrea: 0.09 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1167.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Western Sahara: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1013.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Guinea: 0.04 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="131.9" cy="1135.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Gambia: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="131.9" cy="1143.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Guinea-Bissau: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1040.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Indonesia: 0.02 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="822.0" y1="959.5" x2="861.0" y2="959.5" stroke="#0B5D4E" stroke-width="1.2"/>
+<circle cx="841.5" cy="959.5" r="5" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Iran: 0.23 battle-related deaths per 100,000 a year; Shia share of Muslims 90–95%</title></circle>
+<text x="868" y="963.5" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Iran</text>
+<line x1="627.0" y1="862.4" x2="666.0" y2="862.4" stroke="#0B5D4E" stroke-width="1.2"/>
+<circle cx="646.5" cy="862.4" r="5" fill="#0B5D4E" stroke="#FFFFFF" stroke-width="1"><title>Iraq: 6.14 battle-related deaths per 100,000 a year; Shia share of Muslims 65–70%</title></circle>
+<text x="673" y="866.42" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Iraq</text>
+<circle cx="123.9" cy="1013.5" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Jordan: 0.04 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="131.9" cy="1159.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kazakhstan: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="971.1" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kyrgyzstan: 0.15 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="276.0" y1="1151.0" x2="315.0" y2="1151.0" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="295.5" cy="1151.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kuwait: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 20–25%</title></circle>
+<text x="322" y="1155" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Kuwait</text>
+<line x1="471.0" y1="850.8" x2="549.0" y2="850.8" stroke="#929CA5" stroke-width="1.2"/>
+<circle cx="510.0" cy="850.8" r="5" fill="#929CA5" stroke="#FFFFFF" stroke-width="1"><title>Lebanon: 9.08 battle-related deaths per 100,000 a year; Shia share of Muslims 45–55%</title></circle>
+<text x="556" y="854.843" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Lebanon</text>
+<circle cx="123.9" cy="850.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Libya: 9.35 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1048.6" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Morocco: 0.01 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="131.9" cy="1167.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Maldives: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="868.2" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Mali: 5.04 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="1032.2" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Mauritania: 0.02 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="120.0" y1="1135.0" x2="135.6" y2="1135.0" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="143.8" cy="1135.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Malaysia: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 0–2%</title></circle>
+<circle cx="139.9" cy="1143.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Mayotte: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="896.1" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Niger: 1.96 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="120.0" y1="906.9" x2="159.0" y2="906.9" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="139.5" cy="906.9" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Nigeria: 1.36 battle-related deaths per 100,000 a year; Shia share of Muslims 0–5%</title></circle>
+<line x1="159.0" y1="1151.0" x2="198.0" y2="1151.0" stroke="#929CA5" stroke-width="1.2"/>
+<circle cx="178.5" cy="1151.0" r="5" fill="#929CA5" stroke="#FFFFFF" stroke-width="1"><title>Oman: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 5–10%</title></circle>
+<text x="205" y="1155" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Oman</text>
+<circle cx="139.9" cy="1159.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Kosovo: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="198.0" y1="942.7" x2="237.0" y2="942.7" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="217.5" cy="942.7" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Pakistan: 0.40 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<circle cx="123.9" cy="773.8" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Palestine: 123.53 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="198.0" cy="1029.5" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Qatar: 0.02 battle-related deaths per 100,000 a year; Shia share of Muslims 10–10%</title></circle>
+<line x1="198.0" y1="996.8" x2="237.0" y2="996.8" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="217.5" cy="996.8" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Saudi Arabia: 0.06 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<circle cx="123.9" cy="856.7" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Sudan: 7.46 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="139.9" cy="1167.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Senegal: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="147.9" cy="1143.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Sierra Leone: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="123.9" cy="834.7" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Somalia: 15.66 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="237.0" y1="792.4" x2="276.0" y2="792.4" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="256.5" cy="792.4" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Syria: 65.81 battle-related deaths per 100,000 a year; Shia share of Muslims 15–20%</title></circle>
+<text x="283" y="796.356" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Syria</text>
+<circle cx="123.9" cy="913.3" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Chad: 1.09 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<circle cx="174.6" cy="961.6" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Tajikistan: 0.21 battle-related deaths per 100,000 a year; Shia share of Muslims 7–7%</title></circle>
+<circle cx="151.8" cy="1135.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Turkmenistan: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 1–1%</title></circle>
+<circle cx="123.9" cy="971.5" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Tunisia: 0.15 battle-related deaths per 100,000 a year; Shia share of Muslims under 1% or no estimate</title></circle>
+<line x1="198.0" y1="944.9" x2="237.0" y2="944.9" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="217.5" cy="944.9" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Turkey: 0.38 battle-related deaths per 100,000 a year; Shia share of Muslims 10–15%</title></circle>
+<circle cx="151.8" cy="1151.0" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Uzbekistan: 0.00 battle-related deaths per 100,000 a year; Shia share of Muslims 1–1%</title></circle>
+<line x1="393.0" y1="836.8" x2="432.0" y2="836.8" stroke="#1F78E0" stroke-width="1.2"/>
+<circle cx="412.5" cy="836.8" r="5" fill="#1F78E0" stroke="#FFFFFF" stroke-width="1"><title>Yemen: 14.63 battle-related deaths per 100,000 a year; Shia share of Muslims 35–40%</title></circle>
+<text x="439" y="840.772" font-size="11.5" fill="#15191E" paint-order="stroke" stroke="#F7F9FA" stroke-width="4" stroke-linejoin="round">Yemen</text>
+<text x="990" y="736" font-size="20" font-weight="700" fill="#15191E">What the data shows</text>
+<text x="990" y="758" font-size="13.5" fill="#5A636D">Countries by yearly battle deaths per 100,000</text>
+<text x="1290" y="794" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">Low</text>
+<text x="1390" y="794" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">Moderate</text>
+<text x="1490" y="794" font-size="12.5" text-anchor="middle" font-weight="600" fill="#15191E">High</text>
+<text x="1290" y="810" font-size="11.5" text-anchor="middle" fill="#5A636D">under 0.1</text>
+<text x="1390" y="810" font-size="11.5" text-anchor="middle" fill="#5A636D">0.1 to 1</text>
+<text x="1490" y="810" font-size="11.5" text-anchor="middle" fill="#5A636D">over 1</text>
+<line x1="990.0" y1="824.0" x2="1560.0" y2="824.0" stroke="#CBD3DA" stroke-width="1"/>
+<circle cx="996" cy="846" r="6" fill="#1F78E0"/>
+<text x="1010" y="851" font-size="14" font-weight="600" fill="#15191E">Sunni larger</text>
+<text x="1290" y="851" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">29</text>
+<text x="1390" y="851" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">6</text>
+<text x="1490" y="851" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">12</text>
+<line x1="990.0" y1="866.0" x2="1560.0" y2="866.0" stroke="#CBD3DA" stroke-width="1"/>
+<circle cx="996" cy="888" r="6" fill="#0B5D4E"/>
+<text x="1010" y="893" font-size="14" font-weight="600" fill="#15191E">Shia larger</text>
+<text x="1290" y="893" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">1</text>
+<text x="1390" y="893" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">1</text>
+<text x="1490" y="893" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">2</text>
+<line x1="990.0" y1="908.0" x2="1560.0" y2="908.0" stroke="#CBD3DA" stroke-width="1"/>
+<circle cx="996" cy="930" r="6" fill="#929CA5"/>
+<text x="1010" y="935" font-size="14" font-weight="600" fill="#15191E">No clear fit</text>
+<text x="1290" y="935" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">1</text>
+<text x="1390" y="935" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">0</text>
+<text x="1490" y="935" font-size="15" text-anchor="middle" font-weight="700" fill="#15191E">1</text>
+<line x1="990.0" y1="950.0" x2="1560.0" y2="950.0" stroke="#CBD3DA" stroke-width="1"/>
+<text x="990" y="982" font-size="15" font-weight="700" fill="#15191E">No reliable link to denomination</text>
+<text x="990" y="1005" font-size="13.5" fill="#15191E">With only four Shia-larger countries, the gap between the</text>
+<text x="990" y="1024" font-size="13.5" fill="#15191E">groups could easily be chance (permutation test, p = 0.38).</text>
+<text x="990" y="1043" font-size="13.5" fill="#15191E">Across all 53 countries the correlation with Shia share is</text>
+<text x="990" y="1062" font-size="13.5" fill="#15191E">weak (Spearman 0.22, p = 0.11).</text>
+<text x="990" y="1090" font-size="13.5" fill="#15191E">Two wars set the Shia-larger figures: Iraq’s, mostly 2016–17</text>
+<text x="990" y="1109" font-size="13.5" fill="#15191E">fighting against Islamic State, and Azerbaijan’s with Armenia</text>
+<text x="990" y="1128" font-size="13.5" fill="#15191E">over Nagorno-Karabakh.</text>
+<text x="990" y="1156" font-size="13.5" fill="#15191E">Deaths are counted where they happened. They do not show who</text>
+<text x="990" y="1175" font-size="13.5" fill="#15191E">did the killing, or that religion was the reason.</text>
+<text x="40" y="1280" font-size="11.5" fill="#5A636D">Countries over 50% Muslim in 2020. Conflict: battle-related deaths, 2016–2025, state-based and non-state; attacks on civilians alone are not counted. Gaza and West Bank deaths are placed with Palestine.</text>
+<text x="40" y="1297" font-size="11.5" fill="#5A636D">Shia shares are Pew’s 2009 ranges, which count Alawites and Alevis as Shia; unlisted countries are set at 0–1%. Lebanon is near half and half (45–55% Shia). Oman is about 45% Ibadi and 45% Sunni.</text>
+<text x="1560" y="1315" font-size="13" text-anchor="end" font-weight="600" fill="#15191E">Sources: Pew Research Center, UCDP &amp; US State Department (Oman)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkZjRiMmVjNy04ZmY2LTQ0YzktYWIxMy05YjQxYjZhMzFmN2EAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGOHNLtKu6/eiwzMXrkcmi0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNWY0ZGQ3YS05MTMxLTQzOWYtYTZmOC1mNjIwMWQxMjAxODFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJ7EmlXGUQu2yxwYk2csEDQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtoNKopXXE27Ag+BbPfsAaHllh528Z4lG0yUg1nMjDgekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJ63s9eVXBb2GMrjnxODw0sAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJ/ZhHXxWrsQ55UQyumIGpdfhN0jiC2M/RVlnTSrWzX0ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GaNlZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmRmNGIyZWM3LThmZjYtNDRjOS1hYjEzLTliNDFiNmEzMWY3YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmRmYWIwNzVkLTFiNjktNGUxYi1hZTMyLWVhOTM0YTQ4YWUxYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC2g0qildcTbsCD4Fs9+wBoeWWHnbxniUbTJSDWcyMOB6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBAunEoQC8vLJW+LUL7GiL71l4mFagaFwUzE0CpLedP2iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWGitYFxgpwb6T2fIA+36xujTsLCZMUv+CqiB+BZNGzl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCYEAkqlYvsjOpfjPVGxutGQdFziSta1eTLKrQUONEAOW9SXHF/+jjEorcgxUP7bpbVHqLGTLWGzPX1iGHTGIkY=</c2pa:manifest></metadata></svg>

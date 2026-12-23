@@ -1,0 +1,201 @@
+country,code,political_system,largest_religion,population_2020,winners_born_2016_2025,science_winners_working_2016_2025,top_1pct_studies_2016_2025,invention_income_usd_a_year,home_patent_applications_a_year
+Central African Republic,CAF,Other authoritarian,Christian,5026629,0,0.0,17,,
+Palestine,PSE,Muslim-majority,Muslim,5069692,0,0.0,390,123316,
+South Sudan,SSD,Other authoritarian,Christian,10698471,0,0.0,12,13767171,
+Syria,SYR,Muslim-majority,Muslim,21049431,0,0.0,138,,104
+Ukraine,UKR,Other authoritarian,Christian,44680008,0,0.0,1179,71400000,1573
+Yemen,YEM,Muslim-majority,Muslim,36134867,0,0.0,339,2500000,28
+Ethiopia,ETH,Other authoritarian,Christian,118917670,1,0.0,1435,1044137,24
+Afghanistan,AFG,Muslim-majority,Muslim,39068977,0,0.0,109,2945,
+Sudan,SDN,Muslim-majority,Muslim,46789237,0,0.0,194,2,261
+Nigeria,NGA,Muslim-majority,Muslim,213996185,0,0.0,2093,,283
+Somalia,SOM,Muslim-majority,Muslim,16651200,0,0.0,52,,
+North Korea,PRK,Communist,Unaffiliated,26136312,0,0.0,7,,7272
+Burkina Faso,BFA,Muslim-majority,Muslim,21478691,0,0.0,132,753945,
+Libya,LBY,Muslim-majority,Muslim,7045403,0,0.0,139,,
+Lebanon,LBN,Muslim-majority,Muslim,5702400,1,0.0,831,19427470,
+Mexico,MEX,Democracy,Christian,126799053,0,0.0,3230,566281769,1210
+Azerbaijan,AZE,Muslim-majority,Muslim,10181736,0,0.0,403,8856978,158
+Mali,MLI,Muslim-majority,Muslim,21713837,0,0.0,132,56145,
+Iraq,IRQ,Muslim-majority,Muslim,42116602,1,0.0,1272,22733333,668
+Democratic Republic of Congo,COD,Other authoritarian,Christian,95990000,1,0.0,153,,53
+Haiti,HTI,Other authoritarian,Christian,11243846,0,0.0,23,,
+Myanmar,MMR,Other authoritarian,Buddhist,53016525,0,0.0,72,8363398,
+Niger,NER,Muslim-majority,Muslim,23717615,0,0.0,31,20216,
+Venezuela,VEN,Other authoritarian,Christian,28444080,1,0.0,229,1666667,45
+Cameroon,CMR,Other authoritarian,Christian,26210566,0,0.0,336,2785971,
+Mozambique,MOZ,Other authoritarian,Christian,30783685,0,0.0,139,,23
+Israel,ISR,Democracy,Jewish,8800380,0,0.0,5367,2382820000,1473
+Chad,TCD,Muslim-majority,Muslim,17224686,0,0.0,9,,
+Philippines,PHL,Other authoritarian,Christian,112081270,1,0.0,807,24139793,538
+El Salvador,SLV,Other authoritarian,Christian,6234679,0,0.0,30,13117615,4
+Russia,RUS,Other authoritarian,Christian,146371295,3,0.0,5273,833076948,22473
+Iran,IRN,Muslim-majority,Muslim,87723448,1,0.0,6965,,11151
+Ecuador,ECU,Democracy,Christian,17546058,0,0.0,696,9942721,35
+Brazil,BRA,Democracy,Christian,208660845,0,0.0,11065,802220716,5133
+Saudi Arabia,SAU,Muslim-majority,Muslim,30991206,0,0.0,9851,120897309,1719
+Colombia,COL,Democracy,Christian,50629997,1,0.0,2135,163022718,491
+Armenia,ARM,Democracy,Christian,2890893,0,0.0,392,22006556,66
+Burundi,BDI,Other authoritarian,Christian,12617041,0,0.0,28,5777,2
+Eswatini,SWZ,Monarchy,Christian,1192734,0,0.0,16,247786,
+Pakistan,PAK,Muslim-majority,Muslim,235001745,0,0.0,5239,11222222,343
+Egypt,EGY,Muslim-majority,Muslim,109315118,0,0.0,4821,44275000,853
+Papua New Guinea,PNG,Other authoritarian,Christian,9815743,0,0.0,64,,1
+Costa Rica,CRI,Democracy,Christian,5034323,0,0.0,305,9619219,13
+Turkey,TUR,Muslim-majority,Muslim,86091691,1,0.0,6704,327700000,8095
+Togo,TGO,Other authoritarian,Christian,7788058,0,0.0,41,695,
+Kenya,KEN,Democracy,Christian,52217327,0,0.0,1448,54618129,271
+Benin,BEN,Other authoritarian,Christian,13070169,0,0.0,129,303604,
+Honduras,HND,Other authoritarian,Christian,10119638,0,0.0,34,,7
+Tajikistan,TJK,Muslim-majority,Muslim,9749312,0,0.0,29,23893,1
+Tanzania,TZA,Other authoritarian,Christian,60972803,1,0.0,508,13788821,
+Jamaica,JAM,Democracy,Christian,2830745,0,0.0,77,5414722,12
+Congo,COG,Other authoritarian,Christian,5752792,0,0.0,145,788859,
+Kyrgyzstan,KGZ,Muslim-majority,Muslim,6664143,0,0.0,92,15090033,83
+Tunisia,TUN,Muslim-majority,Muslim,11974058,1,0.0,673,21177018,195
+China,CHN,Communist,Unaffiliated,1426106093,0,0.0,115612,8282323919,1391070
+Singapore,SGP,Other authoritarian,Buddhist,5620151,0,0.0,8369,11475759050,1727
+Bangladesh,BGD,Muslim-majority,Muslim,166298024,0,0.0,2133,2625271,69
+Vietnam,VNM,Communist,Unaffiliated,98079196,0,0.0,2049,,857
+Sri Lanka,LKA,Democracy,Buddhist,22561808,0,0.0,553,11350104,276
+Cambodia,KHM,Other authoritarian,Buddhist,16725484,0,0.0,112,7843403,2
+Kuwait,KWT,Muslim-majority,Muslim,4400146,0,0.0,467,,20
+Eritrea,ERI,Muslim-majority,Muslim,3291277,0,0.0,14,,
+Guatemala,GTM,Democracy,Christian,17357331,0,0.0,89,16666760,6
+Djibouti,DJI,Muslim-majority,Muslim,1105193,0,0.0,4,,3
+Thailand,THA,Other authoritarian,Buddhist,71641484,0,0.0,2656,235870381,892
+Rwanda,RWA,Other authoritarian,Christian,13065838,0,0.0,170,538352,9
+Angola,AGO,Other authoritarian,Christian,33451139,0,0.0,41,5222588,4
+Algeria,DZA,Muslim-majority,Muslim,44042094,0,0.0,759,805699,434
+Jordan,JOR,Muslim-majority,Muslim,10865232,1,0.0,1226,18450704,24
+Ghana,GHA,Democracy,Christian,31887802,0,0.0,724,61606417,11
+India,IND,Other authoritarian,Hindu,1402617694,1,0.0,16707,1112469552,29438
+Argentina,ARG,Democracy,Christian,45191960,0,0.0,2460,272632569,532
+Botswana,BWA,Democracy,Christian,2365895,0,0.0,161,810806,5
+Bahrain,BHR,Muslim-majority,Muslim,1483081,0,0.0,148,,6
+Guinea,GIN,Muslim-majority,Muslim,13371185,0,0.0,50,,
+Uganda,UGA,Other authoritarian,Christian,44457148,0,0.0,614,6330201,16
+Belgium,BEL,Democracy,Christian,11540102,0,0.0,11796,4172276177,836
+South Africa,ZAF,Democracy,Christian,60562374,0,0.0,4864,171956925,546
+Qatar,QAT,Muslim-majority,Muslim,2803375,0,0.0,1240,,40
+Peru,PER,Democracy,Christian,32838577,0,0.0,762,33149445,133
+France,FRA,Democracy,Christian,65905273,10,2.5,26241,17141087333,13651
+Mauritania,MRT,Muslim-majority,Muslim,4600136,0,0.0,15,26671,
+Indonesia,IDN,Muslim-majority,Muslim,274814861,0,0.0,3326,125704810,1749
+Oman,OMN,Muslim-majority,Muslim,4522502,0,0.0,459,,46
+Cote d'Ivoire,CIV,Muslim-majority,Muslim,28915452,0,0.0,167,883672,
+Belarus,BLR,Other authoritarian,Christian,9350943,0,0.0,370,79707085,339
+Morocco,MAR,Muslim-majority,Muslim,36584208,0,0.0,1046,7956641,247
+Paraguay,PRY,Democracy,Christian,6603741,0,0.0,91,,13
+Madagascar,MDG,Other authoritarian,Christian,28953560,0,0.0,114,3000835,6
+Zimbabwe,ZWE,Other authoritarian,Christian,15526887,0,0.0,173,2372227,24
+Senegal,SEN,Muslim-majority,Muslim,16789217,0,0.0,280,5851194,
+United Arab Emirates,ARE,Muslim-majority,Muslim,9448529,0,0.0,2592,3543453597,97
+United States,USA,Democracy,Christian,339436156,42,47.5,129929,140929000000,288483
+Liberia,LBR,Democracy,Christian,5149470,0,0.0,43,29403,2
+Sweden,SWE,Democracy,Christian,10353682,1,1.0,13507,9166775166,1856
+Austria,AUT,Democracy,Christian,8921402,2,1.0,7877,1636541308,1935
+Malaysia,MYS,Muslim-majority,Muslim,33889554,0,0.0,4280,261015013,982
+Gambia,GMB,Muslim-majority,Muslim,2515744,0,0.0,117,,
+Spain,ESP,Democracy,Christian,47679482,0,0.0,20107,3872360756,1547
+Georgia,GEO,Democracy,Christian,3795680,0,0.0,468,10507426,90
+Japan,JPN,Democracy,Unaffiliated,126304533,7,5.5,15110,46932278962,239362
+Germany,DEU,Democracy,Christian,83628711,6,5.0,39043,42946568745,43041
+Bolivia,BOL,Democracy,Christian,11816301,0,0.0,142,7811839,19
+Taiwan,TWN,Democracy,Other,23663461,0,0.0,5370,,
+Sierra Leone,SLE,Muslim-majority,Muslim,7912557,0,0.0,70,,
+Australia,AUS,Democracy,Christian,25743787,0,1.0,27967,3609264163,2597
+Nepal,NPL,Democracy,Hindu,28966580,0,0.0,481,2769904,16
+United Kingdom,GBR,Democracy,Christian,67351860,18,6.5,52792,29532081114,12162
+Poland,POL,Democracy,Christian,38171005,1,0.0,6787,1081500000,3802
+Aruba,ABW,Democracy,Christian,107411,0,0.0,1,654388,
+Albania,ALB,Muslim-majority,Muslim,2871950,0,0.0,132,10897837,15
+Bulgaria,BGR,Democracy,Christian,6933656,0,0.0,893,221146000,192
+Bahamas,BHS,Democracy,Christian,395874,0,0.0,18,,4
+Bosnia and Herzegovina,BIH,Muslim-majority,Muslim,3299352,0,0.0,199,15973879,55
+Belize,BLZ,Democracy,Christian,390819,0,0.0,19,,
+Barbados,BRB,Democracy,Christian,281706,0,0.0,47,14185201,4
+Brunei,BRN,Muslim-majority,Muslim,447411,0,0.0,167,,9
+Bhutan,BTN,Democracy,Buddhist,770013,0,0.0,30,11904,3
+Canada,CAN,Democracy,Christian,38171903,4,3.0,26364,7125237579,4316
+Switzerland,CHE,Democracy,Christian,8640582,3,2.5,18370,30139684974,1304
+Chile,CHL,Democracy,Christian,19370621,0,0.0,2717,61347111,398
+Comoros,COM,Muslim-majority,Muslim,802172,0,0.0,7,,
+Cape Verde,CPV,Democracy,Christian,514683,0,0.0,18,49171,2
+Cuba,CUB,Communist,Christian,11176349,0,0.0,150,,25
+Curacao,CUW,Democracy,Christian,185029,0,0.0,14,5509826,
+Cyprus,CYP,Democracy,Christian,1302250,0,0.0,1016,1512165203,4
+Czechia,CZE,Democracy,Unaffiliated,10550129,0,0.0,4377,747273680,631
+Denmark,DNK,Democracy,Christian,5831529,1,1.0,10341,5395852043,1236
+Dominican Republic,DOM,Democracy,Christian,11008298,0,0.0,78,700000,14
+Western Sahara,ESH,Muslim-majority,Muslim,549374,0,0.0,0,,
+Estonia,EST,Democracy,Christian,1329675,0,0.0,1161,86560579,25
+Finland,FIN,Democracy,Christian,5529616,1,0.0,5895,3572556541,1478
+Fiji,FJI,Other authoritarian,Christian,914971,0,0.0,70,545157,
+Micronesia (country),FSM,Democracy,Christian,110930,0,0.0,11,,
+Gabon,GAB,Other authoritarian,Christian,2322538,0,0.0,72,,
+Guadeloupe,GLP,Democracy,Christian,407401,0,0.0,170,,
+Guinea-Bissau,GNB,Muslim-majority,Muslim,2013259,0,0.0,13,165903,
+Equatorial Guinea,GNQ,Other authoritarian,Christian,1716479,0,0.0,5,,
+Greece,GRC,Democracy,Christian,10699370,0,0.0,4785,68776268,443
+Grenada,GRD,Democracy,Christian,116353,0,0.0,27,25258,
+French Guiana,GUF,Democracy,Christian,289063,0,0.0,97,,
+Guam,GUM,Democracy,Christian,162167,0,0.0,14,,
+Guyana,GUY,Democracy,Christian,807486,0,0.0,49,643882,11
+Hong Kong,HKG,Communist,Unaffiliated,7490240,0,0.0,9192,720618377,381
+Croatia,HRV,Democracy,Christian,3953956,0,0.0,1267,103327123,131
+Hungary,HUN,Other authoritarian,Christian,9749459,3,0.5,2803,1552064578,453
+Ireland,IRL,Democracy,Christian,4982602,0,0.0,4430,14988334510,72
+Iceland,ISL,Democracy,Christian,366626,0,0.0,600,284918419,39
+Italy,ITA,Democracy,Christian,59912763,1,1.0,25806,4746138175,9113
+Kazakhstan,KAZ,Muslim-majority,Muslim,19482116,0,0.0,390,9775123,841
+Kiribati,KIR,Democracy,Christian,126110,0,0.0,3,,
+South Korea,KOR,Democracy,Unaffiliated,51858481,1,0.0,12733,8142910000,177119
+Laos,LAO,Communist,Buddhist,7346534,0,0.0,61,,2
+Saint Lucia,LCA,Democracy,Christian,178261,0,0.0,4,284430,3
+Lesotho,LSO,Democracy,Christian,2235727,0,0.0,9,185277,2
+Lithuania,LTU,Democracy,Christian,2795766,0,0.0,893,22662867,80
+Luxembourg,LUX,Democracy,Christian,630597,0,0.0,685,2099485281,127
+Latvia,LVA,Democracy,Christian,1901119,0,0.0,477,12597789,97
+Macao,MAC,Communist,Unaffiliated,683069,0,0.0,1056,37905,4
+Moldova,MDA,Democracy,Christian,3069135,0,0.0,92,4158231,67
+Maldives,MDV,Muslim-majority,Muslim,502127,0,0.0,11,,
+North Macedonia,MKD,Democracy,Christian,1872021,0,0.0,199,14885202,31
+Malta,MLT,Democracy,Christian,518212,0,0.0,277,301462466,6
+Montenegro,MNE,Democracy,Christian,607934,0,0.0,128,698537,9
+Mongolia,MNG,Democracy,Buddhist,3290786,0,0.0,106,1613175,95
+Martinique,MTQ,Democracy,Christian,356625,0,0.0,32,,
+Mauritius,MUS,Democracy,Hindu,1283231,0,0.0,94,1027283,6
+Malawi,MWI,Democracy,Christian,19533885,0,0.0,222,3511078,3
+Mayotte,MYT,Muslim-majority,Muslim,284381,0,0.0,6,,
+Namibia,NAM,Democracy,Christian,2728760,0,0.0,120,2473421,10
+New Caledonia,NCL,Democracy,Christian,284187,0,0.0,87,442189,
+Nicaragua,NIC,Other authoritarian,Christian,6565267,0,0.0,52,,
+Netherlands,NLD,Democracy,Unaffiliated,17636732,3,1.0,20232,51964530389,2068
+Norway,NOR,Democracy,Christian,5379275,1,0.0,7058,515707170,961
+New Zealand,NZL,Democracy,Unaffiliated,5069895,0,0.0,3865,911119266,552
+Kosovo,XKX,Muslim-majority,Muslim,1751413,0,0.0,92,776404,
+Panama,PAN,Democracy,Christian,4293258,0,0.0,330,9048235,48
+Puerto Rico,PRI,Democracy,Christian,3275800,0,0.0,428,,
+Portugal,PRT,Democracy,Christian,10370519,0,0.0,5631,173410549,700
+French Polynesia,PYF,Democracy,Christian,279218,0,0.0,88,223996,
+Reunion,REU,Democracy,Christian,861452,0,0.0,176,,
+Romania,ROU,Democracy,Christian,19392467,0,0.0,2413,108744812,894
+Solomon Islands,SLB,Democracy,Christian,744505,0,0.0,12,376664,
+Serbia,SRB,Other authoritarian,Christian,6907814,0,0.0,1407,133133514,150
+Sao Tome and Principe,STP,Democracy,Christian,217450,0,0.0,4,14,
+Suriname,SUR,Democracy,Christian,612320,0,0.0,28,547231,
+Slovakia,SVK,Democracy,Christian,5455028,0,0.0,1032,51328630,196
+Slovenia,SVN,Democracy,Christian,2102421,0,0.0,1568,120233107,204
+Seychelles,SYC,Democracy,Christian,120299,0,0.0,38,1429917,2
+Turkmenistan,TKM,Muslim-majority,Muslim,6949915,0,0.0,10,,
+East Timor,TLS,Democracy,Christian,1326051,0,0.0,8,,
+Tonga,TON,Democracy,Christian,105721,0,0.0,14,2297,5
+Trinidad and Tobago,TTO,Democracy,Christian,1481026,0,0.0,93,2874183,2
+Uruguay,URY,Democracy,Unaffiliated,3398966,0,0.0,326,67317738,19
+Uzbekistan,UZB,Muslim-majority,Muslim,33586373,0,0.0,367,5320239,423
+Saint Vincent and the Grenadines,VCT,Democracy,Christian,103540,0,0.0,8,,
+United States Virgin Islands,VIR,Democracy,Christian,87724,0,0.0,13,,
+Vanuatu,VUT,Democracy,Christian,298867,0,0.0,6,470297,1
+Samoa,WSM,Democracy,Christian,211957,0,0.0,22,668801,1
+Zambia,ZMB,Other authoritarian,Christian,19059394,0,0.0,159,,11

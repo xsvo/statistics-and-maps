@@ -1,0 +1,201 @@
+country,code,political_system,type_of_democracy,years_if_type_changed,how_classed,largest_religion,denomination,population_2020,battle_deaths_2016_2025,civilians_killed_best,civilians_killed_low,civilians_killed_high,famine_best,camps_prisons_best,executions_best,share_from_weaker_sources,total_rate_low,total_rate_high,conflict_only_rate,battle_rate_per_100k_year,civilian_rate_per_100k_year,total_rate,class_battle_only,class_with_civilians,torture_0_to_4_higher_is_worse
+Central African Republic,CAF,Other authoritarian,,,"V-Dem, type held in most years",Christian,Protestant,5026629,4878,2263,2180,2566,100000,0,0,0.933,113.6766,213.1468,14.2063,9.7043,4.502,213.1468,High,High,2.48
+Palestine,PSE,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,5069692,62626,223,218,236,12675,0,16,0.168,124.5322,225.6054,123.9701,123.5302,0.4399,149.0031,High,High,1.79
+South Sudan,SSD,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,10698471,7344,1063,904,1236,102000,0,41,0.924,103.2372,188.2961,7.8581,6.8645,0.9936,103.2372,High,High,3.28
+Syria,SYR,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,21049431,138526,5463,5004,5940,67000,2929,34,0.313,85.4902,101.6427,68.4052,65.8099,2.5953,101.6427,High,High,3.7
+Ukraine,UKR,Other authoritarian,,Other authoritarian 7 years; Democracy 3 years,"V-Dem, type held in most years",Christian,Orthodox,44680008,359815,1484,709,2148,0,0,0,0.0,80.8637,80.8637,80.8637,80.5315,0.3321,80.8637,High,High,1.77
+Yemen,YEM,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,36134867,52850,209,114,241,223000,68,140,0.807,33.2828,76.4544,14.6836,14.6258,0.0578,76.4544,High,High,3.45
+Ethiopia,ETH,Other authoritarian,,,"V-Dem, type held in most years",Christian,Orthodox,118917670,320432,12694,10549,17782,336000,0,0,0.502,30.4518,56.268,28.0132,26.9457,1.0675,56.268,High,High,2.65
+Afghanistan,AFG,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,39068977,152633,3447,2764,5121,0,0,26,0.0,39.9565,39.9565,39.9499,39.0676,0.8823,39.9565,High,High,3.13
+Sudan,SDN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,46789237,34897,68458,14017,85369,51000,0,5,0.33,22.3383,133.6547,22.0895,7.4583,14.6311,32.9905,High,High,3.4
+Nigeria,NGA,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,213996185,29130,4973,4316,6082,340000,5000,3,0.91,7.8322,17.7155,1.5936,1.3612,0.2324,17.7155,High,High,2.77
+Somalia,SOM,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,16651200,26082,817,710,864,0,0,190,0.0,16.2685,16.2685,16.1544,15.6637,0.4907,16.2685,High,High,2.42
+North Korea,PRK,Communist,,,hand list,Unaffiliated,,26136312,0,0,0,0,1230,35000,197,1.0,9.6789,46.8417,0.0,0.0,0.0,13.9373,None,High,3.85
+Burkina Faso,BFA,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,21478691,14761,7139,6031,8640,0,0,0,0.0,10.1962,10.1962,10.1962,6.8724,3.3238,10.1962,High,High,1.58
+Libya,LBY,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,7045403,6589,31,30,31,0,0,0,0.0,9.3962,9.3962,9.3962,9.3522,0.044,9.3962,High,High,3.35
+Lebanon,LBN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Other Muslim,5702400,5179,5,5,9,0,0,0,0.0,9.0909,9.0909,9.0909,9.0821,0.0088,9.0909,High,High,1.64
+Mexico,MEX,Democracy,Presidential,Democracy 8 years; Other authoritarian 2 years,"V-Dem, type held in most years",Christian,Catholic,126799053,106276,437,374,462,0,0,0,0.0,8.4159,8.4159,8.4159,8.3815,0.0345,8.4159,High,High,2.61
+Azerbaijan,AZE,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Shia,10181736,8352,0,0,0,0,0,0,0.0,8.2029,8.2029,8.2029,8.2029,0.0,8.2029,High,High,3.35
+Mali,MLI,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,21713837,10946,5034,4614,6326,0,0,0,0.0,7.3594,7.3594,7.3594,5.041,2.3183,7.3594,High,High,1.57
+Iraq,IRQ,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Shia,42116602,25846,4205,4068,4616,0,0,519,0.0,7.2584,7.2584,7.1352,6.1368,0.9984,7.2584,High,High,2.77
+Democratic Republic of Congo,COD,Other authoritarian,,,"V-Dem, type held in most years",Christian,Protestant,95990000,24574,21938,19881,24865,0,0,0,0.0,4.8455,4.8455,4.8455,2.5601,2.2854,4.8455,High,High,2.76
+Haiti,HTI,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,11243846,1850,3012,2920,3075,0,347,0,0.0,4.6328,4.6328,4.3241,1.6453,2.6788,4.6328,High,High,1.01
+Myanmar,MMR,Other authoritarian,,,"V-Dem, type held in most years",Buddhist,,53016525,11592,4730,4525,5058,0,223,4,0.0,3.1215,3.1215,3.0787,2.1865,0.8922,3.1215,High,High,2.8
+Niger,NER,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,23717615,4656,2005,1884,2182,0,0,0,0.0,2.8085,2.8085,2.8085,1.9631,0.8454,2.8085,High,High,1.3
+Venezuela,VEN,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,28444080,17,390,384,516,0,0,6856,0.944,2.5534,6.4713,0.1431,0.006,0.1371,2.5534,Low,High,3.5
+Cameroon,CMR,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,26210566,4278,2224,2085,2621,0,0,0,0.0,2.4807,2.4807,2.4807,1.6322,0.8485,2.4807,High,High,2.88
+Mozambique,MOZ,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,30783685,3340,3177,2708,3689,0,0,0,0.0,2.117,2.117,2.117,1.085,1.032,2.117,High,High,2.13
+Israel,ISR,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Jewish,,8800380,788,673,673,678,0,98,0,0.0,1.7715,1.7715,1.6602,0.8954,0.7647,1.7715,Moderate,High,0.97
+Chad,TCD,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,17224686,1886,177,161,193,0,0,0,0.0,1.1977,1.1977,1.1977,1.0949,0.1028,1.1977,High,High,3.36
+Philippines,PHL,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,112081270,4406,329,326,375,0,0,8600,0.645,0.9803,3.0991,0.4225,0.3931,0.0294,1.1898,Moderate,High,2.54
+El Salvador,SLV,Other authoritarian,,Other authoritarian 5 years; Democracy 5 years,"V-Dem, type held in most years",Christian,Catholic,6234679,13,108,108,108,0,554,0,0.0,1.0827,1.0827,0.1941,0.0209,0.1732,1.0827,Low,High,2.47
+Russia,RUS,Other authoritarian,,,"V-Dem, type held in most years",Christian,Orthodox,146371295,15368,156,153,156,0,170,0,0.0,1.0722,1.0722,1.0606,1.0499,0.0107,1.0722,High,High,2.75
+Iran,IRN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Shia,87723448,2011,634,445,910,0,37,6698,0.004,1.0693,1.0693,0.3015,0.2292,0.0723,1.0693,Moderate,High,3.24
+Ecuador,ECU,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,17546058,1738,4,4,4,0,0,0,0.0,0.9928,0.9928,0.9928,0.9905,0.0023,0.9928,Moderate,Moderate,0.73
+Brazil,BRA,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,208660845,18721,711,678,770,0,0,0,0.0,0.9313,0.9313,0.9313,0.8972,0.0341,0.9313,Moderate,Moderate,1.67
+Saudi Arabia,SAU,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,30991206,201,6,6,6,0,0,2449,0.247,0.857,0.857,0.0668,0.0649,0.0019,0.857,Low,Moderate,3.04
+Colombia,COL,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,50629997,2253,1914,1672,2372,0,0,0,0.0,0.823,0.823,0.823,0.445,0.378,0.823,Moderate,Moderate,1.1
+Armenia,ARM,Democracy,Parliamentary republic,Democracy 8 years; Other authoritarian 2 years,"V-Dem, type held in most years",Christian,Orthodox,2890893,201,0,0,0,0,0,0,0.0,0.6953,0.6953,0.6953,0.6953,0.0,0.6953,Moderate,Moderate,1.11
+Burundi,BDI,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,12617041,238,620,503,718,0,0,0,0.0,0.68,0.68,0.68,0.1886,0.4914,0.68,Moderate,Moderate,3.73
+Eswatini,SWZ,Monarchy,,,"V-Dem, type held in most years",Christian,Protestant,1192734,0,57,28,96,0,0,0,0.0,0.4779,0.4779,0.4779,0.0,0.4779,0.4779,None,Moderate,3.45
+Pakistan,PAK,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,235001745,9501,1418,1222,1717,0,0,175,0.0,0.4721,0.4721,0.4646,0.4043,0.0603,0.4721,Moderate,Moderate,2.65
+Egypt,EGY,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,109315118,3056,522,522,531,0,974,412,0.196,0.4541,0.4541,0.3273,0.2796,0.0478,0.4541,Moderate,Moderate,3.56
+Papua New Guinea,PNG,Other authoritarian,,,"V-Dem, type held in most years",Christian,Protestant,9815743,391,37,36,74,0,0,0,0.0,0.436,0.436,0.436,0.3983,0.0377,0.436,Moderate,Moderate,1.2
+Costa Rica,CRI,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,5034323,212,0,0,0,0,0,0,0.0,0.4211,0.4211,0.4211,0.4211,0.0,0.4211,Moderate,Moderate,0.33
+Turkey,TUR,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,86091691,3237,205,205,205,0,0,0,0.0,0.3998,0.3998,0.3998,0.376,0.0238,0.3998,Moderate,Moderate,3.13
+Togo,TGO,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,7788058,178,98,98,98,0,0,0,0.0,0.3544,0.3544,0.3544,0.2286,0.1258,0.3544,Moderate,Moderate,2.24
+Kenya,KEN,Democracy,Presidential,Democracy 5 years; Other authoritarian 5 years,"V-Dem, type held in most years",Christian,Protestant,52217327,1228,285,278,324,0,0,0,0.0,0.2898,0.2898,0.2898,0.2352,0.0546,0.2898,Moderate,Moderate,1.53
+Benin,BEN,Other authoritarian,,Other authoritarian 7 years; Democracy 3 years,"V-Dem, type held in most years",Christian,Catholic,13070169,296,38,38,52,0,0,0,0.0,0.2555,0.2555,0.2555,0.2265,0.0291,0.2555,Moderate,Moderate,1.11
+Honduras,HND,Other authoritarian,,Other authoritarian 6 years; Democracy 4 years,"V-Dem, type held in most years",Christian,Catholic,10119638,166,80,67,87,0,0,0,0.0,0.2431,0.2431,0.2431,0.164,0.0791,0.2431,Moderate,Moderate,1.26
+Tajikistan,TJK,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,9749312,208,4,4,4,0,0,0,0.0,0.2175,0.2175,0.2175,0.2133,0.0041,0.2175,Moderate,Moderate,3.45
+Tanzania,TZA,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,60972803,41,1058,450,2760,0,0,0,0.0,0.1802,0.1802,0.1802,0.0067,0.1735,0.1802,Low,Moderate,1.15
+Jamaica,JAM,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Protestant,2830745,51,0,0,0,0,0,0,0.0,0.1802,0.1802,0.1802,0.1802,0.0,0.1802,Moderate,Moderate,0.66
+Congo,COG,Other authoritarian,,,"V-Dem, type held in most years",Christian,Protestant,5752792,96,0,0,1,0,0,0,0.0,0.1669,0.1669,0.1669,0.1669,0.0,0.1669,Moderate,Moderate,3.09
+Kyrgyzstan,KGZ,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,6664143,103,5,5,5,0,0,0,0.0,0.1621,0.1621,0.1621,0.1546,0.0075,0.1621,Moderate,Moderate,2.74
+Tunisia,TUN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,11974058,183,1,0,1,0,0,0,0.0,0.1537,0.1537,0.1537,0.1528,0.0008,0.1537,Moderate,Moderate,1.52
+China,CHN,Communist,,,hand list,Unaffiliated,,1426106093,7,0,0,0,0,294,20200,1.0,0.0722,0.1438,0.0,0.0,0.0,0.1438,Low,Moderate,3.05
+Singapore,SGP,Other authoritarian,,,"V-Dem, type held in most years",Buddhist,,5620151,0,0,0,0,0,0,71,0.0,0.1263,0.1263,0.0,0.0,0.0,0.1263,None,Moderate,0.58
+Bangladesh,BGD,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,166298024,511,94,89,96,0,0,1473,0.692,0.125,0.125,0.0364,0.0307,0.0057,0.125,Low,Moderate,2.83
+Vietnam,VNM,Communist,,,hand list,Unaffiliated,,98079196,0,0,0,0,0,0,1220,1.0,0.0867,0.1499,0.0,0.0,0.0,0.1244,None,Moderate,2.41
+Sri Lanka,LKA,Democracy,Semi-presidential,,"V-Dem, type held in most years",Buddhist,,22561808,0,256,256,257,0,0,0,0.0,0.1135,0.1135,0.1135,0.0,0.1135,0.1135,None,Moderate,1.53
+Cambodia,KHM,Other authoritarian,,,"V-Dem, type held in most years",Buddhist,,16725484,175,0,0,0,0,0,0,0.0,0.1046,0.1046,0.1046,0.1046,0.0,0.1046,Moderate,Moderate,2.65
+Kuwait,KWT,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,4400146,0,0,0,0,0,0,42,0.0,0.0955,0.0955,0.0,0.0,0.0,0.0955,None,Low,2.12
+Eritrea,ERI,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,3291277,29,0,0,0,0,0,0,0.0,0.0881,0.0881,0.0881,0.0881,0.0,0.0881,Low,Low,3.53
+Guatemala,GTM,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,17357331,65,77,76,87,0,0,0,0.0,0.0818,0.0818,0.0818,0.0374,0.0444,0.0818,Low,Low,1.36
+Djibouti,DJI,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,1105193,9,0,0,0,0,0,0,0.0,0.0814,0.0814,0.0814,0.0814,0.0,0.0814,Low,Low,2.42
+Thailand,THA,Other authoritarian,,,"V-Dem, type held in most years",Buddhist,,71641484,474,82,72,90,0,0,1,0.0,0.0777,0.0777,0.0776,0.0662,0.0114,0.0777,Low,Low,2.97
+Rwanda,RWA,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,13065838,48,48,47,53,0,0,0,0.0,0.0735,0.0735,0.0735,0.0367,0.0367,0.0735,Low,Low,3.24
+Angola,AGO,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,33451139,167,48,48,92,0,0,0,0.0,0.0643,0.0643,0.0643,0.0499,0.0143,0.0643,Low,Low,2.3
+Algeria,DZA,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,44042094,277,3,3,3,0,0,0,0.0,0.0636,0.0636,0.0636,0.0629,0.0007,0.0636,Low,Low,1.96
+Jordan,JOR,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,10865232,40,0,0,0,0,0,15,0.0,0.0506,0.0506,0.0368,0.0368,0.0,0.0506,Low,Low,1.35
+Ghana,GHA,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Protestant,31887802,159,0,0,0,0,0,0,0.0,0.0499,0.0499,0.0499,0.0499,0.0,0.0499,Low,Low,0.51
+India,IND,Other authoritarian,,Other authoritarian 9 years; Democracy 1 years,"V-Dem, type held in most years",Hindu,,1402617694,5538,1007,975,1071,0,0,4,0.0,0.0467,0.0467,0.0467,0.0395,0.0072,0.0467,Low,Low,1.58
+Argentina,ARG,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,45191960,0,209,209,209,0,0,0,0.0,0.0462,0.0462,0.0462,0.0,0.0462,0.0462,None,Low,0.98
+Botswana,BWA,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,2365895,0,0,0,0,0,0,10,0.0,0.0423,0.0423,0.0,0.0,0.0,0.0423,None,Low,0.85
+Bahrain,BHR,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Shia,1483081,0,0,0,0,0,0,6,0.0,0.0405,0.0405,0.0,0.0,0.0,0.0405,None,Low,2.82
+Guinea,GIN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,13371185,50,1,1,1,0,0,0,0.0,0.0381,0.0381,0.0381,0.0374,0.0007,0.0381,Low,Low,2.51
+Uganda,UGA,Other authoritarian,,,"V-Dem, type held in most years",Christian,Protestant,44457148,103,64,62,72,0,0,0,0.0,0.0376,0.0376,0.0376,0.0232,0.0144,0.0376,Low,Low,2.96
+Belgium,BEL,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Catholic,11540102,5,35,35,35,0,0,0,0.0,0.0347,0.0347,0.0347,0.0043,0.0303,0.0347,Low,Low,0.17
+South Africa,ZAF,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,60562374,192,14,8,18,0,0,0,0.0,0.034,0.034,0.034,0.0317,0.0023,0.034,Low,Low,0.65
+Qatar,QAT,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,2803375,6,0,0,0,0,0,1,0.0,0.025,0.025,0.0214,0.0214,0.0,0.025,Low,Low,1.1
+Peru,PER,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,32838577,67,10,10,10,0,0,0,0.0,0.0234,0.0234,0.0234,0.0204,0.003,0.0234,Low,Low,0.86
+France,FRA,Democracy,Semi-presidential,,"V-Dem, type held in most years",Christian,,65905273,56,97,96,97,0,0,0,0.0,0.0232,0.0232,0.0232,0.0085,0.0147,0.0232,Low,Low,0.54
+Mauritania,MRT,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,4600136,9,1,1,2,0,0,0,0.0,0.0217,0.0217,0.0217,0.0196,0.0022,0.0217,Low,Low,2.52
+Indonesia,IDN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,274814861,413,146,135,159,0,0,4,0.0,0.0205,0.0205,0.0203,0.015,0.0053,0.0205,Low,Low,1.34
+Oman,OMN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Other Muslim,4522502,0,0,0,0,0,0,9,0.0,0.0199,0.0199,0.0,0.0,0.0,0.0199,None,Low,1.69
+Cote d'Ivoire,CIV,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,,28915452,33,19,19,19,0,0,0,0.0,0.018,0.018,0.018,0.0114,0.0066,0.018,Low,Low,1.26
+Belarus,BLR,Other authoritarian,,,"V-Dem, type held in most years",Christian,Orthodox,9350943,0,0,0,0,0,0,14,0.0,0.015,0.015,0.0,0.0,0.0,0.015,None,Low,3.15
+Morocco,MAR,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,36584208,41,0,0,0,0,0,0,0.0,0.0112,0.0112,0.0112,0.0112,0.0,0.0112,Low,Low,1.38
+Paraguay,PRY,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,6603741,1,6,6,6,0,0,0,0.0,0.0106,0.0106,0.0106,0.0015,0.0091,0.0106,Low,Low,0.77
+Madagascar,MDG,Other authoritarian,,,"V-Dem, type held in most years",Christian,Protestant,28953560,0,27,7,38,0,0,0,0.0,0.0093,0.0093,0.0093,0.0,0.0093,0.0093,None,Low,1.59
+Zimbabwe,ZWE,Other authoritarian,,,"V-Dem, type held in most years",Christian,Protestant,15526887,0,14,14,15,0,0,0,0.0,0.009,0.009,0.009,0.0,0.009,0.009,None,Low,3.61
+Senegal,SEN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,16789217,0,15,15,15,0,0,0,0.0,0.0089,0.0089,0.0089,0.0,0.0089,0.0089,None,Low,1.05
+United Arab Emirates,ARE,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,9448529,3,0,0,0,0,0,5,0.0,0.0085,0.0085,0.0032,0.0032,0.0,0.0085,Low,Low,1.89
+United States,USA,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Protestant,339436156,15,20,20,22,0,0,232,0.0,0.0079,0.0079,0.001,0.0004,0.0006,0.0079,Low,Low,0.78
+Liberia,LBR,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Protestant,5149470,0,4,4,4,0,0,0,0.0,0.0078,0.0078,0.0078,0.0,0.0078,0.0078,None,Low,1.1
+Sweden,SWE,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Protestant,10353682,0,5,5,5,0,0,0,0.0,0.0048,0.0048,0.0048,0.0,0.0048,0.0048,None,Low,0.08
+Austria,AUT,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,8921402,0,4,4,4,0,0,0,0.0,0.0045,0.0045,0.0045,0.0,0.0045,0.0045,None,Low,0.44
+Malaysia,MYS,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,33889554,1,0,0,0,0,0,13,0.0,0.0041,0.0041,0.0003,0.0003,0.0,0.0041,Low,Low,1.45
+Gambia,GMB,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,2515744,0,1,1,1,0,0,0,0.0,0.004,0.004,0.004,0.0,0.004,0.004,None,Low,1.17
+Spain,ESP,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Catholic,47679482,2,16,16,16,0,0,0,0.0,0.0038,0.0038,0.0038,0.0004,0.0034,0.0038,Low,Low,0.28
+Georgia,GEO,Democracy,Semi-presidential,Democracy 8 years; Other authoritarian 2 years,"V-Dem, type held in most years",Christian,Orthodox,3795680,0,1,1,1,0,0,0,0.0,0.0026,0.0026,0.0026,0.0,0.0026,0.0026,None,Low,1.0
+Japan,JPN,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Unaffiliated,,126304533,0,0,0,0,0,0,30,0.0,0.0024,0.0024,0.0,0.0,0.0,0.0024,None,Low,0.55
+Germany,DEU,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,83628711,0,15,15,15,0,0,0,0.0,0.0018,0.0018,0.0018,0.0,0.0018,0.0018,None,Low,0.37
+Bolivia,BOL,Democracy,Presidential,Democracy 8 years; Other authoritarian 2 years,"V-Dem, type held in most years",Christian,Catholic,11816301,2,0,0,0,0,0,0,0.0,0.0017,0.0017,0.0017,0.0017,0.0,0.0017,Low,Low,1.08
+Taiwan,TWN,Democracy,Semi-presidential,,"V-Dem, type held in most years",Other,,23663461,0,0,0,0,0,0,4,0.0,0.0017,0.0017,0.0,0.0,0.0,0.0017,None,Low,0.34
+Sierra Leone,SLE,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,7912557,0,1,0,1,0,0,0,0.0,0.0013,0.0013,0.0013,0.0,0.0013,0.0013,None,Low,1.23
+Australia,AUS,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,,25743787,1,1,1,1,0,0,0,0.0,0.0008,0.0008,0.0008,0.0004,0.0004,0.0008,Low,Low,0.57
+Nepal,NPL,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Hindu,,28966580,0,2,2,2,0,0,0,0.0,0.0007,0.0007,0.0007,0.0,0.0007,0.0007,None,Low,1.26
+United Kingdom,GBR,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,,67351860,2,2,2,2,0,0,0,0.0,0.0006,0.0006,0.0006,0.0003,0.0003,0.0006,Low,Low,0.9
+Poland,POL,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,38171005,2,0,0,0,0,0,0,0.0,0.0005,0.0005,0.0005,0.0005,0.0,0.0005,Low,Low,0.78
+Aruba,ABW,Democracy,Constitutional monarchy,,territory: type of the country that governs it,Christian,Catholic,107411,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Albania,ALB,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,2871950,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.75
+Bulgaria,BGR,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Orthodox,6933656,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.76
+Bahamas,BHS,Democracy,Constitutional monarchy,,not rated by V-Dem; Freedom House electoral democracy,Christian,Protestant,395874,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Bosnia and Herzegovina,BIH,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,3299352,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.96
+Belize,BLZ,Democracy,Constitutional monarchy,,not rated by V-Dem; Freedom House electoral democracy,Christian,Catholic,390819,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Barbados,BRB,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Protestant,281706,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.6
+Brunei,BRN,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,447411,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Bhutan,BTN,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Buddhist,,770013,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.99
+Canada,CAN,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Catholic,38171903,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.44
+Switzerland,CHE,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,8640582,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.17
+Chile,CHL,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,19370621,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.75
+Comoros,COM,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,802172,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,2.32
+Cape Verde,CPV,Democracy,Semi-presidential,,"V-Dem, type held in most years",Christian,Catholic,514683,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.46
+Cuba,CUB,Communist,,,hand list,Christian,Catholic,11176349,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,3.2
+Curacao,CUW,Democracy,Constitutional monarchy,,territory: type of the country that governs it,Christian,Catholic,185029,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Cyprus,CYP,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Orthodox,1302250,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.47
+Czechia,CZE,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Unaffiliated,,10550129,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.22
+Denmark,DNK,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Protestant,5831529,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.46
+Dominican Republic,DOM,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,11008298,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.16
+Western Sahara,ESH,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,549374,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Estonia,EST,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,1329675,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.22
+Finland,FIN,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,5529616,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.09
+Fiji,FJI,Other authoritarian,,Other authoritarian 7 years; Democracy 3 years,"V-Dem, type held in most years",Christian,Protestant,914971,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.67
+Micronesia (country),FSM,Democracy,Parliamentary republic,,not rated by V-Dem; Freedom House electoral democracy,Christian,Catholic,110930,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Gabon,GAB,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,2322538,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.84
+Guadeloupe,GLP,Democracy,Semi-presidential,,territory: type of the country that governs it,Christian,Catholic,407401,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Guinea-Bissau,GNB,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,2013259,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.3
+Equatorial Guinea,GNQ,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,1716479,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,3.54
+Greece,GRC,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Orthodox,10699370,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.61
+Grenada,GRD,Democracy,Constitutional monarchy,,not rated by V-Dem; Freedom House electoral democracy,Christian,Catholic,116353,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+French Guiana,GUF,Democracy,Semi-presidential,,territory: type of the country that governs it,Christian,Catholic,289063,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Guam,GUM,Democracy,Presidential,,territory: type of the country that governs it,Christian,Catholic,162167,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Guyana,GUY,Democracy,Parliamentary republic,Democracy 6 years; Other authoritarian 4 years,"V-Dem, type held in most years",Christian,Protestant,807486,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.77
+Hong Kong,HKG,Communist,,,territory: type of the country that governs it,Unaffiliated,,7490240,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.98
+Croatia,HRV,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,3953956,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.53
+Hungary,HUN,Other authoritarian,,Other authoritarian 8 years; Democracy 2 years,"V-Dem, type held in most years",Christian,Catholic,9749459,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.52
+Ireland,IRL,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,4982602,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.22
+Iceland,ISL,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,366626,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.07
+Italy,ITA,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,59912763,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.72
+Kazakhstan,KAZ,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,19482116,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,2.69
+Kiribati,KIR,Democracy,Parliamentary republic,,not rated by V-Dem; Freedom House electoral democracy,Christian,Catholic,126110,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+South Korea,KOR,Democracy,Presidential,,"V-Dem, type held in most years",Unaffiliated,,51858481,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.38
+Laos,LAO,Communist,,,hand list,Buddhist,,7346534,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,3.17
+Saint Lucia,LCA,Democracy,Constitutional monarchy,,not rated by V-Dem; Freedom House electoral democracy,Christian,Catholic,178261,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Lesotho,LSO,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Protestant,2235727,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.38
+Lithuania,LTU,Democracy,Semi-presidential,,"V-Dem, type held in most years",Christian,Catholic,2795766,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.4
+Luxembourg,LUX,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Catholic,630597,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.24
+Latvia,LVA,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,1901119,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.39
+Macao,MAC,Communist,,,territory: type of the country that governs it,Unaffiliated,,683069,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Moldova,MDA,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Orthodox,3069135,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.13
+Maldives,MDV,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,502127,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.26
+North Macedonia,MKD,Democracy,Parliamentary republic,Democracy 9 years; Other authoritarian 1 years,"V-Dem, type held in most years",Christian,Orthodox,1872021,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.3
+Malta,MLT,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,518212,0,0,0,2,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.45
+Montenegro,MNE,Democracy,Parliamentary republic,Democracy 5 years; Other authoritarian 5 years,"V-Dem, type held in most years",Christian,Orthodox,607934,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.64
+Mongolia,MNG,Democracy,Semi-presidential,Democracy 9 years; Other authoritarian 1 years,"V-Dem, type held in most years",Buddhist,,3290786,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.2
+Martinique,MTQ,Democracy,Semi-presidential,,territory: type of the country that governs it,Christian,Catholic,356625,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Mauritius,MUS,Democracy,Parliamentary republic,Democracy 8 years; Other authoritarian 2 years,"V-Dem, type held in most years",Hindu,,1283231,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.97
+Malawi,MWI,Democracy,Presidential,Democracy 9 years; Other authoritarian 1 years,"V-Dem, type held in most years",Christian,Protestant,19533885,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.04
+Mayotte,MYT,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,284381,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Namibia,NAM,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Protestant,2728760,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.06
+New Caledonia,NCL,Democracy,Semi-presidential,,territory: type of the country that governs it,Christian,Catholic,284187,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Nicaragua,NIC,Other authoritarian,,,"V-Dem, type held in most years",Christian,Catholic,6565267,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,3.25
+Netherlands,NLD,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Unaffiliated,,17636732,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.11
+Norway,NOR,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Protestant,5379275,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.1
+New Zealand,NZL,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Unaffiliated,,5069895,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.11
+Kosovo,XKX,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,1751413,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.91
+Panama,PAN,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,4293258,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.65
+Puerto Rico,PRI,Democracy,Presidential,,territory: type of the country that governs it,Christian,Catholic,3275800,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Portugal,PRT,Democracy,Semi-presidential,,"V-Dem, type held in most years",Christian,Catholic,10370519,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.53
+French Polynesia,PYF,Democracy,Semi-presidential,,territory: type of the country that governs it,Christian,Protestant,279218,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Reunion,REU,Democracy,Semi-presidential,,territory: type of the country that governs it,Christian,Catholic,861452,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Romania,ROU,Democracy,Semi-presidential,,"V-Dem, type held in most years",Christian,Orthodox,19392467,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.69
+Solomon Islands,SLB,Democracy,Constitutional monarchy,,"V-Dem, type held in most years",Christian,Protestant,744505,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.73
+Serbia,SRB,Other authoritarian,,,"V-Dem, type held in most years",Christian,Orthodox,6907814,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.67
+Sao Tome and Principe,STP,Democracy,Semi-presidential,,"V-Dem, type held in most years",Christian,Catholic,217450,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.27
+Suriname,SUR,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,612320,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.85
+Slovakia,SVK,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,5455028,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.71
+Slovenia,SVN,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Catholic,2102421,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.39
+Seychelles,SYC,Democracy,Presidential,,"V-Dem, type held in most years",Christian,Catholic,120299,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.61
+Turkmenistan,TKM,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,6949915,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,3.6
+East Timor,TLS,Democracy,Semi-presidential,,"V-Dem, type held in most years",Christian,Catholic,1326051,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.52
+Tonga,TON,Democracy,Constitutional monarchy,,not rated by V-Dem; Freedom House electoral democracy,Christian,Protestant,105721,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Trinidad and Tobago,TTO,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,1481026,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.62
+Uruguay,URY,Democracy,Presidential,,"V-Dem, type held in most years",Unaffiliated,,3398966,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.45
+Uzbekistan,UZB,Muslim-majority,,,largest religion is Islam (Pew 2020),Muslim,Sunni,33586373,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,2.6
+Saint Vincent and the Grenadines,VCT,Democracy,Constitutional monarchy,,not rated by V-Dem; Freedom House electoral democracy,Christian,Protestant,103540,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+United States Virgin Islands,VIR,Democracy,Presidential,,territory: type of the country that governs it,Christian,Protestant,87724,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Vanuatu,VUT,Democracy,Parliamentary republic,,"V-Dem, type held in most years",Christian,Protestant,298867,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,0.78
+Samoa,WSM,Democracy,Parliamentary republic,,not rated by V-Dem; Freedom House electoral democracy,Christian,Protestant,211957,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,
+Zambia,ZMB,Other authoritarian,,Other authoritarian 7 years; Democracy 3 years,"V-Dem, type held in most years",Christian,Protestant,19059394,0,0,0,0,0,0,0,,0.0,0.0,0.0,0.0,0.0,0.0,None,None,1.21

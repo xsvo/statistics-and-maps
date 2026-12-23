@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1529" viewBox="0 0 1600 1529" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1600" height="1529" fill="#F7F9FA"/><defs><pattern id="h0" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#B8101C"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="h1" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#D9622B"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern></defs>
+<rect x="40.0" y="0.0" width="56.0" height="7" fill="#E0000C"/>
+<text x="40" y="50" font-size="32" font-weight="700" fill="#15191E" letter-spacing="-0.5">Which Peoples Lost the Largest Share to Killing, 2016–2025</text>
+<text x="40" y="79" font-size="17.5" fill="#5A636D">Left bars: share of the people killed. Right bars: number of people killed. Both sections use exactly the same two scales.</text>
+<text x="40" y="122" font-size="15" font-weight="700" fill="#15191E">People</text>
+<text x="40" y="140" font-size="12" fill="#5A636D"></text>
+<text x="275" y="122" font-size="15" font-weight="700" fill="#15191E">Responsible</text>
+<text x="275" y="140" font-size="12" fill="#5A636D"></text>
+<text x="560" y="122" font-size="15" font-weight="700" fill="#15191E">Share of the people killed</text>
+<text x="560" y="140" font-size="12" fill="#5A636D">Thin line: lowest to highest estimate</text>
+<text x="930" y="122" font-size="15" font-weight="700" fill="#15191E">Number of people killed</text>
+<text x="930" y="140" font-size="12" fill="#5A636D">Dark: lowest count. Light: up to the highest</text>
+<text x="1320" y="122" font-size="15" font-weight="700" fill="#15191E">Good to know</text>
+<text x="1320" y="140" font-size="12" fill="#5A636D"></text>
+<rect x="275.0" y="150.0" width="26.0" height="12" fill="url(#h1)"/>
+<text x="307" y="160" font-size="11.5" fill="#15191E">Weaker source or my estimate</text>
+<text x="560" y="163" font-size="11" fill="#5A636D" text-anchor="middle">0%</text>
+<text x="640" y="163" font-size="11" fill="#5A636D" text-anchor="middle">2%</text>
+<text x="720" y="163" font-size="11" fill="#5A636D" text-anchor="middle">4%</text>
+<text x="800" y="163" font-size="11" fill="#5A636D" text-anchor="middle">6%</text>
+<text x="930" y="163" font-size="11" fill="#5A636D" text-anchor="middle">0</text>
+<text x="1040" y="163" font-size="11" fill="#5A636D" text-anchor="middle">200,000</text>
+<text x="1150" y="163" font-size="11" fill="#5A636D" text-anchor="middle">400,000</text>
+<line x1="40" y1="176" x2="1560" y2="176" stroke="#CBD3DA"/>
+<rect x="40.0" y="177.0" width="1520.0" height="34" fill="#E9EEF2"/>
+<text x="52" y="200" font-size="17" font-weight="700" fill="#15191E">By their own country’s side</text>
+<text x="315.7" y="200" font-size="13" fill="#5A636D">A government, army, police force or militia killing people of its own country</text>
+<line x1="40" y1="211" x2="1560" y2="211" stroke="#CBD3DA"/>
+<text x="40" y="232" font-size="14.5" font-weight="700" fill="#15191E">Masalit, Sudan</text>
+<text x="40" y="249" font-size="12" fill="#5A636D">2023</text>
+<text x="275" y="239" font-size="13" fill="#15191E">Sudan (Rapid Support Forces militia)</text>
+<rect x="560.0" y="223.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="223.0" width="168.0" height="20" fill="url(#h1)"/>
+<rect x="696.0" y="247.0" width="68.0" height="2" fill="#15191E"/>
+<text x="810" y="232" font-size="14" font-weight="700" fill="#15191E">4.2%</text>
+<text x="810" y="249" font-size="12" fill="#5A636D">1 in 24</text>
+<rect x="930.0" y="223.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="223.0" width="8.2" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="223.0" width="5.5" height="20" fill="#34588C"/>
+<text x="1160" y="238" font-size="13" font-weight="700" fill="#15191E">10,000–15,000</text>
+<text x="1320" y="231" font-size="12" fill="#5A636D">One city only, El Geneina. The full</text>
+<text x="1320" y="246" font-size="12" fill="#5A636D">toll is unknown</text>
+<line x1="40" y1="261" x2="1560" y2="261" stroke="#CBD3DA"/>
+<text x="40" y="282" font-size="14.5" font-weight="700" fill="#15191E">El Fasher, Sudan</text>
+<text x="40" y="299" font-size="12" fill="#5A636D">Oct 2025, mostly Zaghawa and Fur</text>
+<text x="275" y="289" font-size="13" fill="#15191E">Sudan (Rapid Support Forces militia)</text>
+<rect x="560.0" y="273.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="273.0" width="92.0" height="20" fill="url(#h1)"/>
+<rect x="652.0" y="297.0" width="148.0" height="2" fill="#15191E"/>
+<text x="798" y="309" font-size="10.5" text-anchor="end" fill="#15191E">up to 23%</text>
+<text x="810" y="282" font-size="14" font-weight="700" fill="#15191E">2.3%</text>
+<text x="810" y="299" font-size="12" fill="#5A636D">1 in 43</text>
+<rect x="930.0" y="273.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="273.0" width="33.0" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="273.0" width="3.3" height="20" fill="#34588C"/>
+<text x="1160" y="288" font-size="13" font-weight="700" fill="#15191E">6,000–60,000</text>
+<text x="1320" y="281" font-size="12" fill="#5A636D">Share of the 260,000 people trapped in</text>
+<text x="1320" y="296" font-size="12" fill="#5A636D">the city</text>
+<line x1="40" y1="311" x2="1560" y2="311" stroke="#CBD3DA"/>
+<text x="40" y="332" font-size="14.5" font-weight="700" fill="#15191E">Tigrayans</text>
+<text x="40" y="349" font-size="12" fill="#5A636D">2020–22</text>
+<text x="275" y="339" font-size="13" fill="#15191E">Ethiopia, with Eritrea</text>
+<rect x="560.0" y="323.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="323.0" width="56.0" height="20" fill="url(#h1)"/>
+<rect x="616.0" y="347.0" width="156.0" height="2" fill="#15191E"/>
+<text x="810" y="332" font-size="14" font-weight="700" fill="#15191E">1.4%</text>
+<text x="810" y="349" font-size="12" fill="#5A636D">1 in 71</text>
+<rect x="930.0" y="323.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="323.0" width="207.9" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="323.0" width="56.1" height="20" fill="#34588C"/>
+<text x="1160" y="338" font-size="13" font-weight="700" fill="#15191E">102,000–378,000</text>
+<text x="1320" y="338" font-size="12" fill="#5A636D">Killings, hunger and lost health care</text>
+<line x1="40" y1="361" x2="1560" y2="361" stroke="#CBD3DA"/>
+<text x="40" y="382" font-size="14.5" font-weight="700" fill="#15191E">Rohingya</text>
+<text x="40" y="399" font-size="12" fill="#5A636D">2017 onward</text>
+<text x="275" y="389" font-size="13" fill="#15191E">Myanmar (army)</text>
+<rect x="560.0" y="373.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="373.0" width="32.0" height="20" fill="url(#h1)"/>
+<rect x="588.0" y="397.0" width="128.0" height="2" fill="#15191E"/>
+<text x="810" y="382" font-size="14" font-weight="700" fill="#15191E">0.8%</text>
+<text x="810" y="399" font-size="12" fill="#5A636D">1 in 120</text>
+<rect x="930.0" y="373.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="373.0" width="23.6" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="373.0" width="5.2" height="20" fill="#34588C"/>
+<text x="1160" y="388" font-size="13" font-weight="700" fill="#15191E">9,400–43,000</text>
+<text x="1320" y="381" font-size="12" fill="#5A636D">The low figure is one month. More than</text>
+<text x="1320" y="396" font-size="12" fill="#5A636D">700,000 fled</text>
+<line x1="40" y1="411" x2="1560" y2="411" stroke="#CBD3DA"/>
+<text x="40" y="432" font-size="14.5" font-weight="700" fill="#15191E">Druze, Syria</text>
+<text x="40" y="449" font-size="12" fill="#5A636D">July 2025</text>
+<text x="275" y="439" font-size="13" fill="#15191E">Syria (government forces and tribal fighters)</text>
+<rect x="560.0" y="423.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="423.0" width="7.6" height="20" fill="#D9622B"/>
+<text x="810" y="432" font-size="14" font-weight="700" fill="#15191E">0.19%</text>
+<text x="810" y="449" font-size="12" fill="#5A636D">1 in 530</text>
+<rect x="930.0" y="423.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="423.0" width="0.7" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="423.0" width="0.7" height="20" fill="#34588C"/>
+<text x="1160" y="438" font-size="13" font-weight="700" fill="#15191E">1,342</text>
+<text x="1320" y="438" font-size="12" fill="#5A636D">Killed in Sweida. Some were fighters</text>
+<line x1="40" y1="461" x2="1560" y2="461" stroke="#CBD3DA"/>
+<text x="40" y="482" font-size="14.5" font-weight="700" fill="#15191E">Anglophone Cameroonians</text>
+<text x="40" y="499" font-size="12" fill="#5A636D">2016 onward</text>
+<text x="275" y="489" font-size="13" fill="#15191E">Cameroon (army), and separatists</text>
+<rect x="560.0" y="473.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="473.0" width="4.4" height="20" fill="url(#h1)"/>
+<rect x="562.8" y="497.0" width="1.6" height="2" fill="#15191E"/>
+<text x="810" y="482" font-size="14" font-weight="700" fill="#15191E">0.11%</text>
+<text x="810" y="499" font-size="12" fill="#5A636D">1 in 910</text>
+<rect x="930.0" y="473.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="473.0" width="3.3" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="473.0" width="2.3" height="20" fill="#34588C"/>
+<text x="1160" y="488" font-size="13" font-weight="700" fill="#15191E">4,100–6,000</text>
+<text x="1320" y="481" font-size="12" fill="#5A636D">Both sides killed civilians. The split</text>
+<text x="1320" y="496" font-size="12" fill="#5A636D">is not known</text>
+<line x1="40" y1="511" x2="1560" y2="511" stroke="#CBD3DA"/>
+<text x="40" y="532" font-size="14.5" font-weight="700" fill="#15191E">Alawites, Syria</text>
+<text x="40" y="549" font-size="12" fill="#5A636D">March 2025</text>
+<text x="275" y="539" font-size="13" fill="#15191E">Syria (government-linked forces)</text>
+<rect x="560.0" y="523.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="523.0" width="3.2" height="20" fill="#D9622B"/>
+<rect x="562.0" y="547.0" width="2.0" height="2" fill="#15191E"/>
+<text x="810" y="532" font-size="14" font-weight="700" fill="#15191E">0.08%</text>
+<text x="810" y="549" font-size="12" fill="#5A636D">1 in 1,200</text>
+<rect x="930.0" y="523.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="523.0" width="0.9" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="523.0" width="0.5" height="20" fill="#34588C"/>
+<text x="1160" y="538" font-size="13" font-weight="700" fill="#15191E">890–1,700</text>
+<text x="1320" y="531" font-size="12" fill="#5A636D">Syrian inquiry counted 1,426 dead,</text>
+<text x="1320" y="546" font-size="12" fill="#5A636D">mostly civilians</text>
+<line x1="40" y1="561" x2="1560" y2="561" stroke="#CBD3DA"/>
+<text x="40" y="582" font-size="14.5" font-weight="700" fill="#15191E">Black and mixed-race Brazilians</text>
+<text x="40" y="599" font-size="12" fill="#5A636D">2016–25</text>
+<text x="275" y="589" font-size="13" fill="#15191E">Brazil (police)</text>
+<rect x="560.0" y="573.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="573.0" width="1.6" height="20" fill="url(#h1)"/>
+<text x="810" y="582" font-size="14" font-weight="700" fill="#15191E">0.04%</text>
+<text x="810" y="599" font-size="12" fill="#5A636D">1 in 2,500</text>
+<rect x="930.0" y="573.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="573.0" width="26.4" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="573.0" width="26.4" height="20" fill="#34588C"/>
+<text x="1160" y="588" font-size="13" font-weight="700" fill="#15191E">about 48,000</text>
+<text x="1320" y="581" font-size="12" fill="#5A636D">About 80% of roughly 60,000 police</text>
+<text x="1320" y="596" font-size="12" fill="#5A636D">killings</text>
+<line x1="40" y1="611" x2="1560" y2="611" stroke="#CBD3DA"/>
+<text x="40" y="632" font-size="14.5" font-weight="700" fill="#15191E">Black Americans</text>
+<text x="40" y="649" font-size="12" fill="#5A636D">2016–25</text>
+<text x="275" y="639" font-size="13" fill="#15191E">United States (police)</text>
+<rect x="560.0" y="623.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="623.0" width="0.5" height="20" fill="url(#h1)"/>
+<text x="810" y="632" font-size="14" font-weight="700" fill="#15191E">0.007%</text>
+<text x="810" y="649" font-size="12" fill="#5A636D">1 in 14,000</text>
+<rect x="930.0" y="623.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="623.0" width="1.6" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="623.0" width="1.6" height="20" fill="#34588C"/>
+<text x="1160" y="638" font-size="13" font-weight="700" fill="#15191E">about 3,000</text>
+<text x="1320" y="631" font-size="12" fill="#5A636D">My estimate from about 300 a year in</text>
+<text x="1320" y="646" font-size="12" fill="#5A636D">2022, 2024 and 2025</text>
+<line x1="40" y1="661" x2="1560" y2="661" stroke="#15191E"/>
+<rect x="40.0" y="662.0" width="1520.0" height="44" fill="#F0F3F6"/>
+<text x="40" y="689" font-size="15" font-weight="700" fill="#15191E">Total of this section</text>
+<text x="1160" y="689" font-size="15" font-weight="700" fill="#15191E">185,000–556,000</text>
+<text x="920" y="689" font-size="13" text-anchor="end" fill="#5A636D">People killed, all rows above added up</text>
+<line x1="40" y1="720" x2="1560" y2="720" stroke="#CBD3DA"/>
+<rect x="40.0" y="721.0" width="1520.0" height="34" fill="#E9EEF2"/>
+<text x="52" y="744" font-size="17" font-weight="700" fill="#15191E">By another country or an occupier</text>
+<text x="370.3" y="744" font-size="13" fill="#5A636D">A foreign state, or one ruling over that people’s homeland, killing or starving them</text>
+<line x1="40" y1="755" x2="1560" y2="755" stroke="#CBD3DA"/>
+<text x="40" y="776" font-size="14.5" font-weight="700" fill="#15191E">Palestinians in Gaza</text>
+<text x="40" y="793" font-size="12" fill="#5A636D">Oct 2023 – Jan 2025</text>
+<text x="275" y="783" font-size="13" fill="#15191E">Israel</text>
+<rect x="560.0" y="767.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="767.0" width="136.0" height="20" fill="#D9622B"/>
+<rect x="688.0" y="791.0" width="24.0" height="2" fill="#15191E"/>
+<text x="810" y="776" font-size="14" font-weight="700" fill="#15191E">3.4%</text>
+<text x="810" y="793" font-size="12" fill="#5A636D">1 in 29</text>
+<rect x="930.0" y="767.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="767.0" width="41.4" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="767.0" width="41.4" height="20" fill="#34588C"/>
+<text x="1160" y="782" font-size="13" font-weight="700" fill="#15191E">75,200</text>
+<text x="1320" y="775" font-size="12" fill="#5A636D">Survey of violent deaths. Health</text>
+<text x="1320" y="790" font-size="12" fill="#5A636D">ministry: 72,063 to Feb 2026</text>
+<line x1="40" y1="805" x2="1560" y2="805" stroke="#CBD3DA"/>
+<text x="40" y="826" font-size="14.5" font-weight="700" fill="#15191E">Yemenis</text>
+<text x="40" y="843" font-size="12" fill="#5A636D">2016–21</text>
+<text x="275" y="833" font-size="13" fill="#15191E">Saudi-led blockade and Yemen’s own side</text>
+<rect x="560.0" y="817.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="817.0" width="28.0" height="20" fill="url(#h1)"/>
+<rect x="568.0" y="841.0" width="20.0" height="2" fill="#15191E"/>
+<text x="810" y="826" font-size="14" font-weight="700" fill="#15191E">0.7%</text>
+<text x="810" y="843" font-size="12" fill="#5A636D">1 in 140</text>
+<rect x="930.0" y="817.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="817.0" width="122.7" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="817.0" width="36.9" height="20" fill="#34588C"/>
+<text x="1160" y="832" font-size="13" font-weight="700" fill="#15191E">67,000–223,000</text>
+<text x="1320" y="825" font-size="12" fill="#5A636D">War famine; the two sides share</text>
+<text x="1320" y="840" font-size="12" fill="#5A636D">responsibility</text>
+<line x1="40" y1="855" x2="1560" y2="855" stroke="#CBD3DA"/>
+<text x="40" y="876" font-size="14.5" font-weight="700" fill="#15191E">Ukrainians</text>
+<text x="40" y="893" font-size="12" fill="#5A636D">2016–25</text>
+<text x="275" y="883" font-size="13" fill="#15191E">Russia</text>
+<rect x="560.0" y="867.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="867.0" width="12.0" height="20" fill="#D9622B"/>
+<text x="810" y="876" font-size="14" font-weight="700" fill="#15191E">0.3%</text>
+<text x="810" y="893" font-size="12" fill="#5A636D">1 in 330</text>
+<rect x="930.0" y="867.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="867.0" width="68.5" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="867.0" width="68.5" height="20" fill="#34588C"/>
+<text x="1160" y="882" font-size="13" font-weight="700" fill="#15191E">124,600</text>
+<text x="1320" y="875" font-size="12" fill="#5A636D">About 80,000 were soldiers. Counts are</text>
+<text x="1320" y="890" font-size="12" fill="#5A636D">likely low</text>
+<line x1="40" y1="905" x2="1560" y2="905" stroke="#CBD3DA"/>
+<text x="40" y="926" font-size="14.5" font-weight="700" fill="#15191E">Karabakh Armenians</text>
+<text x="40" y="943" font-size="12" fill="#5A636D">2023</text>
+<text x="275" y="933" font-size="13" fill="#15191E">Azerbaijan</text>
+<rect x="560.0" y="917.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="917.0" width="8.0" height="20" fill="url(#h1)"/>
+<rect x="568.0" y="941.0" width="9.6" height="2" fill="#15191E"/>
+<text x="810" y="926" font-size="14" font-weight="700" fill="#15191E">0.2%</text>
+<text x="810" y="943" font-size="12" fill="#5A636D">1 in 500</text>
+<rect x="930.0" y="917.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="917.0" width="0.3" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="917.0" width="0.5" height="20" fill="#34588C"/>
+<text x="1160" y="932" font-size="13" font-weight="700" fill="#15191E">240–530</text>
+<text x="1320" y="925" font-size="12" fill="#5A636D">Attack only; high adds deaths while</text>
+<text x="1320" y="940" font-size="12" fill="#5A636D">fleeing. Nearly all left</text>
+<line x1="40" y1="955" x2="1560" y2="955" stroke="#CBD3DA"/>
+<text x="40" y="976" font-size="14.5" font-weight="700" fill="#15191E">Lebanese</text>
+<text x="40" y="993" font-size="12" fill="#5A636D">2023–25</text>
+<text x="275" y="983" font-size="13" fill="#15191E">Israel</text>
+<rect x="560.0" y="967.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="967.0" width="3.2" height="20" fill="#D9622B"/>
+<text x="810" y="976" font-size="14" font-weight="700" fill="#15191E">0.08%</text>
+<text x="810" y="993" font-size="12" fill="#5A636D">1 in 1,200</text>
+<rect x="930.0" y="967.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="967.0" width="2.6" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="967.0" width="2.6" height="20" fill="#34588C"/>
+<text x="1160" y="982" font-size="13" font-weight="700" fill="#15191E">4,750</text>
+<text x="1320" y="982" font-size="12" fill="#5A636D">Includes Hezbollah fighters</text>
+<line x1="40" y1="1005" x2="1560" y2="1005" stroke="#CBD3DA"/>
+<text x="40" y="1026" font-size="14.5" font-weight="700" fill="#15191E">Papuans, West Papua</text>
+<text x="40" y="1043" font-size="12" fill="#5A636D">2016–25</text>
+<text x="275" y="1033" font-size="13" fill="#15191E">Indonesia</text>
+<rect x="560.0" y="1017.0" width="240.0" height="20" fill="#DDE3E8"/>
+<rect x="560.0" y="1017.0" width="0.5" height="20" fill="url(#h1)"/>
+<text x="810" y="1026" font-size="14" font-weight="700" fill="#15191E">0.012%</text>
+<text x="810" y="1043" font-size="12" fill="#5A636D">1 in 8,300</text>
+<rect x="930.0" y="1017.0" width="220.0" height="20" fill="#DDE3E8"/>
+<rect x="930.0" y="1017.0" width="0.2" height="20" fill="#A9BCD6"/>
+<rect x="930.0" y="1017.0" width="0.5" height="20" fill="#34588C"/>
+<text x="1160" y="1032" font-size="13" font-weight="700" fill="#15191E">about 300</text>
+<text x="1320" y="1025" font-size="12" fill="#5A636D">Includes fighters. About 105,000</text>
+<text x="1320" y="1040" font-size="12" fill="#5A636D">people displaced</text>
+<line x1="40" y1="1055" x2="1560" y2="1055" stroke="#15191E"/>
+<rect x="40.0" y="1056.0" width="1520.0" height="44" fill="#F0F3F6"/>
+<text x="40" y="1083" font-size="15" font-weight="700" fill="#15191E">Total of this section</text>
+<text x="1160" y="1083" font-size="15" font-weight="700" fill="#15191E">272,000–428,000</text>
+<text x="920" y="1083" font-size="13" text-anchor="end" fill="#5A636D">People killed, all rows above added up</text>
+<line x1="40" y1="1100" x2="1560" y2="1100" stroke="#CBD3DA"/>
+<text x="40" y="1134" font-size="20" font-weight="700" fill="#15191E">Which peoples are shrinking fastest now</text>
+<text x="840" y="1134" font-size="20" font-weight="700" fill="#15191E">Who caused the most of these deaths</text>
+<text x="40" y="1159" font-size="13" fill="#15191E">Largest shares killed: the Masalit in Sudan (about 4%, one city), Palestinians in Gaza (3.4%),</text>
+<text x="40" y="1179" font-size="13" fill="#15191E">people in El Fasher, Sudan (2.3% or more) and Tigrayans (1.4–5.3%). The ranges overlap, so</text>
+<text x="40" y="1199" font-size="13" fill="#15191E">the order is not certain. If the highest El Fasher count is right, it is first by far.</text>
+<text x="40" y="1219" font-size="13" fill="#15191E">Some peoples are losing their homeland or births instead:</text>
+<text x="40" y="1239" font-size="13" fill="#15191E">•  Armenians of Nagorno-Karabakh: about 100,000, nearly all, left in 2023 after Azerbaijan’s</text>
+<text x="40" y="1259" font-size="13" fill="#15191E">    blockade and attack.</text>
+<text x="40" y="1279" font-size="13" fill="#15191E">•  Rohingya: more than 700,000 of 1.0–1.3 million fled Myanmar after August 2017.</text>
+<text x="40" y="1299" font-size="13" fill="#15191E">•  Uyghurs in China: Xinjiang’s birth rate fell 49% from 2017 to 2019 under forced birth</text>
+<text x="40" y="1319" font-size="13" fill="#15191E">    control (ASPI).</text>
+<text x="840" y="1159" font-size="13" font-weight="700" fill="#15191E">Ethiopia and Eritrea</text>
+<text x="1230" y="1159" font-size="13" text-anchor="end" fill="#15191E">102,000–378,000</text>
+<text x="1255" y="1159" font-size="13" fill="#15191E">Tigrayans</text>
+<text x="840" y="1179" font-size="13" font-weight="700" fill="#15191E">Saudi Arabia and Yemen’s sides</text>
+<text x="1230" y="1179" font-size="13" text-anchor="end" fill="#15191E">67,000–223,000</text>
+<text x="1255" y="1179" font-size="13" fill="#15191E">Yemenis</text>
+<text x="840" y="1199" font-size="13" font-weight="700" fill="#15191E">Russia</text>
+<text x="1230" y="1199" font-size="13" text-anchor="end" fill="#15191E">124,600</text>
+<text x="1255" y="1199" font-size="13" fill="#15191E">Ukrainians</text>
+<text x="840" y="1219" font-size="13" font-weight="700" fill="#15191E">Israel</text>
+<text x="1230" y="1219" font-size="13" text-anchor="end" fill="#15191E">about 80,000</text>
+<text x="1255" y="1219" font-size="13" fill="#15191E">Palestinians in Gaza, Lebanese</text>
+<text x="840" y="1239" font-size="13" font-weight="700" fill="#15191E">Sudan (Rapid Support Forces)</text>
+<text x="1230" y="1239" font-size="13" text-anchor="end" fill="#15191E">16,000–75,000</text>
+<text x="1255" y="1239" font-size="13" fill="#15191E">Masalit, Zaghawa, Fur</text>
+<text x="840" y="1259" font-size="13" font-weight="700" fill="#15191E">Brazil (police)</text>
+<text x="1230" y="1259" font-size="13" text-anchor="end" fill="#15191E">about 48,000</text>
+<text x="1255" y="1259" font-size="13" fill="#15191E">Black and mixed-race people</text>
+<text x="840" y="1279" font-size="13" font-weight="700" fill="#15191E">Myanmar</text>
+<text x="1230" y="1279" font-size="13" text-anchor="end" fill="#15191E">9,400–43,000</text>
+<text x="1255" y="1279" font-size="13" fill="#15191E">Rohingya</text>
+<text x="840" y="1299" font-size="13" font-weight="700" fill="#15191E">Cameroon, both sides</text>
+<text x="1230" y="1299" font-size="13" text-anchor="end" fill="#15191E">4,100–6,000</text>
+<text x="1255" y="1299" font-size="13" fill="#15191E">English speakers</text>
+<text x="840" y="1319" font-size="13" font-weight="700" fill="#15191E">United States (police)</text>
+<text x="1230" y="1319" font-size="13" text-anchor="end" fill="#15191E">about 3,000</text>
+<text x="1255" y="1319" font-size="13" fill="#15191E">Black people</text>
+<text x="840" y="1339" font-size="13" font-weight="700" fill="#15191E">Syria</text>
+<text x="1230" y="1339" font-size="13" text-anchor="end" fill="#15191E">2,200–3,000</text>
+<text x="1255" y="1339" font-size="13" fill="#15191E">Druze, Alawites</text>
+<text x="40" y="1381" font-size="11.5" fill="#5A636D">How to read it: a bar twice as long means twice as much, in either section. Very small shares look empty because they are that small next to the largest; the “1 in” number gives their size. Share killed is deaths from 2016 to 2025 divided by</text>
+<text x="40" y="1396.5" font-size="11.5" fill="#5A636D">the size of that people, in that place, before the killing. For El Fasher it is the 260,000 people still in the city; 1.1 million lived there before the war. The Papuan population is from the 2010 census, the latest found.</text>
+<text x="40" y="1414.5" font-size="11.5" fill="#5A636D">A small people can rank above a larger one that lost more lives. Ukraine lost about 124,600 people, the largest firm count here, but that is 0.3% of its population. Section totals cover only the cases shown. Yemen’s total sits in the second</text>
+<text x="40" y="1430" font-size="11.5" fill="#5A636D">section although Yemen’s own sides share the blame. The Gaza, Ukraine, Karabakh, Lebanon, Druze and Papua totals include fighters.</text>
+<text x="40" y="1448" font-size="11.5" fill="#5A636D">Papuans are Indonesian citizens. They are in the second section because Indonesia took over their homeland. Yemen’s famine deaths are not split between the Saudi-led blockade and the Yemeni sides.</text>
+<text x="40" y="1466" font-size="11.5" fill="#5A636D">This is a selection, not a complete list: 15 cases with both a death estimate and a population size. Left out because one of the two was missing: Hema in DR Congo, Hazaras in Afghanistan (killed by Islamic State, not a state), Kurds in</text>
+<text x="40" y="1481.5" font-size="11.5" fill="#5A636D">Turkey, Syria and Iraq, Amhara and Oromo in Ethiopia, Fulani in the Sahel, Baloch in Pakistan, and groups in South Sudan and northeast Nigeria.</text>
+<text x="1560" y="1507.5" font-size="13" text-anchor="end" font-weight="600" fill="#15191E">Sources: UN, UCDP, MSF, The Lancet Global Health, EUAA, UNDP, Mapping Police Violence, Brazilian Forum on Public Security, ASPI (full list in the data file)</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmNDRhNjAwNC1mMjJmLTRjZDgtYTk3Ny1jYTE2MzRlMGY0MDMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGmI3du5TT3cmPZF0HIMJXoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZWIwMjk5My1iODNkLTQ2MmYtODA0YS1mZDUzOTFkYzVkYTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNogHD/l2z0Bm+a/DI5FGQs6AAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggHtFImRZoGF7x/bpdiLDuk8y8YaBDuFq3Fzc9H68mxSKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGqy7Cb0vX43E8/XxrAQ1jsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPY8l5C/MBHMIBReiVU3BS1Y+RQE8kXi35uZ3sxaDlcPZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWlMZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY0NGE2MDA0LWYyMmYtNGNkOC1hOTc3LWNhMTYzNGUwZjQwMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI2OWI0NWFjLTZjM2UtNGRhYy04ZjQwLTk1ZWU4NzI0NTAwM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAe0UiZFmgYXvH9ul2IsO6TzLxhoEO4WrcXNz0frybFIqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggm84pzPBOw0WndSisoZv2OSnu4mdE65lZoiFC6p/4okSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggDlbYwLDmf3yhOFYFNv8am0lQgw2Hhwm926VEcv8DW0x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGNCo8rNMYsNSgtKECYasdfTLwh1mw1MTW/gn2cfRLDgqAZthvPOmm/jdwfwELzgHuyQXOAzFhSCElo/nInVDyQ=</c2pa:manifest></metadata></svg>

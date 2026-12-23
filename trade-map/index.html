@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Who makes what the world needs</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--dim:light-dark(#55606b,#a5b0ba);--line:light-dark(#dfe3e6,#2b333b);--sea:light-dark(#e9eff2,#182028);--card:light-dark(#fff,#1a2027);--hot:#ffd84a;
+--p2:light-dark(#1b5fc4,#5c9df5);--p1:light-dark(#86b4ec,#2f5c99);--z:light-dark(#b9bcbe,#7d858c);--m1:light-dark(#f5b48c,#8f4c26);--m2:light-dark(#d4541a,#f0804a);--na:light-dark(#d5dade,#38424b);
+--food:light-dark(#1d9a6c,#2fae7c);--energy:light-dark(#7d2f8f,#a04fb5);--raw:light-dark(#f0a020,#cf8a18);--mfg:light-dark(#3b82e6,#4a8cf0);--none:light-dark(#a9afb4,#6b757e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding:0 16px}
+h1{font-size:clamp(30px,5.2vw,48px);line-height:1.06;letter-spacing:-.02em;margin:22px 0 10px;font-weight:800;max-width:22ch;text-wrap:balance}
+h2{font-size:24px;line-height:1.15;margin:0 0 8px;font-weight:800;letter-spacing:-.01em}h3{font-size:17px;margin:0}
+p{margin:0 0 10px;max-width:68ch}.dim{color:var(--dim)}.s{font-size:14px}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--p2);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 16px;margin:0 -16px;scrollbar-width:none}
+.chips button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;background:var(--card);font-weight:600}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#map{background:var(--sea);position:relative}
+#map svg{display:block;width:100%;height:min(66vh,48vw);min-height:250px}
+#map path,#map circle{stroke:var(--sea);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}
+#map .on{stroke:var(--ink);stroke-width:2.2}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:6px;font-size:14px;max-width:240px;display:none;z-index:2}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;padding:12px 0;font-size:14px}.leg span{display:flex;align-items:center;gap:6px}
+i.k{width:14px;height:14px;border-radius:3px;flex:none;display:inline-block}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:20px 0 8px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;width:100%;text-align:left}
+.bar b{font-weight:700}.bar .t{grid-column:1/-1;height:8px}.bar .t u{display:block;height:8px;border-radius:0 4px 4px 0;min-width:2px}.bar small{grid-column:1/-1;color:var(--dim);font-size:14px}
+.hot{background:var(--hot);color:#101418;margin-top:28px;padding:26px 0}.hot .two{padding:12px 0 0;gap:18px}.hot b{font-weight:800}.hot p{margin:0}
+section{padding-top:32px}
+.f{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:12px 0}
+.f input,.f select{height:46px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:0 12px;width:100%;font-size:16px}
+table{border-collapse:collapse;width:100%;table-layout:fixed}th{font-size:13px;font-weight:600;color:var(--dim);padding:6px 0;text-align:center}th:first-child,td:first-child{text-align:left}
+td{border-top:1px solid var(--line);padding:0;text-align:center;height:44px}td button{background:none;border:0;padding:8px 6px 8px 0;text-align:left;font-weight:600;width:100%;min-height:44px;line-height:1.2;font-size:15px}
+td span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:5px;font-weight:800;font-size:16px;line-height:1}
+.P{background:var(--p2);color:light-dark(#fff,#101418)}.M{background:var(--m1);color:light-dark(#4a1a02,#fff)}.Z{background:var(--line)}.N{color:var(--dim)}
+tr.g td{background:var(--sea);font-weight:700;padding:6px 8px;height:auto}
+#sheet{position:fixed;inset:auto 0 0 0;max-height:72vh;overflow:auto;background:var(--card);border-radius:16px 16px 0 0;box-shadow:0 -6px 30px #0005;padding:0 16px 24px;z-index:5;overscroll-behavior:contain}
+#sheet[hidden]{display:none}#sheet header{position:sticky;top:0;background:var(--card);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0 8px;z-index:1}
+#sheet header button{width:44px;height:44px;border-radius:22px;border:1px solid var(--line);background:none;font-size:22px;line-height:1;flex:none}
+.cat{border-top:1px solid var(--line);padding:12px 0}.cat header{all:unset;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.pill{font-size:14px;font-weight:700;padding:2px 9px;border-radius:12px;white-space:nowrap}.cat p{margin:5px 0 0;font-size:15px}
+.note{background:var(--sea);padding:10px 12px;border-radius:8px;font-size:14px;margin:8px 0}
+@media(min-width:760px){.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}.f{grid-template-columns:2fr 1fr 1fr}td:first-child,th:first-child{width:34%}}
+@media(max-width:759px){th:first-child{width:31%}th{font-size:13px;letter-spacing:-.02em}}
+@media(min-width:900px){#sheet{inset:16px 16px 16px auto;width:420px;max-height:none;border-radius:14px;box-shadow:0 8px 40px #0005}}
+</style></head><body>
+<div class="w"><h1>Most countries run short of manufactured goods. China fills most of the gap.</h1>
+<p>Of 193 countries with figures, <b>161 buy in more manufactured goods than they sell</b>, and China is the biggest net supplier to 120 of them. It accounts for 57% of the world's manufacturing surplus. Tap any country for what it makes, what it lacks and who covers it.</p>
+<div class="chips" id="layers" role="group" aria-label="Map layer"></div></div>
+<div id="map"><svg role="img" aria-label="World map. The same information is in the country table below."></svg><div id="tip"></div></div>
+<div class="w"><div class="chips" id="zones" role="group" aria-label="Zoom to region"></div>
+<div class="leg" id="leg"></div><h2 id="lt"></h2><p id="ld"></p><div class="two" id="rank"></div></div>
+<div class="hot"><div class="w"><h2>Who carries the world</h2><div class="two" id="carry"></div></div></div>
+<div class="w"><section><h2>Every country</h2><p class="dim s">+ makes more than it takes in, = about even, − runs short, · no usable data. Tap a name for detail.</p>
+<div class="f"><input id="q" type="search" placeholder="Find a country" aria-label="Find a country"><select id="grp" aria-label="Group"><option value="">All groups</option><option value="food">Food is its biggest surplus</option><option value="energy">Energy is its biggest surplus</option><option value="raw">Raw materials are its biggest surplus</option><option value="mfg">Manufacturing is its biggest surplus</option><option value="none">No surplus in any of the four</option></select><select id="reg" aria-label="Region"><option value="">All regions</option></select></div>
+<table><thead><tr><th>Country<th>Goods<th>Food<th>Fuel<th>Raw<th>Made<th>Tech<th>Ideas</tr></thead><tbody id="tb"></tbody></table></section>
+<section style="padding-bottom:48px"><h2>How this was worked out</h2>
+<p><b>Surplus or shortfall.</b> I compared what each country sells abroad with what it buys, averaged over 2022 to 2024. More than 5% either way counts as a surplus or shortfall. Anything closer is “about even”. This is trade, so it doesn't count things made and used at home. A shortfall is also not a failure, since many countries pay for it with tourism, finance or money sent home.</p>
+<p><b>Who fills the gap.</b> These are the countries that sell it the most more than they buy back in that category.</p>
+<p><b>Categories.</b> Food, energy, raw materials and manufacturing add up to all goods. Technology is the high-tech part of manufacturing: chips, computers, phones, medicines, aircraft, batteries and scientific instruments. Raw materials include refined metals, fertiliser and gold.</p>
+<p><b>Intellectuals.</b> There is no single measure, so this is my own score from three: widely cited research papers per person against the world average (counted double), money earned against money paid for patents, software and brands, and foreign students coming in against own students leaving. Papers with authors in several countries count for each. A country with few cited papers gets no score. Skilled workers who emigrate aren't captured, because no current worldwide figures exist, so countries such as India that send talent abroad look weaker than they are.</p>
+<p><b>Where to be careful.</b> I checked the goods totals against World Bank accounts for 174 countries: 145 landed in the same group and 6 pointed the opposite way, which are marked on their pages. Countries that did not report their own trade are estimated from what their partners reported, and are marked on their page. Trading hubs such as the Netherlands, Belgium, Singapore, Hong Kong, the UAE and Switzerland pass on goods made elsewhere. Sanctioned oil can be relabelled in transit, so Russia, Iran and Venezuela are less certain. Monaco is counted with France, and Liechtenstein with Switzerland. The map uses a public outline file and takes no side on disputed borders.</p>
+<p class="s dim">Sources: <a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37">CEPII BACI, January 2026 release</a> (goods, built on UN Comtrade), <a href="https://data.worldbank.org">World Bank</a> (intellectual property, services, aid, energy use, grain harvests, population), <a href="https://openalex.org">OpenAlex</a> (research), <a href="https://ourworldindata.org/grapher/share-of-students-from-abroad">Our World in Data</a> from UNESCO (students), Natural Earth (outlines).</p></section></div>
+<aside id="sheet" hidden aria-label="Country detail" tabindex="-1"></aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),V=c=>`var(--${c})`;
+const L={role:'Main strength',goods:'All goods',food:'Food',energy:'Energy',raw:'Raw materials',mfg:'Manufacturing',tech:'Technology',ideas:'Intellectuals'};
+const CK=['goods','food','energy','raw','mfg','tech','ideas'];
+const RN={food:'Food',energy:'Energy',raw:'Raw materials',mfg:'Manufacturing',none:'No surplus in any'};
+const D={role:'Each country is coloured by its biggest surplus out of food, energy, raw materials and manufacturing. Grey countries take in more than they sell in all four, or roughly break even.',
+goods:'Everything physical that crosses a border, from wheat to cars.',food:'Crops, meat, fish, dairy, cooking oil, drinks and animal feed.',energy:'Oil, gas, coal, refined fuels and electricity.',raw:'Ores, refined metals, gold, timber, fertiliser, cotton and rubber.',mfg:'Finished and part-finished goods, including high-tech ones.',tech:'The high-tech part of manufacturing: chips, computers, phones, medicines, aircraft, batteries and instruments.',ideas:'A score built from research, patent and brand income, and student flows. It is my own measure, explained at the bottom.'};
+const sub={food:'food',energy:'energy',raw:'raw materials',mfg:'manufactured goods'};
+let R=[],G=[],by={},cur='mfg',sel=null,k=1;
+const m=v=>{const a=Math.abs(v);return a>=1e6?'$'+(a/1e6).toFixed(1)+' trillion':a>=1e4?'$'+Math.round(a/1e3)+'bn':a>=1e3?'$'+(a/1e3).toFixed(1)+'bn':a>=1?'$'+Math.round(a)+'m':'under $1m'};
+const nm=i=>by[i]?.n||i,st=(r,c)=>c==='ideas'?r.i.s:r.c[c]?.s??null,net=(r,c)=>r.c[c]?r.c[c].x-r.c[c].m:0;
+const W={1:'Surplus',0:'About even','-1':'Shortfall'},cls=s=>s==null?'N':s>0?'P':s<0?'M':'Z';
+const col=r=>{if(!r)return V('na');if(cur==='role')return V(r.role||'na');const s=st(r,cur);if(s==null)return V('na');if(!s)return V('z');
+ const strong=cur==='ideas'?(s>0?r.i.lq>=4:r.i.lq<.3):Math.abs(net(r,cur))/(r.c[cur].x+r.c[cur].m)>.4;return V((s>0?'p':'m')+(strong?2:1))};
+const svg=d3.select('#map svg').attr('viewBox','0 0 1000 440').attr('preserveAspectRatio','xMidYMid meet'),g=svg.append('g');
+const px=()=>{const b=svg.node().getBoundingClientRect();return Math.max(1000/b.width,440/b.height)};
+const small=o=>o.id&&o.a<7;
+const zoom=d3.zoom().scaleExtent([1,24]).translateExtent([[0,0],[1000,440]]).filter(e=>e.type==='wheel'?e.ctrlKey||k>1:e.touches?e.touches.length>1||k>1.01:!e.button)
+ .on('zoom',e=>{k=e.transform.k;g.attr('transform',e.transform);size();svg.style('touch-action',k>1.01?'none':'pan-y')});
+const size=()=>g.selectAll('circle').attr('r',d=>Math.max((k>1.5?4.5:2.6)*px()/k,0.2));
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=(x0,y0,x1,y1)=>{const s=Math.min(1000/(x1-x0),440/(y1-y0));svg.transition().duration(still?0:500).call(zoom.transform,d3.zoomIdentity.translate(500-s*(x0+x1)/2,220-s*(y0+y1)/2).scale(s))};
+const Z={World:[0,0,1000,440],Africa:[405,140,625,345],Europe:[430,22,600,130],'Middle East':[560,110,680,205],Asia:[610,60,900,260],'North America':[90,20,360,205],'South America':[215,185,390,415],Oceania:[790,205,1000,405]};
+const tipText=r=>{const c=cur;if(c==='role')return `<b>${E(r.n)}</b><br>${r.role?E(RN[r.role]):'No usable data'}`;const s=st(r,c);return `<b>${E(r.n)}</b><br>${s==null?'No usable data':W[s]+(c==='ideas'?'':': '+m(net(r,c)))}`};
+function paint(){g.selectAll('path,circle').attr('fill',d=>col(by[d.id])).classed('on',d=>d.id&&d.id===sel)}
+function legend(){const it=cur==='role'?Object.entries(RN):[['p2','Strong surplus'],['p1','Surplus'],['z','About even'],['m1','Shortfall'],['m2','Severe shortfall']];
+ $('leg').innerHTML=[...it,['na','No data']].map(([a,b])=>`<span><i class="k" style="background:${V(a)}"></i>${b}</span>`).join('')}
+const core=()=>R.filter(r=>r.core);
+const helps=c=>{const n={};core().forEach(r=>{if(st(r,c)===-1){const f=c==='ideas'?r.i.co[0]?.[0]:r.c[c].from[0]?.[0];if(f)n[f]=(n[f]||0)+1}});return n};
+const bar=(r,v,max,c,t,s)=>`<button class="bar" data-c="${r.id}"><b>${E(r.n)}</b><span>${t}</span><span class="t"><u style="width:${v/max*100}%;background:${V(c)}"></u></span>${s?`<small>${s}</small>`:''}</button>`;
+function rank(){$('lt').textContent=L[cur];$('ld').textContent=D[cur];
+ if(cur==='role'){$('rank').innerHTML=Object.entries(RN).map(([a,b])=>{const x=core().filter(r=>r.role===a).sort((p,q)=>a==='none'?q.pop-p.pop:net(q,a)-net(p,a));return `<div><h3><i class="k" style="background:${V(a)}"></i> ${b}: ${x.length} countries</h3><p class="dim s">${x.slice(0,12).map(r=>E(r.n)).join(', ')}${x.length>12?` and ${x.length-12} more`:''}</p></div>`}).join('');return}
+ const h=helps(cur),n=s=>core().filter(r=>st(r,cur)===s).length,hs=(id,w)=>h[id]?`${w} ${h[id]} ${h[id]>1?'countries':'country'} that ${h[id]>1?'run':'runs'} short`:'';
+ $('ld').textContent+=` ${n(1)} countries have a surplus, ${n(0)} are about even and ${n(-1)} run short.`;
+ let A,B;
+ if(cur==='ideas'){const t=core().filter(r=>r.i.top).sort((a,b)=>b.i.top-a.i.top).slice(0,8),u=core().filter(r=>r.i.s===-1).sort((a,b)=>b.pop-a.pop).slice(0,8);
+  A=t.map(r=>bar(r,r.i.top,t[0].i.top,'p2',d3.format(',')(r.i.top)+' papers',hs(r.id,'Top research partner of'))).join('');
+  B=u.map(r=>bar(r,r.pop,u[0].pop,'m2',Math.round(r.i.lq*100)+'% of world average',r.i.co[0]?`Works most with ${E(nm(r.i.co[0][0]))}`:'')).join('');
+  $('rank').innerHTML=`<div><h3>Most widely cited research, 2022 to 2024</h3>${A}</div><div><h3>Largest populations running short</h3><p class="dim s">Bars show population. The figure is cited papers per person.</p>${B}</div>`;return}
+ const t=core().filter(r=>r.c[cur]).sort((a,b)=>net(b,cur)-net(a,cur)),p=t.slice(0,8),q=t.slice(-8).reverse(),mx=Math.max(net(p[0],cur),-net(q[0],cur));
+ A=p.map(r=>bar(r,net(r,cur),mx,'p2',m(net(r,cur)),hs(r.id,'Main net supplier to'))).join('');
+ B=q.map(r=>bar(r,-net(r,cur),mx,'m2',m(net(r,cur)),'Covered most by '+r.c[cur].from.slice(0,3).map(f=>E(nm(f[0]))).join(', '))).join('');
+ $('rank').innerHTML=`<div><h3>Biggest surpluses, per year</h3>${A}</div><div><h3>Biggest shortfalls, per year</h3>${B}</div>`}
+function carry(){$('carry').innerHTML=['food','energy','raw','mfg','tech','ideas'].map(c=>{const h=Object.entries(helps(c)).sort((a,b)=>b[1]-a[1]).slice(0,3),n=core().filter(r=>st(r,c)===-1).length;
+ return `<p><b>${L[c]}.</b> ${n} countries run short. ${c==='ideas'?'Their closest research partner is most often':'The top net supplier is most often'} ${h.map(([a,b])=>`${E(nm(a))} (${b})`).join(', ')}.</p>`}).join('')}
+const lst=a=>a.map(x=>E(x)).join(', ');
+function catHtml(r,c){const s=st(r,c);let h=`<div class="cat"><header><h3>${L[c]}</h3><span class="pill ${cls(s)}">${s==null?'No usable data':W[s]}${s!=null&&c!=='ideas'?' '+m(net(r,c)):''}</span></header>`;
+ if(c==='ideas'){const i=r.i;if(i.papers)h+=`<p>${i.v[0]==null?`Only ${i.top} widely cited papers in three years, too few to judge.`:`Widely cited research per person is ${i.lq>=1.95?i.lq.toFixed(1)+' times':Math.round(i.lq*100)+'% of'} the world average.`}</p>`;
+  if(i.ip)h+=`<p>Earned ${m(i.ip[0]*1e3)} a year from patents, software and brands, and paid ${m(i.ip[1]*1e3)}.</p>`;
+  if(i.stu)h+=`<p>${i.stu[0]}% of its university students come from abroad. The number of its own students abroad equals ${i.stu[1]}% (${i.stu[2]}).</p>`;
+  if(i.co.length)h+=`<p><b>Works most with:</b> ${i.co.filter(x=>x[1]>0).map(x=>`${E(nm(x[0]))} (${x[1]}% of papers)`).join(', ')}</p>`;return h+'</div>'}
+ const d=r.c[c];if(!d)return h+'</div>';if(d.wb)return h+'<p>Total only. World Bank figures, with no breakdown by product.</p></div>';
+ const nn=x=>c==='goods'?sub[x]:x;
+ if(d.up.length)h+=`<p><b>Net seller of:</b> ${d.up.map(u=>`${E(nn(u[0]))} (${m(u[1])})`).join(', ')}</p>`;
+ if(d.dn.length)h+=`<p><b>Short of:</b> ${d.dn.map(u=>`${E(nn(u[0]))} (${m(u[1])}${u[2]?`, mostly from ${E(nm(u[2][0]))}`:''})`).join(', ')}</p>`;
+ if(s!==1&&d.from.length)h+=`<p><b>Who fills the gap:</b> ${d.from.slice(0,3).map(f=>`${E(nm(f[0]))} (${f[2]<1?'under 1':f[2]}% of imports)`).join(', ')}</p>`;
+ if(s===1&&d.to.length)h+=`<p><b>Who relies on it:</b> ${d.to.slice(0,3).map(f=>`${E(nm(f[0]))} (${f[2]<1?'under 1':f[2]}% of exports)`).join(', ')}</p>`;
+ if(c==='food'&&r.grain!=null)h+=`<p>${r.grain>105?'Grows more grain than it uses.':r.grain>=95?'Grows about as much grain as it uses.':`Grows ${r.grain<1?'almost none':'about '+r.grain+'%'} of the grain it uses.`}</p>`;
+ if(c==='energy'&&r.en)h+=`<p>${r.en[0]<0?'Produces more energy than it uses':`Imports ${Math.round(r.en[0])}% of the energy it uses`} (${r.en[1]}).</p>`;
+ if(c==='goods'&&['NLD','NRU','SGP','SSD','URY','VEN'].includes(r.id))h+='<p class="dim">Treat this one with care: the World Bank’s national accounts show a goods surplus where this shows a shortfall, or the reverse.</p>';
+ if(d.flip)h+='<p class="dim">Switched between surplus and shortfall during 2022 to 2024.</p>';return h+'</div>'}
+function open_(id){const r=by[id];if(!r)return;sel=id;paint();
+ const plus=['food','energy','raw','mfg','tech'].filter(c=>st(r,c)===1),mi=['food','energy','raw','mfg','tech'].filter(c=>st(r,c)===-1),lo=a=>new Intl.ListFormat('en').format(a.map(c=>L[c].toLowerCase()));
+ let h=`<header><h2 style="margin:0">${E(r.n)}</h2><button aria-label="Close" data-x>×</button></header><p class="dim s">${E(r.sr||r.reg)}${r.pop?`, ${r.pop>=1e6?(r.pop/1e6).toFixed(r.pop>=1e8?0:1)+' million':d3.format(',')(r.pop)} people`:''}${r.core?'':'. A territory, not counted in the totals'}</p>`;
+ if(r.role)h+=`<p>${plus.length?`<b>Makes more than it takes in:</b> ${lo(plus)}.`:'It has no surplus in any goods category.'} ${mi.length?`<b>Runs short:</b> ${lo(mi)}.`:''}</p>`;
+ if(id==='LIE'||id==='MCO')h+=`<p class="note">Its goods trade is counted inside ${id==='LIE'?'Switzerland':'France'}, so there are no separate figures.</p>`;
+ else if(id==='VAT')h+='<p class="note">No trade figures are published for Vatican City.</p>';
+ else if(r.est&&id!=='UNK')h+=`<p class="note"><b>${r.est===2?'Estimated.':'Partly estimated.'}</b> ${r.est===2?'It did not report its own trade for 2023 or 2024':'It reported its own trade for only one of 2023 and 2024'}, so the gaps are filled from what its partners reported.</p>`;
+ if(['NLD','BEL','SGP','HKG','ARE','CHE','PAN'].includes(id))h+='<p class="note">This is a trading hub. Some of what it sells was made elsewhere.</p>';
+ if(['IRN','VEN','RUS'].includes(id))h+='<p class="note">Under sanctions, so some oil sales are likely missing or listed under other countries.</p>';
+ h+=CK.map(c=>catHtml(r,c)).join('');
+ const pay=[];if(r.sx!=null&&r.sm!=null)pay.push(`${r.sx>=r.sm?'a surplus':'a shortfall'} of ${m((r.sx-r.sm)*1e3)} in services such as tourism, transport and finance`);if(r.rem>.001&&r.gdp&&r.rem/r.gdp>.02)pay.push(`${m(r.rem*1e3)} sent home by people abroad, worth ${Math.round(r.rem/r.gdp*100)}% of its economy`);if(r.aid>0&&r.gdp&&r.aid/r.gdp>.02)pay.push(`${m(r.aid*1e3)} of foreign aid, worth ${Math.round(r.aid/r.gdp*100)}% of its economy`);
+ if(pay.length)h+=`<div class="cat"><h3>Money beyond goods, per year</h3>${pay.map(p=>`<p>${p[0].toUpperCase()+p.slice(1)}.</p>`).join('')}</div>`;
+ const s=$('sheet');s.innerHTML=h;s.hidden=false;s.scrollTop=0;s.focus({preventScroll:true});if(location.hash!=='#c-'+id.toLowerCase())location.hash='c-'+id.toLowerCase()}
+function shut(){sel=null;$('sheet').hidden=true;paint();if(location.hash)location.hash='map'}
+function table(){const q=$('q').value.trim().toLowerCase(),gr=$('grp').value,rg=$('reg').value;let last='',h='';
+ R.filter(r=>(!q||r.n.toLowerCase().includes(q))&&(!gr||r.role===gr)&&(!rg||r.g===rg)).sort((a,b)=>a.g.localeCompare(b.g)||a.n.localeCompare(b.n)).forEach(r=>{if(r.g!==last)h+=`<tr class="g"><td colspan="8">${E(last=r.g)}</td></tr>`;
+ h+=`<tr><td><button data-c="${r.id}">${E(r.n)}</button></td>${CK.map(c=>{const s=st(r,c);return `<td><span class="${cls(s)}" aria-label="${s==null?'no data':W[s]}">${s==null?'·':s>0?'+':s<0?'−':'='}</span></td>`}).join('')}</tr>`});
+ $('tb').innerHTML=h||'<tr><td colspan="8">No country matches.</td></tr>'}
+function layer(c){cur=c;document.querySelectorAll('#layers button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===c));const on=document.querySelector('#layers [aria-pressed=true]');$('layers').scrollLeft=on.offsetLeft-$('layers').offsetLeft-60;paint();legend();rank()}
+$('layers').innerHTML=Object.entries(L).map(([a,b])=>`<button data-l="${a}">${b}</button>`).join('');
+$('layers').onclick=e=>{const b=e.target.closest('button');if(b)layer(b.dataset.l)};
+$('zones').innerHTML=Object.keys(Z).map(z=>`<button data-z="${z}">${z}</button>`).join('');
+$('zones').onclick=e=>{const b=e.target.closest('button');if(b)go(...Z[b.dataset.z])};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b)open_(b.dataset.c);if(e.target.closest('[data-x]'))shut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sel)shut()});
+addEventListener('hashchange',()=>{const x=location.hash.match(/^#c-(\w{3})$/);if(x){if(x[1].toUpperCase()!==sel)open_(x[1].toUpperCase())}else if(sel)shut()});
+['q','grp','reg'].forEach(i=>$(i).addEventListener('input',table));
+Promise.all(['data.json','geo.json'].map(u=>fetch(u).then(r=>{if(!r.ok)throw u;return r.json()}))).then(([a,b])=>{
+ R=a;G=b;R.forEach(r=>{by[r.id]=r;r.g=!r.core?'Territories':r.reg==='Americas'?(r.sr==='South America'?'South America':'North and Central America, Caribbean'):r.sr==='Western Asia'?'Middle East and Caucasus':r.reg});
+ [...new Set(R.map(r=>r.g))].sort().forEach(x=>$('reg').add(new Option(x,x)));
+ g.selectAll('path').data(G.filter(o=>o.p)).join('path').attr('d',o=>o.p);
+ g.selectAll('circle').data(G.filter(small)).join('circle').attr('cx',o=>o.c[0]).attr('cy',o=>o.c[1]);size();new ResizeObserver(size).observe(svg.node());
+ svg.call(zoom).on('dblclick.zoom',null).on('click',e=>{let d=e.target.__data__;const[x,y]=d3.pointer(e,g.node()),R0=16*px()/k;
+  if(!d?.id||e.target.tagName!=='circle'){const n=d3.least(G.filter(small),o=>Math.hypot(o.c[0]-x,o.c[1]-y)),far=n?Math.hypot(n.c[0]-x,n.c[1]-y):9e9;if(far<(d?.id?6*px()/k:R0))d=n}
+  if(d?.id)open_(d.id)}).on('pointermove',e=>{const r=by[e.target.__data__?.id],t=$('tip');if(e.pointerType!=='mouse'||!r){t.style.display='none';return}
+  t.innerHTML=tipText(r);t.style.display='block';const[x,y]=d3.pointer(e,$('map')),w=$('map').clientWidth;t.style.left=Math.min(x+14,w-t.offsetWidth-8)+'px';t.style.top=Math.max(4,y-t.offsetHeight-12)+'px'}).on('pointerleave',()=>$('tip').style.display='none');
+ layer('mfg');carry();table();const x=location.hash.match(/^#c-(\w{3})$/);if(x)open_(x[1].toUpperCase())}).catch(()=>{$('ld').textContent='The figures did not load. Reload the page to try again.'});
+}</script></body></html>

@@ -1,0 +1,112 @@
+section,measure,group,share_of_bar_pct,total,"base (person-years, people, or expected winners)",rate,rate_unit
+Political system,"For comparison: population Actual share of the world’s people, 2020",Democracy,24.89,1962424433,,,people
+Political system,"For comparison: population Actual share of the world’s people, 2020",Communist,20.0,1577017793,,,people
+Political system,"For comparison: population Actual share of the world’s people, 2020",Ruling monarchy,0.02,1192734,,,people
+Political system,"For comparison: population Actual share of the world’s people, 2020",Muslim-majority,23.41,1845643490,,,people
+Political system,"For comparison: population Actual share of the world’s people, 2020",Other authoritarian,31.69,2498481218,,,people
+Political system,"Nobel Prizes, all six By country of birth",Democracy,86.7,103.0,1.96242e+10,5.249,per 100m people over ten years
+Political system,"Nobel Prizes, all six By country of birth",Communist,0,0,1.57702e+10,0,per 100m people over ten years
+Political system,"Nobel Prizes, all six By country of birth",Ruling monarchy,0,0,1.19273e+07,0,per 100m people over ten years
+Political system,"Nobel Prizes, all six By country of birth",Muslim-majority,5.37,6.0,1.84564e+10,0.3251,per 100m people over ten years
+Political system,"Nobel Prizes, all six By country of birth",Other authoritarian,7.93,12.0,2.49848e+10,0.4803,per 100m people over ten years
+Political system,"Nobel Prizes, all six By country of birth",Fascist,,,,,per 100m people over ten years
+Political system,Nobel science prizes By country where the winner worked,Democracy,99.5,78.5,1.96242e+10,4,per 100m people over ten years
+Political system,Nobel science prizes By country where the winner worked,Communist,0,0,1.57702e+10,0,per 100m people over ten years
+Political system,Nobel science prizes By country where the winner worked,Ruling monarchy,0,0,1.19273e+07,0,per 100m people over ten years
+Political system,Nobel science prizes By country where the winner worked,Muslim-majority,0,0,1.84564e+10,0,per 100m people over ten years
+Political system,Nobel science prizes By country where the winner worked,Other authoritarian,0.5,0.5,2.49848e+10,0.02001,per 100m people over ten years
+Political system,Nobel science prizes By country where the winner worked,Fascist,,,,,per 100m people over ten years
+Political system,"Nobel science prizes, 1901–2025 By government in charge that year",Democracy,43.25,607.5,204.98,2.964,winners divided by winners expected from share of world population
+Political system,"Nobel science prizes, 1901–2025 By government in charge that year",Communist,1.04,10.5,147.25,0.071,winners divided by winners expected from share of world population
+Political system,"Nobel science prizes, 1901–2025 By government in charge that year",Ruling monarchy,10.75,20.0,27.14,0.737,winners divided by winners expected from share of world population
+Political system,"Nobel science prizes, 1901–2025 By government in charge that year",Muslim-majority,0,0,91.6,0.0,winners divided by winners expected from share of world population
+Political system,"Nobel science prizes, 1901–2025 By government in charge that year",Other authoritarian,0.99,8.5,125.41,0.068,winners divided by winners expected from share of world population
+Political system,"Nobel science prizes, 1901–2025 By government in charge that year",Fascist,43.97,8.0,2.66,3.013,winners divided by winners expected from share of world population
+Political system,Research others build on most STEM and medical studies in the top 1% for citations,Democracy,66.28,560248,1.96242e+10,28.55,per million people a year
+Political system,Research others build on most STEM and medical studies in the top 1% for citations,Communist,18.86,128127,1.57702e+10,8.125,per million people a year
+Political system,Research others build on most STEM and medical studies in the top 1% for citations,Ruling monarchy,3.11,16,1.19273e+07,1.341,per million people a year
+Political system,Research others build on most STEM and medical studies in the top 1% for citations,Muslim-majority,7.6,60425,1.84564e+10,3.274,per million people a year
+Political system,Research others build on most STEM and medical studies in the top 1% for citations,Other authoritarian,4.14,44548,2.49848e+10,1.783,per million people a year
+Political system,Research others build on most STEM and medical studies in the top 1% for citations,Fascist,,,,,per million people a year
+Political system,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Democracy,93.27,439236500226.02,1.92426e+09,228.3,US$ per person a year
+Political system,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Communist,2.56,9002980201.14,1.43428e+09,6.277,US$ per person a year
+Political system,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Ruling monarchy,0.08,247786.04,1.19273e+06,0.2077,US$ per person a year
+Political system,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Muslim-majority,1.31,4604542481.22,1.43101e+09,3.218,US$ per person a year
+Political system,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Other authoritarian,2.76,15599106377.68,2.30584e+09,6.765,US$ per person a year
+Political system,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Fascist,,,,,US$ per person a year
+Political system,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Democracy,31.41,822348.19,1.92872e+09,426.4,per million people a year
+Political system,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Communist,65.39,1399611.84,1.57702e+09,887.5,per million people a year
+Political system,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Ruling monarchy,,0,0,,per million people a year
+Political system,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Muslim-majority,1.34,29000.19,1.59772e+09,18.15,per million people a year
+Political system,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Other authoritarian,1.86,57813.8,2.29318e+09,25.21,per million people a year
+Political system,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Fascist,,,,,per million people a year
+Largest religion,"For comparison: population Actual share of the world’s people, 2020",Christian,33.22,2619498401,,,people
+Largest religion,"For comparison: population Actual share of the world’s people, 2020",Jewish,0.11,8800380,,,people
+Largest religion,"For comparison: population Actual share of the world’s people, 2020",No religion,22.49,1773313646,,,people
+Largest religion,"For comparison: population Actual share of the world’s people, 2020",Buddhist,2.3,180972785,,,people
+Largest religion,"For comparison: population Actual share of the world’s people, 2020",Muslim,23.41,1845643490,,,people
+Largest religion,"For comparison: population Actual share of the world’s people, 2020",Hindu,18.17,1432867505,,,people
+Largest religion,"For comparison: population Actual share of the world’s people, 2020",Folk religions,0.3,23663461,,,people
+Largest religion,"Nobel Prizes, all six By country of birth",Christian,79.48,103.0,2.6195e+10,3.932,per 100m people over ten years
+Largest religion,"Nobel Prizes, all six By country of birth",Jewish,0,0,8.80038e+07,0,per 100m people over ten years
+Largest religion,"Nobel Prizes, all six By country of birth",No religion,12.54,11.0,1.77331e+10,0.6203,per 100m people over ten years
+Largest religion,"Nobel Prizes, all six By country of birth",Buddhist,0,0,1.80973e+09,0,per 100m people over ten years
+Largest religion,"Nobel Prizes, all six By country of birth",Muslim,6.57,6.0,1.84564e+10,0.3251,per 100m people over ten years
+Largest religion,"Nobel Prizes, all six By country of birth",Hindu,1.41,1.0,1.43287e+10,0.06979,per 100m people over ten years
+Largest religion,"Nobel Prizes, all six By country of birth",Folk religions,0,0,2.36635e+08,0,per 100m people over ten years
+Largest religion,Nobel science prizes By country where the winner worked,Christian,88.31,72.5,2.6195e+10,2.768,per 100m people over ten years
+Largest religion,Nobel science prizes By country where the winner worked,Jewish,0,0,8.80038e+07,0,per 100m people over ten years
+Largest religion,Nobel science prizes By country where the winner worked,No religion,11.69,6.5,1.77331e+10,0.3665,per 100m people over ten years
+Largest religion,Nobel science prizes By country where the winner worked,Buddhist,0,0,1.80973e+09,0,per 100m people over ten years
+Largest religion,Nobel science prizes By country where the winner worked,Muslim,0,0,1.84564e+10,0,per 100m people over ten years
+Largest religion,Nobel science prizes By country where the winner worked,Hindu,0,0,1.43287e+10,0,per 100m people over ten years
+Largest religion,Nobel science prizes By country where the winner worked,Folk religions,0,0,2.36635e+08,0,per 100m people over ten years
+Largest religion,"Nobel science prizes, 1901–2025 By country’s largest religion today",Christian,24.04,624.0,239.63,2.604,winners divided by winners expected from share of world population
+Largest religion,"Nobel science prizes, 1901–2025 By country’s largest religion today",Jewish,74.14,4.0,0.5,8.032,winners divided by winners expected from share of world population
+Largest religion,"Nobel science prizes, 1901–2025 By country’s largest religion today",No religion,1.66,32.0,178.25,0.18,winners divided by winners expected from share of world population
+Largest religion,"Nobel science prizes, 1901–2025 By country’s largest religion today",Buddhist,0,0,14.78,0.0,winners divided by winners expected from share of world population
+Largest religion,"Nobel science prizes, 1901–2025 By country’s largest religion today",Muslim,0.08,1.0,116.93,0.009,winners divided by winners expected from share of world population
+Largest religion,"Nobel science prizes, 1901–2025 By country’s largest religion today",Hindu,0.08,1.0,109.77,0.009,winners divided by winners expected from share of world population
+Largest religion,"Nobel science prizes, 1901–2025 By country’s largest religion today",Folk religions,0,0,2.15,0.0,winners divided by winners expected from share of world population
+Largest religion,Research others build on most STEM and medical studies in the top 1% for citations,Christian,15.58,508402,2.6195e+10,19.41,per million people a year
+Largest religion,Research others build on most STEM and medical studies in the top 1% for citations,Jewish,48.95,5367,8.80038e+07,60.99,per million people a year
+Largest religion,Research others build on most STEM and medical studies in the top 1% for citations,No religion,8.35,184559,1.77331e+10,10.41,per million people a year
+Largest religion,Research others build on most STEM and medical studies in the top 1% for citations,Buddhist,5.3,11959,1.80973e+09,6.608,per million people a year
+Largest religion,Research others build on most STEM and medical studies in the top 1% for citations,Muslim,2.63,60425,1.84564e+10,3.274,per million people a year
+Largest religion,Research others build on most STEM and medical studies in the top 1% for citations,Hindu,0.97,17282,1.43287e+10,1.206,per million people a year
+Largest religion,Research others build on most STEM and medical studies in the top 1% for citations,Folk religions,18.22,5370,2.36635e+08,22.69,per million people a year
+Largest religion,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Christian,24.98,330830526201.9,2.40118e+09,137.8,US$ per person a year
+Largest religion,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Jewish,49.09,2382820000.0,8.80038e+06,270.8,US$ per person a year
+Largest religion,"Money earned from inventions Fees other countries pay to use patents, designs and brands",No religion,12.95,117768410235.77,1.6491e+09,71.41,US$ per person a year
+Largest religion,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Buddhist,12.26,11740811413.86,1.73626e+08,67.62,US$ per person a year
+Largest religion,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Muslim,0.58,4604542481.22,1.43101e+09,3.218,US$ per person a year
+Largest religion,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Hindu,0.14,1116266739.35,1.43287e+09,0.779,US$ per person a year
+Largest religion,"Money earned from inventions Fees other countries pay to use patents, designs and brands",Folk religions,,0,0,,US$ per person a year
+Largest religion,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Christian,12.15,426512.43,2.45598e+09,173.7,per million people a year
+Largest religion,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Jewish,11.71,1472.67,8.80038e+06,167.3,per million people a year
+Largest religion,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",No religion,71.79,1819334.06,1.77331e+09,1026,per million people a year
+Largest religion,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Buddhist,1.64,2995.88,1.27956e+08,23.41,per million people a year
+Largest religion,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Muslim,1.27,29000.19,1.59772e+09,18.15,per million people a year
+Largest religion,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Hindu,1.44,29458.79,1.43287e+09,20.56,per million people a year
+Largest religion,"Patents applied for at home Weaker: counts applications, not whether they were granted or used",Folk religions,,0,0,,per million people a year
+Own religion,"World population Actual share, 2020",Christian,28.8,,,,% of people
+Own religion,"World population Actual share, 2020",Jewish,0.2,,,,% of people
+Own religion,"World population Actual share, 2020",No religion,24.2,,,,% of people
+Own religion,"World population Actual share, 2020",Buddhist,4.1,,,,% of people
+Own religion,"World population Actual share, 2020",Muslim,25.6,,,,% of people
+Own religion,"World population Actual share, 2020",Hindu,14.9,,,,% of people
+Own religion,"World population Actual share, 2020",Other religions,2.2,,,,% of people
+Own religion,Nobel winners Actual share of the 654 winners,Christian,65.4,,,,% of winners
+Own religion,Nobel winners Actual share of the 654 winners,Jewish,21.1,,,,% of winners
+Own religion,Nobel winners Actual share of the 654 winners,No religion,10.5,,,,% of winners
+Own religion,Nobel winners Actual share of the 654 winners,Buddhist,1.07,,,,% of winners
+Own religion,Nobel winners Actual share of the 654 winners,Muslim,0.76,,,,% of winners
+Own religion,Nobel winners Actual share of the 654 winners,Hindu,0.46,,,,% of winners
+Own religion,Nobel winners Actual share of the 654 winners,Other religions,0.71,,,,% of winners
+Own religion,Nobel winners per person Same scale as the bars above,Christian,2.09,,,,% after dividing by population share
+Own religion,Nobel winners per person Same scale as the bars above,Jewish,96.93,,,,% after dividing by population share
+Own religion,Nobel winners per person Same scale as the bars above,No religion,0.4,,,,% after dividing by population share
+Own religion,Nobel winners per person Same scale as the bars above,Buddhist,0.24,,,,% after dividing by population share
+Own religion,Nobel winners per person Same scale as the bars above,Muslim,0.03,,,,% after dividing by population share
+Own religion,Nobel winners per person Same scale as the bars above,Hindu,0.03,,,,% after dividing by population share
+Own religion,Nobel winners per person Same scale as the bars above,Other religions,0.29,,,,% after dividing by population share

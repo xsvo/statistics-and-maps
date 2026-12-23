@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1111" viewBox="0 0 1600 1111" font-family="Inter, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1600" height="1111" fill="#F7F9FA"/><defs><pattern id="h0" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#B8101C"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern><pattern id="h1" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#D9622B"/><rect width="2.2" height="6" fill="#FFFFFF"/></pattern></defs>
+<rect x="40.0" y="0.0" width="56.0" height="7" fill="#E0000C"/>
+<text x="40" y="50" font-size="32" font-weight="700" fill="#15191E" letter-spacing="-0.5">Crime, Police and Prison by Ethnic Group in Six Countries, 2016–2025</text>
+<text x="40" y="79" font-size="17.5" fill="#5A636D">For each country, how much of each number is one minority group. The black line marks the group’s share of the population.</text>
+<text x="250" y="122" font-size="15" font-weight="700" fill="#15191E">Crime</text>
+<text x="250" y="140" font-size="12" fill="#5A636D">Offenders or suspects</text>
+<text x="515" y="122" font-size="15" font-weight="700" fill="#15191E">Conviction</text>
+<text x="515" y="140" font-size="12" fill="#5A636D">Found guilty once charged</text>
+<text x="780" y="122" font-size="15" font-weight="700" fill="#15191E">Prison</text>
+<text x="780" y="140" font-size="12" fill="#5A636D">People locked up</text>
+<text x="1045" y="122" font-size="15" font-weight="700" fill="#15191E">Killed by police</text>
+<text x="1045" y="140" font-size="12" fill="#5A636D">Or died in police hands</text>
+<text x="1310" y="122" font-size="15" font-weight="700" fill="#15191E">Victims of killing</text>
+<text x="1310" y="140" font-size="12" fill="#5A636D">People murdered</text>
+<line x1="40" y1="160" x2="1560" y2="160" stroke="#CBD3DA"/>
+<text x="40" y="187" font-size="16" font-weight="700" fill="#15191E">United States</text>
+<text x="40" y="206" font-size="12.5" fill="#15191E">Black people</text>
+<text x="40" y="222" font-size="12" fill="#5A636D">12.5% of the population</text>
+<rect x="250.0" y="178.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="250.0" y="178.0" width="47.7" height="20" fill="#4A6FA5"/>
+<rect x="269.6" y="174.0" width="2.5" height="28" fill="#15191E"/>
+<text x="423" y="194" font-size="15" font-weight="700" fill="#15191E">28.9%</text>
+<text x="250" y="218" font-size="12" fill="#15191E">violent offenders, 2018</text>
+<text x="250" y="234" font-size="12" fill="#5A636D">as described by victims</text>
+<text x="515" y="196" font-size="12.5" fill="#5A636D">No national figure</text>
+<text x="515" y="212" font-size="12" fill="#5A636D"></text>
+<rect x="780.0" y="178.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="780.0" y="178.0" width="54.5" height="20" fill="#4A6FA5"/>
+<rect x="799.6" y="174.0" width="2.5" height="28" fill="#15191E"/>
+<text x="953" y="194" font-size="15" font-weight="700" fill="#15191E">33%</text>
+<text x="780" y="218" font-size="12" fill="#15191E">of state and federal prisoners</text>
+<text x="780" y="234" font-size="12" fill="#5A636D">2023</text>
+<rect x="1045.0" y="178.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1045.0" y="178.0" width="43.7" height="20" fill="#B8101C"/>
+<rect x="1064.6" y="174.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1218" y="194" font-size="15" font-weight="700" fill="#15191E">26.5%</text>
+<text x="1045" y="218" font-size="12" fill="#15191E">killed by police, 2025</text>
+<text x="1045" y="234" font-size="12" fill="#5A636D">where race is known</text>
+<rect x="1310.0" y="178.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1310.0" y="178.0" width="86.6" height="20" fill="#4A6FA5"/>
+<rect x="1329.6" y="174.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1483" y="194" font-size="15" font-weight="700" fill="#15191E">52.5%</text>
+<text x="1310" y="218" font-size="12" fill="#15191E">of homicide victims</text>
+<text x="1310" y="234" font-size="12" fill="#5A636D">2024</text>
+<line x1="40" y1="254" x2="1560" y2="254" stroke="#CBD3DA"/>
+<text x="40" y="281" font-size="16" font-weight="700" fill="#15191E">England and Wales</text>
+<text x="40" y="300" font-size="12.5" fill="#15191E">Black people</text>
+<text x="40" y="316" font-size="12" fill="#5A636D">4% of the population</text>
+<rect x="250.0" y="272.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="250.0" y="272.0" width="23.1" height="20" fill="#4A6FA5"/>
+<rect x="255.6" y="268.0" width="2.5" height="28" fill="#15191E"/>
+<text x="423" y="288" font-size="15" font-weight="700" fill="#15191E">14%</text>
+<text x="250" y="312" font-size="12" fill="#15191E">of homicide suspects convicted</text>
+<text x="250" y="328" font-size="12" fill="#5A636D">2019–22</text>
+<text x="515" y="290" font-size="17" font-weight="700" fill="#15191E">79 vs 85</text>
+<text x="515" y="312" font-size="12" fill="#15191E">% convicted when charged</text>
+<text x="515" y="328" font-size="12" fill="#5A636D">Black vs white, 2017</text>
+<rect x="780.0" y="272.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="780.0" y="272.0" width="19.8" height="20" fill="#4A6FA5"/>
+<rect x="785.6" y="268.0" width="2.5" height="28" fill="#15191E"/>
+<text x="953" y="288" font-size="15" font-weight="700" fill="#15191E">12%</text>
+<text x="780" y="312" font-size="12" fill="#15191E">of prisoners</text>
+<text x="780" y="328" font-size="12" fill="#5A636D">2025</text>
+<text x="1045" y="290" font-size="12.5" fill="#5A636D">No share found</text>
+<text x="1045" y="306" font-size="12" fill="#5A636D"></text>
+<text x="1310" y="290" font-size="17" font-weight="700" fill="#15191E">39.8 vs 8.5</text>
+<text x="1310" y="312" font-size="12" fill="#15191E">homicide victims per million</text>
+<text x="1310" y="328" font-size="12" fill="#5A636D">Black vs white, 2021–24</text>
+<line x1="40" y1="348" x2="1560" y2="348" stroke="#CBD3DA"/>
+<text x="40" y="375" font-size="16" font-weight="700" fill="#15191E">Australia</text>
+<text x="40" y="394" font-size="12.5" fill="#15191E">Aboriginal and</text>
+<text x="40" y="409" font-size="12.5" fill="#15191E">Torres Strait Islander</text>
+<text x="40" y="426" font-size="12" fill="#5A636D">3.8% of the population</text>
+<rect x="250.0" y="366.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="250.0" y="366.0" width="41.2" height="20" fill="#4A6FA5"/>
+<rect x="255.3" y="362.0" width="2.5" height="28" fill="#15191E"/>
+<text x="423" y="382" font-size="15" font-weight="700" fill="#15191E">25%</text>
+<text x="250" y="406" font-size="12" fill="#15191E">of homicide offenders</text>
+<text x="250" y="422" font-size="12" fill="#5A636D">2024–25</text>
+<text x="515" y="384" font-size="12.5" fill="#5A636D">No comparison found</text>
+<text x="515" y="400" font-size="12" fill="#5A636D"></text>
+<rect x="780.0" y="366.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="780.0" y="366.0" width="61.0" height="20" fill="#4A6FA5"/>
+<rect x="785.3" y="362.0" width="2.5" height="28" fill="#15191E"/>
+<text x="953" y="382" font-size="15" font-weight="700" fill="#15191E">37%</text>
+<text x="780" y="406" font-size="12" fill="#15191E">of prisoners</text>
+<text x="780" y="422" font-size="12" fill="#5A636D">2025</text>
+<rect x="1045.0" y="366.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1045.0" y="366.0" width="44.6" height="20" fill="#B8101C"/>
+<rect x="1050.3" y="362.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1218" y="382" font-size="15" font-weight="700" fill="#15191E">27%</text>
+<text x="1045" y="406" font-size="12" fill="#15191E">of deaths in police custody</text>
+<text x="1045" y="422" font-size="12" fill="#5A636D">or operations, 6 of 22, 2024–25</text>
+<rect x="1310.0" y="366.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1310.0" y="366.0" width="31.4" height="20" fill="#4A6FA5"/>
+<rect x="1315.3" y="362.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1483" y="382" font-size="15" font-weight="700" fill="#15191E">19%</text>
+<text x="1310" y="406" font-size="12" fill="#15191E">of homicide victims</text>
+<text x="1310" y="422" font-size="12" fill="#5A636D">2024–25</text>
+<line x1="40" y1="442" x2="1560" y2="442" stroke="#CBD3DA"/>
+<text x="40" y="469" font-size="16" font-weight="700" fill="#15191E">New Zealand</text>
+<text x="40" y="488" font-size="12.5" fill="#15191E">Māori</text>
+<text x="40" y="504" font-size="12" fill="#5A636D">17.8% of the population</text>
+<rect x="250.0" y="460.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="250.0" y="460.0" width="67.6" height="20" fill="#4A6FA5"/>
+<rect x="278.4" y="456.0" width="2.5" height="28" fill="#15191E"/>
+<text x="423" y="476" font-size="15" font-weight="700" fill="#15191E">41%</text>
+<text x="250" y="500" font-size="12" fill="#15191E">of people police acted against</text>
+<text x="250" y="516" font-size="12" fill="#5A636D">2016–17</text>
+<text x="515" y="478" font-size="12.5" fill="#5A636D">No figure since 2016</text>
+<text x="515" y="494" font-size="12" fill="#5A636D"></text>
+<rect x="780.0" y="460.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="780.0" y="460.0" width="86.3" height="20" fill="#4A6FA5"/>
+<rect x="808.4" y="456.0" width="2.5" height="28" fill="#15191E"/>
+<text x="953" y="476" font-size="15" font-weight="700" fill="#15191E">52%</text>
+<text x="780" y="500" font-size="12" fill="#15191E">of prisoners</text>
+<text x="780" y="516" font-size="12" fill="#5A636D">2025</text>
+<rect x="1045.0" y="460.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1045.0" y="460.0" width="64.5" height="20" fill="#B8101C"/>
+<rect x="1073.4" y="456.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1218" y="476" font-size="15" font-weight="700" fill="#15191E">39%</text>
+<text x="1045" y="500" font-size="12" fill="#15191E">of people shot dead by police</text>
+<text x="1045" y="516" font-size="12" fill="#5A636D">9 of 23 known, 2016–25</text>
+<rect x="1310.0" y="460.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1310.0" y="460.0" width="54.0" height="20" fill="#4A6FA5"/>
+<rect x="1338.4" y="456.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1483" y="476" font-size="15" font-weight="700" fill="#15191E">33%</text>
+<text x="1310" y="500" font-size="12" fill="#15191E">of homicide victims</text>
+<text x="1310" y="516" font-size="12" fill="#5A636D">206 of 630, 2016–23</text>
+<line x1="40" y1="536" x2="1560" y2="536" stroke="#CBD3DA"/>
+<text x="40" y="563" font-size="16" font-weight="700" fill="#15191E">Canada</text>
+<text x="40" y="582" font-size="12.5" fill="#15191E">Indigenous peoples</text>
+<text x="40" y="598" font-size="12" fill="#5A636D">5% of the population</text>
+<rect x="250.0" y="554.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="250.0" y="554.0" width="54.5" height="20" fill="#4A6FA5"/>
+<rect x="257.2" y="550.0" width="2.5" height="28" fill="#15191E"/>
+<text x="423" y="570" font-size="15" font-weight="700" fill="#15191E">33%</text>
+<text x="250" y="594" font-size="12" fill="#15191E">of homicide accused</text>
+<text x="250" y="610" font-size="12" fill="#5A636D">2023</text>
+<text x="515" y="572" font-size="17" font-weight="700" fill="#15191E">About equal</text>
+<text x="515" y="594" font-size="12" fill="#15191E">chance of being found guilty</text>
+<text x="515" y="610" font-size="12" fill="#5A636D">vs white accused, 2016–21</text>
+<rect x="780.0" y="554.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="780.0" y="554.0" width="47.8" height="20" fill="#4A6FA5"/>
+<rect x="787.2" y="550.0" width="2.5" height="28" fill="#15191E"/>
+<text x="953" y="570" font-size="15" font-weight="700" fill="#15191E">29%</text>
+<text x="780" y="594" font-size="12" fill="#15191E">of federal offenders</text>
+<text x="780" y="610" font-size="12" fill="#5A636D">2022–23</text>
+<text x="1045" y="572" font-size="12.5" fill="#5A636D">No figure for 2016–25 alone</text>
+<text x="1045" y="588" font-size="12" fill="#5A636D"></text>
+<rect x="1310.0" y="554.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1310.0" y="554.0" width="49.5" height="20" fill="#4A6FA5"/>
+<rect x="1317.2" y="550.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1483" y="570" font-size="15" font-weight="700" fill="#15191E">30%</text>
+<text x="1310" y="594" font-size="12" fill="#15191E">of homicide victims</text>
+<text x="1310" y="610" font-size="12" fill="#5A636D">2024</text>
+<line x1="40" y1="630" x2="1560" y2="630" stroke="#CBD3DA"/>
+<text x="40" y="657" font-size="16" font-weight="700" fill="#15191E">Brazil</text>
+<text x="40" y="676" font-size="12.5" fill="#15191E">Black and mixed-race people</text>
+<text x="40" y="692" font-size="12" fill="#5A636D">55.5% of the population</text>
+<text x="250" y="666" font-size="12.5" fill="#5A636D">No national figure</text>
+<text x="250" y="682" font-size="12" fill="#5A636D"></text>
+<text x="515" y="666" font-size="12.5" fill="#5A636D">No national figure</text>
+<text x="515" y="682" font-size="12" fill="#5A636D"></text>
+<rect x="780.0" y="648.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="780.0" y="648.0" width="114.0" height="20" fill="#4A6FA5"/>
+<rect x="870.6" y="644.0" width="2.5" height="28" fill="#15191E"/>
+<text x="953" y="664" font-size="15" font-weight="700" fill="#15191E">69%</text>
+<text x="780" y="688" font-size="12" fill="#15191E">of prisoners</text>
+<text x="780" y="704" font-size="12" fill="#5A636D">2023</text>
+<rect x="1045.0" y="648.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1045.0" y="648.0" width="135.3" height="20" fill="#B8101C"/>
+<rect x="1135.6" y="644.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1218" y="664" font-size="15" font-weight="700" fill="#15191E">82%</text>
+<text x="1045" y="688" font-size="12" fill="#15191E">of people killed by police</text>
+<text x="1045" y="704" font-size="12" fill="#5A636D">2025</text>
+<rect x="1310.0" y="648.0" width="165.0" height="20" fill="#DDE3E8"/>
+<rect x="1310.0" y="648.0" width="131.5" height="20" fill="#4A6FA5"/>
+<rect x="1400.6" y="644.0" width="2.5" height="28" fill="#15191E"/>
+<text x="1483" y="664" font-size="15" font-weight="700" fill="#15191E">80%</text>
+<text x="1310" y="688" font-size="12" fill="#15191E">of violent death victims</text>
+<text x="1310" y="704" font-size="12" fill="#5A636D">2025</text>
+<line x1="40" y1="724" x2="1560" y2="724" stroke="#CBD3DA"/>
+<text x="40" y="758" font-size="20" font-weight="700" fill="#15191E">What it shows</text>
+<text x="840" y="758" font-size="20" font-weight="700" fill="#15191E">What it does not show</text>
+<text x="40" y="783" font-size="13" fill="#15191E">In all six countries the group is a larger share of prisoners than of the population, and in</text>
+<text x="840" y="783" font-size="13" fill="#15191E">Higher crime numbers do not mean ethnicity causes crime. These figures are not adjusted for</text>
+<text x="40" y="803" font-size="13" fill="#15191E">the four with figures, a larger share of deaths at the hands of police.</text>
+<text x="840" y="803" font-size="13" fill="#15191E">age, poverty, place or type of offense, which all affect them.</text>
+<text x="40" y="823" font-size="13" fill="#15191E">Police in the US kill Black people at 2.6 times the white rate, Native Americans at 3 times</text>
+<text x="840" y="823" font-size="13" fill="#15191E">Arrests and convictions also measure what police and courts do. In Canada, Indigenous people</text>
+<text x="40" y="843" font-size="13" fill="#15191E">and Pacific Islanders at 5.5 times (2025).</text>
+<text x="840" y="843" font-size="13" fill="#15191E">were convicted about as often as white people once charged, but Inuit 17–20% more often.</text>
+<text x="40" y="863" font-size="13" fill="#15191E">Recorded crime is higher too, and so is being a victim. In the US, Black people are 12.5% of</text>
+<text x="840" y="863" font-size="13" fill="#15191E">Prison and police numbers are far smaller than the mass killings in the other chart. US police</text>
+<text x="40" y="883" font-size="13" fill="#15191E">the population and 52.5% of homicide victims.</text>
+<text x="840" y="883" font-size="13" fill="#15191E">killed at least 300 Black people in 2025, about 7.5 per million.</text>
+<text x="40" y="903" font-size="13" fill="#15191E">In England and Wales, Black defendants were convicted less often than white ones, but got</text>
+<text x="840" y="903" font-size="13" fill="#15191E">Countries record ethnicity differently, so compare within a row, not between rows. France and</text>
+<text x="40" y="923" font-size="13" fill="#15191E">longer sentences on average (28.6 months against 18.4, for serious offenses in 2024).</text>
+<text x="840" y="923" font-size="13" fill="#15191E">many others do not publish these numbers.</text>
+<text x="40" y="963" font-size="11.5" fill="#5A636D">US: Bureau of Justice Statistics (offenders and population 2018, prisoners 2023, homicide victims 2024) and Mapping Police Violence 2025, where 180 of 1,314 deaths have no race recorded. No national conviction rate by race was found.</text>
+<text x="40" y="978.5" font-size="11.5" fill="#5A636D">Offender figures are for nonfatal violent crime.</text>
+<text x="40" y="996.5" font-size="11.5" fill="#5A636D">England and Wales: Ministry of Justice 2022 and 2024, Ethnicity Facts and Figures 2017, homicide statistics to March 2024. Australia: Australian Bureau of Statistics 2025, Australian Institute of Criminology 2024–25. In prison, Indigenous</text>
+<text x="40" y="1012" font-size="11.5" fill="#5A636D">people died at a lower rate than others (0.15 against 0.22 per 100 prisoners), but there are far more of them there for their population.</text>
+<text x="40" y="1030" font-size="11.5" fill="#5A636D">New Zealand: Ministry of Justice, Department of Corrections, RNZ, NZ Police list of firearm deaths; 3 of 26 deaths since 2016 have unknown ethnicity. Homicide victims include the 51 people killed in the 2019 Christchurch mosque attacks.</text>
+<text x="40" y="1045.5" font-size="11.5" fill="#5A636D">Canada: Department of Justice, Statistics Canada; guilty rates are adjusted for offense severity. Population shares differ slightly by source (5–6% in Canada).</text>
+<text x="40" y="1063.5" font-size="11.5" fill="#5A636D">Brazil: Brazilian Forum on Public Security yearbooks; population from the 2022 census.</text>
+<text x="1560" y="1089.5" font-size="13" text-anchor="end" font-weight="600" fill="#15191E">Every figure falls between 2016 and 2025, but the years differ by cell. Sources: BJS, Mapping Police Violence, UK Ministry of Justice, ABS, AIC, NZ Police, Statistics Canada, Brazilian Forum on Public Security</text><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1NDhjYmJmNy1iZjgwLTQ4ZDMtYmYzZC1lOWNmOWQ5MWNkNmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLsm9nDo26M60xBIGc/DcEsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplNGQ1YmRmNy0wZWVlLTQ0YzctOTM2MS1kMzFiOGRhMjkwMGZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoou89r6HLmJd4MhyfzL0PkAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg9lQAJrf3oHz8uZAnJtOwaxMuxgcEfBIczMGpxRrfeiKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMnpa0saxUxeQCngIwaBuZ4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBO03LA5je1mcx5r7VnT5H5Lj1KuHC93VK4OKzJyj/4jZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUknZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU0OGNiYmY3LWJmODAtNDhkMy1iZjNkLWU5Y2Y5ZDkxY2Q2ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc2ZWZkMjZjLTM4OWYtNGVkNS1iZjE5LTcxNTFmMTliZTIyOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD2VAAmt/egfPy5kCcm07BrEy7GBwR8EhzMwanFGt96IqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggwzUukJmVo25xZmbGJyd3pOxn7bNukGJykHNcJC1+DJKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggMtPzKqM74fqDJ4FASCayd+toJ3gsDtP8THjvQvGiRxV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHvGh2TNGyTY1ucCeTXdq+Gbih3ff3t1aTYhXmox/30yqpKF8RCqaSHJK0dFF9rrKI4f2srMLCQI8TxEqAV88ck=</c2pa:manifest></metadata></svg>

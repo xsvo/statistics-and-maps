@@ -1,0 +1,201 @@
+country,code,political_system,type_of_democracy,largest_religion,denomination,population_2020,conflict_strong,conflict_estimated,civilian_killings_strong,civilian_killings_estimated,famine_strong,famine_estimated,camps_prisons_strong,camps_prisons_estimated,executions_strong,executions_estimated,total_deaths,rate_low,rate,rate_high,class
+Israel,ISR,Democracy,Parliamentary republic,Jewish,,8800380,70024,0,210,0,0,12675,98,0,0,0,83007,80.2249,94.3221,138.4508,High
+Saudi Arabia,SAU,Muslim-majority,,Muslim,Sunni,30991206,0,6206,0,655,0,111500,0,0,0,0,118361,13.0234,38.1918,75.1358,High
+Eritrea,ERI,Muslim-majority,,Muslim,Sunni,3291277,0,0,5006,0,0,0,0,0,0,0,5006,15.2084,15.2084,15.2084,High
+Russia,RUS,Other authoritarian,,Christian,Orthodox,146371295,123141,18832,2012,0,0,0,170,0,0,0,144154,9.1042,9.8485,9.8485,High
+Ukraine,UKR,Other authoritarian,,Christian,Orthodox,44680008,12391,0,0,0,0,0,0,0,0,0,12391,2.7733,2.7733,2.7733,High
+Palestine,PSE,Muslim-majority,,Muslim,Sunni,5069692,594,0,665,0,0,0,0,0,0,0,1259,2.4834,2.4834,2.4834,High
+Turkey,TUR,Muslim-majority,,Muslim,Sunni,86091691,4526,2750,22,0,0,0,0,0,0,0,7298,0.7856,0.8477,0.8477,Moderate
+Rwanda,RWA,Other authoritarian,,Christian,Catholic,13065838,642,0,242,0,0,0,0,0,0,0,884,0.6766,0.6766,0.6766,Moderate
+United States,USA,Democracy,Presidential,Christian,Protestant,339436156,1228,15417,0,0,0,0,0,0,0,0,16645,0.3106,0.4904,0.6894,Moderate
+Burundi,BDI,Other authoritarian,,Christian,Catholic,12617041,224,0,7,0,0,0,0,0,0,0,231,0.1831,0.1831,0.1831,Moderate
+Azerbaijan,AZE,Muslim-majority,,Muslim,Shia,10181736,153,0,0,0,0,0,0,0,0,0,153,0.1503,0.1503,0.1503,Moderate
+Kyrgyzstan,KGZ,Muslim-majority,,Muslim,Sunni,6664143,96,0,0,0,0,0,0,0,0,0,96,0.1441,0.1441,0.1441,Moderate
+Tajikistan,TJK,Muslim-majority,,Muslim,Sunni,9749312,100,0,8,0,0,0,0,0,0,0,108,0.1108,0.1108,0.1108,Moderate
+Uganda,UGA,Other authoritarian,,Christian,Protestant,44457148,251,0,23,0,0,0,0,0,0,0,274,0.0616,0.0616,0.0616,Low
+Cambodia,KHM,Other authoritarian,,Buddhist,,16725484,65,0,0,0,0,0,0,0,0,0,65,0.0389,0.0389,0.0389,Low
+Pakistan,PAK,Muslim-majority,,Muslim,Sunni,235001745,779,0,2,0,0,0,0,0,0,0,781,0.0332,0.0332,0.0332,Low
+Yemen,YEM,Muslim-majority,,Muslim,Sunni,36134867,98,0,1,0,0,0,0,0,0,0,99,0.0274,0.0274,0.0274,Low
+Thailand,THA,Other authoritarian,,Buddhist,,71641484,174,0,0,0,0,0,0,0,0,0,174,0.0243,0.0243,0.0243,Low
+Iran,IRN,Muslim-majority,,Muslim,Shia,87723448,94,0,3,0,0,0,0,0,0,0,97,0.0111,0.0111,0.0111,Low
+Afghanistan,AFG,Muslim-majority,,Muslim,Sunni,39068977,25,0,2,0,0,0,0,0,0,0,27,0.0069,0.0069,0.0069,Low
+South Sudan,SSD,Other authoritarian,,Christian,Catholic,10698471,3,0,3,0,0,0,0,0,0,0,6,0.0056,0.0056,0.0056,Low
+Burkina Faso,BFA,Muslim-majority,,Muslim,Sunni,21478691,0,0,12,0,0,0,0,0,0,0,12,0.0056,0.0056,0.0056,Low
+Ethiopia,ETH,Other authoritarian,,Christian,Orthodox,118917670,36,0,27,0,0,0,0,0,0,0,63,0.0053,0.0053,0.0053,Low
+Syria,SYR,Muslim-majority,,Muslim,Sunni,21049431,6,0,0,0,0,0,0,0,0,0,6,0.0029,0.0029,0.0029,Low
+Angola,AGO,Other authoritarian,,Christian,Catholic,33451139,9,0,0,0,0,0,0,0,0,0,9,0.0027,0.0027,0.0027,Low
+Kenya,KEN,Democracy,Presidential,Christian,Protestant,52217327,0,0,14,0,0,0,0,0,0,0,14,0.0027,0.0027,0.0027,Low
+India,IND,Other authoritarian,,Hindu,,1402617694,369,0,3,0,0,0,0,0,0,0,372,0.0027,0.0027,0.0027,Low
+Niger,NER,Muslim-majority,,Muslim,Sunni,23717615,0,0,5,0,0,0,0,0,0,0,5,0.0021,0.0021,0.0021,Low
+Myanmar,MMR,Other authoritarian,,Buddhist,,53016525,9,0,0,0,0,0,0,0,0,0,9,0.0017,0.0017,0.0017,Low
+Colombia,COL,Democracy,Presidential,Christian,Catholic,50629997,7,0,0,0,0,0,0,0,0,0,7,0.0014,0.0014,0.0014,Low
+Mali,MLI,Muslim-majority,,Muslim,Sunni,21713837,3,0,0,0,0,0,0,0,0,0,3,0.0014,0.0014,0.0014,Low
+Democratic Republic of Congo,COD,Other authoritarian,,Christian,Protestant,95990000,9,0,0,0,0,0,0,0,0,0,9,0.0009,0.0009,0.0009,Low
+Cameroon,CMR,Other authoritarian,,Christian,Catholic,26210566,2,0,0,0,0,0,0,0,0,0,2,0.0008,0.0008,0.0008,Low
+Senegal,SEN,Muslim-majority,,Muslim,Sunni,16789217,0,0,1,0,0,0,0,0,0,0,1,0.0006,0.0006,0.0006,Low
+Sudan,SDN,Muslim-majority,,Muslim,Sunni,46789237,2,0,0,0,0,0,0,0,0,0,2,0.0004,0.0004,0.0004,Low
+Venezuela,VEN,Other authoritarian,,Christian,Catholic,28444080,0,0,1,0,0,0,0,0,0,0,1,0.0004,0.0004,0.0004,Low
+Tanzania,TZA,Other authoritarian,,Christian,Catholic,60972803,0,0,1,0,0,0,0,0,0,0,1,0.0002,0.0002,0.0002,Low
+China,CHN,Communist,,Unaffiliated,,1426106093,21,0,0,0,0,0,0,0,0,0,21,0.0001,0.0001,0.0001,Low
+Philippines,PHL,Other authoritarian,,Christian,Catholic,112081270,1,0,0,0,0,0,0,0,0,0,1,0.0001,0.0001,0.0001,Low
+Aruba,ABW,Democracy,Constitutional monarchy,Christian,Catholic,107411,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Albania,ALB,Muslim-majority,,Muslim,Sunni,2871950,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+United Arab Emirates,ARE,Muslim-majority,,Muslim,Sunni,9448529,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Argentina,ARG,Democracy,Presidential,Christian,Catholic,45191960,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Armenia,ARM,Democracy,Parliamentary republic,Christian,Orthodox,2890893,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Australia,AUS,Democracy,Constitutional monarchy,Christian,,25743787,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Austria,AUT,Democracy,Parliamentary republic,Christian,Catholic,8921402,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Belgium,BEL,Democracy,Constitutional monarchy,Christian,Catholic,11540102,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Benin,BEN,Other authoritarian,,Christian,Catholic,13070169,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Bangladesh,BGD,Muslim-majority,,Muslim,Sunni,166298024,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Bulgaria,BGR,Democracy,Parliamentary republic,Christian,Orthodox,6933656,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Bahrain,BHR,Muslim-majority,,Muslim,Shia,1483081,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Bahamas,BHS,Democracy,Constitutional monarchy,Christian,Protestant,395874,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Bosnia and Herzegovina,BIH,Muslim-majority,,Muslim,Sunni,3299352,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Belarus,BLR,Other authoritarian,,Christian,Orthodox,9350943,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Belize,BLZ,Democracy,Constitutional monarchy,Christian,Catholic,390819,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Bolivia,BOL,Democracy,Presidential,Christian,Catholic,11816301,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Brazil,BRA,Democracy,Presidential,Christian,Catholic,208660845,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Barbados,BRB,Democracy,Constitutional monarchy,Christian,Protestant,281706,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Brunei,BRN,Muslim-majority,,Muslim,Sunni,447411,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Bhutan,BTN,Democracy,Constitutional monarchy,Buddhist,,770013,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Botswana,BWA,Democracy,Parliamentary republic,Christian,Protestant,2365895,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Central African Republic,CAF,Other authoritarian,,Christian,Protestant,5026629,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Canada,CAN,Democracy,Constitutional monarchy,Christian,Catholic,38171903,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Switzerland,CHE,Democracy,Parliamentary republic,Christian,Catholic,8640582,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Chile,CHL,Democracy,Presidential,Christian,Catholic,19370621,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Cote d'Ivoire,CIV,Muslim-majority,,Muslim,,28915452,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Congo,COG,Other authoritarian,,Christian,Protestant,5752792,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Comoros,COM,Muslim-majority,,Muslim,Sunni,802172,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Cape Verde,CPV,Democracy,Semi-presidential,Christian,Catholic,514683,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Costa Rica,CRI,Democracy,Presidential,Christian,Catholic,5034323,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Cuba,CUB,Communist,,Christian,Catholic,11176349,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Curacao,CUW,Democracy,Constitutional monarchy,Christian,Catholic,185029,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Cyprus,CYP,Democracy,Presidential,Christian,Orthodox,1302250,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Czechia,CZE,Democracy,Parliamentary republic,Unaffiliated,,10550129,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Germany,DEU,Democracy,Parliamentary republic,Christian,Protestant,83628711,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Djibouti,DJI,Muslim-majority,,Muslim,Sunni,1105193,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Denmark,DNK,Democracy,Constitutional monarchy,Christian,Protestant,5831529,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Dominican Republic,DOM,Democracy,Presidential,Christian,Catholic,11008298,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Algeria,DZA,Muslim-majority,,Muslim,Sunni,44042094,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Ecuador,ECU,Democracy,Presidential,Christian,Catholic,17546058,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Egypt,EGY,Muslim-majority,,Muslim,Sunni,109315118,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Western Sahara,ESH,Muslim-majority,,Muslim,Sunni,549374,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Spain,ESP,Democracy,Constitutional monarchy,Christian,Catholic,47679482,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Estonia,EST,Democracy,Parliamentary republic,Christian,Protestant,1329675,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Finland,FIN,Democracy,Parliamentary republic,Christian,Protestant,5529616,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Fiji,FJI,Other authoritarian,,Christian,Protestant,914971,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+France,FRA,Democracy,Semi-presidential,Christian,,65905273,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Micronesia (country),FSM,Democracy,Parliamentary republic,Christian,Catholic,110930,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Gabon,GAB,Other authoritarian,,Christian,Catholic,2322538,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+United Kingdom,GBR,Democracy,Constitutional monarchy,Christian,,67351860,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Georgia,GEO,Democracy,Semi-presidential,Christian,Orthodox,3795680,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Ghana,GHA,Democracy,Presidential,Christian,Protestant,31887802,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Guinea,GIN,Muslim-majority,,Muslim,Sunni,13371185,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Guadeloupe,GLP,Democracy,Semi-presidential,Christian,Catholic,407401,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Gambia,GMB,Muslim-majority,,Muslim,Sunni,2515744,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Guinea-Bissau,GNB,Muslim-majority,,Muslim,Sunni,2013259,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Equatorial Guinea,GNQ,Other authoritarian,,Christian,Catholic,1716479,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Greece,GRC,Democracy,Parliamentary republic,Christian,Orthodox,10699370,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Grenada,GRD,Democracy,Constitutional monarchy,Christian,Catholic,116353,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Guatemala,GTM,Democracy,Presidential,Christian,Catholic,17357331,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+French Guiana,GUF,Democracy,Semi-presidential,Christian,Catholic,289063,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Guam,GUM,Democracy,Presidential,Christian,Catholic,162167,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Guyana,GUY,Democracy,Parliamentary republic,Christian,Protestant,807486,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Hong Kong,HKG,Communist,,Unaffiliated,,7490240,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Honduras,HND,Other authoritarian,,Christian,Catholic,10119638,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Croatia,HRV,Democracy,Parliamentary republic,Christian,Catholic,3953956,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Haiti,HTI,Other authoritarian,,Christian,Catholic,11243846,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Hungary,HUN,Other authoritarian,,Christian,Catholic,9749459,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Indonesia,IDN,Muslim-majority,,Muslim,Sunni,274814861,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Ireland,IRL,Democracy,Parliamentary republic,Christian,Catholic,4982602,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Iraq,IRQ,Muslim-majority,,Muslim,Shia,42116602,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Iceland,ISL,Democracy,Parliamentary republic,Christian,Protestant,366626,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Italy,ITA,Democracy,Parliamentary republic,Christian,Catholic,59912763,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Jamaica,JAM,Democracy,Constitutional monarchy,Christian,Protestant,2830745,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Jordan,JOR,Muslim-majority,,Muslim,Sunni,10865232,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Japan,JPN,Democracy,Constitutional monarchy,Unaffiliated,,126304533,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Kazakhstan,KAZ,Muslim-majority,,Muslim,Sunni,19482116,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Kiribati,KIR,Democracy,Parliamentary republic,Christian,Catholic,126110,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+South Korea,KOR,Democracy,Presidential,Unaffiliated,,51858481,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Kuwait,KWT,Muslim-majority,,Muslim,Sunni,4400146,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Laos,LAO,Communist,,Buddhist,,7346534,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Lebanon,LBN,Muslim-majority,,Muslim,Other Muslim,5702400,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Liberia,LBR,Democracy,Presidential,Christian,Protestant,5149470,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Libya,LBY,Muslim-majority,,Muslim,Sunni,7045403,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Saint Lucia,LCA,Democracy,Constitutional monarchy,Christian,Catholic,178261,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Sri Lanka,LKA,Democracy,Semi-presidential,Buddhist,,22561808,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Lesotho,LSO,Democracy,Constitutional monarchy,Christian,Protestant,2235727,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Lithuania,LTU,Democracy,Semi-presidential,Christian,Catholic,2795766,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Luxembourg,LUX,Democracy,Constitutional monarchy,Christian,Catholic,630597,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Latvia,LVA,Democracy,Parliamentary republic,Christian,Protestant,1901119,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Macao,MAC,Communist,,Unaffiliated,,683069,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Morocco,MAR,Muslim-majority,,Muslim,Sunni,36584208,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Moldova,MDA,Democracy,Parliamentary republic,Christian,Orthodox,3069135,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Madagascar,MDG,Other authoritarian,,Christian,Protestant,28953560,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Maldives,MDV,Muslim-majority,,Muslim,Sunni,502127,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Mexico,MEX,Democracy,Presidential,Christian,Catholic,126799053,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+North Macedonia,MKD,Democracy,Parliamentary republic,Christian,Orthodox,1872021,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Malta,MLT,Democracy,Parliamentary republic,Christian,Catholic,518212,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Montenegro,MNE,Democracy,Parliamentary republic,Christian,Orthodox,607934,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Mongolia,MNG,Democracy,Semi-presidential,Buddhist,,3290786,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Mozambique,MOZ,Other authoritarian,,Christian,Catholic,30783685,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Mauritania,MRT,Muslim-majority,,Muslim,Sunni,4600136,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Martinique,MTQ,Democracy,Semi-presidential,Christian,Catholic,356625,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Mauritius,MUS,Democracy,Parliamentary republic,Hindu,,1283231,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Malawi,MWI,Democracy,Presidential,Christian,Protestant,19533885,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Malaysia,MYS,Muslim-majority,,Muslim,Sunni,33889554,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Mayotte,MYT,Muslim-majority,,Muslim,Sunni,284381,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Namibia,NAM,Democracy,Presidential,Christian,Protestant,2728760,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+New Caledonia,NCL,Democracy,Semi-presidential,Christian,Catholic,284187,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Nigeria,NGA,Muslim-majority,,Muslim,Sunni,213996185,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Nicaragua,NIC,Other authoritarian,,Christian,Catholic,6565267,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Netherlands,NLD,Democracy,Constitutional monarchy,Unaffiliated,,17636732,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Norway,NOR,Democracy,Constitutional monarchy,Christian,Protestant,5379275,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Nepal,NPL,Democracy,Parliamentary republic,Hindu,,28966580,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+New Zealand,NZL,Democracy,Constitutional monarchy,Unaffiliated,,5069895,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Oman,OMN,Muslim-majority,,Muslim,Other Muslim,4522502,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Kosovo,XKX,Muslim-majority,,Muslim,Sunni,1751413,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Panama,PAN,Democracy,Presidential,Christian,Catholic,4293258,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Peru,PER,Democracy,Presidential,Christian,Catholic,32838577,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Papua New Guinea,PNG,Other authoritarian,,Christian,Protestant,9815743,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Poland,POL,Democracy,Parliamentary republic,Christian,Catholic,38171005,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Puerto Rico,PRI,Democracy,Presidential,Christian,Catholic,3275800,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+North Korea,PRK,Communist,,Unaffiliated,,26136312,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Portugal,PRT,Democracy,Semi-presidential,Christian,Catholic,10370519,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Paraguay,PRY,Democracy,Presidential,Christian,Catholic,6603741,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+French Polynesia,PYF,Democracy,Semi-presidential,Christian,Protestant,279218,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Qatar,QAT,Muslim-majority,,Muslim,Sunni,2803375,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Reunion,REU,Democracy,Semi-presidential,Christian,Catholic,861452,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Romania,ROU,Democracy,Semi-presidential,Christian,Orthodox,19392467,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Singapore,SGP,Other authoritarian,,Buddhist,,5620151,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Solomon Islands,SLB,Democracy,Constitutional monarchy,Christian,Protestant,744505,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Sierra Leone,SLE,Muslim-majority,,Muslim,Sunni,7912557,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+El Salvador,SLV,Other authoritarian,,Christian,Catholic,6234679,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Somalia,SOM,Muslim-majority,,Muslim,Sunni,16651200,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Serbia,SRB,Other authoritarian,,Christian,Orthodox,6907814,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Sao Tome and Principe,STP,Democracy,Semi-presidential,Christian,Catholic,217450,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Suriname,SUR,Democracy,Parliamentary republic,Christian,Catholic,612320,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Slovakia,SVK,Democracy,Parliamentary republic,Christian,Catholic,5455028,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Slovenia,SVN,Democracy,Parliamentary republic,Christian,Catholic,2102421,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Sweden,SWE,Democracy,Constitutional monarchy,Christian,Protestant,10353682,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Eswatini,SWZ,Monarchy,,Christian,Protestant,1192734,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Seychelles,SYC,Democracy,Presidential,Christian,Catholic,120299,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Chad,TCD,Muslim-majority,,Muslim,Sunni,17224686,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Togo,TGO,Other authoritarian,,Christian,Catholic,7788058,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Turkmenistan,TKM,Muslim-majority,,Muslim,Sunni,6949915,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+East Timor,TLS,Democracy,Semi-presidential,Christian,Catholic,1326051,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Tonga,TON,Democracy,Constitutional monarchy,Christian,Protestant,105721,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Trinidad and Tobago,TTO,Democracy,Parliamentary republic,Christian,Protestant,1481026,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Tunisia,TUN,Muslim-majority,,Muslim,Sunni,11974058,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Taiwan,TWN,Democracy,Semi-presidential,Other,,23663461,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Uruguay,URY,Democracy,Presidential,Unaffiliated,,3398966,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Uzbekistan,UZB,Muslim-majority,,Muslim,Sunni,33586373,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Saint Vincent and the Grenadines,VCT,Democracy,Constitutional monarchy,Christian,Protestant,103540,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+United States Virgin Islands,VIR,Democracy,Presidential,Christian,Protestant,87724,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Vietnam,VNM,Communist,,Unaffiliated,,98079196,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Vanuatu,VUT,Democracy,Parliamentary republic,Christian,Protestant,298867,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Samoa,WSM,Democracy,Parliamentary republic,Christian,Protestant,211957,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+South Africa,ZAF,Democracy,Parliamentary republic,Christian,Protestant,60562374,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Zambia,ZMB,Other authoritarian,,Christian,Protestant,19059394,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
+Zimbabwe,ZWE,Other authoritarian,,Christian,Protestant,15526887,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0.0,None
