@@ -19,6 +19,9 @@ Terms were checked on 23 December 2026. This is a plain reading of them, not leg
 | [World Bank](https://data.worldbank.org) | 5, 12, 14 | CC BY 4.0 | Values by country |
 | [CEPII BACI](https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html) | 14 | Etalab Open Licence 2.0 | Totals by country and category |
 | [UNESCO via Our World in Data](https://ourworldindata.org/grapher/share-of-students-from-abroad) | 14 | UNESCO's own terms apply | Student shares by country |
+| [Stats NZ](https://www.stats.govt.nz/reports/lgbtiq-population-of-aotearoa-new-zealand-2023/), LGBTIQ+ population of Aotearoa New Zealand: 2023 | 13 | [CC BY 4.0](https://www.stats.govt.nz/copyright-and-terms-of-use/) | Two shares added up from table 4.05 |
+| [Bai, Chum and Liu](https://www.researchsquare.com/article/rs-8080057/v1), Beyond the Gender Binary (preprint) | 13 | CC BY 4.0 | Workers by group, worked out from table 2 |
+| [Sansone and Carpenter 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7673532), Turing's children | 13 | CC BY 4.0 | Rates from table 2, and counts worked out from it |
 | [Natural Earth](https://www.naturalearthdata.com) | 1, 4, 14 | Public domain | Outlines |
 
 Single figures quoted from reports, such as Amnesty International's yearly counts or an ACLED total, are cited row by row in the `-sources.csv` files. The reports and datasets themselves are not copied here.

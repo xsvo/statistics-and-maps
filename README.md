@@ -182,11 +182,16 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
 
 The 2026 prizes are not in charts 12 or 13. They will be added in 2027.
 
-![Nobel Prizes and STEM output by gender and sexuality, per person](nobel-by-gender-and-sexuality/charts/nobel-and-stem-by-gender-and-sexuality.png)
+Each measure is shown twice. **Actual** is the plain count or share. **Adjusted** allows for how many people are in each group, so it is never a head count.
+
+![Nobel Prizes and STEM output by gender and sexuality, actual and adjusted for group size](nobel-by-gender-and-sexuality/charts/nobel-and-stem-by-gender-and-sexuality.png)
 
 - **Data:** [bars](nobel-by-gender-and-sexuality/data/nobel-and-stem-by-gender-and-sexuality-data.csv), [documented winners, with evidence](nobel-by-gender-and-sexuality/data/nobel-and-stem-by-gender-and-sexuality-documented-winners.csv) · **Scripts:** `wiki.py`, `fam.py`, `fam2.py`, `count.py`, `plot.py`
-- **Sources:** Nobel Prize Outreach, Wikidata, Wikipedia, Ipsos 2023, Elsevier 2024, Ioannidis and others 2023, WIPO, Statistics Canada, Sansone and Carpenter 2020, Fitch and Ruggles.
+- **Sources:** Nobel Prize Outreach, Wikidata, Wikipedia, Ipsos 2023, Elsevier 2024, Ioannidis and others 2023, WIPO, Statistics Canada ([how gender was asked and counted](https://recensement-new-prod.statcan.gc.ca/census-recensement/2021/ref/98-500/014/98-500-x2021014-eng.pdf)), [Bai, Chum and Liu](https://www.researchsquare.com/article/rs-8080057/v1) (table 2, Canadian workers), [Stats NZ](https://www.stats.govt.nz/reports/lgbtiq-population-of-aotearoa-new-zealand-2023/) (table 4.05), [Sansone and Carpenter 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7673532) (table 2), Fitch and Ruggles.
 - **Weak points:**
+  - **The trans and non-binary section covers Canada and New Zealand only. It is not a world figure.** In Canada about 99.7% of science and tech workers are men and women who are not trans, and 0.3% are trans or non-binary. The separate bars under that are the rate within each group, not shares of the workforce. Canada's figures are jobs and New Zealand's are degree subjects, so the two cannot be compared. New Zealand's rate is not adjusted for age, and for trade and diploma qualifications the gap goes the other way.
+  - **"Non-binary" does not mean people who skipped the question.** In Canada it means people who wrote in a gender that is not only man or only woman. Blank or unclear answers (3.9%) were filled in by estimation. New Zealand publishes one group, trans and non-binary: people whose stated gender differs from their sex recorded at birth, including those who gave another gender.
+  - **Two sets of actual counts are our own calculations**, group size times the rate in the source. Canada's cover employees aged 18 to 64, not students or self-employed people. The US ones count survey respondents aged 18 to 65 by current or most recent job, not all US workers. They are approximate, because the source's rates are weighted. People who answered "something else" are left out.
   - **The gender section is solid. The sexuality section is weak.** The lesbian bar is 5 winners and moves between 19% and 41% with survey rounding. Each gay, lesbian and bisexual science bar is one person.
   - The chart cannot show that gender or sexuality changes how people think or work. Women were kept out of universities, and gay people often had to hide.
   - "Straight" means a different-sex marriage, partner or family and nothing else documented. That count is too high, partly automatic, and may contain errors. Another 124 winners are unknown and left out.

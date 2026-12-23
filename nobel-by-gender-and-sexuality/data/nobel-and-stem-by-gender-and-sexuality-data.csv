@@ -1,58 +1,93 @@
-section,measure,group,share_of_bar_pct,underlying_number,underlying_unit
-Men and women,For comparison: population,Men,50.3,,% of people
-Men and women,For comparison: population,Women,49.7,,% of people
-Men and women,"Nobel Prizes, all six",Men,84.14,102,prizes
-Men and women,"Nobel Prizes, all six",Women,15.86,19,prizes
-Men and women,Nobel science prizes,Men,88.49,70,prizes
-Men and women,Nobel science prizes,Women,11.51,9,prizes
-Men and women,"Nobel Prizes, all six",Men,93.09,927,prizes
-Men and women,"Nobel Prizes, all six",Women,6.91,68,prizes
-Men and women,Active researchers,Men,58.71,59,actual % share
-Men and women,Active researchers,Women,41.29,41,actual % share
-Men and women,Most-cited scientists,Men,76.08,76.3,actual % share
-Men and women,Most-cited scientists,Women,23.92,23.7,actual % share
-Men and women,Inventors on world patents,Men,81.82,82,actual % share
-Men and women,Inventors on world patents,Women,18.18,18,actual % share
-Trans and non-binary,Working in science and tech jobs,Men,29.61,11.4,% of group in natural and applied science jobs
-Trans and non-binary,Working in science and tech jobs,Women,9.87,3.8,% of group in natural and applied science jobs
-Trans and non-binary,Working in science and tech jobs,Trans men,16.36,6.3,% of group in natural and applied science jobs
-Trans and non-binary,Working in science and tech jobs,Trans women,16.62,6.4,% of group in natural and applied science jobs
-Trans and non-binary,Working in science and tech jobs,Non-binary,27.53,10.6,% of group in natural and applied science jobs
-Sexuality,For comparison: population,Straight men,42.1,,% of adults
-Sexuality,For comparison: population,Straight women,44.01,,% of adults
-Sexuality,For comparison: population,Gay men,2.0,,% of adults
-Sexuality,For comparison: population,Lesbian women,0.5,,% of adults
-Sexuality,For comparison: population,Bisexual men,2.0,,% of adults
-Sexuality,For comparison: population,Bisexual women,2.0,,% of adults
-Sexuality,For comparison: population,"Asexual by action, men",3.9,,% of adults
-Sexuality,For comparison: population,"Asexual by action, women",3.49,,% of adults
-Sexuality,"Nobel winners, actual share",Straight men,90.53,784,winners
-Sexuality,"Nobel winners, actual share",Straight women,5.89,51,winners
-Sexuality,"Nobel winners, actual share",Gay men,0.46,4,winners
-Sexuality,"Nobel winners, actual share",Lesbian women,0.58,5,winners
-Sexuality,"Nobel winners, actual share",Bisexual men,0.35,3,winners
-Sexuality,"Nobel winners, actual share",Bisexual women,0.0,,winners
-Sexuality,"Nobel winners, actual share","Asexual by action, men",1.62,14,winners
-Sexuality,"Nobel winners, actual share","Asexual by action, women",0.58,5,winners
-Sexuality,Nobel winners per person,Straight men,48.61,18.621,winners per 1% of adults
-Sexuality,Nobel winners per person,Straight women,3.03,1.159,winners per 1% of adults
-Sexuality,Nobel winners per person,Gay men,5.22,2.0,winners per 1% of adults
-Sexuality,Nobel winners per person,Lesbian women,26.11,10.0,winners per 1% of adults
-Sexuality,Nobel winners per person,Bisexual men,3.92,1.5,winners per 1% of adults
-Sexuality,Nobel winners per person,Bisexual women,0.0,0.0,winners per 1% of adults
-Sexuality,Nobel winners per person,"Asexual by action, men",9.38,3.593,winners per 1% of adults
-Sexuality,Nobel winners per person,"Asexual by action, women",3.74,1.431,winners per 1% of adults
-Sexuality,Science winners per person,Straight men,65.76,535,winners
-Sexuality,Science winners per person,Straight women,2.23,19,winners
-Sexuality,Science winners per person,Gay men,2.59,1,winners
-Sexuality,Science winners per person,Lesbian women,10.36,1,winners
-Sexuality,Science winners per person,Bisexual men,2.59,1,winners
-Sexuality,Science winners per person,Bisexual women,0.0,,winners
-Sexuality,Science winners per person,"Asexual by action, men",13.45,10,winners
-Sexuality,Science winners per person,"Asexual by action, women",3.01,2,winners
-Sexuality,Working in STEM jobs,Straight men,26.59,8.8,% of group in STEM jobs
-Sexuality,Working in STEM jobs,Straight women,9.06,3.0,% of group in STEM jobs
-Sexuality,Working in STEM jobs,Gay men,19.64,6.5,% of group in STEM jobs
-Sexuality,Working in STEM jobs,Lesbian women,10.27,3.4,% of group in STEM jobs
-Sexuality,Working in STEM jobs,Bisexual men,23.26,7.7,% of group in STEM jobs
-Sexuality,Working in STEM jobs,Bisexual women,11.18,3.7,% of group in STEM jobs
+section,measure,version,group,share_of_bar_pct,number,unit
+Men and women,For comparison: population,actual,Men,50.3,50.3,% of people
+Men and women,For comparison: population,actual,Women,49.7,49.7,% of people
+Men and women,"Nobel Prizes, 2016–2025",actual,Men,84.3,102,prizes
+Men and women,"Nobel Prizes, 2016–2025",actual,Women,15.7,19,prizes
+Men and women,"Nobel Prizes, 2016–2025",adjusted,Men,84.1,2.028,prizes per 1% of population
+Men and women,"Nobel Prizes, 2016–2025",adjusted,Women,15.9,0.382,prizes per 1% of population
+Men and women,"Nobel science prizes, 2016–2025",actual,Men,88.6,70,prizes
+Men and women,"Nobel science prizes, 2016–2025",actual,Women,11.4,9,prizes
+Men and women,"Nobel science prizes, 2016–2025",adjusted,Men,88.5,1.392,prizes per 1% of population
+Men and women,"Nobel science prizes, 2016–2025",adjusted,Women,11.5,0.181,prizes per 1% of population
+Men and women,"Nobel Prizes, 1901–2025",actual,Men,93.2,927,prizes
+Men and women,"Nobel Prizes, 1901–2025",actual,Women,6.8,68,prizes
+Men and women,"Nobel Prizes, 1901–2025",adjusted,Men,93.1,18.429,prizes per 1% of population
+Men and women,"Nobel Prizes, 1901–2025",adjusted,Women,6.9,1.368,prizes per 1% of population
+Men and women,Active researchers,actual,Men,59.0,59,% of researchers
+Men and women,Active researchers,actual,Women,41.0,41,% of researchers
+Men and women,Active researchers,adjusted,Men,58.7,1.173,% of researchers per 1% of population
+Men and women,Active researchers,adjusted,Women,41.3,0.825,% of researchers per 1% of population
+Men and women,Most-cited scientists,actual,Men,76.3,101918,scientists
+Men and women,Most-cited scientists,actual,Women,23.7,31725,scientists
+Men and women,Most-cited scientists,adjusted,Men,76.0,2026.203,scientists per 1% of population
+Men and women,Most-cited scientists,adjusted,Women,24.0,638.33,scientists per 1% of population
+Men and women,Inventors on world patents,actual,Men,82.0,82,% of inventors
+Men and women,Inventors on world patents,actual,Women,18.0,18,% of inventors
+Men and women,Inventors on world patents,adjusted,Men,81.8,1.63,% of inventors per 1% of population
+Men and women,Inventors on world patents,adjusted,Women,18.2,0.362,% of inventors per 1% of population
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,actual,Men,76.1,924260,"estimated workers, employees 18-64"
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,actual,Women,23.6,286740,"estimated workers, employees 18-64"
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,actual,Trans men,0.1,770,"estimated workers, employees 18-64"
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,actual,Trans women,0.1,1020,"estimated workers, employees 18-64"
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,actual,Non-binary,0.1,1780,"estimated workers, employees 18-64"
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,adjusted,Men,,11.4,% of group in natural and applied science jobs
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,adjusted,Women,,3.8,% of group in natural and applied science jobs
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,adjusted,Trans men,,6.3,% of group in natural and applied science jobs
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,adjusted,Trans women,,6.4,% of group in natural and applied science jobs
+Trans and non-binary: Canada and New Zealand only,Canada: science and tech workers,adjusted,Non-binary,,10.6,% of group in natural and applied science jobs
+Trans and non-binary: Canada and New Zealand only,New Zealand: science graduates,actual,Trans and non-binary,,not published,graduates
+Trans and non-binary: Canada and New Zealand only,New Zealand: science graduates,actual,Not LGBTIQ+,,not published,graduates
+Trans and non-binary: Canada and New Zealand only,New Zealand: science graduates,adjusted,Trans and non-binary,,24.2,"% of graduates with a science, IT or engineering degree"
+Trans and non-binary: Canada and New Zealand only,New Zealand: science graduates,adjusted,Not LGBTIQ+,,21.8,"% of graduates with a science, IT or engineering degree"
+Sexuality,For comparison: population,actual,Straight men,42.1,42.1,% of adults
+Sexuality,For comparison: population,actual,Straight women,44.0,44.01,% of adults
+Sexuality,For comparison: population,actual,Gay men,2.0,2.0,% of adults
+Sexuality,For comparison: population,actual,Lesbian women,0.5,0.5,% of adults
+Sexuality,For comparison: population,actual,Bisexual men,2.0,2.0,% of adults
+Sexuality,For comparison: population,actual,Bisexual women,2.0,2.0,% of adults
+Sexuality,For comparison: population,actual,"Asexual by action, men",3.9,3.9,% of adults
+Sexuality,For comparison: population,actual,"Asexual by action, women",3.5,3.49,% of adults
+Sexuality,"Nobel winners, 1901–2025",actual,Straight men,90.5,784,winners
+Sexuality,"Nobel winners, 1901–2025",actual,Straight women,5.9,51,winners
+Sexuality,"Nobel winners, 1901–2025",actual,Gay men,0.5,4,winners
+Sexuality,"Nobel winners, 1901–2025",actual,Lesbian women,0.6,5,winners
+Sexuality,"Nobel winners, 1901–2025",actual,Bisexual men,0.3,3,winners
+Sexuality,"Nobel winners, 1901–2025",actual,Bisexual women,0.0,0,winners
+Sexuality,"Nobel winners, 1901–2025",actual,"Asexual by action, men",1.6,14,winners
+Sexuality,"Nobel winners, 1901–2025",actual,"Asexual by action, women",0.6,5,winners
+Sexuality,"Nobel winners, 1901–2025",adjusted,Straight men,48.6,18.621,winners per 1% of population
+Sexuality,"Nobel winners, 1901–2025",adjusted,Straight women,3.0,1.159,winners per 1% of population
+Sexuality,"Nobel winners, 1901–2025",adjusted,Gay men,5.2,2.0,winners per 1% of population
+Sexuality,"Nobel winners, 1901–2025",adjusted,Lesbian women,26.1,10.0,winners per 1% of population
+Sexuality,"Nobel winners, 1901–2025",adjusted,Bisexual men,3.9,1.5,winners per 1% of population
+Sexuality,"Nobel winners, 1901–2025",adjusted,Bisexual women,0.0,0.0,winners per 1% of population
+Sexuality,"Nobel winners, 1901–2025",adjusted,"Asexual by action, men",9.4,3.593,winners per 1% of population
+Sexuality,"Nobel winners, 1901–2025",adjusted,"Asexual by action, women",3.8,1.431,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",actual,Straight men,94.0,535,winners
+Sexuality,"Nobel science winners, 1901–2025",actual,Straight women,3.3,19,winners
+Sexuality,"Nobel science winners, 1901–2025",actual,Gay men,0.2,1,winners
+Sexuality,"Nobel science winners, 1901–2025",actual,Lesbian women,0.2,1,winners
+Sexuality,"Nobel science winners, 1901–2025",actual,Bisexual men,0.2,1,winners
+Sexuality,"Nobel science winners, 1901–2025",actual,Bisexual women,0.0,0,winners
+Sexuality,"Nobel science winners, 1901–2025",actual,"Asexual by action, men",1.8,10,winners
+Sexuality,"Nobel science winners, 1901–2025",actual,"Asexual by action, women",0.3,2,winners
+Sexuality,"Nobel science winners, 1901–2025",adjusted,Straight men,65.8,12.693,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",adjusted,Straight women,2.2,0.431,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",adjusted,Gay men,2.6,0.5,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",adjusted,Lesbian women,10.4,2.0,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",adjusted,Bisexual men,2.6,0.5,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",adjusted,Bisexual women,0.0,0.0,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",adjusted,"Asexual by action, men",13.4,2.596,winners per 1% of population
+Sexuality,"Nobel science winners, 1901–2025",adjusted,"Asexual by action, women",3.0,0.581,winners per 1% of population
+Sexuality,United States: STEM workers,actual,Straight men,70.2,5256,estimated people in the survey sample with STEM jobs
+Sexuality,United States: STEM workers,actual,Straight women,27.0,2021,estimated people in the survey sample with STEM jobs
+Sexuality,United States: STEM workers,actual,Gay men,1.3,99,estimated people in the survey sample with STEM jobs
+Sexuality,United States: STEM workers,actual,Lesbian women,0.6,41,estimated people in the survey sample with STEM jobs
+Sexuality,United States: STEM workers,actual,Bisexual men,0.4,33,estimated people in the survey sample with STEM jobs
+Sexuality,United States: STEM workers,actual,Bisexual women,0.5,41,estimated people in the survey sample with STEM jobs
+Sexuality,United States: STEM workers,adjusted,Straight men,,8.8,% of group in STEM jobs
+Sexuality,United States: STEM workers,adjusted,Straight women,,3.0,% of group in STEM jobs
+Sexuality,United States: STEM workers,adjusted,Gay men,,6.5,% of group in STEM jobs
+Sexuality,United States: STEM workers,adjusted,Lesbian women,,3.4,% of group in STEM jobs
+Sexuality,United States: STEM workers,adjusted,Bisexual men,,7.7,% of group in STEM jobs
+Sexuality,United States: STEM workers,adjusted,Bisexual women,,3.7,% of group in STEM jobs
