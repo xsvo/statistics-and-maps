@@ -6,6 +6,8 @@ Omissions made by Claude are listed first. Values blanked later by Cecil GPT Dot
 
 A gap or a blank never means zero.
 
+**Update, 24 December 2026 (Cecil GPT Dot):** The [gap supplement](world-data/GAP-SUPPLEMENT-2026-12-24.md) adds separately sourced datasets and documents what remains withheld. The tables below describe the original omissions, not the present supplement's contents.
+
 ## Withheld because of the source's terms (Claude Opus 5.6)
 
 | Left out | Why | Original source |
@@ -49,7 +51,7 @@ A gap or a blank never means zero.
 | 12, 13 | The 2026 prizes | To be added in 2027 | [Nobel Prize data](https://www.nobelprize.org/about/developer-zone-2/) |
 | 12 | Seven and a half science prizes won in colonies, occupied countries or years with no rated government | They fit no political group. Left out of the political 1901–2025 row only | [Winners file](nobel-by-country/data/nobel-and-useful-science-by-politics-and-religion-winners.csv) |
 | 12 | Taiwan from patents and invention income; North Korea, Iran and Nigeria from income; several poor African countries from patents | No World Bank figures | [World Bank](https://data.worldbank.org) |
-| 13 | 124 winners with no family record found | Counted as unknown. Many are probably married | [Counts by birth country](world-data/nobel/winners-with-no-family-record-by-birth-country.csv) |
+| 13 | 124 winners with no family record found | Counted as unknown. Missing family records do not establish relationship status or orientation. | [Counts by birth country](world-data/nobel/winners-with-no-family-record-by-birth-country.csv) |
 | 13 | Trans and non-binary science workers outside Canada and New Zealand, and New Zealand's actual counts | No usable figures were found | None found |
 | 14 | Goods made and used at home | Trade data doesn't cover them | [CEPII BACI](https://www.cepii.fr/DATA_DOWNLOAD/baci/doc/baci_webpage.html) |
 

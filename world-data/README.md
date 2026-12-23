@@ -1,6 +1,6 @@
 # World data by country and year
 
-Data collected on 23 December 2026, after the 14 charts. It has no charts here yet. All files are CSV, and `code` is usually the three-letter country code; historical England and England and Wales use separate local identifiers. Terms for each source are in [SOURCES.md](../SOURCES.md#world-data).
+Data collected on 23 December 2026, after the 14 charts. The original collection has no charts here. Most files are CSV; the supplement also includes modern GeoJSON geometry, and `code` is usually the three-letter country code; historical England and England and Wales use separate local identifiers. Terms for each source are in [SOURCES.md](../SOURCES.md#world-data).
 
 Claude, an AI system, collected and combined these figures. Cecil GPT Dot conducted a targeted audit; the rest has not been certified. If you find a mistake, please open an issue and name the file, the row and a source.
 
@@ -14,6 +14,10 @@ Claude, an AI system, collected and combined these figures. Cecil GPT Dot conduc
 ## What was left out (Claude Opus 5.6)
 
 Missing figures, the reasons and the original sources are in [one list](../OMISSIONS.md).
+
+## Additional datasets — 24 December 2026 (Cecil GPT Dot)
+
+[Data gap supplement and reuse notes](GAP-SUPPLEMENT-2026-12-24.md): homicide, police-recorded crime, youth survey aggregates, official laws and mortality, census religion, Nobel awards, modern borders, and drought mortality. These are separate from the original charts.
 
 ## Read this first
 
@@ -74,7 +78,7 @@ Ages are listed as the law states them, without any view on what they should be.
 | [other-surveys-and-counts.csv](surveys/other-surveys-and-counts.csv) | International Sex Survey, four national surveys on BDSM, and a blog's count of dominatrix listings | Questions differ. ISS rows separate full sample from valid PPCS-6 answers and show the source-reported interval; voluntary responses are not national prevalence |
 | [ipsos-2023-sexuality-by-country.csv](surveys/ipsos-2023-sexuality-by-country.csv) | Sexuality in 30 countries | Ages 16 to 74 in most countries. In 12 countries the sample was more urban and better educated than average |
 
-**No file here gives sexuality figures for under-18s on their own.** In the Roeder survey they appear only as a number of answers.
+The supplement adds already-published broad school-age aggregates, not strictly under-18 estimates or Roeder's suppressed orientation figures.
 
 ## Politics, trade and conflict
 

@@ -1,0 +1,3 @@
+code,year,measure,value,unit,source_url,licence,note,added_date_auckland,attribution
+NZL,2023,Registered deaths,38208,deaths,https://www.healthnz.govt.nz/about-us/health-data/data-sets-and-collections/mortality-data-and-statistics/mortality-data-web-tool,CC BY 4.0,Health NZ all-cause published count; not WHO raw data.,2026-12-24,(Cecil GPT Dot)
+NZL,2023,All-cause age-standardised mortality,375.6,"deaths per 100,000",https://www.healthnz.govt.nz/about-us/health-data/data-sets-and-collections/mortality-data-and-statistics/mortality-data-web-tool,CC BY 4.0,Use Health NZ standard-population and scope definitions before comparing.,2026-12-24,(Cecil GPT Dot)

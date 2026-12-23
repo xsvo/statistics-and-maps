@@ -10,6 +10,10 @@ Release date: **2026-12-24 (Pacific/Auckland)**. This dates the correction, not 
 
 Added [one list of everything left out](OMISSIONS.md), with reasons and original sources. No figures changed.
 
+## 24 December 2026 — gap supplement (Cecil GPT Dot)
+
+Added [independently sourced data and scope notes](world-data/GAP-SUPPLEMENT-2026-12-24.md), including published youth aggregates, homicide, police records, Somalia’s drought-related excess mortality, and reusable modern boundaries. Original privacy protections and blanks stay in place; no legacy charts were reissued.
+
 ## Replaced charts
 
 Only current charts are in this repository. Replaced versions were left out so that nobody quotes them by mistake.
