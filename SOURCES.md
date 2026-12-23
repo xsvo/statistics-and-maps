@@ -40,4 +40,6 @@ The charts were drawn from the full data, so they still include the withheld fig
 
 ## Reusing this repository
 
-Files containing V-Dem data (`government-types-by-year-v3.csv` and the by-country tables for charts 7, 8, 9 and 12) are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as V-Dem requires. No license has been chosen yet for the scripts, charts and other files.
+Charts and text can be reused with credit, and scripts are under the MIT license. Charts 6 to 9 and 12 are built on V-Dem data, so they are CC BY-SA 4.0; the other charts are CC BY 4.0. [LICENSE.md](LICENSE.md) has the full terms.
+
+Data files stay under their sources' terms. Files containing V-Dem data (`government-types-by-year-v3.csv` and the by-country tables for charts 7, 8, 9 and 12) are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as V-Dem requires.

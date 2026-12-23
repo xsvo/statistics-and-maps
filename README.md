@@ -13,7 +13,7 @@ The charts, data and scripts were made with Claude, an AI system. Nobody indepen
 - **The 44% fascist share in [chart 12](#12-nobel-prizes-and-useful-science-by-politics-and-religion) rests on 8 winners and is misleading on its own.** Read the warning there first.
 - Diagonal lines on a chart mark weaker sources, estimates, or too few cases.
 
-More detail: [where each number comes from and what was withheld](SOURCES.md) · [how to rerun it](REPRODUCE.md) · [corrections and replaced versions](CORRECTIONS.md)
+More detail: [where each number comes from and what was withheld](SOURCES.md) · [how to rerun it](REPRODUCE.md) · [corrections and replaced versions](CORRECTIONS.md) · [license](LICENSE.md)
 
 ## Contents
 
@@ -204,3 +204,9 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
   - "Intellectuals" is a score made up for this map from research, patent income and student flows.
   - Against World Bank accounts for 174 countries, 145 landed in the same group and 6 pointed the opposite way.
   - The scripts that built `data.json` and `geo.json` were not saved, so this one cannot be rerun from here.
+
+---
+
+## Reuse
+
+You may reuse the charts if you credit them (CC BY 4.0, or CC BY-SA 4.0 for charts 6 to 9 and 12) and the scripts under the MIT license. Source data stays under its owners' terms. See [LICENSE.md](LICENSE.md).
