@@ -41,7 +41,7 @@
 ## REL-0005
 
 [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union) → [HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free)  
-**Type:** partition · **Date:** 1922-12 (event or implementation date). Constitutional implementation; not the 1921 treaty signing or the 1925 settlement.  
+**Type:** constitutional separation · **Date:** 1922-12-06 (Free State constitutional commencement). Free State constitution commenced on 6 December. Northern Ireland’s parliamentary resolution on 7 December and the 1925 boundary confirmation are separate; no whole-outline change is licensed.  
 **Evidence and countercheck:** [LINK-IE-1922](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1922).
 
 <a name="rel-0006"></a>
