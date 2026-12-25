@@ -1,0 +1,184 @@
+# Reviews of the historical evidence cards
+
+Reviewer: Claude, at Felix's request. Cecil's cards are not edited here; every finding below is a proposal for Cecil or Felix to accept, reject or correct. Verdicts use the README's terms: **supported**, **overstated**, **disputed**, **not enough evidence**.
+
+## How sources are rated
+
+The evidence pyramid used in these reviews, strongest first:
+
+1. **Primary, strong:** the instrument or record itself (treaty text, statute, court judgment, decree, excavation report, dated cores or radiocarbon results in a peer-reviewed paper). Royal inscriptions and state propaganda are primary but **interested**: strong for what the ruler claimed, weak for what happened.
+2. **Peer-reviewed scholarship, strong:** journal articles and academic monographs that cite primary evidence.
+3. **Institutional synthesis, moderate:** museum essays (The Met), government explainer pages, UNESCO World Heritage listings, Te Ara, NZ History. Good starting points, but they rarely cite the evidence behind a date and are not proof on their own.
+4. **Weak:** press releases, unofficial or pirated copies of books, single dissertations, sources from one side of a dispute used as if neutral.
+5. **None:** a date or claim with no source attached.
+
+A card that rests only on tier 3 is marked **"needs a stronger source"** below.
+
+## The link rule, across all cards
+
+Felix's rule: each card links only to its same-date neighbours and its immediate predecessor and successor, one degree per link.
+
+- **No card links to any other card.** Only README.md links out (as a hub), and maritime-chronology.md links to its own CSV. The rule is not met anywhere yet: predecessors and successors are named in prose but never linked.
+- **Several rows pack two or three hops into one row**, which breaks the one-degree rule from the other side (see uk-to-mitanni.md, UKM-03, UKM-04, UKM-07, UKM-08).
+- **Suggested fix:** give each profile or link row its own anchor (they already have stable IDs) and add a short "Links:" line listing only its one-hop neighbours, for example HC-gb-1707 → predecessors HC-eng, HC-scot; successor HC-uk-union; event LINK-GB-1707.
+
+---
+
+## [README.md](README.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | The method is sound: it separates contact from sovereignty, effective dates from signing dates, and asks for counter-evidence. Two problems:
+
+- **No pyramid scale is defined.** Cards label sources ("historical synthesis", "legal instrument", "archive", "law") but never rank them, and several labels are wrong (listed per card below). Adopt a ranked scale like the one at the top of this file.
+- **Hub only.** The README is the only file that links to other cards, so the one-hop chain cannot be followed card to card. See "The link rule" above.
+
+---
+
+## [historical-context.md](historical-context.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | 38 profiles. The careful hedging ("not a surveyed border") is good, but the evidence base is thin: **17 of the 38 profiles rest on a single museum or government explainer page and nothing else (tier 3)**, and several context windows have no source at all. Profile by profile, only where there is a problem:
+
+- **HC-rome (27 BCE–AD 393): overstated, end date not supported.** AD 393 comes only from the title of the cited Met essay. The essay's own text gives AD 476 for the end of the Western empire and says the East continued as Byzantium; it never explains 393. AD 393 is not a standard end date for the Roman Empire (the usual choices are 395, the final division; 476, the West; 1453, the East). The card also lists "How it ended" as an open gap. Fix: pick and source an end date (395 or 476 for a western/unified polity), and make the Eastern Roman continuation a separate successor card. Better sources: Cambridge Ancient History vols. XIII–XIV; A.H.M. Jones, *The Later Roman Empire*.
+- **HC-carthage (900 BCE–146 BCE): start date too early.** The cited Met chronology gives **814 BC**, and says that is the traditional date, not 900. The earliest excavated levels at Carthage are generally dated to the late ninth century BC or later. Fix: use 814 BCE with the label "traditional (Timaeus)", and add an archaeological date with its own source (for example the Hamburg excavation radiocarbon work by Docter et al., 2008). Also: a "Carthaginian empire" did not exist from the foundation; its overseas hegemony dates from the sixth century BC. Better primary: Polybius 3.22 (already cited in maritime-chronology.md, which should be linked).
+- **HC-olmec (1800–400 BCE): start overstated.** The cited Met essay dates the Olmec to **1200–400 BC**; 1800–1200 BC is its date for the Early Formative period when building began at San Lorenzo, not for the Olmec as such. Fix: 1200 BCE, or keep 1800 and label it "Early Formative, pre-Olmec phase at San Lorenzo". Better source: Pool, *Olmec Archaeology and Early Mesoamerica* (2007).
+- **HC-ur (2600–2500 BCE): mismatched with LEG-05.** The window is the date of the Royal Cemetery only, while feature-classifications.csv maps Ur as a political centre at 2000 BCE (Ur III ended about 2004 BC, per the Met). One feature, two incompatible dates, no link between them. Fix: split into Early Dynastic Ur (cemetery) and the Ur III state (c. 2112–2004 BCE), and link both to LEG-05.
+- **HC-inca (1400–1572): dates unsourced.** The card itself lists "Who or what dates it here" as a gap, yet asserts a window. 1572 (fall of Vilcabamba, execution of Túpac Amaru) and the traditional 1438 accession of Pachacuti come from colonial chronicles; radiocarbon work suggests earlier expansion (Ogburn 2012, *Radiocarbon*). Source both ends or mark the window "not enough evidence".
+- **HC-mali-empire (1200–1600): missing predecessor and unsourced end.** Mali's rise is tied to Sundiata's defeat of Sumanguru of **Sosso** (traditionally c. 1235); the card goes straight from Ghana to Mali, skipping Sosso as the immediate predecessor in the Mande heartland. The 1600 end is unsourced (Mali shrank after the Songhai expansion and lasted as a smaller kingdom into the seventeenth century). Better sources: Levtzion and Hopkins, *Corpus of Early Arabic Sources for West African History* (Ibn Khaldun, Ibn Battuta), and the Sundiata epic traditions as labelled oral sources.
+- **HC-eic (1785–1858): start date unsourced.** The Company was chartered in 1600 and took the diwani of Bengal in 1765; 1785 is not explained (perhaps Pitt's India Act, 1784). Say which event and source it.
+- **HC-eng (1535–1707) and HC-scot (1603–1707): windows start mid-life.** Both kingdoms existed for centuries before these dates (England from the tenth century; Scotland earlier still). That's fine as a chosen window, but the chain then has no card between Roman Britain and 1535 England, and none before 1603 Scotland. Add early-medieval cards (Anglo-Saxon kingdoms; Alba/Dál Riata/Pictland) and link them one hop each.
+- **HC-irish-free (1922–1937) and HC-ireland-modern (1922–2026): overlapping windows for one state.** The same state is drawn twice for 1922–37. Fix: start HC-ireland-modern at 29 December 1937 and link it to HC-irish-free as successor.
+- **HC-nz-colony (1840–1907) and HC-nz-modern (1840–2026): same overlap.** Also, the colony card says separate colony status took effect in 1841 but starts its window at 1840. Use 3 May 1841 for the separate colony, and say what 1840 marks (Te Tiriti, and proclamations of sovereignty).
+- **Source labels that are wrong (mislabelled tier):**
+  - Irish Statute Book, Constitution of Ireland is labelled "historical synthesis"; it is the legal instrument (tier 1).
+  - "UK Parliamentary Archives · Union with Ireland Act" and "· Indian Independence Act 1947" are labelled "legal instrument", but both links are Parliament's explainer pages about the Acts (tier 3). Link the Acts themselves on legislation.gov.uk.
+  - Frachetti (academic.oup.com) is labelled "archival record"; it is a scholarly book chapter (tier 2).
+- **Profiles resting on one tier-3 page only (needs a stronger source):** Achaemenid, Aztec, Benin, Carthage, Han, Luba, Lunda, Mali, New Kingdom Egypt, Olmec, Parthia, Qin, Rome, Teotihuacan, Uruk (one Met essay each), Australian federation (one Museum of Australian Democracy page) and East India Company (one UK Parliament page). For political dates, add one primary source or a peer-reviewed chronology each (for example, for Egypt, Hornung, Krauss and Warburton, *Ancient Egyptian Chronology*, 2006; for Achaemenid, the Behistun inscription and Briant, *From Cyrus to Alexander*).
+- **Strong sources worth keeping and labelling as strong:** Zhang et al. (Afanasievo), Molodin et al. and Panyushkina et al. (Andronovo, radiometric), Juras et al. (Catacomb), the Anglo-Irish Treaty text (DIFP), Constitution Act 1867, Treaty of Guadalupe Hidalgo, FRUS 1903 dispatch, Royal and Parliamentary Titles Act 1927.
+
+---
+
+## [feature-classifications.csv](feature-classifications.csv)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | Good that every row says "geometry not independently checked". Problems:
+
+- **LEG-04 egypt (−3000 to −700) as one "boundary" polity: overstated.** That span includes the First, Second and Third Intermediate Periods, when Egypt was divided among rival dynasties, and the Kushite 25th Dynasty. One polity label across 2,300 years hides those breaks. Split by period or classify the long span as "cultural area".
+- **LEG-05 ur:** conflicts with HC-ur's 2600–2500 BCE window (see above). Link the two.
+- **LEG-10 spain (1530–1880) sourced to the U.S. Office of the Historian: weak and mismatched.** That page covers U.S.–Spanish relations (from 1776), so it cannot support a 1530 polity label. Use a Spanish or academic source (for example J.H. Elliott, *Imperial Spain 1469–1716*).
+- **LEG-07 aceh:** source is a single university repository dissertation (tier 4). Add Anthony Reid, *An Indonesian Frontier* (2005), or an equivalent peer-reviewed history.
+- **LEG-13 mapuche:** the only source is Chile's national library, a state source on a people whose autonomy Chile contested. Label it as such and add a Mapuche or independent source (for example the 2003 Comisión Verdad Histórica y Nuevo Trato report, or Mapuche historians such as Fernando Pairicán).
+- **Strong:** LEG-03 (Olalde et al. 2018, *Nature*) is the one peer-reviewed source here; label it strong.
+- **Links:** no row links to its matching historical-context profile.
+
+---
+
+## [maritime-chronology.md](maritime-chronology.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | Mostly accurate; dates I checked are right (Tordesillas 1494, Zaragoza 1529, Algiers 1795, Tripoli 1796–97, Convention of 1818, North Sea 1882, Sound 30 January 1932, Timor Sea Treaty in force 2 April 2003 to 30 August 2019, U.S. Proclamation 5030 on 10 March 1983, NZ EEZ 1 April 1978, Australian EEZ 1 August 1994, German unification 3 October 1990). Problems:
+
+- **EVT-barbary-west: missing source.** The citation names the U.S. Naval History and Heritage Command *and* the Office of the Historian, and the text relies on "the U.S. State Department account", but only the Navy page is linked. Add the State Department link or drop the claim.
+- **EVT-carthage:** Polybius is a good, early literary source (tier 1–2, written about three centuries after the claimed date and dependent on his reading of a bronze tablet). Label it that way, and link it to HC-carthage, which currently gives a conflicting start date.
+- **EVT-spain1760:** rests on one judge's dissenting opinion. A dissent is not the Court's finding; the card says so, which is good, but it should cite the royal decree itself or a legal history of it before it is used as evidence of a claim.
+- **EVT-venice1446, EVT-ottoman-east, EVT-dutch-north, EVT-british-atlantic:** links go to abstract or listing pages of Cambridge books, not to the text that supports the claim. Give chapter and page.
+- **Typo:** "Swedenin the Sound" in the EVT-sound1932 link text.
+- **Links:** no event links to the segment rows it governs, or to neighbouring events.
+
+---
+
+## [maritime-segments.csv](maritime-segments.csv)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | 212 rows. Problems found by checking every row:
+
+- **MAR-4108 and MAR-4109 (Costa Rica – Nicaragua): date typo.** `source_record_date_not_assumed_effective` is **2008-02-02**, but the ICJ judgment and the linked PDF are dated **2 February 2018**, and `mapped_start` already says 2018-02-02. Change 2008 to 2018.
+- **Broken characters in 5 rows.** The file contains the replacement character "�" where accented letters should be: MAR-1130 (Kerguelen), MAR-1135 (Réunion), MAR-1962 (Quitasueño), MAR-2073 (Saint-Barthélemy), MAR-2075 (Curaçao). The original accents were lost before the file was saved, so they must be retyped from the source.
+- **MAR-1130: instrument title doesn't match the feature.** The feature is Heard/McDonald – Kerguelen, but the title in the row says "(New Caledonia, Chesterfield Islands)". The 1982 Australia–France agreement covers both areas, so the row needs the full title, or a note that the same instrument covers both.
+- **17 rows have no instrument named:** MAR-1228, 1355, 1396, 1401, 1700, 1701, 1791, 1898, 1908, 1961, 1962, 3513, 4097, 4104, 4108, 4109, 4582. Most are court or arbitral cases; name the case and judgment.
+- **Every row has the same review_status text.** None of the 212 rows has actually been reviewed. Say "not yet reviewed" until one is.
+- **MAR-4611 names "Chagos Archipelago (Republic of Mauritius)".** That follows the 2023 ITLOS judgment, but sovereignty was disputed with the UK for most of the mapped period. Label whose position the name reflects.
+- **Checked and fine:** the long gaps between signature and entry into force for Mexico–United States (1978 to 1997) are real, not errors; the Russia–Alaska rows correctly say "provisional application"; Croatia–Slovenia correctly says the award is disputed by Croatia.
+- **Source tier:** UN DOALOS and UNTS links are primary (strong). Marine Regions document copies are good secondary copies; cite the UNTS volume first where both exist.
+
+---
+
+## [antarctic-evidence.md](antarctic-evidence.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | The strongest card in the set: it separates landings, claims and treaty positions, and leans on the legal instruments. I checked the Norwegian dates against the cited government white paper: Peter I Island claimed 2 February 1929, annexation affirmed by Royal Decree 6 March 1931, dependency 24 March 1933; Queen Maud Land by Royal Decree 14 January 1939, with the 20°W limit proposed by Britain on 1 September 1939. All match. Problems:
+
+- **ANT-swabia: Polar Record article labelled "(law)".** It is a peer-reviewed study (tier 2), not law.
+- **ANT-davis: Cambridge book chapter labelled "(archive)".** It is secondary scholarship. Davis's own log is the primary source; cite it or an edition of it, since the landing itself is disputed.
+- **ANT-peter and ANT-pi:** the white paper is a 2015 government report, labelled "archive" in one place and "law" in another. Label it as an official government account (tier 3); cite the 1931 decree and the 1933 Act for tier 1.
+- **ANT-smith:** a BAS blog post (tier 3). Add Smith's or the *Williams* records, or a published edition.
+- **Overlapping claims not linked:** the British, Chilean and Argentine sectors overlap on the Antarctic Peninsula. The card treats them separately; they should be linked to each other as same-date neighbours, with the overlap stated.
+- **Links:** none to neighbouring claims.
+
+---
+
+## [trade-evidence.md](trade-evidence.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | Good care to say "contact is not a border". Problems:
+
+- **TRADE-indus-dilmun (2000–1700 BCE) conflicts with HC-indus.** HC-indus ends the mature urban phase about 1900 BCE, but this link runs to 1700. Either explain post-urban contact or end at 1900. The only source is a UNESCO listing (tier 3); add Laursen and Steinkeller, *Babylonia, the Gulf Region, and the Indus* (2017), which cites the texts and seals.
+- **TRADE-dilmun-ur:** the primary evidence exists and isn't cited: the Old Babylonian merchant letters from Ur (the Ea-nasir archive, published in UET V). Cite them.
+- **TRADE-sahara: source is an unofficial, apparently pirated PDF** of the *Cambridge History of Africa* on a third-party site (tier 4 as hosted). Cite the published volume and page, and al-Yaʿqūbī's text in Levtzion and Hopkins, *Corpus of Early Arabic Sources*.
+- **TRADE-song-champa:** Zhao Rukuo via Hirth and Rockhill (1911) is a good primary source, but the link is a copy on a heritage blog. Use a library or archive.org copy.
+- **TRADE-zimbabwe:** the Kilwa coin claim isn't visibly supported by the UNESCO page cited. Cite the excavation report or Pikirayi, *The Zimbabwe Culture* (2001).
+- **TRADE-cook-freight (Paraparaumu–Woodbourne, 1947):** I couldn't check the Railways Statement; it's the only source, so confirm the page reference.
+- **TRADE-nagoya, TRADE-shanghai:** FedEx press releases are interested, self-published sources (tier 4). Fine for a launch date, but label them so.
+- **Strong, keep:** Crown and Hurst 2009 (cacao, peer-reviewed residue analysis), EA 33 (primary, though royal and interested), Uluburun and Gelidonya excavation reports, Keay (Rome grain), the PLOS ONE obsidian study.
+- **Links:** none. TRADE-indus-dilmun and TRADE-dilmun-ur should link to each other, to HC-indus and to HC-ur.
+
+---
+
+## [direct-links.md](direct-links.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | The one-hop rule is stated clearly here and the dates are right (1 May 1707; 1 January 1801; Free State 6 December 1922; Panama 3 November 1903; Tenochtitlan 1521; Audiencia 1527; viceroyalty 1535). Problems:
+
+- **LINK-IE-1922:** the card says CShapes cuts Ireland/UK over on 6 December 1921, exactly one year before the Free State existed (6 December 1922). That looks like a one-year error in either the dataset or the note. Check the CShapes record directly and record the dataset version.
+- **The rule isn't applied to the cards themselves.** No LINK row links to the HC profiles it joins (LINK-GB-1707 should link HC-eng, HC-scot and HC-gb-1707), and the UK-to-Mitanni trail breaks this file's own one-hop rule (see below).
+- **LINK-MX-1521:** asks for Indigenous and regional accounts but names none. Suggest Nahua sources (the Florentine Codex, Book 12; the Annals of Tlatelolco) and Restall, *Seven Myths of the Spanish Conquest*.
+- Sources here are a mix of tier 1 (Acts, treaty texts) and tier 3 (INAH, The Met); label each.
+
+---
+
+## [ancient-water-evidence.md](ancient-water-evidence.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | Strong sources throughout: Ghoneim et al. 2024, Sheisha et al. 2022, Singh et al. 2017 and the USGS Provo shoreline study are peer-reviewed or official survey work (tiers 1–2), and the card is careful about what a core can and can't show. Problems:
+
+- **WATER-AHRAMAT:** the plotted trace is a hand adaptation of a published figure. Label it "derived" and ask the authors for their georeferenced data before treating it as a location.
+- **WATER-FAIYUM:** cites a DOI only, with no authors or year. Add them so the source can be checked without following the link.
+- **WATER-GHAGGAR:** directly relevant to HC-indus (same dates, same region) but not linked. It is also counter-evidence to some popular "Saraswati" claims; keep that framing.
+- **Links:** none to the profiles these traces bear on (Old Kingdom Egypt has no profile at all; WATER-GHAGGAR ↔ HC-indus).
+
+---
+
+## [uk-to-mitanni.md](uk-to-mitanni.md)
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | The card is honest that this is a "research trail, not continuous border proof". As a chain under Felix's one-hop rule, it doesn't hold together:
+
+- **UKM-04: the chain breaks at Britannia → Eastern Roman Empire.** After the division of 395, Britain belonged to the Western half, and Roman rule there ended around 410; it was never governed as part of the Eastern empire. Going Britannia → Roman Empire → Eastern Rome is two hops through the whole empire, not a link for the territory of Britain. Fix: end the British line at Roman Britain; start any eastern line from a named eastern province (for example Mesopotamia or Syria) with its own dates.
+- **UKM-05 is contact, not succession.** Rome ↔ Parthia/Sasanians is rivalry. direct-links.md says contact "may guide research but [is] not a border or succession link", so by Cecil's own rule this row can't be part of the chain. The trail has no valid link from Britain to Iran.
+- **Missing steps:**
+  - **UKM-06:** the **Argead** (Macedonian) empire of Alexander and his successors sits between the Achaemenids and the Seleucids. The countercheck mentions Alexander but there is no row for it.
+  - **UKM-08:** Mitanni's western lands fell to the **Hittites** under Šuppiluliuma I (mid-fourteenth century BC) before Assyria absorbed Hanigalbat. A Hittite row is missing.
+- **UKM-07: the Median "empire" is disputed.** Whether a Median state with imperial reach existed is debated (Sancisi-Weerdenburg, "Was there ever a Median empire?", 1988; Lanfranchi, Roaf and Rollinger, eds., *Continuity of Empire (?)*, 2003). Mark it "disputed".
+- **Rows with more than one hop:** UKM-03, UKM-04, UKM-07 and UKM-08 each chain three polities in one row. Split each into one-hop rows.
+- **Sources:** the ORACC editions of royal inscriptions (UKM-08) are primary and strong but **interested** (royal claims). Every other row rests on a museum or heritage-site explainer (tier 3). For Britain, add primary and peer-reviewed sources (Gildas, Bede, and the archaeology of late Roman Britain, for example Esmonde Cleary, *The Ending of Roman Britain*).
+- **Links:** UKM rows don't link to the matching HC profiles (HC-uk-union, HC-gb-1707, HC-eng, HC-achaemenid, HC-parthia, HC-rome).
