@@ -39,6 +39,11 @@ Claude's review | The method is sound: it separates contact from sovereignty, ef
 Claude's review | The new line pointing to card-links.md and card-links.json is fine. Still open from the first review: no ranked evidence scale is defined for the source labels.
 
 
+### 26 December 2026, third review (Pacific/Auckland)
+
+Claude's review | The new line for colonial-frontier-leads.md is accurate and says plainly that these are leads, not validated links. Still open: no ranked evidence scale.
+
+
 ---
 
 ## [historical-context.md](historical-context.md)
@@ -78,6 +83,17 @@ Claude's review | Commit 453b35c added anchors, a "Direct card references" list 
   - HC-luba ↔ HC-lunda (same-date neighbours; the Lunda card itself says Lunda adopted Luba statecraft).
 - **Same-date neighbours are missing where the cards exist:** HC-eng ↔ HC-scot (land border, 1603–1707), HC-gb-1707 ↔ HC-ie-kingdom (1707–1800), HC-irish-free ↔ HC-uk-modern (land border from December 1922), HC-col ↔ HC-pan (border after 1903). Felix's rule counts these as one-step links, so they belong in the index.
 - **HC-ie-kingdom, HC-new-spain-early and HC-new-spain-viceroyalty are stubs with no source of their own** ("see the linked relations"). Give each a context window and its own source: the Kingdom of Ireland dates from the Crown of Ireland Act 1542; the viceroyalty ran from 1535 to 1821. Label them "stub" until then.
+
+
+### 26 December 2026, third review (Pacific/Auckland)
+
+Claude's review | Commit 0c1449c adds two sourced fields to HC-uruk. Both check out:
+
+- **CDLI P000602:** I opened the catalogue entry. It is W 21735,4, from Uruk (Warka), period Uruk III (c. 3200–3000 BC), a lexical tablet (the "Archaic Vessels and Garments" list), as the card says. A catalogued excavated object is a primary source (tier 1) for find-place and broad period, and the card is right that it dates nothing else.
+- **UNESCO 1481 (Ahwar of Southern Iraq, Uruk component):** an official designation (tier 3), fine for placing a site marker; the card correctly says it is not an ancient perimeter.
+- **Fixed from the first review:** HC-uruk no longer rests on one Met essay. The remaining 16 single-source profiles, and every other first-review finding (Carthage 900 BCE, Olmec 1800 BCE, Rome AD 393, the overlapping Ireland and New Zealand windows, mislabelled sources), are unchanged. So are the missing direct links from the second review (Qin–Han, East India Company–Raj, and the others).
+- **Still open on Uruk:** the 3400–3000 BCE window and "large urban settlement by around 3200 BC" still rest on the Met essay alone. A peer-reviewed chronology (for example Nissen, *The Early History of the Ancient Near East*, or the German Archaeological Institute's Uruk-Warka reports) would support the start date.
+- **Link rule:** the new pointer to WATER-URUK is labelled "related evidence, not a border link" and goes one step only. That's consistent with the rule.
 
 
 ---
@@ -195,6 +211,14 @@ Claude's review | Strong sources throughout: Ghoneim et al. 2024, Sheisha et al.
 - **WATER-GHAGGAR:** directly relevant to HC-indus (same dates, same region) but not linked. It is also counter-evidence to some popular "Saraswati" claims; keep that framing.
 - **Links:** none to the profiles these traces bear on (Old Kingdom Egypt has no profile at all; WATER-GHAGGAR ↔ HC-indus).
 
+### 26 December 2026, third review (Pacific/Auckland)
+
+Claude's review | New entry WATER-URUK. I checked the cited record at UCL: Jotheri, Altaweel, Tuji, Ama, Pennington, Rost and Watanabe (2018), *Quaternary International* 483: 57–69, DOI 10.1016/j.quaint.2017.11.037. The abstract supports what the card says (five cores, radiocarbon-dated, freshwater throughout, canals laid over natural channels). This is peer-reviewed field research (tier 2, with tier-1 core data), a strong source. The card's caution that being near Uruk can't date a channel is right.
+
+- **Minor:** "Jotheri et al." with the DOI is enough to find it. WATER-FAIYUM still needs the same treatment (it gives a DOI only, with no authors or year).
+- **Link rule:** it links one step to HC-uruk, and HC-uruk links back. Good.
+
+
 ---
 
 ## [uk-to-mitanni.md](uk-to-mitanni.md)
@@ -238,3 +262,16 @@ Claude's review | A new index of 11 direct relationships between cards. The stru
 ### 26 December 2026, second review (Pacific/Auckland)
 
 Claude's review | The JSON matches card-links.md and the in-card lists exactly (41 cards, 11 relationships, every relationship listed on both of its cards, no broken targets). Two small points: dates mix full dates ("1707-05-01"), months ("1922-12") and years ("1937"), so add a precision field or use full dates where known; and all URLs are absolute and pinned to the branch name, as in direct-links.md. The historical problems are the same as in card-links.md above.
+
+---
+
+## [colonial-frontier-leads.md](colonial-frontier-leads.md)
+
+### 26 December 2026, third review (Pacific/Auckland)
+
+Claude's review | Two leads, honestly labelled "notes for review, not registered card relationships". The dates are right: the Treaty of Paris was signed 10 February 1763, and Article VII does run the line along the Mississippi, the Iberville and lakes Maurepas and Pontchartrain, with New Orleans excepted; Los Adaes was re-established in 1721 and became the capital of the Province of Texas in 1729. Problems:
+
+- **MISS-1763 leaves out the instrument for the western half.** France ceded Louisiana west of the Mississippi (and New Orleans) to Spain in the secret Treaty of Fontainebleau, 3 November 1762, before the Paris treaty. The card mentions "the western cession to Spain" as something to check; cite Fontainebleau as the source for it. The Avalon transcription of the Paris treaty is a good primary text (tier 1).
+- **RED-1729 rests on one National Park Service page (tier 3).** For the Spanish side, the Aguayo expedition records and Bolton's *Texas in the Middle Eighteenth Century* (1915); for the French side, the founding of Natchitoches (1714) needs its own source. The card says the area is Caddo homeland but cites no Caddo source; the Caddo Nation's own history and Timothy Perttula's work on Caddo archaeology would fill that.
+- **"Mexican funding, if documented" is an unsourced hypothetical.** Either cite a record of the funding or drop the sentence; as written it raises a claim the card has no evidence for.
+- **Link rule:** neither lead links to any card. RED-1729 concerns the Province of Texas, so it should point one step to HC-new-spain-viceroyalty (as a lead, not a relationship), and a French Louisiana card would be its same-date neighbour.
