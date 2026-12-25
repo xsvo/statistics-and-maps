@@ -91,3 +91,11 @@
 [HC-new-spain-early: Early Spanish colonial administration (central Mexico)](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early) → [HC-new-spain-viceroyalty: Viceroyalty of New Spain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-viceroyalty)  
 **Type:** administrative succession · **Date:** 1535 (event or implementation date). Administrative transition; boundaries and local control require independent evidence.  
 **Evidence and countercheck:** [LINK-MX-1535](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-mx-1535).
+
+<a name="rel-0012"></a>
+
+## REL-0012
+
+[HC-neo-babylon: Neo-Babylonian rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-neo-babylon) → [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)  
+**Type:** local conquest · **Date:** 539 BCE (year of change of control at Babylon). Conquest at Babylon only; the army’s entry and Cyrus’s arrival are distinct. No synchronized empire-wide change or outline is asserted.  
+**Evidence and countercheck:** [LINK-BAB-539](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-539).

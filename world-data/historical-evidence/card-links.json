@@ -42,7 +42,15 @@
       "title": "achaemenid empire",
       "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid",
       "coverage": "historical context",
-      "links": []
+      "links": [
+        {
+          "relationship_id": "REL-0012",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012",
+          "role": "incoming",
+          "target_id": "HC-neo-babylon",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-neo-babylon"
+        }
+      ]
     },
     {
       "id": "HC-afan",
@@ -454,6 +462,21 @@
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early"
         }
       ]
+    },
+    {
+      "id": "HC-neo-babylon",
+      "title": "Neo-Babylonian rule at Babylon",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-neo-babylon",
+      "coverage": "transition-only context; no perimeter claim",
+      "links": [
+        {
+          "relationship_id": "REL-0012",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012",
+          "role": "outgoing",
+          "target_id": "HC-achaemenid",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid"
+        }
+      ]
     }
   ],
   "relationships": [
@@ -599,6 +622,19 @@
       "from": "HC-new-spain-early",
       "to": "HC-new-spain-viceroyalty",
       "scope": "Administrative transition; boundaries and local control require independent evidence."
+    },
+    {
+      "id": "REL-0012",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012",
+      "claim_id": "LINK-BAB-539",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-539",
+      "type": "local conquest",
+      "date": "539 BCE",
+      "date_role": "year of change of control at Babylon",
+      "directed": true,
+      "from": "HC-neo-babylon",
+      "to": "HC-achaemenid",
+      "scope": "Conquest at Babylon only; the army’s entry and Cyrus’s arrival are distinct. No synchronized empire-wide change or outline is asserted."
     }
   ]
 }

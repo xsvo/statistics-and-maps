@@ -39,6 +39,9 @@ Starting reference: [UK Parliamentary Archives · Union with Ireland Act](<https
 
 ## HC-achaemenid · achaemenid empire
 
+Direct card references:
+- [REL-0012](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012) (incoming) · [HC-neo-babylon: Neo-Babylonian rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-neo-babylon)
+
 
 Feature labels: achaemenid empire. Context window: 550 BCE to 330 BCE.
 
@@ -901,3 +904,12 @@ Direct card references:
 - [REL-0011](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011) (incoming) · [HC-new-spain-early: Early Spanish colonial administration (central Mexico)](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early)
 
 **Transition-only card.** The viceroyalty dates to 1535. The office and its establishment do not establish the complete extent of effective administration or a dated perimeter. See the linked relations for the source and countercheck.
+
+<a name="hc-neo-babylon"></a>
+
+## HC-neo-babylon · Neo-Babylonian rule at Babylon
+
+Direct card references:
+- [REL-0012](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012) (outgoing) · [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)
+
+**Transition-only card (539 BCE).** The evidence anchors a change of control in the city of Babylon in 539 BCE. It does not independently supply a complete empire outline or the dates when distant cities changed hands. [Sources and countercheck](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-539).

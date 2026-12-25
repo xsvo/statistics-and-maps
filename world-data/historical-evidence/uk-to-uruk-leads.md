@@ -8,3 +8,7 @@
 - **URUK-SYRIA-0064 · Separate annexation from provincial organization.** [Kennedy, “Syria”](https://www.cambridge.org/core/books/abs/cambridge-ancient-history/syria/34EC319B88A2DA350AFCE329A0C3C4A2) gives 64 BCE for Pompey’s annexation of the remaining Seleucid territory in Syria; [Musti, “Syria and the East”](https://www.cambridge.org/core/books/abs/cambridge-ancient-history/syria-and-the-east/E6699801CDBCEA62C5CB4FE6A42D7CD3) gives 63 BCE for the provincial reorganization. Scope the candidate to the remaining Seleucid territory in Syria and name the Roman Republic. Neither dates a transfer of the former Seleucid Empire in its entirety or closes the British gap.
 
 No relationship IDs have been issued for these research leads. Add separately dated endpoint cards and review the evidence scope before registration.
+
+## Registered local step: Babylon, 539 BCE
+
+[REL-0012](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012) is a one-hop change of control at Babylon with a separate Uruk scribal-date countercheck. It does not close the Roman Britain gap or link the Uruk tablet of 539 BCE directly to the early Uruk city profile.
