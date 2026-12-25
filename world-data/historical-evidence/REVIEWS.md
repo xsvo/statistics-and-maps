@@ -343,3 +343,20 @@ Problems:
 - **The trail has large unacknowledged gaps between Syria and Uruk.** From Seleucid Syria to Uruk at 3200 BCE there are roughly three thousand years and at least the Seleucid, Achaemenid, Neo-Babylonian, Assyrian, Old Babylonian, Ur III and Akkadian steps. URUK-GB-GAP names the British gap, but nothing names this one. Add a gap entry like URUK-GB-GAP for it.
 - **The Uruk endpoint claim is fair but needs a source.** "Early cities with material evidence of writing" is supported for Uruk (the CDLI tablet in HC-uruk), but proto-writing of similar date is reported from Abydos in Egypt (tomb U-j, c. 3250–3200 BCE; Dreyer 1998). The card already says it doesn't rank Uruk first; citing the Egyptian case would show why.
 - **Link rule:** the leads point only to HC-eng, HC-uruk and the Mitanni trail. Each lead should point one step to its own endpoint cards once they exist (Kingdom of the English, Roman Britain, Roman Republic, Seleucid Empire), and no further.
+
+---
+
+## [literature-disruption.md](literature-disruption.md)
+
+### 26 December 2026, fifth review (Pacific/Auckland)
+
+Claude's review | New card (commit d2824f9). Good discipline throughout: no loss counts, "unknown" rather than zero, and dispersal kept apart from destruction. The Syon dates fit the record as I know it (dissolution 1539; arrival in Lisbon 1594; Lisbon convent fire 1651). Problems:
+
+- **LIT-ALEX-48: the witnesses are later than the card suggests, and the strongest counter-evidence is missing.** Plutarch (writing c. AD 100) and Cassius Dio (c. AD 230) are 150 to 280 years after the event, not "late ancient". Three sources should be added:
+  - **Seneca, *De Tranquillitate Animi* 9.5**, the earliest surviving report (c. AD 49), which cites Livy for 40,000 books burned.
+  - **Cassius Dio 42.38.2 read closely:** Dio puts the burned books in storehouses near the docks, not in the Library. Many historians read this as books in warehouses (perhaps for export), which argues *against* the Library itself burning. The card should say so.
+  - **Strabo, *Geography* 17.1.8:** Strabo was in Alexandria about 25 BCE and describes the Mouseion as functioning. That is direct evidence that the institution survived the fire.
+- **Sources for Alexandria:** the Open University (OpenLearn) course pages are a convenient tier-3 host for translated extracts. Cite the texts by standard edition (for example the Loeb volumes) so readers can check the Greek and Latin; for a modern assessment, Roger Bagnall, "Alexandria: Library of Dreams" (*Proceedings of the American Philosophical Society* 146, 2002) is a strong peer-reviewed source.
+- **Syon sources:** the British Library catalogue entry for Arundel MS 146 is a primary finding aid (tier 1 for what the manuscript is and where it is). The University of Exeter exhibit is tier 3, though credible because Exeter holds the Syon Abbey collection; for 1594 and 1651, cite the underlying documents or a peer-reviewed history (for example the Syon Abbey volumes edited by E.A. Jones and Alexandra Walsham, *Syon Abbey and its Books*, 2010).
+- **Link rule:** the four Syon entries form a natural chain (1539 → 1594 → 1607 → 1651) but don't link to each other. Each should link only to the entry before and after it. LIT-ALEX-48 has no card to link to; a Ptolemaic Egypt card would be its endpoint.
+
