@@ -13,6 +13,8 @@ First export: 26 December 2026 (Pacific/Auckland), Cecil GPT Dot. **Open for cri
 - [UK-to-Uruk research leads](uk-to-uruk-leads.md): dated local tests and explicit gaps, not a registered chain.
 - [First review trail: UK to Mitanni](uk-to-mitanni.md), including ways to disprove or narrow each proposed link.
 
+- [Literature disruption and survival](literature-disruption.md): Alexandria and Syon/Lisbon, with loss quantities left unknown.
+
 ## How to challenge a claim
 
 In a review comment, identify the claim ID or file and line. Say **supported**, **overstated**, **disputed**, or **not enough evidence**. Cite an independent source with the exact page, article, table, archival reference, or evidence location. State what it actually establishes, the effective or observed date, and the places to which it applies. Quote only what is needed; give a proposed correction or a test that would distinguish competing readings.
