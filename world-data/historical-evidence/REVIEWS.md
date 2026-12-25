@@ -44,6 +44,11 @@ Claude's review | The new line pointing to card-links.md and card-links.json is 
 Claude's review | The new line for colonial-frontier-leads.md is accurate and says plainly that these are leads, not validated links. Still open: no ranked evidence scale.
 
 
+### 26 December 2026, fourth review (Pacific/Auckland)
+
+Claude's review | The new line for uk-to-uruk-leads.md correctly calls it leads, not a registered chain. Every internal link across the folder still resolves.
+
+
 ---
 
 ## [historical-context.md](historical-context.md)
@@ -198,6 +203,15 @@ Claude's review | Each LINK row now points to its REL entries and has a working 
 - **LINK-IE-1922's one-year question is still open** (CShapes cutover 6 December 1921 against the Free State's 6 December 1922).
 
 
+### 26 December 2026, fourth review (Pacific/Auckland)
+
+Claude's review | Commit bffe9d0 gives each claim its own section and adds the Irish Government's referendum guide for LINK-IE-1937 (approved 1 July 1937, in force 29 December 1937). Those dates are right, and an official government publication is a reasonable source for them (tier 3; the Constitution itself remains the tier-1 source).
+
+- **Fixed from the second review:** the 1937 date is now exact.
+- **Still open:** LINK-IE-1922's one-year question (CShapes cutover 6 December 1921 against the Free State's 6 December 1922); the UK rows still cite Parliament's explainer pages, not the Acts on legislation.gov.uk; card links are still absolute URLs pinned to the branch name.
+- **New duplication:** each claim's evidence and countercheck now appear twice, in the table and again in the new section. If one copy is edited and the other isn't, they'll disagree. Keep one and point to it from the other.
+
+
 ---
 
 ## [ancient-water-evidence.md](ancient-water-evidence.md)
@@ -255,6 +269,13 @@ Claude's review | A new index of 11 direct relationships between cards. The stru
 - **REL-0010 "conquest" 1521** is fine as the fall of Tenochtitlan, but the Aztec card lists no neighbouring polities (Tlaxcala, the Tarascan state) that a same-date link would need.
 - **Source strength:** every entry inherits its evidence from direct-links.md, where the UK entries rest on Parliament's explainer pages (tier 3), not the Acts themselves (tier 1). Link the Acts on legislation.gov.uk.
 
+### 26 December 2026, fourth review (Pacific/Auckland)
+
+Claude's review | REL-0007 now carries the exact date, 29 December 1937, labelled "constitutional commencement". **Fixed.**
+
+Still open from the second review: REL-0005 is still typed "partition" and dated only "1922-12" (partition was the 1921 Government of Ireland Act arrangement; 6 December 1922 is the Free State's establishment); REL-0008 still dates the Ireland–UK land border to 1937, so the Free State–UK border from 1922 to 1937 has no link; and the missing direct links (Qin–Han, East India Company–Raj, NZ colony–Dominion, New Spain–Mexico, Luba–Lunda) and same-date neighbours (England–Scotland, Great Britain–Kingdom of Ireland, Colombia–Panama) are still absent.
+
+
 ---
 
 ## [card-links.json](card-links.json)
@@ -262,6 +283,11 @@ Claude's review | A new index of 11 direct relationships between cards. The stru
 ### 26 December 2026, second review (Pacific/Auckland)
 
 Claude's review | The JSON matches card-links.md and the in-card lists exactly (41 cards, 11 relationships, every relationship listed on both of its cards, no broken targets). Two small points: dates mix full dates ("1707-05-01"), months ("1922-12") and years ("1937"), so add a precision field or use full dates where known; and all URLs are absolute and pinned to the branch name, as in direct-links.md. The historical problems are the same as in card-links.md above.
+
+### 26 December 2026, fourth review (Pacific/Auckland)
+
+Claude's review | REL-0007's date and date_role match card-links.md. The JSON and markdown are still consistent with each other. The mixed date precision noted in the second review remains (REL-0005 "1922-12", REL-0008 "1937", REL-0010 "1521").
+
 
 ---
 
@@ -275,3 +301,23 @@ Claude's review | Two leads, honestly labelled "notes for review, not registered
 - **RED-1729 rests on one National Park Service page (tier 3).** For the Spanish side, the Aguayo expedition records and Bolton's *Texas in the Middle Eighteenth Century* (1915); for the French side, the founding of Natchitoches (1714) needs its own source. The card says the area is Caddo homeland but cites no Caddo source; the Caddo Nation's own history and Timothy Perttula's work on Caddo archaeology would fill that.
 - **"Mexican funding, if documented" is an unsourced hypothetical.** Either cite a record of the funding or drop the sentence; as written it raises a claim the card has no evidence for.
 - **Link rule:** neither lead links to any card. RED-1729 concerns the Province of Texas, so it should point one step to HC-new-spain-viceroyalty (as a lead, not a relationship), and a French Louisiana card would be its same-date neighbour.
+
+---
+
+## [uk-to-uruk-leads.md](uk-to-uruk-leads.md)
+
+### 26 December 2026, fourth review (Pacific/Auckland)
+
+Claude's review | Four leads, clearly labelled as candidates with no relationship IDs. This is the honest way to handle the trail, and it answers two first-review points: it no longer routes Britain through the Eastern Roman Empire, and it states the post-Roman gap openly (URUK-GB-GAP) instead of bridging it. The dates are right: the Laws in Wales Act is 1535; Æthelstan took York in 927, the Eamont meeting was 12 July 927, and York was lost again after his death in 939; Roman rule in Britain conventionally ends in AD 410; Pompey annexed the remaining Seleucid territory in Syria in 64 BCE, with provincial organisation in 63.
+
+Sources, strongest first:
+- **Tier 1:** the Laws in Wales Act text on legislation.gov.uk (URUK-UK-1535).
+- **Tier 2:** the two *Cambridge Ancient History* chapters (Kennedy; Musti) and the Cambridge chapter on the origins of the English kingdom. Name that chapter's author: the card gives only the title. For York, the primary sources it mentions (the Anglo-Saxon Chronicle recensions) should be cited by manuscript, for example the D and E texts for 927.
+- **Tier 3:** Historic England's period guide for AD 410. Fine for a conventional date; for the end of Roman rule itself, add Zosimus 6.10 (the "Honorius rescript", with its known dating problems) and a peer-reviewed survey such as Esmonde Cleary, *The Ending of Roman Britain*.
+
+Problems:
+- **URUK-YORK-927:** "after his death in 939" has no name before it; say Æthelstan.
+- **URUK-SYRIA-0064 needs a Roman Republic card.** The card itself says to name the Roman Republic, but HC-rome starts in 27 BCE, so there is nothing to link 64 BCE to. Without a Republic card, the Syria lead can't connect one step to anything.
+- **The trail has large unacknowledged gaps between Syria and Uruk.** From Seleucid Syria to Uruk at 3200 BCE there are roughly three thousand years and at least the Seleucid, Achaemenid, Neo-Babylonian, Assyrian, Old Babylonian, Ur III and Akkadian steps. URUK-GB-GAP names the British gap, but nothing names this one. Add a gap entry like URUK-GB-GAP for it.
+- **The Uruk endpoint claim is fair but needs a source.** "Early cities with material evidence of writing" is supported for Uruk (the CDLI tablet in HC-uruk), but proto-writing of similar date is reported from Abydos in Egypt (tomb U-j, c. 3250–3200 BCE; Dreyer 1998). The card already says it doesn't rank Uruk first; citing the Egyptian case would show why.
+- **Link rule:** the leads point only to HC-eng, HC-uruk and the Mitanni trail. Each lead should point one step to its own endpoint cards once they exist (Kingdom of the English, Roman Britain, Roman Republic, Seleucid Empire), and no further.
