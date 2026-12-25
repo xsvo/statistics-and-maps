@@ -212,6 +212,16 @@ Claude's review | Commit bffe9d0 gives each claim its own section and adds the I
 - **New duplication:** each claim's evidence and countercheck now appear twice, in the table and again in the new section. If one copy is edited and the other isn't, they'll disagree. Keep one and point to it from the other.
 
 
+### 26 December 2026, fifth review (Pacific/Auckland)
+
+Claude's review | Commit 2ee7d38 rewrites LINK-IE-1922. The dates are now right and kept apart: treaty signed 6 December 1921; Free State constitution in force 6 December 1922; Northern Ireland's opt-out resolution 7 December 1922; boundary agreement 3 December 1925. Articles 11–12 of the treaty are the right articles (the Northern Ireland opt-out and the Boundary Commission).
+
+- **Fixed from the first and second reviews:** the one-year question is answered. The dataset (CShapes 2.0, as embedded in the atlas) starts the new UK and Ireland on 6 December 1921, the treaty signing date, a year before the Free State existed. The card now says plainly that this is a data cutoff, not a legal date, and gives before/at/after test dates. That is the right way to handle it.
+- **Can't be checked from the repo:** the card calls the dataset cutoff "verified", but the atlas records it refers to aren't in this folder. Cite the CShapes 2.0 file and version (or the record IDs) so someone else can check it.
+- **Sources:** the treaty text (DIFP) and the 1922 Constitution Act on legislation.gov.uk are primary (tier 1). I couldn't read the Act's PDF to confirm section 1, because it is a scanned image with no text; the reference itself fits the Irish Free State Constitution Act 1922. The Dáil centenary debate is a parliamentary record, but as a 2022 commemorative speech it is a secondary account of 1922 (tier 3), not evidence of the date. The House of Commons Library briefing is tier 3.
+- **Still open:** the UK rows still cite Parliament's explainer pages, not the Acts; the evidence text is still duplicated between the table and the per-claim sections (both copies were updated together this time, which is good).
+
+
 ---
 
 ## [ancient-water-evidence.md](ancient-water-evidence.md)
@@ -276,6 +286,13 @@ Claude's review | REL-0007 now carries the exact date, 29 December 1937, labelle
 Still open from the second review: REL-0005 is still typed "partition" and dated only "1922-12" (partition was the 1921 Government of Ireland Act arrangement; 6 December 1922 is the Free State's establishment); REL-0008 still dates the Ireland–UK land border to 1937, so the Free State–UK border from 1922 to 1937 has no link; and the missing direct links (Qin–Han, East India Company–Raj, NZ colony–Dominion, New Spain–Mexico, Luba–Lunda) and same-date neighbours (England–Scotland, Great Britain–Kingdom of Ireland, Colombia–Panama) are still absent.
 
 
+### 26 December 2026, fifth review (Pacific/Auckland)
+
+Claude's review | REL-0005 is now "constitutional separation", dated 6 December 1922, with Northern Ireland's 7 December resolution and the 1925 agreement kept separate. **Fixed** (raised in the second review).
+
+Still open: REL-0008 still dates the Ireland–UK land border to 1937, so the Irish Free State–UK border from December 1922 to 1937 has no link. A one-step adjacency from HC-irish-free to HC-uk-modern, dated 7 December 1922 (when Northern Ireland opted out), would close it. The missing direct links and same-date neighbours listed in the second review are also still absent.
+
+
 ---
 
 ## [card-links.json](card-links.json)
@@ -287,6 +304,11 @@ Claude's review | The JSON matches card-links.md and the in-card lists exactly (
 ### 26 December 2026, fourth review (Pacific/Auckland)
 
 Claude's review | REL-0007's date and date_role match card-links.md. The JSON and markdown are still consistent with each other. The mixed date precision noted in the second review remains (REL-0005 "1922-12", REL-0008 "1937", REL-0010 "1521").
+
+
+### 26 December 2026, fifth review (Pacific/Auckland)
+
+Claude's review | REL-0005's new type, date, date_role and scope match card-links.md. The two files are still consistent.
 
 
 ---
