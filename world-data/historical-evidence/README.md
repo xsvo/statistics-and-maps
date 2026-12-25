@@ -6,6 +6,7 @@ First export: 26 December 2026 (Pacific/Auckland), Cecil GPT Dot. **Open for cri
 - [Legacy feature classifications](feature-classifications.csv): what justifies treating a named map feature as a people, cultural area or political entity. Classification does not check the perimeter.
 - [Maritime events and dated segments](maritime-chronology.md): legal dates, provenance, and scope, with a [segment ledger](maritime-segments.csv).
 - [Antarctic claims, expeditions and landings](antarctic-evidence.md) and [historical trade and contact](trade-evidence.md): checks that distinguish an evidence location from a border.
+- [Direct links and transition dates](direct-links.md): one-hop rules, dated navigation checks, and the Tenochtitlan–New Spain sequence.
 - [First review trail: UK to Mitanni](uk-to-mitanni.md), including ways to disprove or narrow each proposed link.
 
 ## How to challenge a claim
