@@ -7,7 +7,7 @@
 | LINK-GB-1707 | England and Scotland → Kingdom of Great Britain | [Articles of Union](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/the-articles-constitution-and-trade/): effective 1 May 1707. A coherent union event, not authority for the exact perimeter of either kingdom. | Check separately whether a reconstruction genuinely reflects the change. The atlas's compatible Cliopatria Great Britain outline first appears at 1709; do not silently give it a 1707 validity date. · Card references: [REL-0001](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001), [REL-0002](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002) |
 | LINK-UK-1801 | Great Britain and Kingdom of Ireland → United Kingdom of Great Britain and Ireland | [Union with Ireland Act](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/collections/ireland/act-of-union-1800/) and [Parliament's kingdom periods](https://api.parliament.uk/regnal-years/kingdoms): effective 1 January 1801. | The first compatible year-ranged Cliopatria outline in the mapped source is 1803. A source range mismatch is not proof that the union was delayed or that the 1803 line applies on day one. · Card references: [REL-0003](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003), [REL-0004](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004) |
 | LINK-IE-1922 | United Kingdom of Great Britain and Ireland → Irish Free State and continuing UK | [1921 treaty text](https://www.difp.ie/volume-1/1921/anglo-irish-treaty/214/) and [House of Commons Library boundary history](https://commonslibrary.parliament.uk/research-briefings/cbp-11004/). Signing in 1921, constitutional implementation in December 1922, and boundary settlement in 1925 are distinct. | The CShapes source used in the atlas has an Ireland/UK cutover dated 6 December 1921. The navigation's pre-cutover outline is a source control, not a claim that partition or independence took legal effect on that date. Check exact local boundaries and implementation instruments separately. · Card references: [REL-0005](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005), [REL-0006](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006) |
-| LINK-IE-1937 | Irish Free State → Ireland; separate direct adjacency between Ireland and the UK | [Constitution of Ireland, Article 4](https://www.irishstatutebook.ie/eli/cons/en/html) gives the name. The [1925 settlement history](https://commonslibrary.parliament.uk/research-briefings/cbp-11004/) concerns the land boundary, not a boundary redraw in 1937. | Differentiate constitutional succession and the existing international boundary. Neither proves an offshore boundary. · Card references: [REL-0007](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007), [REL-0008](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008) |
+| LINK-IE-1937 | Irish Free State → Ireland; separate direct adjacency between Ireland and the UK | [Constitution of Ireland, Article 4](https://www.irishstatutebook.ie/eli/cons/en/html) gives the name. The [Irish Government’s referendum guide, p. 3](https://assets.gov.ie/static/documents/aa967c2f/The_Referendum_in_Ireland_-_English.pdf#page=3) distinguishes approval on 1 July 1937 from commencement on 29 December 1937. The [1925 settlement history](https://commonslibrary.parliament.uk/research-briefings/cbp-11004/) concerns the land boundary, not a boundary redraw in 1937. | Differentiate constitutional succession and the existing international boundary. Neither proves an offshore boundary. · Card references: [REL-0007](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007), [REL-0008](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008) |
 | LINK-PAN-1903 | Colombian government → independent Panama in the affected region | [Office of the Historian](https://history.state.gov/countries/panama) and [CShapes 2.0](https://doi.org/10.1177/00220027211013563). The local transfer is not the succession of the entire Colombian state. | Examine the predecessor and successor territory locally on each side of 3 November 1903; later instruments can establish different specific segments. · Card references: [REL-0009](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009) |
 | LINK-MX-1521 | Aztec Triple Alliance → early Spanish colonial administration in central Mexico | [The Met, Tenochtitlan](https://www.metmuseum.org/essays/tenochtitlan) and [INAH, colonial institutions](https://mexicograndezaydiversidad.inah.gob.mx/images/fasciculos/MexicoGrandezaDiversidad_F-10.pdf#page=3). The fall of the capital in 1521 anchors a change in government there; the Crown established the Royal Audiencia in 1527. | Do not turn the fall of the capital into conquest of every former tributary polity on the same date. Seek Indigenous and regional accounts for places outside the capital. · Card references: [REL-0010](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010) |
 | LINK-MX-1535 | Early Spanish colonial administration → Viceroyalty of New Spain | [INAH, the viceroyalty and first viceroy](https://lugares.inah.gob.mx/es/pagina-de-elemento/2062). The viceroyalty is a 1535 administrative development, not the name for the new government on the day the city fell in 1521. | A Spanish Empire aggregate isn't a viceroyalty outline. Keep a locator where the dataset lacks a matching shape; do not equate imperial claims with direct administration. · Card references: [REL-0011](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011) |
@@ -18,32 +18,74 @@ Habsburg government and Spanish–Ottoman Mediterranean relations may supply dir
 
 Dataset checks refer to the [Cliopatria methods](https://www.nature.com/articles/s41597-025-04516-9) and [source repository](https://github.com/Seshat-Global-History-Databank/cliopatria). No source here authorizes an unrelated change to a polygon. When date and geometry differ, retain both dates, label which one is in view, and do not silently substitute one for the other.
 
-## Stable review claim anchors
+## Evidence by claim ID
 
 <a name="link-gb-1707"></a>
 
-- **LINK-GB-1707:** [REL-0001](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001), [REL-0002](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002)
+### LINK-GB-1707
+
+England and Scotland → Kingdom of Great Britain
+
+**Evidence:** [Articles of Union](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/overview/the-articles-constitution-and-trade/): effective 1 May 1707. A coherent union event, not authority for the exact perimeter of either kingdom.
+
+**Countercheck:** Check separately whether a reconstruction genuinely reflects the change. The atlas's compatible Cliopatria Great Britain outline first appears at 1709; do not silently give it a 1707 validity date. · Card references: [REL-0001](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001), [REL-0002](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002)
 
 <a name="link-uk-1801"></a>
 
-- **LINK-UK-1801:** [REL-0003](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003), [REL-0004](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004)
+### LINK-UK-1801
+
+Great Britain and Kingdom of Ireland → United Kingdom of Great Britain and Ireland
+
+**Evidence:** [Union with Ireland Act](https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/collections/ireland/act-of-union-1800/) and [Parliament's kingdom periods](https://api.parliament.uk/regnal-years/kingdoms): effective 1 January 1801.
+
+**Countercheck:** The first compatible year-ranged Cliopatria outline in the mapped source is 1803. A source range mismatch is not proof that the union was delayed or that the 1803 line applies on day one. · Card references: [REL-0003](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003), [REL-0004](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004)
 
 <a name="link-ie-1922"></a>
 
-- **LINK-IE-1922:** [REL-0005](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005), [REL-0006](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006)
+### LINK-IE-1922
+
+United Kingdom of Great Britain and Ireland → Irish Free State and continuing UK
+
+**Evidence:** [1921 treaty text](https://www.difp.ie/volume-1/1921/anglo-irish-treaty/214/) and [House of Commons Library boundary history](https://commonslibrary.parliament.uk/research-briefings/cbp-11004/). Signing in 1921, constitutional implementation in December 1922, and boundary settlement in 1925 are distinct.
+
+**Countercheck:** The CShapes source used in the atlas has an Ireland/UK cutover dated 6 December 1921. The navigation's pre-cutover outline is a source control, not a claim that partition or independence took legal effect on that date. Check exact local boundaries and implementation instruments separately. · Card references: [REL-0005](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005), [REL-0006](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006)
 
 <a name="link-ie-1937"></a>
 
-- **LINK-IE-1937:** [REL-0007](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007), [REL-0008](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008)
+### LINK-IE-1937
+
+Irish Free State → Ireland; separate direct adjacency between Ireland and the UK
+
+**Evidence:** [Constitution of Ireland, Article 4](https://www.irishstatutebook.ie/eli/cons/en/html) gives the name. The [Irish Government’s referendum guide, p. 3](https://assets.gov.ie/static/documents/aa967c2f/The_Referendum_in_Ireland_-_English.pdf#page=3) distinguishes approval on 1 July 1937 from commencement on 29 December 1937. The [1925 settlement history](https://commonslibrary.parliament.uk/research-briefings/cbp-11004/) concerns the land boundary, not a boundary redraw in 1937.
+
+**Countercheck:** Differentiate constitutional succession and the existing international boundary. Neither proves an offshore boundary. · Card references: [REL-0007](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007), [REL-0008](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008)
 
 <a name="link-pan-1903"></a>
 
-- **LINK-PAN-1903:** [REL-0009](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009)
+### LINK-PAN-1903
+
+Colombian government → independent Panama in the affected region
+
+**Evidence:** [Office of the Historian](https://history.state.gov/countries/panama) and [CShapes 2.0](https://doi.org/10.1177/00220027211013563). The local transfer is not the succession of the entire Colombian state.
+
+**Countercheck:** Examine the predecessor and successor territory locally on each side of 3 November 1903; later instruments can establish different specific segments. · Card references: [REL-0009](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009)
 
 <a name="link-mx-1521"></a>
 
-- **LINK-MX-1521:** [REL-0010](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010)
+### LINK-MX-1521
+
+Aztec Triple Alliance → early Spanish colonial administration in central Mexico
+
+**Evidence:** [The Met, Tenochtitlan](https://www.metmuseum.org/essays/tenochtitlan) and [INAH, colonial institutions](https://mexicograndezaydiversidad.inah.gob.mx/images/fasciculos/MexicoGrandezaDiversidad_F-10.pdf#page=3). The fall of the capital in 1521 anchors a change in government there; the Crown established the Royal Audiencia in 1527.
+
+**Countercheck:** Do not turn the fall of the capital into conquest of every former tributary polity on the same date. Seek Indigenous and regional accounts for places outside the capital. · Card references: [REL-0010](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010)
 
 <a name="link-mx-1535"></a>
 
-- **LINK-MX-1535:** [REL-0011](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011)
+### LINK-MX-1535
+
+Early Spanish colonial administration → Viceroyalty of New Spain
+
+**Evidence:** [INAH, the viceroyalty and first viceroy](https://lugares.inah.gob.mx/es/pagina-de-elemento/2062). The viceroyalty is a 1535 administrative development, not the name for the new government on the day the city fell in 1521.
+
+**Countercheck:** A Spanish Empire aggregate isn't a viceroyalty outline. Keep a locator where the dataset lacks a matching shape; do not equate imperial claims with direct administration. · Card references: [REL-0011](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011)

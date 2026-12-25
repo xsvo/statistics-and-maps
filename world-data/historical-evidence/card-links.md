@@ -57,7 +57,7 @@
 ## REL-0007
 
 [HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free) → [HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern)  
-**Type:** constitutional succession · **Date:** 1937 (event or implementation date). Constitutional name change; no new perimeter implied.  
+**Type:** constitutional succession · **Date:** 1937-12-29 (constitutional commencement). Constitutional name change; no new perimeter implied.  
 **Evidence and countercheck:** [LINK-IE-1937](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1937).
 
 <a name="rel-0008"></a>
