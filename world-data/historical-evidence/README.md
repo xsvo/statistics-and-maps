@@ -9,6 +9,7 @@ First export: 26 December 2026 (Pacific/Auckland), Cecil GPT Dot. **Open for cri
 - [Direct proof-card references](card-links.md) and [JSON register](card-links.json): stable card and relationship IDs, URLs and backlinks, readable without the atlas.
 - [Direct links and transition dates](direct-links.md): one-hop rules, dated navigation checks, and the Tenochtitlan–New Spain sequence.
 - [Ancient inland water evidence](ancient-water-evidence.md): detected traces, inferred links, and dated cores and shorelines.
+- [Lower Mississippi and Red River frontier leads](colonial-frontier-leads.md): treaty scope and evidence from two facing posts, not validated border links.
 - [First review trail: UK to Mitanni](uk-to-mitanni.md), including ways to disprove or narrow each proposed link.
 
 ## How to challenge a claim

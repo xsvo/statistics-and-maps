@@ -864,6 +864,12 @@ Starting reference: [The Met · Uruk: The First City](<https://www.metmuseum.org
 
 **Trade: who recorded it** (uruk.trade): Uruk-style materials and settlements appear beyond southern Mesopotamia. Their distribution helps researchers trace contacts, not the edges of a single political territory. [The Met · Uruk: The First City](<https://www.metmuseum.org/essays/uruk-the-first-city>) (historical synthesis)
 
+**Site location** (`uruk.site`, added 26 December 2026): [UNESCO’s World Heritage component 1481-005](https://whc.unesco.org/en/list/1481/maps/) identifies Uruk Archaeological City at modern Warka. Use it as the reference for a site marker, not as the position of a specific excavation or the extent of Uruk around 3200 BCE. The 2016 World Heritage map is a modern designation, not an ancient perimeter.
+
+**Excavated writing** (`uruk.tablet`, added 26 December 2026): [CDLI P000602](https://cdli.earth/artifacts/602), German Archaeological Institute HD: W 21735,4, is a lexical clay tablet excavated at Warka and catalogued to Uruk III (approximately 3200–3000 BCE). The material object and its catalogue establish find provenance and a broad period; they do not establish a founding date, document a political border or rank Uruk first among all civilizations. The narrower tablet date does not replace the card’s broader urban context window.
+
+**Related evidence, not a border link:** [WATER-URUK](ancient-water-evidence.md#water-uruk) describes the changing freshwater landscape around the site.
+
 **Open evidence gaps:** Who named it; Conflict: who recorded it; Predecessors and continuity; How it began and why here; How it ended or changed.
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.

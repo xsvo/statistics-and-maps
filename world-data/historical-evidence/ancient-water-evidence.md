@@ -11,3 +11,9 @@
 | WATER-BONNEVILLE | [USGS, Provo shoreline limiting age](https://pubs.usgs.gov/publication/70188876). Approximate 18–15 ka calibrated estimates are phase evidence; the point is only a basin locator. | Check shoreline age disagreements and isostatic effects. Do not identify the Provo shoreline with the maximum lake extent or with a modern lake geometry. |
 
 A reviewer should name the proposed reach, dated material, age convention, possible alternate depositional process, and data license. Use an evidence dot if the research establishes location but not course. No source geometry or private atlas file is included in this document.
+
+<a name="water-uruk"></a>
+
+## WATER-URUK · Waterways around Uruk (research evidence; not mapped)
+
+[Jotheri et al. (2018), *Holocene fluvial and anthropogenic processes in the region of Uruk*](https://discovery.ucl.ac.uk/id/eprint/10039203/), peer-reviewed field research, DOI [10.1016/j.quaint.2017.11.037](https://doi.org/10.1016/j.quaint.2017.11.037). Remote mapping checked in the field and five sediment cores support a long freshwater history and alteration of natural drainage by canals and other human activity. The dated sediment samples establish ages at sampled locations, not the age of every visible trace. Proximity to [Uruk](historical-context.md#hc-uruk) alone cannot date a channel to 3200 BCE; use a dated reach and feature-specific support before drawing one. No new geometry or private atlas edit.
