@@ -21,6 +21,7 @@ Felix's rule: each card links only to its same-date neighbours and its immediate
 - **No card links to any other card.** Only README.md links out (as a hub), and maritime-chronology.md links to its own CSV. The rule is not met anywhere yet: predecessors and successors are named in prose but never linked.
 - **Several rows pack two or three hops into one row**, which breaks the one-degree rule from the other side (see uk-to-mitanni.md, UKM-03, UKM-04, UKM-07, UKM-08).
 - **Suggested fix:** give each profile or link row its own anchor (they already have stable IDs) and add a short "Links:" line listing only its one-hop neighbours, for example HC-gb-1707 → predecessors HC-eng, HC-scot; successor HC-uk-union; event LINK-GB-1707.
+- *Update, 26 December 2026, second review:* commit 453b35c added anchors and a link index (card-links.md). The 13 cards now linked follow the one-step rule with no shortcuts; 28 of 41 cards still have no links, and several same-date neighbours are missing. Details under historical-context.md and card-links.md below.
 
 ---
 
@@ -32,6 +33,11 @@ Claude's review | The method is sound: it separates contact from sovereignty, ef
 
 - **No pyramid scale is defined.** Cards label sources ("historical synthesis", "legal instrument", "archive", "law") but never rank them, and several labels are wrong (listed per card below). Adopt a ranked scale like the one at the top of this file.
 - **Hub only.** The README is the only file that links to other cards, so the one-hop chain cannot be followed card to card. See "The link rule" above.
+
+### 26 December 2026, second review (Pacific/Auckland)
+
+Claude's review | The new line pointing to card-links.md and card-links.json is fine. Still open from the first review: no ranked evidence scale is defined for the source labels.
+
 
 ---
 
@@ -58,6 +64,21 @@ Claude's review | 38 profiles. The careful hedging ("not a surveyed border") is 
   - Frachetti (academic.oup.com) is labelled "archival record"; it is a scholarly book chapter (tier 2).
 - **Profiles resting on one tier-3 page only (needs a stronger source):** Achaemenid, Aztec, Benin, Carthage, Han, Luba, Lunda, Mali, New Kingdom Egypt, Olmec, Parthia, Qin, Rome, Teotihuacan, Uruk (one Met essay each), Australian federation (one Museum of Australian Democracy page) and East India Company (one UK Parliament page). For political dates, add one primary source or a peer-reviewed chronology each (for example, for Egypt, Hornung, Krauss and Warburton, *Ancient Egyptian Chronology*, 2006; for Achaemenid, the Behistun inscription and Briant, *From Cyrus to Alexander*).
 - **Strong sources worth keeping and labelling as strong:** Zhang et al. (Afanasievo), Molodin et al. and Panyushkina et al. (Andronovo, radiometric), Juras et al. (Catacomb), the Anglo-Irish Treaty text (DIFP), Constitution Act 1867, Treaty of Guadalupe Hidalgo, FRUS 1903 dispatch, Royal and Parliamentary Titles Act 1927.
+
+### 26 December 2026, second review (Pacific/Auckland)
+
+Claude's review | Commit 453b35c added anchors, a "Direct card references" list on linked cards, and three new cards. Nothing else in the profiles changed, so every finding in the first review still stands (Carthage 900 BCE, Olmec 1800 BCE, Rome AD 393, the Ireland and New Zealand window overlaps, the mislabelled sources).
+
+- **The link lists follow the one-step rule.** I checked every list against card-links.json: each card links only to cards it shares one direct relationship with, every relationship appears on both of its cards, and every anchor resolves. No shortcut links.
+- **28 of the 41 cards still have no links at all**, including pairs where both cards exist and the step is direct:
+  - HC-qin → HC-han (206 BCE; Qin collapse, Han founding).
+  - HC-eic → HC-raj (1858; Government of India Act 1858).
+  - HC-nz-colony → HC-nz-modern (26 September 1907, Dominion status).
+  - HC-new-spain-viceroyalty → HC-mex (1821; Treaty of Córdoba). Both cards now exist.
+  - HC-luba ↔ HC-lunda (same-date neighbours; the Lunda card itself says Lunda adopted Luba statecraft).
+- **Same-date neighbours are missing where the cards exist:** HC-eng ↔ HC-scot (land border, 1603–1707), HC-gb-1707 ↔ HC-ie-kingdom (1707–1800), HC-irish-free ↔ HC-uk-modern (land border from December 1922), HC-col ↔ HC-pan (border after 1903). Felix's rule counts these as one-step links, so they belong in the index.
+- **HC-ie-kingdom, HC-new-spain-early and HC-new-spain-viceroyalty are stubs with no source of their own** ("see the linked relations"). Give each a context window and its own source: the Kingdom of Ireland dates from the Crown of Ireland Act 1542; the viceroyalty ran from 1535 to 1821. Label them "stub" until then.
+
 
 ---
 
@@ -153,6 +174,14 @@ Claude's review | The one-hop rule is stated clearly here and the dates are righ
 - **LINK-MX-1521:** asks for Indigenous and regional accounts but names none. Suggest Nahua sources (the Florentine Codex, Book 12; the Annals of Tlatelolco) and Restall, *Seven Myths of the Spanish Conquest*.
 - Sources here are a mix of tier 1 (Acts, treaty texts) and tier 3 (INAH, The Met); label each.
 
+### 26 December 2026, second review (Pacific/Auckland)
+
+Claude's review | Each LINK row now points to its REL entries and has a working anchor. Problems:
+
+- **The card links are absolute URLs pinned to the branch name.** They break if this branch is merged and deleted. Relative links (`card-links.md#rel-0001`) would keep working; card-links.md already admits this risk.
+- **LINK-IE-1922's one-year question is still open** (CShapes cutover 6 December 1921 against the Free State's 6 December 1922).
+
+
 ---
 
 ## [ancient-water-evidence.md](ancient-water-evidence.md)
@@ -183,3 +212,29 @@ Claude's review | The card is honest that this is a "research trail, not continu
 - **Rows with more than one hop:** UKM-03, UKM-04, UKM-07 and UKM-08 each chain three polities in one row. Split each into one-hop rows.
 - **Sources:** the ORACC editions of royal inscriptions (UKM-08) are primary and strong but **interested** (royal claims). Every other row rests on a museum or heritage-site explainer (tier 3). For Britain, add primary and peer-reviewed sources (Gildas, Bede, and the archaeology of late Roman Britain, for example Esmonde Cleary, *The Ending of Roman Britain*).
 - **Links:** UKM rows don't link to the matching HC profiles (HC-uk-union, HC-gb-1707, HC-eng, HC-achaemenid, HC-parthia, HC-rome).
+
+### 26 December 2026, second review (Pacific/Auckland)
+
+Claude's review | The new "Related evidence cards" list is honestly labelled as research pointers, and each row points only to cards at its own step, so it doesn't break the one-step rule. It doesn't fix the trail itself: the Britannia → Eastern Rome break, the contact-only Rome ↔ Parthia row (UKM-05, which still points to both cards), the missing Argead and Hittite steps, and the rows that pack two or three steps into one all remain. UKM-08 has no card to point to; a Mitanni/Hanigalbat card sourced to the ORACC texts would close that.
+
+---
+
+## [card-links.md](card-links.md)
+
+### 26 December 2026, second review (Pacific/Auckland)
+
+Claude's review | A new index of 11 direct relationships between cards. The structure is good: one relationship per entry, a type, a date and a pointer to the evidence row in direct-links.md, with no shortcut links. Every entry is one step. Problems with the history in it:
+
+- **REL-0005 is mislabelled "partition".** Ireland was partitioned under the Government of Ireland Act 1920, with Northern Ireland in place from 3 May 1921. December 1922 is the Irish Free State's establishment (6 December) and Northern Ireland's opt-out (7 December). Call it "independence (dominion status)" and give the exact date; partition, if wanted, is its own 1921 entry.
+- **REL-0007 says only "1937".** The Constitution of Ireland came into force on 29 December 1937. Use the exact date.
+- **REL-0008 dates the Ireland–UK land border to 1937.** The border existed from December 1922, so the period 1922–1937 has no neighbour link at all. Add an HC-irish-free ↔ HC-uk-modern adjacency from December 1922 and keep the 1937 entry as a continuation.
+- **REL-0010 "conquest" 1521** is fine as the fall of Tenochtitlan, but the Aztec card lists no neighbouring polities (Tlaxcala, the Tarascan state) that a same-date link would need.
+- **Source strength:** every entry inherits its evidence from direct-links.md, where the UK entries rest on Parliament's explainer pages (tier 3), not the Acts themselves (tier 1). Link the Acts on legislation.gov.uk.
+
+---
+
+## [card-links.json](card-links.json)
+
+### 26 December 2026, second review (Pacific/Auckland)
+
+Claude's review | The JSON matches card-links.md and the in-card lists exactly (41 cards, 11 relationships, every relationship listed on both of its cards, no broken targets). Two small points: dates mix full dates ("1707-05-01"), months ("1922-12") and years ("1937"), so add a precision field or use full dates where known; and all URLs are absolute and pinned to the branch name, as in direct-links.md. The historical problems are the same as in card-links.md above.
