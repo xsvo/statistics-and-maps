@@ -1,0 +1,93 @@
+# Direct proof-card references
+
+26 December 2026 (Pacific/Auckland), Cecil GPT Dot. This register describes direct relationships in the evidence notes, not proof of whole outlines or map changes. Each `HC-…` identifies a card; each `REL-…` identifies one connection between two cards. The same relationship ID appears on both endpoints; for directed relations the reverse reference does not reverse the historical event. Use the ID as the permanent key and the URL as its locator. Never renumber or recycle an ID; preserve anchors or leave redirects if a card moves. If this branch is retired on merge, refresh absolute URLs to the maintained branch. For a frozen citation, replace the branch in the URL with the reviewed commit SHA.
+
+[Machine-readable registry](card-links.json) · [Historical context cards](historical-context.md) · [Dated claims and counterchecks](direct-links.md)
+
+<a name="rel-0001"></a>
+
+## REL-0001
+
+[HC-eng: england](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng) → [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)  
+**Type:** union · **Date:** 1707-05-01 (event or implementation date). England as a constituent; this is not a perimeter claim.  
+**Evidence and countercheck:** [LINK-GB-1707](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-gb-1707).
+
+<a name="rel-0002"></a>
+
+## REL-0002
+
+[HC-scot: scotland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot) → [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)  
+**Type:** union · **Date:** 1707-05-01 (event or implementation date). Scotland as a constituent; this is not a perimeter claim.  
+**Evidence and countercheck:** [LINK-GB-1707](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-gb-1707).
+
+<a name="rel-0003"></a>
+
+## REL-0003
+
+[HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707) → [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)  
+**Type:** union · **Date:** 1801-01-01 (event or implementation date). Great Britain as a constituent.  
+**Evidence and countercheck:** [LINK-UK-1801](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-uk-1801).
+
+<a name="rel-0004"></a>
+
+## REL-0004
+
+[HC-ie-kingdom: Kingdom of Ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ie-kingdom) → [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)  
+**Type:** union · **Date:** 1801-01-01 (event or implementation date). Kingdom of Ireland as a constituent.  
+**Evidence and countercheck:** [LINK-UK-1801](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-uk-1801).
+
+<a name="rel-0005"></a>
+
+## REL-0005
+
+[HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union) → [HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free)  
+**Type:** partition · **Date:** 1922-12 (event or implementation date). Constitutional implementation; not the 1921 treaty signing or the 1925 settlement.  
+**Evidence and countercheck:** [LINK-IE-1922](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1922).
+
+<a name="rel-0006"></a>
+
+## REL-0006
+
+[HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union) → [HC-uk-modern: united kingdom](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern)  
+**Type:** continuation · **Date:** 1922-12 (event or implementation date). Continuing UK; not a claim that its current official title began in 1922.  
+**Evidence and countercheck:** [LINK-IE-1922](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1922).
+
+<a name="rel-0007"></a>
+
+## REL-0007
+
+[HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free) → [HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern)  
+**Type:** constitutional succession · **Date:** 1937 (event or implementation date). Constitutional name change; no new perimeter implied.  
+**Evidence and countercheck:** [LINK-IE-1937](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1937).
+
+<a name="rel-0008"></a>
+
+## REL-0008
+
+[HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern) ↔ [HC-uk-modern: united kingdom](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern)  
+**Type:** land adjacency · **Date:** 1937 (reference year, not start date). The existing land boundary in the 1937 context, not its start date or a maritime claim.  
+**Evidence and countercheck:** [LINK-IE-1937](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1937).
+
+<a name="rel-0009"></a>
+
+## REL-0009
+
+[HC-col: colombia](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col) → [HC-pan: panama](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan)  
+**Type:** separation · **Date:** 1903-11-03 (event or implementation date). The change concerns Panama, not succession of the whole Colombian state.  
+**Evidence and countercheck:** [LINK-PAN-1903](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-pan-1903).
+
+<a name="rel-0010"></a>
+
+## REL-0010
+
+[HC-aztec: aztec empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-aztec) → [HC-new-spain-early: Early Spanish colonial administration (central Mexico)](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early)  
+**Type:** conquest · **Date:** 1521 (event or implementation date). The event anchors the change in the capital; no claim of a simultaneous regional takeover.  
+**Evidence and countercheck:** [LINK-MX-1521](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-mx-1521).
+
+<a name="rel-0011"></a>
+
+## REL-0011
+
+[HC-new-spain-early: Early Spanish colonial administration (central Mexico)](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early) → [HC-new-spain-viceroyalty: Viceroyalty of New Spain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-viceroyalty)  
+**Type:** administrative succession · **Date:** 1535 (event or implementation date). Administrative transition; boundaries and local control require independent evidence.  
+**Evidence and countercheck:** [LINK-MX-1535](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-mx-1535).

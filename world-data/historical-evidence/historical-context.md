@@ -2,7 +2,16 @@
 
 Cecil GPT Dot · 26 December 2026 (Pacific/Auckland). Initial export of 38 researched profiles; some are contextual notes without a matching mapped feature. Context windows are not legal dates or statements about the full lifespan of a polity. Original field-level summaries are carried forward; this export is not a new independent verification.
 
+<a name="hc-uk-union"></a>
+
 ## HC-uk-union · united kingdom of great britain and ireland
+
+Direct card references:
+- [REL-0003](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003) (incoming) · [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)
+- [REL-0004](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004) (incoming) · [HC-ie-kingdom: Kingdom of Ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ie-kingdom)
+- [REL-0005](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005) (outgoing) · [HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free)
+- [REL-0006](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006) (outgoing) · [HC-uk-modern: united kingdom](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern)
+
 
 Feature labels: united kingdom of great britain and ireland, united kingdom. Context window: 1801 CE to 1922 CE.
 
@@ -26,7 +35,10 @@ Starting reference: [UK Parliamentary Archives · Union with Ireland Act](<https
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-achaemenid"></a>
+
 ## HC-achaemenid · achaemenid empire
+
 
 Feature labels: achaemenid empire. Context window: 550 BCE to 330 BCE.
 
@@ -48,7 +60,10 @@ Starting reference: [The Met · Achaemenid Persian Empire](<https://www.metmuseu
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-afan"></a>
+
 ## HC-afan · afanasevo
+
 
 Feature labels: afanasevo, afanasievo. Context window: 3150 BCE to 2600 BCE.
 
@@ -64,7 +79,10 @@ Starting reference: [Zhang et al. · Bronze Age sites in Xinjiang](<https://www.
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-andr"></a>
+
 ## HC-andr · andronovo
+
 
 Feature labels: andronovo. No single context window asserted.
 
@@ -82,7 +100,10 @@ Starting reference: [Molodin et al. · Andronovo-period radiocarbon dates](<http
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-au-federation"></a>
+
 ## HC-au-federation · australia
+
 
 Feature labels: australia, commonwealth of australia. Context window: 1901 CE to 2026 CE.
 
@@ -98,7 +119,13 @@ Starting reference: [Museum of Australian Democracy · Australia’s Federation]
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-aztec"></a>
+
 ## HC-aztec · aztec empire
+
+Direct card references:
+- [REL-0010](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010) (outgoing) · [HC-new-spain-early: Early Spanish colonial administration (central Mexico)](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early)
+
 
 Feature labels: aztec empire, mexica empire, aztecs. Context window: 1428 CE to 1521 CE.
 
@@ -118,7 +145,10 @@ Starting reference: [The Met · Mexico, 1400–1600](<https://82nd-and-fifth.met
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-benin-kingdom"></a>
+
 ## HC-benin-kingdom · benin
+
 
 Feature labels: benin, benin empire, kingdom of benin, benin kingdom. Context window: 1300 CE to 1897 CE.
 
@@ -138,7 +168,10 @@ Starting reference: [The Met · Benin Chronology](<https://www.metmuseum.org/ess
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-canada-confed"></a>
+
 ## HC-canada-confed · dominion of canada
+
 
 Feature labels: dominion of canada, canada. Context window: 1867 CE to 2026 CE.
 
@@ -156,7 +189,10 @@ Starting reference: [Justice Canada · Constitution Acts, 1867 to 1982](<https:/
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-carthage"></a>
+
 ## HC-carthage · carthage
+
 
 Feature labels: carthage, carthaginian empire. Context window: 900 BCE to 146 BCE.
 
@@ -174,7 +210,10 @@ Starting reference: [The Met · Western North Africa chronology](<https://www.me
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-cat"></a>
+
 ## HC-cat · catacomb culture
+
 
 Feature labels: catacomb culture. Context window: 2600 BCE to 2200 BCE.
 
@@ -192,7 +231,13 @@ Starting reference: [Juras et al. · Dated North Pontic burials](<https://www.na
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-col"></a>
+
 ## HC-col · colombia
+
+Direct card references:
+- [REL-0009](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009) (outgoing) · [HC-pan: panama](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan)
+
 
 Feature labels: colombia. No single context window asserted.
 
@@ -208,7 +253,10 @@ Starting reference: [U.S. Office of the Historian · Colombia](<https://history.
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-eic"></a>
+
 ## HC-eic · british east india company
+
 
 Feature labels: british east india company. Context window: 1785 CE to 1858 CE.
 
@@ -226,7 +274,13 @@ Starting reference: [UK Parliament · East India Company and the Raj](<https://w
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-eng"></a>
+
 ## HC-eng · england
+
+Direct card references:
+- [REL-0001](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001) (outgoing) · [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)
+
 
 Feature labels: england, kingdom of england. Context window: 1535 CE to 1707 CE.
 
@@ -242,7 +296,15 @@ Starting reference: [House of Commons Library · Constitutional mapping](<https:
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-gb-1707"></a>
+
 ## HC-gb-1707 · kingdom of great britain
+
+Direct card references:
+- [REL-0001](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001) (incoming) · [HC-eng: england](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng)
+- [REL-0002](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002) (incoming) · [HC-scot: scotland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot)
+- [REL-0003](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003) (outgoing) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
+
 
 Feature labels: kingdom of great britain, great britain. Context window: 1707 CE to 1800 CE.
 
@@ -266,7 +328,10 @@ Starting reference: [UK Parliament · Articles of Union, constitution and trade]
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-han"></a>
+
 ## HC-han · han empire
+
 
 Feature labels: han empire, han dynasty. Context window: 206 BCE to 220 CE.
 
@@ -286,7 +351,10 @@ Starting reference: [The Met · Han Dynasty](<https://www.metmuseum.org/essays/h
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-inca"></a>
+
 ## HC-inca · inca empire
+
 
 Feature labels: inca empire, inkan empire, tawantinsuyu. Context window: 1400 CE to 1572 CE.
 
@@ -304,7 +372,10 @@ Starting reference: [The Met · Golden Kingdoms exhibition](<https://www.metmuse
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-indus"></a>
+
 ## HC-indus · indus valley civilization
+
 
 Feature labels: indus valley civilization. Context window: 2600 BCE to 1900 BCE.
 
@@ -328,7 +399,14 @@ Starting reference: [Metropolitan Museum of Art · Indus chronology](<https://ww
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-ireland-modern"></a>
+
 ## HC-ireland-modern · ireland
+
+Direct card references:
+- [REL-0007](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007) (incoming) · [HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free)
+- [REL-0008](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008) (adjacent) · [HC-uk-modern: united kingdom](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern)
+
 
 Feature labels: ireland, republic of ireland, éire. Context window: 1922 CE to 2026 CE.
 
@@ -346,7 +424,14 @@ Starting reference: [Irish Statute Book · Constitution of Ireland](<https://www
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-irish-free"></a>
+
 ## HC-irish-free · irish free state
+
+Direct card references:
+- [REL-0005](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005) (incoming) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
+- [REL-0007](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007) (outgoing) · [HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern)
+
 
 Feature labels: irish free state. Context window: 1922 CE to 1937 CE.
 
@@ -364,7 +449,10 @@ Starting reference: [Documents on Irish Foreign Policy · 1921 Anglo-Irish Treat
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-luba"></a>
+
 ## HC-luba · luba
+
 
 Feature labels: luba, luba empire, kingdom of luba. Context window: 1600 CE to 1900 CE.
 
@@ -382,7 +470,10 @@ Starting reference: [The Met · The Luba and Lunda Empires](<https://www.metmuse
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-lunda"></a>
+
 ## HC-lunda · lunda
+
 
 Feature labels: lunda, lunda empire, kingdom of lunda. Context window: 1600 CE to 1900 CE.
 
@@ -402,7 +493,10 @@ Starting reference: [The Met · The Luba and Lunda Empires](<https://www.metmuse
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-mali-empire"></a>
+
 ## HC-mali-empire · mali
+
 
 Feature labels: mali, mali empire. Context window: 1200 CE to 1600 CE.
 
@@ -422,7 +516,10 @@ Starting reference: [The Met · The Trans-Saharan Gold Trade](<https://www.metmu
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-maori"></a>
+
 ## HC-maori · māori
+
 
 Feature labels: māori, maori, maoris. Context window: 1250 CE to 2026 CE.
 
@@ -440,7 +537,10 @@ Starting reference: [Te Ara · Māori arrival and settlement](<https://teara.gov
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-mex"></a>
+
 ## HC-mex · mexico
+
 
 Feature labels: mexico. No single context window asserted.
 
@@ -458,7 +558,10 @@ Starting reference: [U.S. National Archives · Treaty of Guadalupe Hidalgo, Arti
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-new-egypt"></a>
+
 ## HC-new-egypt · new kingdom of egypt
+
 
 Feature labels: new kingdom of egypt, egyptian new kingdom. Context window: 1550 BCE to 1070 BCE.
 
@@ -478,7 +581,10 @@ Starting reference: [The Met · Egypt in the New Kingdom](<https://www.metmuseum
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-nz-colony"></a>
+
 ## HC-nz-colony · colony of new zealand
+
 
 Feature labels: colony of new zealand, new zealand colony, new zealand. Context window: 1840 CE to 1907 CE.
 
@@ -494,7 +600,10 @@ Starting reference: [NZ History · A separate Crown colony](<https://nzhistory.g
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-nz-modern"></a>
+
 ## HC-nz-modern · new zealand
+
 
 Feature labels: new zealand, aotearoa new zealand. Context window: 1840 CE to 2026 CE.
 
@@ -510,7 +619,10 @@ Starting reference: [NZ History · Dominion status](<https://nzhistory.govt.nz/p
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-olmec"></a>
+
 ## HC-olmec · olmec
+
 
 Feature labels: olmec, olmec civilization. Context window: 1800 BCE to 400 BCE.
 
@@ -530,7 +642,13 @@ Starting reference: [The Met · Olmec Art](<https://www.metmuseum.org/essays/olm
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-pan"></a>
+
 ## HC-pan · panama
+
+Direct card references:
+- [REL-0009](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009) (incoming) · [HC-col: colombia](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col)
+
 
 Feature labels: panama. No single context window asserted.
 
@@ -548,7 +666,10 @@ Starting reference: [Panama INEC · General information and history](<https://ww
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-parthia"></a>
+
 ## HC-parthia · parthia
+
 
 Feature labels: parthia, parthian empire. Context window: 247 BCE to 224 CE.
 
@@ -568,7 +689,10 @@ Starting reference: [The Met · Parthian Empire](<https://www.metmuseum.org/essa
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-qin"></a>
+
 ## HC-qin · qin dynasty
+
 
 Feature labels: qin dynasty. Context window: 221 BCE to 206 BCE.
 
@@ -586,7 +710,10 @@ Starting reference: [The Met · Age of Empires: Qin and Han](<https://www.metmus
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-raj"></a>
+
 ## HC-raj · british raj
+
 
 Feature labels: british raj. Context window: 1858 CE to 1947 CE.
 
@@ -606,7 +733,10 @@ Starting reference: [UK Parliament · East India Company and the Raj](<https://w
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-rome"></a>
+
 ## HC-rome · roman empire
+
 
 Feature labels: roman empire. Context window: 27 BCE to 393 CE.
 
@@ -626,7 +756,13 @@ Starting reference: [The Met · Roman Empire](<https://www.metmuseum.org/essays/
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-scot"></a>
+
 ## HC-scot · scotland
+
+Direct card references:
+- [REL-0002](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002) (outgoing) · [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)
+
 
 Feature labels: scotland, kingdom of scotland. Context window: 1603 CE to 1707 CE.
 
@@ -642,7 +778,10 @@ Starting reference: [UK Parliament · Union of the Crowns](<https://www.parliame
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-teotihuacan"></a>
+
 ## HC-teotihuacan · teotihuacan
+
 
 Feature labels: teotihuacan, teotihuacán. Context window: 100 BCE to 650 CE.
 
@@ -662,7 +801,14 @@ Starting reference: [The Met · Teotihuacan](<https://www.metmuseum.org/essays/t
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-uk-modern"></a>
+
 ## HC-uk-modern · united kingdom
+
+Direct card references:
+- [REL-0006](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006) (incoming) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
+- [REL-0008](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008) (adjacent) · [HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern)
+
 
 Feature labels: united kingdom, united kingdom of great britain and northern ireland, uk. Context window: 1922 CE to 2026 CE.
 
@@ -680,7 +826,10 @@ Starting reference: [UK legislation · Royal and Parliamentary Titles Act 1927](
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-ur"></a>
+
 ## HC-ur · ur
+
 
 Feature labels: ur. Context window: 2600 BCE to 2500 BCE.
 
@@ -700,7 +849,10 @@ Starting reference: [Penn Museum · Ur collections and excavations](<https://col
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
 
+<a name="hc-uruk"></a>
+
 ## HC-uruk · uruk
+
 
 Feature labels: uruk, sumerian city-states. Context window: 3400 BCE to 3000 BCE.
 
@@ -715,3 +867,31 @@ Starting reference: [The Met · Uruk: The First City](<https://www.metmuseum.org
 **Open evidence gaps:** Who named it; Conflict: who recorded it; Predecessors and continuity; How it began and why here; How it ended or changed.
 
 **Countercheck:** Identify any source that dates the event or feature differently. Check the named entity, locality and evidence period first; to challenge the mapped perimeter, cite the affected segment separately.
+
+<a name="hc-ie-kingdom"></a>
+
+## HC-ie-kingdom · Kingdom of Ireland
+
+Direct card references:
+- [REL-0004](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004) (outgoing) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
+
+**Transition-only card.** The 1800 Union Acts identify the Kingdom of Ireland as a constituent kingdom; the union took effect on 1 January 1801. This does not identify individual boundary segments or the full lifespan of the kingdom. See the linked relations for the source and countercheck.
+
+<a name="hc-new-spain-early"></a>
+
+## HC-new-spain-early · Early Spanish colonial administration (central Mexico)
+
+Direct card references:
+- [REL-0010](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010) (incoming) · [HC-aztec: aztec empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-aztec)
+- [REL-0011](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011) (outgoing) · [HC-new-spain-viceroyalty: Viceroyalty of New Spain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-viceroyalty)
+
+**Transition-only card.** The fall of Tenochtitlan in 1521 dates a local change of power. The Royal Audiencia was established in 1527; this card does not treat either date as the start of the viceroyalty or as a single change across every former tributary territory. See the linked relations for the source and countercheck.
+
+<a name="hc-new-spain-viceroyalty"></a>
+
+## HC-new-spain-viceroyalty · Viceroyalty of New Spain
+
+Direct card references:
+- [REL-0011](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011) (incoming) · [HC-new-spain-early: Early Spanish colonial administration (central Mexico)](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early)
+
+**Transition-only card.** The viceroyalty dates to 1535. The office and its establishment do not establish the complete extent of effective administration or a dated perimeter. See the linked relations for the source and countercheck.

@@ -1,0 +1,604 @@
+{
+  "schema_version": 1,
+  "cards": [
+    {
+      "id": "HC-uk-union",
+      "title": "united kingdom of great britain and ireland",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0003",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003",
+          "role": "incoming",
+          "target_id": "HC-gb-1707",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707"
+        },
+        {
+          "relationship_id": "REL-0004",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004",
+          "role": "incoming",
+          "target_id": "HC-ie-kingdom",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ie-kingdom"
+        },
+        {
+          "relationship_id": "REL-0005",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005",
+          "role": "outgoing",
+          "target_id": "HC-irish-free",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free"
+        },
+        {
+          "relationship_id": "REL-0006",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006",
+          "role": "outgoing",
+          "target_id": "HC-uk-modern",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern"
+        }
+      ]
+    },
+    {
+      "id": "HC-achaemenid",
+      "title": "achaemenid empire",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-afan",
+      "title": "afanasevo",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-afan",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-andr",
+      "title": "andronovo",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-andr",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-au-federation",
+      "title": "australia",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-au-federation",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-aztec",
+      "title": "aztec empire",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-aztec",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0010",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010",
+          "role": "outgoing",
+          "target_id": "HC-new-spain-early",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early"
+        }
+      ]
+    },
+    {
+      "id": "HC-benin-kingdom",
+      "title": "benin",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-benin-kingdom",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-canada-confed",
+      "title": "dominion of canada",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-canada-confed",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-carthage",
+      "title": "carthage",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-carthage",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-cat",
+      "title": "catacomb culture",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-cat",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-col",
+      "title": "colombia",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0009",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009",
+          "role": "outgoing",
+          "target_id": "HC-pan",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan"
+        }
+      ]
+    },
+    {
+      "id": "HC-eic",
+      "title": "british east india company",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eic",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-eng",
+      "title": "england",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0001",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001",
+          "role": "outgoing",
+          "target_id": "HC-gb-1707",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707"
+        }
+      ]
+    },
+    {
+      "id": "HC-gb-1707",
+      "title": "kingdom of great britain",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0001",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001",
+          "role": "incoming",
+          "target_id": "HC-eng",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng"
+        },
+        {
+          "relationship_id": "REL-0002",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002",
+          "role": "incoming",
+          "target_id": "HC-scot",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot"
+        },
+        {
+          "relationship_id": "REL-0003",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003",
+          "role": "outgoing",
+          "target_id": "HC-uk-union",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union"
+        }
+      ]
+    },
+    {
+      "id": "HC-han",
+      "title": "han empire",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-han",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-inca",
+      "title": "inca empire",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-inca",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-indus",
+      "title": "indus valley civilization",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-indus",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-ireland-modern",
+      "title": "ireland",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0007",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007",
+          "role": "incoming",
+          "target_id": "HC-irish-free",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free"
+        },
+        {
+          "relationship_id": "REL-0008",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008",
+          "role": "adjacent",
+          "target_id": "HC-uk-modern",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern"
+        }
+      ]
+    },
+    {
+      "id": "HC-irish-free",
+      "title": "irish free state",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0005",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005",
+          "role": "incoming",
+          "target_id": "HC-uk-union",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union"
+        },
+        {
+          "relationship_id": "REL-0007",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007",
+          "role": "outgoing",
+          "target_id": "HC-ireland-modern",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern"
+        }
+      ]
+    },
+    {
+      "id": "HC-luba",
+      "title": "luba",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-luba",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-lunda",
+      "title": "lunda",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-lunda",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-mali-empire",
+      "title": "mali",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-mali-empire",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-maori",
+      "title": "māori",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-maori",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-mex",
+      "title": "mexico",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-mex",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-new-egypt",
+      "title": "new kingdom of egypt",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-egypt",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-nz-colony",
+      "title": "colony of new zealand",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-nz-colony",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-nz-modern",
+      "title": "new zealand",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-nz-modern",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-olmec",
+      "title": "olmec",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-olmec",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-pan",
+      "title": "panama",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0009",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009",
+          "role": "incoming",
+          "target_id": "HC-col",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col"
+        }
+      ]
+    },
+    {
+      "id": "HC-parthia",
+      "title": "parthia",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-parthia",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-qin",
+      "title": "qin dynasty",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-qin",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-raj",
+      "title": "british raj",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-raj",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-rome",
+      "title": "roman empire",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-rome",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-scot",
+      "title": "scotland",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0002",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002",
+          "role": "outgoing",
+          "target_id": "HC-gb-1707",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707"
+        }
+      ]
+    },
+    {
+      "id": "HC-teotihuacan",
+      "title": "teotihuacan",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-teotihuacan",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-uk-modern",
+      "title": "united kingdom",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern",
+      "coverage": "historical context",
+      "links": [
+        {
+          "relationship_id": "REL-0006",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006",
+          "role": "incoming",
+          "target_id": "HC-uk-union",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union"
+        },
+        {
+          "relationship_id": "REL-0008",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008",
+          "role": "adjacent",
+          "target_id": "HC-ireland-modern",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern"
+        }
+      ]
+    },
+    {
+      "id": "HC-ur",
+      "title": "ur",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ur",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-uruk",
+      "title": "uruk",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uruk",
+      "coverage": "historical context",
+      "links": []
+    },
+    {
+      "id": "HC-ie-kingdom",
+      "title": "Kingdom of Ireland",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ie-kingdom",
+      "coverage": "transition-only context; no perimeter claim",
+      "links": [
+        {
+          "relationship_id": "REL-0004",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004",
+          "role": "outgoing",
+          "target_id": "HC-uk-union",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union"
+        }
+      ]
+    },
+    {
+      "id": "HC-new-spain-early",
+      "title": "Early Spanish colonial administration (central Mexico)",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early",
+      "coverage": "transition-only context; no perimeter claim",
+      "links": [
+        {
+          "relationship_id": "REL-0010",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010",
+          "role": "incoming",
+          "target_id": "HC-aztec",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-aztec"
+        },
+        {
+          "relationship_id": "REL-0011",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011",
+          "role": "outgoing",
+          "target_id": "HC-new-spain-viceroyalty",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-viceroyalty"
+        }
+      ]
+    },
+    {
+      "id": "HC-new-spain-viceroyalty",
+      "title": "Viceroyalty of New Spain",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-viceroyalty",
+      "coverage": "transition-only context; no perimeter claim",
+      "links": [
+        {
+          "relationship_id": "REL-0011",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011",
+          "role": "incoming",
+          "target_id": "HC-new-spain-early",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-new-spain-early"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "REL-0001",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001",
+      "claim_id": "LINK-GB-1707",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-gb-1707",
+      "type": "union",
+      "date": "1707-05-01",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-eng",
+      "to": "HC-gb-1707",
+      "scope": "England as a constituent; this is not a perimeter claim."
+    },
+    {
+      "id": "REL-0002",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002",
+      "claim_id": "LINK-GB-1707",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-gb-1707",
+      "type": "union",
+      "date": "1707-05-01",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-scot",
+      "to": "HC-gb-1707",
+      "scope": "Scotland as a constituent; this is not a perimeter claim."
+    },
+    {
+      "id": "REL-0003",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003",
+      "claim_id": "LINK-UK-1801",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-uk-1801",
+      "type": "union",
+      "date": "1801-01-01",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-gb-1707",
+      "to": "HC-uk-union",
+      "scope": "Great Britain as a constituent."
+    },
+    {
+      "id": "REL-0004",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004",
+      "claim_id": "LINK-UK-1801",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-uk-1801",
+      "type": "union",
+      "date": "1801-01-01",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-ie-kingdom",
+      "to": "HC-uk-union",
+      "scope": "Kingdom of Ireland as a constituent."
+    },
+    {
+      "id": "REL-0005",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005",
+      "claim_id": "LINK-IE-1922",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1922",
+      "type": "partition",
+      "date": "1922-12",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-uk-union",
+      "to": "HC-irish-free",
+      "scope": "Constitutional implementation; not the 1921 treaty signing or the 1925 settlement."
+    },
+    {
+      "id": "REL-0006",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006",
+      "claim_id": "LINK-IE-1922",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1922",
+      "type": "continuation",
+      "date": "1922-12",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-uk-union",
+      "to": "HC-uk-modern",
+      "scope": "Continuing UK; not a claim that its current official title began in 1922."
+    },
+    {
+      "id": "REL-0007",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007",
+      "claim_id": "LINK-IE-1937",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1937",
+      "type": "constitutional succession",
+      "date": "1937",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-irish-free",
+      "to": "HC-ireland-modern",
+      "scope": "Constitutional name change; no new perimeter implied."
+    },
+    {
+      "id": "REL-0008",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008",
+      "claim_id": "LINK-IE-1937",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1937",
+      "type": "land adjacency",
+      "date": "1937",
+      "date_role": "reference year, not start date",
+      "directed": false,
+      "from": "HC-ireland-modern",
+      "to": "HC-uk-modern",
+      "scope": "The existing land boundary in the 1937 context, not its start date or a maritime claim."
+    },
+    {
+      "id": "REL-0009",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009",
+      "claim_id": "LINK-PAN-1903",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-pan-1903",
+      "type": "separation",
+      "date": "1903-11-03",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-col",
+      "to": "HC-pan",
+      "scope": "The change concerns Panama, not succession of the whole Colombian state."
+    },
+    {
+      "id": "REL-0010",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0010",
+      "claim_id": "LINK-MX-1521",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-mx-1521",
+      "type": "conquest",
+      "date": "1521",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-aztec",
+      "to": "HC-new-spain-early",
+      "scope": "The event anchors the change in the capital; no claim of a simultaneous regional takeover."
+    },
+    {
+      "id": "REL-0011",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0011",
+      "claim_id": "LINK-MX-1535",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-mx-1535",
+      "type": "administrative succession",
+      "date": "1535",
+      "date_role": "event or implementation date",
+      "directed": true,
+      "from": "HC-new-spain-early",
+      "to": "HC-new-spain-viceroyalty",
+      "scope": "Administrative transition; boundaries and local control require independent evidence."
+    }
+  ]
+}
