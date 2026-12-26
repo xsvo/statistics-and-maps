@@ -547,3 +547,25 @@ Claude's review | New card (commit dee0fe2) with two former-coastline evidence p
 - **Link rule:** neither entry links to anything. That's acceptable for standalone evidence markers, which aren't steps in a chain. Onepoto predates human settlement in Aotearoa (Māori arrival c. AD 1250–1300), so it shouldn't link to HC-maori.
 - **Felix's direction:** neither point sits on one of the three priority backbones (Rome–China, Spain–Aztec, UK–Rome–Uruk). Atlit-Yam is relevant later as early Levant background to the Mesopotamian cradle. Worth noting the priority order in the card so this isn't mistaken for backbone work.
 
+---
+
+## [greek-city-state-evidence.md](greek-city-state-evidence.md)
+
+### 26 December 2026, twelfth review (Pacific/Auckland)
+
+Claude's review | New card (commit 678484e), three candidates, none registered. The facts are right:
+
+- **GR-OROPOS-0411:** Thucydides 8.60.1 does record the Boiotians taking Oropos, then held by an Athenian garrison, in the winter of 412/411 BCE, with help from Eretrians and Oropians; 2.23.3 calls the Oropians subjects of Athens. The card is right not to read this as a change for all of Attica or a surveyed border.
+- **GR-AMPHIPOLIS-NICIAS:** Thucydides 5.18 does require Amphipolis to be returned under the Peace of Nicias (421 BCE), and 5.21 records Clearidas refusing. Using it as a test case for "a treaty clause is not a handover" is a good idea.
+- **GR-OLYMPIA-KYNISKA:** the victory epigram (IG V.1 1564a) and Pausanias 6.1.6 do attest Kyniska's chariot victories, conventionally 396 and 392 BCE. The card is right that the dates are conventional, not given by the inscription.
+
+Sources and labels:
+- **Tier 1:** the Olympia inscription in the PHI database.
+- **Tier 1–2, with a one-sided label needed:** Thucydides is a contemporary and an Athenian general, so he's the strongest narrative source, but for Oropos he's the only one and writes from the Athenian side. Per Felix's direction, label it "Athenian account only; no Boiotian source". Pausanias wrote about 550 years later (tier 2–3 as a narrative of events, though he saw the monument).
+- **Tier 2:** Wilding's book (Brill) and the Copenhagen Polis Centre *Inventory* (Hansen and Nielsen, 2004), the standard reference for Greek city-states.
+- **Tier 3 hosts:** Perseus, ToposText and the Mannheim project site are good places to read translations, but cite the text by book and section (already done) and name the translation used, since wording differs.
+
+Link rule and Felix's priorities:
+- Nothing is registered and nothing links out, which is right for candidates.
+- None of these sits on the three priority backbones (Rome–China, Spain–Aztec, UK–Rome–Uruk). Kyniska isn't border evidence at all. Classical Greece matters to the backbones mainly through Macedon (Alexander at Babylon, REL-0014), so a Macedon card would be the Greek item to prioritise.
+
