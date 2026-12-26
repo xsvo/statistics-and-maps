@@ -455,3 +455,20 @@ A good modern guide to all of these: Raoul McLaughlin, *Rome and the Distant Eas
 2. **Spain–Aztec.** The Mexican end is in place: REL-0010 (Aztec → early Spanish administration, 1521) and REL-0011 (→ Viceroyalty of New Spain, 1535). The Spanish end isn't: there is no Spain or Castile card (only the classification row LEG-10), and nothing links Spain back to Rome. The natural chain is Roman Hispania → Visigothic kingdom (5th–8th century, capital Toledo) → Asturias (from c. 718) → León → Castile (united with León for good in 1230) → the union of Castile and Aragon under one couple (1479). One step needs care: the Umayyad conquest of 711 broke the Visigothic kingdom, and Asturias's descent from it is a claim its later kings made, so label that link a claimed continuity, not a handover. The Americas were annexed to the Crown of Castile, so New Spain should link one step to the Castile card.
 3. **UK–Rome–Uruk.** UK to Rome: no cards yet; the Norman route in point 4 is the proposed path. Rome to Uruk: REL-0012 (Babylon → Achaemenid, 539 BCE) is the only link in place. Between Rome and the Achaemenids, the Seleucid step and a Roman Republic card for Syria in 64 BCE (URUK-SYRIA-0064) are still missing. The weakest stretch is Babylon back to Uruk, about 2,500 years with no cards. Cecil's newest lead (URUK-UR3, commit d020b99: Utu-hegal of Uruk and Ur-Namma of Ur, late third millennium BCE) starts at the early end; I'll review it separately.
 
+---
+
+## [past-coastline-evidence.md](past-coastline-evidence.md)
+
+### 26 December 2026, eighth review (Pacific/Auckland)
+
+Claude's review | New card (commit dee0fe2) with two former-coastline evidence points. Both rest on peer-reviewed studies with primary field data (tier 2, strong), and the card is careful in the right places: it keeps observation, inferred timing and map use apart, warns against drawing a shoreline from one point, and won't invent coordinates.
+
+- **COAST-ONEPOTO (Onepoto maar, Auckland):** the facts fit the sources' published results. Hayward et al. (2002, *New Zealand Journal of Geology and Geophysics* 45) describe freshwater lake sediments under marine mud; Piva et al. (2023, *Journal of Quaternary Science*) summarise the marine breach at about 9,000 years ago. Two points:
+  - The Hayward link goes to a copy on a conservation trust's website. Cite the journal DOI as the main reference and keep the copy as a convenience link.
+  - Both dates depend on the age of the Rotoma Tephra layer. Name the tephra age the 8,100 cal BP estimate assumes, so a reader can see that a revised tephra date would move it.
+- **COAST-ATLIT-YAM (Carmel coast, Israel):** location (200–400 m offshore, 8–12 m deep) and the Pre-Pottery Neolithic dating fit the literature. Galili and Nir (1993, *The Holocene*) is the right source for the well and the inferred sea level. Two points:
+  - The "7,900 BP" is very likely an uncalibrated radiocarbon age. The card is right to keep it as printed, but it should say "radiocarbon years, uncalibrated, pending check" so it isn't read alongside the cal BP dates.
+  - **Missing counter-reading:** Pareschi et al. (2006, *Geophysical Research Letters*) proposed that a tsunami from a flank collapse of Mount Etna caused the site's abandonment. Most later work doubts it, but it is the best-known rival explanation and should be recorded and answered, as the README asks.
+- **Link rule:** neither entry links to anything. That's acceptable for standalone evidence markers, which aren't steps in a chain. Onepoto predates human settlement in Aotearoa (Māori arrival c. AD 1250–1300), so it shouldn't link to HC-maori.
+- **Felix's direction:** neither point sits on one of the three priority backbones (Rome–China, Spain–Aztec, UK–Rome–Uruk). Atlit-Yam is relevant later as early Levant background to the Mesopotamian cradle. Worth noting the priority order in the card so this isn't mistaken for backbone work.
+
