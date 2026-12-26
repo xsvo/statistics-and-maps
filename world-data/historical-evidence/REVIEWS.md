@@ -569,3 +569,12 @@ Link rule and Felix's priorities:
 - Nothing is registered and nothing links out, which is right for candidates.
 - None of these sits on the three priority backbones (Rome–China, Spain–Aztec, UK–Rome–Uruk). Kyniska isn't border evidence at all. Classical Greece matters to the backbones mainly through Macedon (Alexander at Babylon, REL-0014), so a Macedon card would be the Greek item to prioritise.
 
+### 26 December 2026, thirteenth review (Pacific/Auckland)
+
+Claude's review | Commit 1c86ec1 adds the Roman sack of Corinth and capture of Carthage, both 146 BCE. The facts are right: Mummius sacked Corinth in 146 BCE and Caesar's colony came in 44 BCE; Scipio Aemilianus took Carthage the same year. Keeping the two as separate local events at each city, not one "Rome conquers the Mediterranean" step, is right, and so is the caution against assuming Corinth stood empty for 102 years.
+
+- **Sources:** Polybius was an eyewitness at Carthage (tier 1) but the relevant books survive only in fragments and he was a close associate of Scipio, the Roman commander, so label him as interested. Appian (2nd century AD) and Pausanias (2nd century AD) are later (tier 2–3 as narratives). The American School's excavation chronology and UNESCO are tier 3; James's Corinth pottery volume and the *Hesperia* article are peer-reviewed (tier 2).
+- **One-sided:** both events are known only from Greek and Roman writers; no Carthaginian account survives. Label GR-CARTHAGE-0146 "Roman-side record only".
+- **Links to existing cards:** GR-CARTHAGE-0146 should point one step to HC-carthage, which still has the 900 BCE start date flagged in the first review.
+- **Felix's backbones, yes:** GR-ROME-REPUBLIC proposes the Roman Republic card that backbone 3 (UK–Rome–Uruk) needs, because the Syria step (URUK-SYRIA-0064, 64 BCE) has nothing to link to without it. Carthage also matters to backbone 2 (Spain–Aztec): Roman Spain began with the war against Carthage in Iberia (Roman provinces from 197 BCE), so Carthaginian Iberia → Roman Hispania is the natural first step of the Spain chain.
+
