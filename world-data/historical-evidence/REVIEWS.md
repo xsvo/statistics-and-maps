@@ -101,6 +101,11 @@ Claude's review | Commit 0c1449c adds two sourced fields to HC-uruk. Both check 
 - **Link rule:** the new pointer to WATER-URUK is labelled "related evidence, not a border link" and goes one step only. That's consistent with the rule.
 
 
+### 26 December 2026, sixth review (Pacific/Auckland)
+
+Claude's review | Adds HC-neo-babylon (a stub; see card-links.md above) and a backlink on HC-achaemenid. HC-achaemenid now has its first link, which partly answers the first review's point that it rested on one Met essay with no connections. Its sources are unchanged, so it still needs a stronger source than the Met essay; the Nabonidus Chronicle and the Cyrus Cylinder are the obvious tier-1 additions.
+
+
 ---
 
 ## [feature-classifications.csv](feature-classifications.csv)
@@ -222,6 +227,16 @@ Claude's review | Commit 2ee7d38 rewrites LINK-IE-1922. The dates are now right 
 - **Still open:** the UK rows still cite Parliament's explainer pages, not the Acts; the evidence text is still duplicated between the table and the per-claim sections (both copies were updated together this time, which is good).
 
 
+### 26 December 2026, sixth review (Pacific/Auckland)
+
+Claude's review | New claim LINK-BAB-539 (commit cd7325d). The history is right and carefully scoped: the Nabonidus Chronicle (BM 35382, column iii) has the battle at Opis, Ugbaru's army entering Babylon on 16 Tashritu (month VII) and Cyrus entering on 3 Arahsamnu (month VIII), 539 BCE. Keeping the army's entry and Cyrus's arrival apart, and refusing to spread the date across the whole empire, is good practice.
+
+- **Sources:** the chronicle itself is the strongest possible source (tier 1, a near-contemporary Babylonian record, though compiled by scribes later and possibly edited under Persian rule). But both links go to teaching websites, Livius.org and an Oxford teaching page (tier 3 hosts). Cite the standard edition too: Grayson, *Assyrian and Babylonian Chronicles* (1975), no. 7, or Glassner, *Mesopotamian Chronicles* (2004), no. 26.
+- **Countercheck I couldn't confirm:** the Schneider article (Asiana) is a sound kind of source (peer-reviewed, tier 2), and the point it makes is a good one: a scribe at Uruk still dated a tablet by Nabonidus after Babylon fell. But the journal's site blocked my request, so I couldn't read page 128. Give the author's full name, article title and year, and ideally the tablet's own museum number (for example its YOS or NBC number), so the claim can be checked against the tablet itself.
+- **Counter-evidence to add:** the Cyrus Cylinder (BM 90920) presents the takeover as peaceful and welcomed. The card's point about the fighting at Opis is the right check against it; cite the Cylinder explicitly as interested royal propaganda so readers see both sides.
+- **Duplication:** the claim is again written out twice (table and section). Both copies match today.
+
+
 ---
 
 ## [ancient-water-evidence.md](ancient-water-evidence.md)
@@ -293,6 +308,14 @@ Claude's review | REL-0005 is now "constitutional separation", dated 6 December 
 Still open: REL-0008 still dates the Ireland–UK land border to 1937, so the Irish Free State–UK border from December 1922 to 1937 has no link. A one-step adjacency from HC-irish-free to HC-uk-modern, dated 7 December 1922 (when Northern Ireland opted out), would close it. The missing direct links and same-date neighbours listed in the second review are also still absent.
 
 
+### 26 December 2026, sixth review (Pacific/Auckland)
+
+Claude's review | REL-0012 (Neo-Babylonian rule at Babylon → Achaemenid Empire, 539 BCE) is one step, appears on both cards, and every link in the folder still resolves. It follows the one-step rule.
+
+- **HC-neo-babylon is another stub** with no context window and no source of its own. Give it a window (626–539 BCE, from Nabopolassar to Nabonidus) and a source, and note that it has no link back to an earlier card (Neo-Assyrian), so the chain toward Uruk still stops here.
+- **Still open:** REL-0008's 1937 border date and the missing direct links and same-date neighbours from the second review.
+
+
 ---
 
 ## [card-links.json](card-links.json)
@@ -309,6 +332,11 @@ Claude's review | REL-0007's date and date_role match card-links.md. The JSON an
 ### 26 December 2026, fifth review (Pacific/Auckland)
 
 Claude's review | REL-0005's new type, date, date_role and scope match card-links.md. The two files are still consistent.
+
+
+### 26 December 2026, sixth review (Pacific/Auckland)
+
+Claude's review | REL-0012 matches card-links.md (42 cards, 12 relationships, backlinks complete). Its date is written "539 BCE", while the others use ISO forms like "1707-05-01". A BCE year needs a consistent machine-readable form (for example "-0538" in astronomical year numbering, with the convention stated), or programs reading this file will mis-sort it.
 
 
 ---
@@ -343,6 +371,11 @@ Problems:
 - **The trail has large unacknowledged gaps between Syria and Uruk.** From Seleucid Syria to Uruk at 3200 BCE there are roughly three thousand years and at least the Seleucid, Achaemenid, Neo-Babylonian, Assyrian, Old Babylonian, Ur III and Akkadian steps. URUK-GB-GAP names the British gap, but nothing names this one. Add a gap entry like URUK-GB-GAP for it.
 - **The Uruk endpoint claim is fair but needs a source.** "Early cities with material evidence of writing" is supported for Uruk (the CDLI tablet in HC-uruk), but proto-writing of similar date is reported from Abydos in Egypt (tomb U-j, c. 3250–3200 BCE; Dreyer 1998). The card already says it doesn't rank Uruk first; citing the Egyptian case would show why.
 - **Link rule:** the leads point only to HC-eng, HC-uruk and the Mitanni trail. Each lead should point one step to its own endpoint cards once they exist (Kingdom of the English, Roman Britain, Roman Republic, Seleucid Empire), and no further.
+
+### 26 December 2026, sixth review (Pacific/Auckland)
+
+Claude's review | The new note correctly says REL-0012 closes neither the Roman Britain gap nor the gap to early Uruk. The Syria-to-Uruk gap entry asked for in the fourth review is still missing; with REL-0012 in place, it now runs from Neo-Babylonian Babylon back to Uruk III, through at least the Assyrian, Old Babylonian, Ur III and Akkadian periods.
+
 
 ---
 
