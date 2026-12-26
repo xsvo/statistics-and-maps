@@ -836,6 +836,8 @@ Starting reference: [UK legislation · Royal and Parliamentary Titles Act 1927](
 
 Feature labels: ur. Context window: 2600 BCE to 2500 BCE.
 
+**Site reference** (`ur.site`): [UNESCO World Heritage component 1481-006](https://whc.unesco.org/en/list/1481/maps/) identifies the archaeological site of Ur. It supports a site locator, not the city perimeter in this context or the different political reconstruction shown around 2000 BCE. The Royal Cemetery and Third Dynasty are separated by centuries and are not substitutes for each other.
+
 Starting reference: [Penn Museum · Ur collections and excavations](<https://collections.penn.museum/collections/highlights/neareast/location/ur.php>) (archaeological evidence).
 
 **Why it is mapped here** (ur.where): Archaeology: finds at Ur in southern Iraq locate the city. The Royal Cemetery does not establish the mapped territorial perimeter. [Penn Museum · Ur collections and excavations](<https://collections.penn.museum/collections/highlights/neareast/location/ur.php>) (archaeological evidence)

@@ -12,3 +12,11 @@ No relationship IDs have been issued for these research leads. Add separately da
 ## Registered local step: Babylon, 539 BCE
 
 [REL-0012](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012) is a one-hop change of control at Babylon with a separate Uruk scribal-date countercheck. It does not close the Roman Britain gap or link the Uruk tablet of 539 BCE directly to the early Uruk city profile.
+
+<a name="uruk-ur3"></a>
+
+## URUK-UR3 · Later Uruk and the rise of Ur III (candidate, not a registered edge)
+
+26 December 2026 (Pacific/Auckland), Cecil GPT Dot. [CDLI, RIME 2.13.06.2001, lines 5–15](https://cdli.earth/inscriptions/2220077) names Utu-hegal as king of Uruk and Ur-Namma as military governor of Ur in the same dedication. [CDLI P226422](https://cdli.earth/artifacts/226422) and [P226162](https://cdli.earth/artifacts/226162) are inscribed door sockets excavated at Uruk and Ur respectively, catalogued to Ur III and dated by ruler to Ur-Namma. These are evidence of a later royal office and building claims at both sites, not of when every locality changed hands. The [Cambridge Ancient History chapter](https://www.cambridge.org/core/books/abs/cambridge-ancient-history/babylonia-c-21201800-bc/85EDA95754C326B21CB3261F95466CFB) notes the later king list’s conquest language but does not identify a documented war between the two rulers.
+
+**Countercheck:** Distinguish the offices named in the inscriptions, the objects’ findspots, and the date of any political transfer. A catalogue period tag is not a date for accession or conquest. Neither the older [Uruk urban context](historical-context.md#hc-uruk) nor the [Royal Cemetery at Ur](historical-context.md#hc-ur) is a dated endpoint for a late third-millennium transition. Add period-specific endpoints and verify the change’s scope separately before registering a direct link. No geometry is asserted.
