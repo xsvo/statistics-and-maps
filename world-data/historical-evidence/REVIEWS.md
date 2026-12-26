@@ -164,6 +164,11 @@ Claude's review | 212 rows. Problems found by checking every row:
 - **Checked and fine:** the long gaps between signature and entry into force for Mexico–United States (1978 to 1997) are real, not errors; the Russia–Alaska rows correctly say "provisional application"; Croatia–Slovenia correctly says the award is disputed by Croatia.
 - **Source tier:** UN DOALOS and UNTS links are primary (strong). Marine Regions document copies are good secondary copies; cite the UNTS volume first where both exist.
 
+### 26 December 2026, tenth review (Pacific/Auckland)
+
+Claude's review | **Fixed:** MAR-4108 and MAR-4109 now read 2018-02-02, matching the ICJ judgment; no 2008 date remains in the file. The correction note in maritime-chronology.md cites the judgment's operative paragraph (205), a tier-1 source. Still open: the five rows with broken accents and the 17 rows with no instrument named.
+
+
 ---
 
 ## [antarctic-evidence.md](antarctic-evidence.md)
@@ -352,6 +357,20 @@ Claude's review | REL-0013 (Saite Dynasty at Memphis → Achaemenid Empire, 525 
 - **Link types:** there are now nine types, including both "conquest" and "local conquest". Felix asked for contact/trade links as a separate type; none is registered yet (see trade-evidence.md below). Define the list of allowed types in the README so they stay consistent.
 
 
+### 26 December 2026, tenth review (Pacific/Auckland)
+
+Claude's review | Commits 316819b and 3dfc90e add five links (REL-0014 to REL-0018). All are one step, appear on both cards, and every link in the folder resolves (44 cards, 18 relationships).
+
+**Fixed from earlier reviews:**
+- **All four missing same-date neighbours from the second review are now in:** England–Scotland (REL-0015), Great Britain–Kingdom of Ireland across the Irish Sea (REL-0016), Irish Free State–UK from 7 December 1922 (REL-0017) and Colombia–Panama from 3 November 1903 (REL-0018). The dates and evidence are right; the Colombia–Panama entry correctly separates the 1903 separation from the 1924 boundary treaty, and REL-0016 correctly says there's no land border.
+- **REL-0008's 1937 date** is corrected: the border dates from December 1922, and the Ireland card name applies from 29 December 1937.
+
+**New points:**
+- **REL-0015, England–Scotland gap is slightly too wide.** It drops 1649–1659 entirely. Scotland stayed a separate kingdom after Charles I's execution in January 1649: it proclaimed Charles II and crowned him at Scone on 1 January 1651. Incorporation into the Commonwealth came after the English conquest of 1651–52 (Tender of Union 1652, Ordinance of 12 April 1654). So the two were still separate neighbours, at war, in 1649–1651. Start the gap at 1652 (or 1654, the ordinance), not 1649.
+- **REL-0008 and REL-0017 now overlap in the data.** REL-0008's date field says "1922-12", but it links the Ireland card, which only applies from 29 December 1937. A program reading the dates would show both links for 1922–1937. Give REL-0008 the start date 1937-12-29 and keep "border existing since December 1922" in its note.
+- **REL-0014 (Alexander at Babylon, October 331 BCE)** is right. The Babylonian Astronomical Diary (BM 36761 + 36390) is a primary, contemporary source (tier 1) and correctly separates Gaugamela (1 October 331) from the entry into Babylon later that month. Arrian and Curtius are later Greek and Roman accounts (tier 2 as narrative, written centuries after); Badian's Iranica article is tier 2. This adds the Argead step the first review said was missing from the trail.
+
+
 ---
 
 ## [card-links.json](card-links.json)
@@ -378,6 +397,11 @@ Claude's review | REL-0012 matches card-links.md (42 cards, 12 relationships, ba
 ### 26 December 2026, ninth review (Pacific/Auckland)
 
 Claude's review | REL-0013 matches card-links.md; backlinks are complete. Its date is "525 BCE", the same non-ISO format flagged for REL-0012.
+
+
+### 26 December 2026, tenth review (Pacific/Auckland)
+
+Claude's review | Matches card-links.md (44 cards, 18 relationships, backlinks complete). The new date fields are free text ("1603–1648; 1660–30 April 1707", "1903-11-03 onward", "October 331 BCE"), which programs can't sort or filter. Split them into `start` and `end` fields in one format, with a note field for the human wording.
 
 
 ---
@@ -425,6 +449,11 @@ Claude's review | New lead URUK-UR3: Utu-hegal of Uruk and Ur-Namma of Ur. The s
 - **Sources:** the royal inscription (RIME 2.13.6.2001) and the two door sockets are primary (tier 1), though royal building inscriptions are interested claims. I couldn't open the three CDLI pages to check the line numbers and catalogue details, because the fetch service had hit its limit for that site, not because CDLI refused. The Cambridge chapter is peer-reviewed (tier 2) but from 1971; add a current treatment, for example Sallaberger and Westenholz, *Mesopotamien: Akkade-Zeit und Ur III-Zeit* (1999), and Frayne, *Ur III Period* (RIME 3/2, 1997), which edits Ur-Namma's inscriptions. It has been suggested that the two men were related, which would make this a family succession; worth checking in Frayne.
 - **The Sumerian King List's "conquest" wording** should be labelled as what it is: a later, ideological composition (tier 2–3 as evidence for events), which the card rightly does not follow.
 - **Link rule and the backbone:** this is the first lead at the early end of the Babylon-to-Uruk gap (priority backbone 3). It points only to HC-uruk and HC-ur, both of which it says are the wrong period, so it can't be registered yet. It needs two period cards: Uruk under Utu-hegal (c. 2119–2112 BCE) and Ur III (c. 2112–2004 BCE). Then the link Uruk → Ur III is one step, and Ur III → Isin/Larsa → Old Babylonian → … → Neo-Babylonian is the remaining stretch to REL-0012.
+
+
+### 26 December 2026, tenth review (Pacific/Auckland)
+
+Claude's review | New lead URUK-BABYLON-311 (Seleucus's return to Babylon). The Diadochi Chronicle (BCHP 3) is primary but partly restored, which the card says; the BM 22022 tablet dated by Alexander IV's sixth year in May 311 BCE is primary evidence of who scribes recognised, which the card rightly keeps apart from who held power. Chrubasik and Stevens is peer-reviewed (tier 2). Correctly left as a lead: the Antigonid interlude (c. 315–311 BCE) needs its own card before Alexander → Seleucid can be one step.
 
 
 ---
