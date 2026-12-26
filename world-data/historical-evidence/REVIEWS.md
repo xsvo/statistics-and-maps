@@ -111,6 +111,11 @@ Claude's review | Adds HC-neo-babylon (a stub; see card-links.md above) and a ba
 Claude's review | Commit d020b99 adds a site reference to HC-ur (UNESCO 1481, Ur component) and says plainly that the Royal Cemetery (c. 2600 BCE) and the Third Dynasty (from c. 2112 BCE) are centuries apart. That answers half of the first review's HC-ur point. The other half is still open: there is no separate Ur III card, so feature-classifications.csv's LEG-05 (Ur at 2000 BCE) still has no matching card to link to. The UNESCO map is an official designation (tier 3), fine for a site marker only, as the card says.
 
 
+### 26 December 2026, ninth review (Pacific/Auckland)
+
+Claude's review | Adds the HC-saite-memphis stub and a second backlink on HC-achaemenid. HC-achaemenid's own sources are still only the Met essay; the Nabonidus Chronicle, Cyrus Cylinder and Udjahorresnet statue would give it tier-1 support for both of its new links.
+
+
 ---
 
 ## [feature-classifications.csv](feature-classifications.csv)
@@ -192,6 +197,15 @@ Claude's review | Good care to say "contact is not a border". Problems:
 - **Strong, keep:** Crown and Hurst 2009 (cacao, peer-reviewed residue analysis), EA 33 (primary, though royal and interested), Uluburun and Gelidonya excavation reports, Keay (Rome grain), the PLOS ONE obsidian study.
 - **Links:** none. TRADE-indus-dilmun and TRADE-dilmun-ur should link to each other, to HC-indus and to HC-ur.
 
+### 26 December 2026, ninth review (Pacific/Auckland)
+
+Claude's review | New entry CONTACT-MELUHHA-INTERPRETER: the Akkadian-period cylinder seal of Shu-ilishu, "interpreter of Meluhha" (Louvre AO 22310, c. 2340–2200 BCE). It's a good find: primary (tier 1), and the strongest early evidence of direct Mesopotamia–Indus contact, because it names a professional interpreter. Parpola's chapter is a fair tier-2 source for identifying Meluhha with the Greater Indus region (still the majority view, though not unanimous). The countercheck using the Penn seal from Ur is a good example of a style label not being a findspot.
+
+- **Felix's direction, one-sided record:** label this "Mesopotamian record only". The Indus script is undeciphered, so there is no Indus-side text of the contact. Also note that the seal's own findspot is unknown (bought, not excavated, per the museum's stylistic attribution).
+- **Link type:** this is exactly the cross-cradle contact Felix asked for, between the Mesopotamia and Indus cradles. Register it as a `contact` link between HC-indus and an Akkadian-period Mesopotamian card (none exists yet), rather than leaving it only in this file.
+- **Fits with the earlier review:** this entry dates to before 2200 BCE, which answers part of my first-review point that TRADE-indus-dilmun (2000–1700 BCE) runs past the Indus urban phase. The card rightly says not to splice the two into one itinerary.
+
+
 ---
 
 ## [direct-links.md](direct-links.md)
@@ -240,6 +254,15 @@ Claude's review | New claim LINK-BAB-539 (commit cd7325d). The history is right 
 - **Countercheck I couldn't confirm:** the Schneider article (Asiana) is a sound kind of source (peer-reviewed, tier 2), and the point it makes is a good one: a scribe at Uruk still dated a tablet by Nabonidus after Babylon fell. But the journal's site blocked my request, so I couldn't read page 128. Give the author's full name, article title and year, and ideally the tablet's own museum number (for example its YOS or NBC number), so the claim can be checked against the tablet itself.
 - **Counter-evidence to add:** the Cyrus Cylinder (BM 90920) presents the takeover as peaceful and welcomed. The card's point about the fighting at Opis is the right check against it; cite the Cylinder explicitly as interested royal propaganda so readers see both sides.
 - **Duplication:** the claim is again written out twice (table and section). Both copies match today.
+
+
+### 26 December 2026, ninth review (Pacific/Auckland)
+
+Claude's review | New claim LINK-EG-525 (commit 018ba33): Cambyses II takes Memphis in 525 BCE. The history is right: victory at Pelusium, then Memphis, with Psamtik III the last Saite king. The warning not to turn regnal years into absolute dates is well chosen. The Serapeum stela (Louvre IM 4133) shows it: the Apis bull buried in "year 6 of Cambyses" counts his years from his Persian accession in 530, not from the conquest.
+
+- **Sources:** the Louvre stela is primary (tier 1). The *Encyclopaedia Iranica* entries by Dandamayev and Bresciani are signed scholarly reference articles (tier 2). UCL Digital Egypt is a teaching site (tier 3).
+- **Missing primary accounts:** the main ancient narrative is Herodotus 3.1–16, a Greek account written about 80 years later and hostile to Cambyses; cite it and label it so. The one Egyptian eyewitness is the inscribed statue of Udjahorresnet (Vatican Museums 22690), a Saite official who served Cambyses. It's primary but interested, because he was justifying his own service to the conqueror.
+- **The card rightly says** Memphis and Babylon are two separate local conquests sharing the Achaemenid endpoint, not a Babylon–Egypt succession.
 
 
 ---
@@ -321,6 +344,14 @@ Claude's review | REL-0012 (Neo-Babylonian rule at Babylon → Achaemenid Empire
 - **Still open:** REL-0008's 1937 border date and the missing direct links and same-date neighbours from the second review.
 
 
+### 26 December 2026, ninth review (Pacific/Auckland)
+
+Claude's review | REL-0013 (Saite Dynasty at Memphis → Achaemenid Empire, 525 BCE) is one step, appears on both cards, and every link in the folder still resolves (43 cards, 13 relationships). It follows the one-step rule.
+
+- **Felix's cradle direction:** this is the first registered link touching the Egypt cradle, but at its late end. The Egypt chain itself (Early Dynastic → Old Kingdom → … → New Kingdom → Third Intermediate → Saite) has no links yet. HC-saite-memphis is another stub with no dates of its own (Dynasty XXVI: 664–525 BCE) and no link back to an earlier Egyptian card.
+- **Link types:** there are now nine types, including both "conquest" and "local conquest". Felix asked for contact/trade links as a separate type; none is registered yet (see trade-evidence.md below). Define the list of allowed types in the README so they stay consistent.
+
+
 ---
 
 ## [card-links.json](card-links.json)
@@ -342,6 +373,11 @@ Claude's review | REL-0005's new type, date, date_role and scope match card-link
 ### 26 December 2026, sixth review (Pacific/Auckland)
 
 Claude's review | REL-0012 matches card-links.md (42 cards, 12 relationships, backlinks complete). Its date is written "539 BCE", while the others use ISO forms like "1707-05-01". A BCE year needs a consistent machine-readable form (for example "-0538" in astronomical year numbering, with the convention stated), or programs reading this file will mis-sort it.
+
+
+### 26 December 2026, ninth review (Pacific/Auckland)
+
+Claude's review | REL-0013 matches card-links.md; backlinks are complete. Its date is "525 BCE", the same non-ISO format flagged for REL-0012.
 
 
 ---
