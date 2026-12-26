@@ -142,6 +142,13 @@
           "role": "outgoing",
           "target_id": "HC-pan",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan"
+        },
+        {
+          "relationship_id": "REL-0018",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0018",
+          "role": "adjacent",
+          "target_id": "HC-pan",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan"
         }
       ]
     },
@@ -164,6 +171,13 @@
           "role": "outgoing",
           "target_id": "HC-gb-1707",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707"
+        },
+        {
+          "relationship_id": "REL-0015",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0015",
+          "role": "adjacent",
+          "target_id": "HC-scot",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot"
         }
       ]
     },
@@ -193,6 +207,13 @@
           "role": "outgoing",
           "target_id": "HC-uk-union",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union"
+        },
+        {
+          "relationship_id": "REL-0016",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0016",
+          "role": "adjacent",
+          "target_id": "HC-ie-kingdom",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ie-kingdom"
         }
       ]
     },
@@ -258,6 +279,13 @@
           "role": "outgoing",
           "target_id": "HC-ireland-modern",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern"
+        },
+        {
+          "relationship_id": "REL-0017",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0017",
+          "role": "adjacent",
+          "target_id": "HC-uk-modern",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern"
         }
       ]
     },
@@ -336,6 +364,13 @@
           "role": "incoming",
           "target_id": "HC-col",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col"
+        },
+        {
+          "relationship_id": "REL-0018",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0018",
+          "role": "adjacent",
+          "target_id": "HC-col",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col"
         }
       ]
     },
@@ -379,6 +414,13 @@
           "role": "outgoing",
           "target_id": "HC-gb-1707",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707"
+        },
+        {
+          "relationship_id": "REL-0015",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0015",
+          "role": "adjacent",
+          "target_id": "HC-eng",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng"
         }
       ]
     },
@@ -408,6 +450,13 @@
           "role": "adjacent",
           "target_id": "HC-ireland-modern",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern"
+        },
+        {
+          "relationship_id": "REL-0017",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0017",
+          "role": "adjacent",
+          "target_id": "HC-irish-free",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free"
         }
       ]
     },
@@ -437,6 +486,13 @@
           "role": "outgoing",
           "target_id": "HC-uk-union",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union"
+        },
+        {
+          "relationship_id": "REL-0016",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0016",
+          "role": "adjacent",
+          "target_id": "HC-gb-1707",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707"
         }
       ]
     },
@@ -618,15 +674,15 @@
     {
       "id": "REL-0008",
       "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008",
-      "claim_id": "LINK-IE-1937",
-      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1937",
+      "claim_id": "LINK-IE-BORDER",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-border",
       "type": "land adjacency",
-      "date": "1937",
-      "date_role": "reference year, not start date",
+      "date": "1922-12",
+      "date_role": "origin of the international land boundary; Ireland card name applies from 1937-12-29",
       "directed": false,
       "from": "HC-ireland-modern",
       "to": "HC-uk-modern",
-      "scope": "The existing land boundary in the 1937 context, not its start date or a maritime claim."
+      "scope": "Same line first shown as Irish Free State–UK (REL-0017). This card pair applies from the 1937 constitution; no new boundary or offshore claim."
     },
     {
       "id": "REL-0009",
@@ -705,6 +761,58 @@
       "from": "HC-achaemenid",
       "to": "HC-alexander-babylon",
       "scope": "Alexander's entry and change of rule at Babylon only; the battle of Gaugamela is a separate event. No exact entry day or imperial perimeter is asserted."
+    },
+    {
+      "id": "REL-0015",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0015",
+      "claim_id": "LINK-ES-1603",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-es-1603",
+      "type": "land adjacency",
+      "date": "1603–1648; 1660–30 April 1707",
+      "date_role": "reviewed display periods, not the boundary's original creation",
+      "directed": false,
+      "from": "HC-eng",
+      "to": "HC-scot",
+      "scope": "Separate kingdoms met at the Anglo-Scottish land border. Refrain from colouring the Interregnum as two kingdoms. The 1600 reference line is a coarse source representation."
+    },
+    {
+      "id": "REL-0016",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0016",
+      "claim_id": "LINK-GB-IE-1707",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-gb-ie-1707",
+      "type": "across-water adjacency",
+      "date": "1707-05-01 to 1800-12-31",
+      "date_role": "separate kingdoms under a common Crown",
+      "directed": false,
+      "from": "HC-gb-1707",
+      "to": "HC-ie-kingdom",
+      "scope": "Neighbours across water with separate parliaments until 1801. No shared land boundary or surveyed maritime line."
+    },
+    {
+      "id": "REL-0017",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0017",
+      "claim_id": "LINK-IE-BORDER",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-border",
+      "type": "land adjacency",
+      "date": "1922-12-07 to 1937-12-28",
+      "date_role": "atlas display after Northern Ireland’s decision; name changes on constitutional commencement",
+      "directed": false,
+      "from": "HC-irish-free",
+      "to": "HC-uk-modern",
+      "scope": "December 1922 is the international boundary transition; 1925 confirmed the existing line. Same border as REL-0008 under the earlier card name."
+    },
+    {
+      "id": "REL-0018",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0018",
+      "claim_id": "LINK-CO-PA-BORDER",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-co-pa-border",
+      "type": "land adjacency",
+      "date": "1903-11-03 onward",
+      "date_role": "adjacency after separation; treaty signed in 1924",
+      "directed": false,
+      "from": "HC-col",
+      "to": "HC-pan",
+      "scope": "The 1903 start is adjacency, not a treaty signing, ratification or survey date. The treaty defines the agreed land line; no maritime claim."
     }
   ]
 }

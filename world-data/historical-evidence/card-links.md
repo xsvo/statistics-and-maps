@@ -65,8 +65,8 @@
 ## REL-0008
 
 [HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern) ↔ [HC-uk-modern: united kingdom](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern)  
-**Type:** land adjacency · **Date:** 1937 (reference year, not start date). The existing land boundary in the 1937 context, not its start date or a maritime claim.  
-**Evidence and countercheck:** [LINK-IE-1937](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-1937).
+**Type:** land adjacency · **Date:** 1922-12 (origin of the international land boundary; Ireland card name applies from 1937-12-29). Same line first shown as Irish Free State–UK (REL-0017). This card pair applies from the 1937 constitution; no new boundary or offshore claim.  
+**Evidence and countercheck:** [LINK-IE-BORDER](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-border).
 
 <a name="rel-0009"></a>
 
@@ -115,3 +115,35 @@
 [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid) → [HC-alexander-babylon: Alexander III’s rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-alexander-babylon)  
 **Type:** local conquest · **Date:** October 331 BCE (entry and local change of rule; day uncertain). Alexander's entry and change of rule at Babylon only; the battle of Gaugamela is a separate event. No exact entry day or imperial perimeter is asserted.  
 **Evidence and countercheck:** [LINK-BAB-331](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-331).
+
+<a name="rel-0015"></a>
+
+## REL-0015
+
+[HC-eng: england](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng) ↔ [HC-scot: scotland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot)  
+**Type:** land adjacency · **Date:** 1603–1648; 1660–30 April 1707 (reviewed display periods, not the boundary's original creation). Separate kingdoms met at the Anglo-Scottish land border. Refrain from colouring the Interregnum as two kingdoms. The 1600 reference line is a coarse source representation.  
+**Evidence and countercheck:** [LINK-ES-1603](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-es-1603).
+
+<a name="rel-0016"></a>
+
+## REL-0016
+
+[HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707) ↔ [HC-ie-kingdom: Kingdom of Ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ie-kingdom)  
+**Type:** across-water adjacency · **Date:** 1707-05-01 to 1800-12-31 (separate kingdoms under a common Crown). Neighbours across water with separate parliaments until 1801. No shared land boundary or surveyed maritime line.  
+**Evidence and countercheck:** [LINK-GB-IE-1707](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-gb-ie-1707).
+
+<a name="rel-0017"></a>
+
+## REL-0017
+
+[HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free) ↔ [HC-uk-modern: united kingdom](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern)  
+**Type:** land adjacency · **Date:** 1922-12-07 to 1937-12-28 (atlas display after Northern Ireland’s decision; name changes on constitutional commencement). December 1922 is the international boundary transition; 1925 confirmed the existing line. Same border as REL-0008 under the earlier card name.  
+**Evidence and countercheck:** [LINK-IE-BORDER](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-ie-border).
+
+<a name="rel-0018"></a>
+
+## REL-0018
+
+[HC-col: colombia](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col) ↔ [HC-pan: panama](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan)  
+**Type:** land adjacency · **Date:** 1903-11-03 onward (adjacency after separation; treaty signed in 1924). The 1903 start is adjacency, not a treaty signing, ratification or survey date. The treaty defines the agreed land line; no maritime claim.  
+**Evidence and countercheck:** [LINK-CO-PA-BORDER](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-co-pa-border).

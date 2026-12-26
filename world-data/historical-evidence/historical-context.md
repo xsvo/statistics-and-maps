@@ -241,6 +241,7 @@ Starting reference: [Juras et al. · Dated North Pontic burials](<https://www.na
 ## HC-col · colombia
 
 Direct card references:
+- [REL-0018](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0018) (adjacent) · [HC-pan: panama](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan)
 - [REL-0009](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009) (outgoing) · [HC-pan: panama](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan)
 
 
@@ -284,6 +285,7 @@ Starting reference: [UK Parliament · East India Company and the Raj](<https://w
 ## HC-eng · england
 
 Direct card references:
+- [REL-0015](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0015) (adjacent) · [HC-scot: scotland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot)
 - [REL-0001](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001) (outgoing) · [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)
 
 
@@ -306,6 +308,7 @@ Starting reference: [House of Commons Library · Constitutional mapping](<https:
 ## HC-gb-1707 · kingdom of great britain
 
 Direct card references:
+- [REL-0016](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0016) (adjacent) · [HC-ie-kingdom: Kingdom of Ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ie-kingdom)
 - [REL-0001](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0001) (incoming) · [HC-eng: england](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng)
 - [REL-0002](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002) (incoming) · [HC-scot: scotland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-scot)
 - [REL-0003](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0003) (outgoing) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
@@ -434,6 +437,7 @@ Starting reference: [Irish Statute Book · Constitution of Ireland](<https://www
 ## HC-irish-free · irish free state
 
 Direct card references:
+- [REL-0017](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0017) (adjacent) · [HC-uk-modern: united kingdom](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-modern)
 - [REL-0005](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0005) (incoming) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
 - [REL-0007](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0007) (outgoing) · [HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern)
 
@@ -652,6 +656,7 @@ Starting reference: [The Met · Olmec Art](<https://www.metmuseum.org/essays/olm
 ## HC-pan · panama
 
 Direct card references:
+- [REL-0018](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0018) (adjacent) · [HC-col: colombia](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col)
 - [REL-0009](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0009) (incoming) · [HC-col: colombia](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col)
 
 
@@ -766,6 +771,7 @@ Starting reference: [The Met · Roman Empire](<https://www.metmuseum.org/essays/
 ## HC-scot · scotland
 
 Direct card references:
+- [REL-0015](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0015) (adjacent) · [HC-eng: england](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-eng)
 - [REL-0002](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0002) (outgoing) · [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)
 
 
@@ -811,6 +817,7 @@ Starting reference: [The Met · Teotihuacan](<https://www.metmuseum.org/essays/t
 ## HC-uk-modern · united kingdom
 
 Direct card references:
+- [REL-0017](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0017) (adjacent) · [HC-irish-free: irish free state](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-irish-free)
 - [REL-0006](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0006) (incoming) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
 - [REL-0008](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0008) (adjacent) · [HC-ireland-modern: ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-ireland-modern)
 
@@ -886,6 +893,7 @@ Starting reference: [The Met · Uruk: The First City](<https://www.metmuseum.org
 ## HC-ie-kingdom · Kingdom of Ireland
 
 Direct card references:
+- [REL-0016](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0016) (adjacent) · [HC-gb-1707: kingdom of great britain](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-gb-1707)
 - [REL-0004](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0004) (outgoing) · [HC-uk-union: united kingdom of great britain and ireland](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-uk-union)
 
 **Transition-only card.** The 1800 Union Acts identify the Kingdom of Ireland as a constituent kingdom; the union took effect on 1 January 1801. This does not identify individual boundary segments or the full lifespan of the kingdom. See the linked relations for the source and countercheck.
