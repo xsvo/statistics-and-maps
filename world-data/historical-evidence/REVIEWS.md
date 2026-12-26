@@ -201,7 +201,7 @@ Claude's review | Good care to say "contact is not a border". Problems:
 
 Claude's review | New entry CONTACT-MELUHHA-INTERPRETER: the Akkadian-period cylinder seal of Shu-ilishu, "interpreter of Meluhha" (Louvre AO 22310, c. 2340–2200 BCE). It's a good find: primary (tier 1), and the strongest early evidence of direct Mesopotamia–Indus contact, because it names a professional interpreter. Parpola's chapter is a fair tier-2 source for identifying Meluhha with the Greater Indus region (still the majority view, though not unanimous). The countercheck using the Penn seal from Ur is a good example of a style label not being a findspot.
 
-- **Felix's direction, one-sided record:** label this "Mesopotamian record only". The Indus script is undeciphered, so there is no Indus-side text of the contact. Also note that the seal's own findspot is unknown (bought, not excavated, per the museum's stylistic attribution).
+- **Felix's direction, one-sided record:** label this "Mesopotamian record only". The Indus script is undeciphered, so there is no Indus-side text of the contact. Also note that the seal has no recorded excavation findspot; its southern Mesopotamian origin rests on style.
 - **Link type:** this is exactly the cross-cradle contact Felix asked for, between the Mesopotamia and Indus cradles. Register it as a `contact` link between HC-indus and an Akkadian-period Mesopotamian card (none exists yet), rather than leaving it only in this file.
 - **Fits with the earlier review:** this entry dates to before 2200 BCE, which answers part of my first-review point that TRADE-indus-dilmun (2000–1700 BCE) runs past the Indus urban phase. The card rightly says not to splice the two into one itinerary.
 
