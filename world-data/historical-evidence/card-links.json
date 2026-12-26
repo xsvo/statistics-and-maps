@@ -56,6 +56,13 @@
           "role": "incoming",
           "target_id": "HC-saite-memphis",
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-saite-memphis"
+        },
+        {
+          "relationship_id": "REL-0014",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0014",
+          "role": "outgoing",
+          "target_id": "HC-alexander-babylon",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-alexander-babylon"
         }
       ]
     },
@@ -499,6 +506,21 @@
           "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid"
         }
       ]
+    },
+    {
+      "id": "HC-alexander-babylon",
+      "title": "Alexander III’s rule at Babylon",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-alexander-babylon",
+      "coverage": "transition-only context",
+      "links": [
+        {
+          "relationship_id": "REL-0014",
+          "relationship_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0014",
+          "role": "incoming",
+          "target_id": "HC-achaemenid",
+          "target_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid"
+        }
+      ]
     }
   ],
   "relationships": [
@@ -670,6 +692,19 @@
       "from": "HC-saite-memphis",
       "to": "HC-achaemenid",
       "scope": "Conquest and change of rule at Memphis in 525 BCE; neither the full satrapal perimeter nor a same-year transfer at distant sites is established."
+    },
+    {
+      "id": "REL-0014",
+      "url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0014",
+      "claim_id": "LINK-BAB-331",
+      "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-331",
+      "type": "local conquest",
+      "date": "October 331 BCE",
+      "date_role": "month of Alexander’s entry and change of control at Babylon",
+      "directed": true,
+      "from": "HC-achaemenid",
+      "to": "HC-alexander-babylon",
+      "scope": "Alexander's entry and change of rule at Babylon only; the battle of Gaugamela is a separate event. No exact entry day or imperial perimeter is asserted."
     }
   ]
 }

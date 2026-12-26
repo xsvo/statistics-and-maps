@@ -107,3 +107,11 @@
 [HC-saite-memphis: Saite Dynasty XXVI at Memphis](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-saite-memphis) → [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)  
 **Type:** local conquest · **Date:** 525 BCE (year of change of control at Memphis). Conquest and change of rule at Memphis in 525 BCE; neither the full satrapal perimeter nor a same-year transfer at distant sites is established.  
 **Evidence and countercheck:** [LINK-EG-525](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-eg-525).
+
+<a name="rel-0014"></a>
+
+## REL-0014
+
+[HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid) → [HC-alexander-babylon: Alexander III’s rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-alexander-babylon)  
+**Type:** local conquest · **Date:** October 331 BCE (entry and local change of rule; day uncertain). Alexander's entry and change of rule at Babylon only; the battle of Gaugamela is a separate event. No exact entry day or imperial perimeter is asserted.  
+**Evidence and countercheck:** [LINK-BAB-331](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-331).

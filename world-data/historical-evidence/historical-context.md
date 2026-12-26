@@ -42,6 +42,7 @@ Starting reference: [UK Parliamentary Archives · Union with Ireland Act](<https
 Direct card references:
 - [REL-0012](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012) (incoming) · [HC-neo-babylon: Neo-Babylonian rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-neo-babylon)
 - [REL-0013](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0013) (incoming) · [HC-saite-memphis: Saite Dynasty XXVI at Memphis](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-saite-memphis)
+- [REL-0014](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0014) (outgoing) · [HC-alexander-babylon: Alexander III’s rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-alexander-babylon)
 
 
 Feature labels: achaemenid empire. Context window: 550 BCE to 330 BCE.
@@ -925,3 +926,12 @@ Direct card references:
 - [REL-0013](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0013) (outgoing) · [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)
 
 **Transition-only card (525 BCE), not mapped.** [Bresciani’s chronology](https://www.iranicaonline.org/articles/egypt-i/) identifies Psamtik III as the last Saite pharaoh, not Amasis, whose reign is mentioned retrospectively on an Apis burial stela from Saqqara. Cambyses took Memphis during the conquest of 525 BCE. The locator is the Memphis area, not a claim of control over the whole Nile Valley on the same day. This card is not the much earlier [New Kingdom Egypt](#hc-new-egypt) profile. See the [dated evidence and counterchecks](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-eg-525).
+
+<a name="hc-alexander-babylon"></a>
+
+## HC-alexander-babylon · Alexander III’s rule at Babylon
+
+Direct card references:
+- [REL-0014](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0014) (incoming) · [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)
+
+**Transition-only card (October 331 BCE); not mapped.** This refers to the city of Babylon and Alexander III of Macedon, not Alexander IV, a calendar era, or the entire Macedonian Empire. Mazaeus’s appointment after surrender is administrative continuity under different rule, not political continuity. The later [Seleucus lead](uk-to-uruk-leads.md#uruk-babylon-311) is not a direct successor from this card. [Sources and counterchecks](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-331).
