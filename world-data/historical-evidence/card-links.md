@@ -99,3 +99,11 @@
 [HC-neo-babylon: Neo-Babylonian rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-neo-babylon) → [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)  
 **Type:** local conquest · **Date:** 539 BCE (year of change of control at Babylon). Conquest at Babylon only; the army’s entry and Cyrus’s arrival are distinct. No synchronized empire-wide change or outline is asserted.  
 **Evidence and countercheck:** [LINK-BAB-539](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-539).
+
+<a name="rel-0013"></a>
+
+## REL-0013
+
+[HC-saite-memphis: Saite Dynasty XXVI at Memphis](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-saite-memphis) → [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)  
+**Type:** local conquest · **Date:** 525 BCE (year of change of control at Memphis). Conquest and change of rule at Memphis in 525 BCE; neither the full satrapal perimeter nor a same-year transfer at distant sites is established.  
+**Evidence and countercheck:** [LINK-EG-525](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-eg-525).

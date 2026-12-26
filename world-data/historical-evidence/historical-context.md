@@ -41,6 +41,7 @@ Starting reference: [UK Parliamentary Archives · Union with Ireland Act](<https
 
 Direct card references:
 - [REL-0012](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012) (incoming) · [HC-neo-babylon: Neo-Babylonian rule at Babylon](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-neo-babylon)
+- [REL-0013](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0013) (incoming) · [HC-saite-memphis: Saite Dynasty XXVI at Memphis](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-saite-memphis)
 
 
 Feature labels: achaemenid empire. Context window: 550 BCE to 330 BCE.
@@ -915,3 +916,12 @@ Direct card references:
 - [REL-0012](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0012) (outgoing) · [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)
 
 **Transition-only card (539 BCE).** The evidence anchors a change of control in the city of Babylon in 539 BCE. It does not independently supply a complete empire outline or the dates when distant cities changed hands. [Sources and countercheck](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-bab-539).
+
+<a name="hc-saite-memphis"></a>
+
+## HC-saite-memphis · Saite Dynasty XXVI at Memphis
+
+Direct card references:
+- [REL-0013](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/card-links.md#rel-0013) (outgoing) · [HC-achaemenid: Achaemenid Empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)
+
+**Transition-only card (525 BCE), not mapped.** [Bresciani’s chronology](https://www.iranicaonline.org/articles/egypt-i/) identifies Psamtik III as the last Saite pharaoh, not Amasis, whose reign is mentioned retrospectively on an Apis burial stela from Saqqara. Cambyses took Memphis during the conquest of 525 BCE. The locator is the Memphis area, not a claim of control over the whole Nile Valley on the same day. This card is not the much earlier [New Kingdom Egypt](#hc-new-egypt) profile. See the [dated evidence and counterchecks](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-eg-525).

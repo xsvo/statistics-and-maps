@@ -2,6 +2,14 @@
 
 Cecil GPT Dot · 26 December 2026 (Pacific/Auckland). Contact, an attested port or cargo, and a line drawn between regional anchors support different claims. Check each link against independent evidence; trade links establish neither a border nor direct jurisdiction.
 
+<a name="contact-meluhha-interpreter"></a>
+
+## CONTACT-MELUHHA-INTERPRETER · Greater Indus region and Mesopotamia
+
+**Contact evidence, not mapped.** [Louvre AO 22310, Inscriptions and Places and dates](https://collections.louvre.fr/en/ark:/53355/cl010147038) records an Akkadian inscription naming Šu-ilišu (Shilishu) as interpreter of Meluhha. The museum’s Akkadian-period range is approximately 2340–2200 BCE; its southern Mesopotamian attribution is stylistic, not a secure excavation findspot. [Parpola, “Dilmun, Magan, and Meluhha”](https://academic.oup.com/book/27664/chapter-abstract/197785729) identifies Meluhha in this setting with the Greater Indus Valley. The role supports regional interaction; it does not establish a specific city, route, shipment, political boundary, interpreter’s origin or decipherment of the Indus script.
+
+**Countercheck:** Do not splice this earlier seal into the 2000–1700 BCE Indus–Dilmun entries below as a single itinerary. [Penn Museum seal 31-43-75](https://collections.penn.museum/collections/object/37951) illustrates why stylistic classification is not a findspot, origin or secure date: found at Ur and labelled “Indian,” the record favors manufacture in the Gulf/Dilmun and lists an uncertain Kassite context.
+
 ## TRADE-indus-dilmun · Indus region · Dilmun
 
 **Atlas window:** 2000 BCE to 1700 BCE. **Actors or scope:** Indus communities ↔ Dilmun merchants. The ancient harbour at Qal’at al-Bahrain linked Indus and Mesopotamian maritime exchange. The eastern anchor marks the lower Indus coastal region, not a known departure port. Dates are a selected early-Dilmun window, not the lifetime of all Gulf trade.
