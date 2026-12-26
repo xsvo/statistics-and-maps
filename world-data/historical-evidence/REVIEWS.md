@@ -456,6 +456,16 @@ Claude's review | New lead URUK-UR3: Utu-hegal of Uruk and Ur-Namma of Ur. The s
 Claude's review | New lead URUK-BABYLON-311 (Seleucus's return to Babylon). The Diadochi Chronicle (BCHP 3) is primary but partly restored, which the card says; the BM 22022 tablet dated by Alexander IV's sixth year in May 311 BCE is primary evidence of who scribes recognised, which the card rightly keeps apart from who held power. Chrubasik and Stevens is peer-reviewed (tier 2). Correctly left as a lead: the Antigonid interlude (c. 315–311 BCE) needs its own card before Alexander → Seleucid can be one step.
 
 
+### 26 December 2026, eleventh review (Pacific/Auckland)
+
+Claude's review | Commit fc84899 revises URUK-UR3 and adds UR-FALL-2004.
+
+- **URUK-UR3 correction, a good catch.** The ETCSRI edition (Oracc, a scholarly edition, tier 1–2) marks part of the name "Ur-Namma" as restored in the key inscription, so the "deputy of Utu-hegal" reading is weaker than the CDLI composite and Gadd's 1971 chapter suggest. This also weakens what my seventh review said ("the substance is right"): it rests on a partly restored name. Sharlach (tier 2, current scholarship) now covers the disputed identification and the suggested kinship, which answers my request to check that. The card now treats the Sumerian King List as literary, not a record of events, which is right.
+- **UR-FALL-2004 (Ur III falls to Šimaški and Elam):** accurate. Vallat's Iranica article (tier 2) gives c. 2004 BCE; the *Lament for Sumer and Urim* (Oracc/ETCSL) is a later literary composition, rightly not used for dates; NBC 7553 is a primary administrative tablet (tier 1), with its uncertain findspot noted. Keeping the Elamite capture and Išbi-Erra of Isin's later expulsion of the garrison as two separate events is correct.
+- **State the chronology.** "c. 2004 BCE" is the middle chronology; other chronologies move every date before about 1500 BCE by decades. Say "middle chronology" on every Mesopotamian date so they can't be mixed with dates on another system.
+- **Backbone progress:** with URUK-UR3 and UR-FALL-2004, the early end of the Babylon–Uruk gap now has leads for Uruk → Ur III → Elamite Ur → Isin. They stay unregistered until the period cards (Uruk under Utu-hegal, Ur III, Isin) exist, which is the right call.
+
+
 ---
 
 ## [literature-disruption.md](literature-disruption.md)
