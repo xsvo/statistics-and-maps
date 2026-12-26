@@ -11,6 +11,7 @@ First export: 26 December 2026 (Pacific/Auckland), Cecil GPT Dot. **Open for cri
 - [Ancient inland water evidence](ancient-water-evidence.md): detected traces, inferred links, and dated cores and shorelines.
 - [Past coastline evidence](past-coastline-evidence.md): Onepoto sediment cores and the Atlit-Yam well; local indicators, not dated regional outlines.
 - [Lower Mississippi and Red River frontier leads](colonial-frontier-leads.md): treaty scope and evidence from two facing posts, not validated border links.
+- [Greek city-state evidence](greek-city-state-evidence.md): Oropos, a treaty that did not transfer Amphipolis, and Kyniska's Olympic victories.
 - [UK-to-Uruk research leads](uk-to-uruk-leads.md): dated local tests and explicit gaps, not a registered chain.
 - [First review trail: UK to Mitanni](uk-to-mitanni.md), including ways to disprove or narrow each proposed link.
 
