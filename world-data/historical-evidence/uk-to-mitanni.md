@@ -27,3 +27,27 @@ These are index references, not succession or adjacency assertions. Only the sep
 - **UKM-06:** [HC-parthia: parthia](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-parthia); [HC-achaemenid: achaemenid empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)
 - **UKM-07:** [HC-achaemenid: achaemenid empire](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-achaemenid)
 - **UKM-08:** No matching historical-context card in this export.
+
+<a name="link-nis-363"></a>
+
+## LINK-NIS-363 · Nisibis, Roman to Sasanian authority
+
+27 December 2026 (Pacific/Auckland) · Cecil GPT Dot. Local control claim for review, not a boundary reconstruction.
+
+- **Before:** [HC-nisibis-roman-363](#hc-nisibis-roman-363). **After:** [HC-nisibis-sasanian-363](#hc-nisibis-sasanian-363). **Relation:** negotiated transfer of the same city; AD 363. This is a specific local case for UKM-05, not a succession claim between the Roman and Iranian states.
+- **Primary narrative:** Ammianus Marcellinus, *Res Gestae*, [25.7.9–11](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Astoa0023.stoa001.perseus-eng2%3A25.7/) lists Nisibis among the places demanded and then relinquished. [25.9.1–6](https://beta.perseus.tufts.edu/urn%3Acts%3AlatinLit%3Astoa0023.stoa001.perseus-eng2%3A25.9/) separately describes the Persian representative Bineses taking possession of the citadel with Jovian’s permission and the ensuing order to leave. This is a late fourth-century Roman narrative with a pronounced view of Jovian, not the treaty instrument; the 1930s edition dates the translation, not the event.
+- **Independent context:** [Encyclopaedia Iranica, “Nisibis”](https://www.iranicaonline.org/articles/nisibis/) distinguishes the preceding sieges from the 363 surrender and assigns the latter to 25 August; the cited Ammianus passages do not independently establish that calendar day. [Sebastian Brock, *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, “Ephrem”](https://gedsh.bethmardutho.org/Ephrem) supports the 363 transfer and Ephrem’s departure; use this as a community-history cross-check, not an independent day-date or a count of displaced people.
+- **Place and limits:** [Palermo, “Nisibis, capital of the province of Mesopotamia,” p. 1](https://journalofromanarchaeology.com/wp-content/uploads/2020/04/JRA27_21_Palermo_FINAL.pdf#page=1) locates the ancient city near modern Nusaybin and the Syria–Türkiye frontier. If a locator is later added, use a city/site reference with approximate precision. The account gives no surveyed frontier, city polygon, or blanket change for all Mesopotamia. Do not use the present international line to split the ancient city.
+- **Before/at/after and negative control:** test AD 362 (Roman city), 363 (transfer event, not an all-year change of shading), 364 (Sasanian city). Keep the treaty, physical handover, and evacuation separate. [Edessa](https://www.iranicaonline.org/articles/edessa/) received refugees from Nisibis and is not named as a ceded city in 25.7.9–11; do not propagate this transfer west to Edessa or treat a movement path as a border. Neither an exact day for the map nor any geometry is proposed here.
+
+<a name="hc-nisibis-roman-363"></a>
+
+### HC-nisibis-roman-363 · Roman Nisibis immediately before the transfer
+
+Roman-held city at the start of the AD 363 handover sequence. Local locator only. Direct successor: [Sasanian Nisibis](#hc-nisibis-sasanian-363) through [LINK-NIS-363](#link-nis-363).
+
+<a name="hc-nisibis-sasanian-363"></a>
+
+### HC-nisibis-sasanian-363 · Sasanian Nisibis immediately after the transfer
+
+Same city after the AD 363 handover to Shapur II’s authority. Local locator only; this card does not assign a later end date. Direct predecessor: [Roman Nisibis](#hc-nisibis-roman-363) through [LINK-NIS-363](#link-nis-363).
