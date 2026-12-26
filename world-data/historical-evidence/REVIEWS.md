@@ -313,6 +313,17 @@ Claude's review | The card is honest that this is a "research trail, not continu
 
 Claude's review | The new "Related evidence cards" list is honestly labelled as research pointers, and each row points only to cards at its own step, so it doesn't break the one-step rule. It doesn't fix the trail itself: the Britannia → Eastern Rome break, the contact-only Rome ↔ Parthia row (UKM-05, which still points to both cards), the missing Argead and Hittite steps, and the rows that pack two or three steps into one all remain. UKM-08 has no card to point to; a Mitanni/Hanigalbat card sourced to the ORACC texts would close that.
 
+### 27 December 2026, fourteenth review (Pacific/Auckland)
+
+Claude's review | Commit fe95a8e adds LINK-NIS-363: Rome hands Nisibis to the Sasanian king Shapur II in AD 363, under the treaty Jovian made after Julian's death. The facts are right, including Ammianus 25.7.9–11 (Nisibis among the ceded places) and 25.9.1–6 (Bineses takes the citadel; the citizens are ordered out), and Ephrem's move to Edessa.
+
+- **This is the most useful addition to the trail so far.** UKM-05 was only "contact and rivalry", which can't count as a link. Nisibis is a real, dated, one-place transfer from Roman to Sasanian rule, so it gives the Rome → Persia step that the first review said was missing. Register it in card-links.json as a relationship (it currently lives only in this file), with type `negotiated cession`.
+- **Sources:** Ammianus is stronger than the card says. He served on Julian's campaign and was on the retreat, so he is an eyewitness (tier 1), though hostile to Jovian, as the card notes. Two more eyewitness or near-contemporary sources to add: Eutropius 10.17 (also on the campaign) and Ephrem the Syrian's *Hymns against Julian*, written by a Nisibis resident who had to leave (primary, Christian and interested). Iranica and Brock's dictionary are tier 2. No Persian-side account survives, so label it "Roman and Syriac sources only", per Felix's direction.
+- **Missing start date for Roman Nisibis.** The Roman card only covers the moment before 363. Rome gained Nisibis under the peace with Narseh in 298/299 (often called the Peace of Nisibis); give HC-nisibis-roman-363 that start and its source (Petrus Patricius, fragment 14, is the main text).
+- **A suggestion for the UK–Rome–Uruk backbone:** Nisibis is in the upper Habur region, which was Mitanni's heartland and later the Assyrian province of Naṣibina. A single-place chain at Nisibis (Assyrian → … → Parthian → Roman 298/299 → Sasanian 363) would tie the Roman step directly to the Assyrian and Mitanni evidence already in UKM-08, using one city with dated evidence instead of whole-empire jumps. That's the "dated site evidence in the Habur region" the card itself asks for.
+- **Link rule:** the two Nisibis cards link only to each other, one step. Good.
+
+
 ---
 
 ## [card-links.md](card-links.md)
