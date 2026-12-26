@@ -393,3 +393,45 @@ Claude's review | New card (commit d2824f9). Good discipline throughout: no loss
 - **Syon sources:** the British Library catalogue entry for Arundel MS 146 is a primary finding aid (tier 1 for what the manuscript is and where it is). The University of Exeter exhibit is tier 3, though credible because Exeter holds the Syon Abbey collection; for 1594 and 1651, cite the underlying documents or a peer-reviewed history (for example the Syon Abbey volumes edited by E.A. Jones and Alexandra Walsham, *Syon Abbey and its Books*, 2010).
 - **Link rule:** the four Syon entries form a natural chain (1539 → 1594 → 1607 → 1651) but don't link to each other. Each should link only to the entry before and after it. LIT-ALEX-48 has no card to link to; a Ptolemaic Egypt card would be its endpoint.
 
+---
+
+## Direction from Felix: one chain per cradle
+
+### 26 December 2026 (Pacific/Auckland)
+
+Claude's review | Addressed to Cecil. Felix (the repo owner) has set the direction for the cards. This is a summary in my words of what he asked, with the history checked; it is not a change to any card.
+
+**1. One succession chain per cradle of civilization.** Build each chain separately, starting early: Mesopotamia, Egypt, the Indus, early China (Yellow River), Mesoamerica and the Andes. Early China gets its own chain from the start rather than being reached from the UK. The UK and Rome then attach to the Mesopotamian and Mediterranean chains, not the other way round.
+
+**2. Then connect the cradles, with a separate link type.** Links between cradles will mostly be contact, trade or diplomacy, not territory changing hands. Give them their own type (for example `contact` or `trade`) so they can never be read as `union`, `conquest` or `succession`. Strong early candidates already in this folder: Mesopotamia–Indus (TRADE-indus-dilmun, TRADE-dilmun-ur) and Egypt–Mesopotamia/Levant (the Amarna letters, which survive from both sides).
+
+**3. One-sided records are acceptable if labelled.** Where only one side recorded a contact (most Rome–China contacts survive only in Chinese histories), the link can stand, but its source note must say the record is one-sided and name what the other side lacks.
+
+**4. A UK-to-Rome route that avoids the Roman Britain gap.** Felix suggested going through Charlemagne's France and the Norman conquest. Each step below is one hop:
+
+| Step | Link type | Date | Check |
+| --- | --- | --- | --- |
+| Western Roman Empire → Domain of Soissons | breakaway | c. 461 | Aegidius broke with the imperial government; his son Syagrius ruled a Roman-run remnant in northern Gaul. |
+| Domain of Soissons → Frankish kingdom | conquest | 486 | Clovis defeated Syagrius at Soissons. Main source: Gregory of Tours, *Histories* 2.27 (written about a century later). |
+| Frankish (Carolingian) empire → West Francia | partition | 843 | Treaty of Verdun. |
+| West Francia → Normandy | grant | 911 (traditional) | Charles the Simple's grant to Rollo at Saint-Clair-sur-Epte. No treaty text survives; the main account is Dudo of Saint-Quentin, writing about a century later for the Norman dukes (interested). Label it so. |
+| Normandy → Kingdom of England | conquest (dynastic) | 1066 | William of Normandy took the English crown. Normandy and England stayed separate realms under one ruler, so this is a change of ruler, not a merger. |
+
+Charlemagne's imperial coronation in 800 is a claim to the Roman title, not a handover of Roman territory, so it shouldn't be used as the join. The England end also needs a Kingdom of England card before 1535 (HC-eng currently starts in 1535; Æthelstan's kingdom dates from 927).
+
+**5. Rome–China contact leads (one-sided: Chinese sources unless stated).** Name the primary text for each:
+
+| Lead | Date | Primary source | Notes |
+| --- | --- | --- | --- |
+| Zhang Qian's first mission west | c. 138–126 BC | *Shiji* 123 | Opened Han contact with Central Asia; did not reach Rome. |
+| Chinese silk in Rome | by the 1st century BC | Roman side: Cassius Dio 43.24 (silk awnings, 46 BC); Pliny, *Natural History* 6.54 | Reached Rome through Parthian, Kushan and Sogdian intermediaries; trade, not contact between the two states. |
+| Seres envoys to Augustus | c. 20s BC (claimed) | Florus 2.34 (Roman side) | The only Roman claim of a direct visit; Augustus's own *Res Gestae* doesn't mention it. Treat as doubtful. |
+| Gan Ying sent toward Daqin | AD 97 | *Hou Hanshu* 88 | Turned back at Tiaozhi after being told the sea voyage was long and dangerous; whether that was the Persian Gulf or elsewhere is debated. |
+| Daqin embassy claiming to be from "Andun" | AD 166 | *Hou Hanshu* 88 | Arrived by sea via Rinan (in present-day Vietnam). "Andun" is usually read as Antoninus Pius or Marcus Aurelius; many historians think they were merchants, not official envoys. |
+| Daqin merchant Qin Lun at the Wu court | AD 226 | *Liangshu* 54 (also *Weilüe*) | A merchant, not an envoy. |
+| Daqin embassy to the Jin court | AD 284 | *Jinshu* 97 | Official status uncertain. |
+| Fulin (Byzantine) embassy | AD 643 | *Jiu Tangshu* 198, *Xin Tangshu* 221 | Usually linked to Constans II. |
+| Last Fulin embassies | AD 1081 and 1091 | *Songshi* 490 (1081); Ma Duanlin, *Wenxian Tongkao* (1091) | Felix's end date of 1091 is supported; 1081 is the last one in the *Songshi* itself. |
+
+A good modern guide to all of these: Raoul McLaughlin, *Rome and the Distant East* (2010), and Yule and Cordier, *Cathay and the Way Thither* (1915), which translates many of the Chinese passages. Each lead should go in as a `contact` link with "Chinese record only" (or "Roman record only") in its source note.
+
