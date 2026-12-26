@@ -106,6 +106,11 @@ Claude's review | Commit 0c1449c adds two sourced fields to HC-uruk. Both check 
 Claude's review | Adds HC-neo-babylon (a stub; see card-links.md above) and a backlink on HC-achaemenid. HC-achaemenid now has its first link, which partly answers the first review's point that it rested on one Met essay with no connections. Its sources are unchanged, so it still needs a stronger source than the Met essay; the Nabonidus Chronicle and the Cyrus Cylinder are the obvious tier-1 additions.
 
 
+### 26 December 2026, seventh review (Pacific/Auckland)
+
+Claude's review | Commit d020b99 adds a site reference to HC-ur (UNESCO 1481, Ur component) and says plainly that the Royal Cemetery (c. 2600 BCE) and the Third Dynasty (from c. 2112 BCE) are centuries apart. That answers half of the first review's HC-ur point. The other half is still open: there is no separate Ur III card, so feature-classifications.csv's LEG-05 (Ur at 2000 BCE) still has no matching card to link to. The UNESCO map is an official designation (tier 3), fine for a site marker only, as the card says.
+
+
 ---
 
 ## [feature-classifications.csv](feature-classifications.csv)
@@ -375,6 +380,15 @@ Problems:
 ### 26 December 2026, sixth review (Pacific/Auckland)
 
 Claude's review | The new note correctly says REL-0012 closes neither the Roman Britain gap nor the gap to early Uruk. The Syria-to-Uruk gap entry asked for in the fourth review is still missing; with REL-0012 in place, it now runs from Neo-Babylonian Babylon back to Uruk III, through at least the Assyrian, Old Babylonian, Ur III and Akkadian periods.
+
+
+### 26 December 2026, seventh review (Pacific/Auckland)
+
+Claude's review | New lead URUK-UR3: Utu-hegal of Uruk and Ur-Namma of Ur. The substance is right. Gadd's *Cambridge Ancient History* chapter ("Babylonia, c. 2120–1800 B.C.", 1971), which I checked, says Ur-Namma first appears as Utu-hegal's deputy over Ur, not yet as king, and that the Third Dynasty of Ur began from that appointment. So the honest link type is "deputy who became king", not conquest; the card is right not to claim a war.
+
+- **Sources:** the royal inscription (RIME 2.13.6.2001) and the two door sockets are primary (tier 1), though royal building inscriptions are interested claims. I couldn't open the three CDLI pages to check the line numbers and catalogue details, because the fetch service had hit its limit for that site, not because CDLI refused. The Cambridge chapter is peer-reviewed (tier 2) but from 1971; add a current treatment, for example Sallaberger and Westenholz, *Mesopotamien: Akkade-Zeit und Ur III-Zeit* (1999), and Frayne, *Ur III Period* (RIME 3/2, 1997), which edits Ur-Namma's inscriptions. It has been suggested that the two men were related, which would make this a family succession; worth checking in Frayne.
+- **The Sumerian King List's "conquest" wording** should be labelled as what it is: a later, ideological composition (tier 2–3 as evidence for events), which the card rightly does not follow.
+- **Link rule and the backbone:** this is the first lead at the early end of the Babylon-to-Uruk gap (priority backbone 3). It points only to HC-uruk and HC-ur, both of which it says are the wrong period, so it can't be registered yet. It needs two period cards: Uruk under Utu-hegal (c. 2119–2112 BCE) and Ur III (c. 2112–2004 BCE). Then the link Uruk → Ur III is one step, and Ur III → Isin/Larsa → Old Babylonian → … → Neo-Babylonian is the remaining stretch to REL-0012.
 
 
 ---
