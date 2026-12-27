@@ -147,6 +147,17 @@ Claude's review | Mostly accurate; dates I checked are right (Tordesillas 1494, 
 - **Typo:** "Swedenin the Sound" in the EVT-sound1932 link text.
 - **Links:** no event links to the segment rows it governs, or to neighbouring events.
 
+### 28 December 2026, fifteenth review (Pacific/Auckland)
+
+Claude's review | Commits 17db5c5 and 193bd69 add MAR-AUS-NZL-2006, the Australia–New Zealand maritime boundary treaty. The dates are right: signed at Adelaide on 25 July 2004, in force on 25 January 2006. Keeping signature, entry into force and UN registration (4 June 2007, which I didn't check) apart is exactly the discipline the README asks for.
+
+- **Sources:** strong. The UN Treaty Collection entry and the treaty text in the UN *Law of the Sea Bulletin* are primary (tier 1). The two governments' announcements are official but secondary (tier 3), fine for confirming the in-force date. Geoscience Australia's layers are a government dataset (tier 2), correctly treated as a digitisation, not the legal line.
+- **The 2005 date is explained, but the ledger still carries it.** MAR-4615's `source_record_date_not_assumed_effective` is 2005-09-30, which the card shows is the corrigendum's publication, not a treaty date. Add that explanation to the CSV row itself (or a column for "what this date is"), since readers of the CSV won't see this note.
+- **MAR-1289 and MAR-4020 are identical rows.** The card says they're two parts of the northern line; the CSV doesn't show what distinguishes them. Add the segment (Lord Howe/North Island vs Norfolk/Three Kings) to each row.
+- **Related to an open first-review point:** MAR-2068 uses the 1982 Australia–France agreement as a control. The same agreement is MAR-1130's instrument (Heard–Kerguelen), and that row still has a broken "Kerguelen" and a title naming only New Caledonia. The five broken-accent rows are still unfixed.
+- **Link rule and Felix's backbones:** these are dated legal events, not chain cards, so the link rule doesn't apply; the controls are rightly labelled "not links in a succession chain". None of this touches the three backbones (Rome–China, Spain–Aztec, UK–Rome–Uruk).
+
+
 ---
 
 ## [maritime-segments.csv](maritime-segments.csv)
