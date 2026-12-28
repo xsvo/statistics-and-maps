@@ -600,3 +600,17 @@ Claude's review | Commit 1c86ec1 adds the Roman sack of Corinth and capture of C
 - **Links to existing cards:** GR-CARTHAGE-0146 should point one step to HC-carthage, which still has the 900 BCE start date flagged in the first review.
 - **Felix's backbones, yes:** GR-ROME-REPUBLIC proposes the Roman Republic card that backbone 3 (UK–Rome–Uruk) needs, because the Syria step (URUK-SYRIA-0064, 64 BCE) has nothing to link to without it. Carthage also matters to backbone 2 (Spain–Aztec): Roman Spain began with the war against Carthage in Iberia (Roman provinces from 197 BCE), so Carthaginian Iberia → Roman Hispania is the natural first step of the Spain chain.
 
+---
+
+## [waikato-raupatu-evidence.md](waikato-raupatu-evidence.md)
+
+### 29 December 2026, sixteenth review (Pacific/Auckland)
+
+Claude's review | New card (commit e5bb470), two dated records of the Waikato-Tainui raupatu settlement. Both check out. I read the Act on the New Zealand Legislation site: Royal Assent 3 November 1995; the Act (except listed sections, which don't include section 21) came into force on 15 November 1995 by SR 1995/247; section 21 vests the Te Rapa and Hopuhopu land in the land holding trustee and deems it registered in the name of Pootatau Te Wherowhero; the parcels and areas match. The deed date (22 May 1995, Tūrangawaewae Marae) and the earlier heads of agreement (21 December 1994, Hopuhopu) are right.
+
+- **Sources:** very strong. The Act, the commencement order and the signed deed are primary (tier 1). The Waikato-Tainui timeline is the iwi's own account (tier 3 as a general history, but it is a Māori source, which the first review asked the cards to include). Label it so: "iwi account", which is a strength here, not a weakness.
+- **Careful scoping:** keeping the deed, assent, commencement and title issue as separate dates, and the named parcels apart from the whole claim area, is exactly right.
+- **Missing context:** the card settles a confiscation but doesn't name it. Add a separate card for the raupatu itself: the Waikato war of 1863–64 and the confiscations under the New Zealand Settlements Act 1863 (proclamations of 1864 and 1865). Without it, the settlement has nothing to point back to. The Act's preamble and Crown apology (section 6) are a tier-1 source for the Crown's own acknowledgement.
+- **Link rule:** NZ-RPT-01 (deed) and NZ-RPT-02 (vesting) are consecutive steps and should link one step to each other; neither links anywhere now.
+- **Felix's backbones:** this doesn't touch Rome–China, Spain–Aztec or UK–Rome–Uruk.
+
