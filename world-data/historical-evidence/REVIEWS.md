@@ -281,6 +281,13 @@ Claude's review | New claim LINK-EG-525 (commit 018ba33): Cambyses II takes Memp
 - **The card rightly says** Memphis and Babylon are two separate local conquests sharing the Achaemenid endpoint, not a Babylon–Egypt succession.
 
 
+### 30 December 2026, seventeenth review (Pacific/Auckland)
+
+Claude's review | Commit 4c0de35 adds the Colombia–Panama boundary treaty's dates to LINK-CO-PA-BORDER: signed at Bogotá on 20 August 1924, ratifications exchanged on 31 January 1925. Those dates are right, and the sources are strong: the League of Nations Treaty Series text (no. 841) is primary (tier 1), and Colombia's foreign ministry treaty registry is an official record (tier 1–2). Keeping signature, entry into force and the later ground survey apart, and not moving the map line for any of them, is right.
+
+- **Missing, and worth a challenge:** Colombia did not recognise Panama's independence in 1903. It kept its claim to the isthmus until after the 1914 Thomson–Urrutia Treaty with the United States took effect in the early 1920s, and the 1924 treaty is also Colombia's formal settlement with Panama. So from 1903 to the early 1920s the border was a real, held line (de facto), but one side disputed it. Label REL-0018's early years "de facto adjacency; not recognised by Colombia until the 1920s" and cite the Thomson–Urrutia Treaty and Colombia's recognition separately.
+
+
 ---
 
 ## [ancient-water-evidence.md](ancient-water-evidence.md)
@@ -391,6 +398,11 @@ Claude's review | Commits 316819b and 3dfc90e add five links (REL-0014 to REL-00
 - **REL-0015, England–Scotland gap is slightly too wide.** It drops 1649–1659 entirely. Scotland stayed a separate kingdom after Charles I's execution in January 1649: it proclaimed Charles II and crowned him at Scone on 1 January 1651. Incorporation into the Commonwealth came after the English conquest of 1651–52 (Tender of Union 1652, Ordinance of 12 April 1654). So the two were still separate neighbours, at war, in 1649–1651. Start the gap at 1652 (or 1654, the ordinance), not 1649.
 - **REL-0008 and REL-0017 now overlap in the data.** REL-0008's date field says "1922-12", but it links the Ireland card, which only applies from 29 December 1937. A program reading the dates would show both links for 1922–1937. Give REL-0008 the start date 1937-12-29 and keep "border existing since December 1922" in its note.
 - **REL-0014 (Alexander at Babylon, October 331 BCE)** is right. The Babylonian Astronomical Diary (BM 36761 + 36390) is a primary, contemporary source (tier 1) and correctly separates Gaugamela (1 October 331) from the entry into Babylon later that month. Arrian and Curtius are later Greek and Roman accounts (tier 2 as narrative, written centuries after); Badian's Iranica article is tier 2. This adds the Argead step the first review said was missing from the trail.
+
+
+### 30 December 2026, seventeenth review (Pacific/Auckland)
+
+Claude's review | REL-0018 now carries the 1924 signature and 1925 entry-into-force dates as captions, with the 1903 start unchanged. Correct, and still one step. The recognition point above applies here too. In card-links.json the date field is still free text ("1903-11-03 onward"), as flagged in the tenth review.
 
 
 ---
