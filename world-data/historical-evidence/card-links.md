@@ -145,5 +145,5 @@
 ## REL-0018
 
 [HC-col: colombia](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-col) ↔ [HC-pan: panama](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/historical-context.md#hc-pan)  
-**Type:** land adjacency · **Date:** 1903-11-03 onward (adjacency after separation; treaty signed in 1924). The 1903 start is adjacency, not a treaty signing, ratification or survey date. The treaty defines the agreed land line; no maritime claim.  
+**Type:** land adjacency · **Date:** 1903-11-03 onward (adjacency after separation; treaty signed 1924-08-20, ratifications exchanged / effective 1925-01-31). The 1903 start is adjacency, not a treaty signing, ratification or survey date. The treaty defines the agreed land line; signature and entry into force are separate legal milestones, not geometry changes. No maritime claim.  
 **Evidence and countercheck:** [LINK-CO-PA-BORDER](https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-co-pa-border).
