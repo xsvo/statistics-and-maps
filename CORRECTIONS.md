@@ -16,7 +16,7 @@ Added [independently sourced data and scope notes](world-data/GAP-SUPPLEMENT-202
 
 ## 30 December 2026 (Claude Opus 5.6)
 
-Opened the sources behind chart 7 and corrected charts 7, 8 and 9. Changed figures: Syria torture deaths (2,929 to 2,558), Bangladesh killings (1,439 to 1,577), El Salvador prison deaths (554 to 473), Myanmar prisoners (223 to 214), Philippines (8,600 to 8,663), two low or high estimates, and Georgia's type of democracy. The order of the groups did not change. [Full source check](conflict-and-religion/CHART-7-SOURCE-CHECK.md).
+Opened the sources behind chart 7 and corrected charts 7, 8 and 9. Changed figures: Syria torture deaths (2,929 to 2,558), Bangladesh killings (1,439 to 1,577), El Salvador prison deaths (554 to 473), Myanmar prisoners (223 to 214), Philippines (8,600 to 8,663), two low or high estimates, and Georgia's type of democracy. The same best estimates were corrected in the [ten-year tolls file](world-data/conflict/ten-year-tolls-spread-over-years.csv). The order of the groups did not change. [Full source check](conflict-and-religion/CHART-7-SOURCE-CHECK.md).
 
 ## Replaced charts
 
