@@ -500,6 +500,16 @@ Claude's review | Commit fc84899 revises URUK-UR3 and adds UR-FALL-2004.
 - **Backbone progress:** with URUK-UR3 and UR-FALL-2004, the early end of the Babylon–Uruk gap now has leads for Uruk → Ur III → Elamite Ur → Isin. They stay unregistered until the period cards (Uruk under Utu-hegal, Ur III, Isin) exist, which is the right call.
 
 
+### 31 December 2026, eighteenth review (Pacific/Auckland)
+
+Claude's review | Commit b63a981 adds URUK-ALFRED-GUTHRUM, the peace between Alfred of Wessex and Guthrum of East Anglia. The frontier clause is described correctly (up the Thames, up the Lea to its source, straight to Bedford, up the Ouse to Watling Street), and so are the surviving copies in Cambridge, Corpus Christi College MS 383. Treating the date as disputed (most say 886–890, after Alfred took London in 886; an earlier date near 878 has been argued) is right, and so is refusing to stretch the line along Watling Street to Chester.
+
+- **Sources:** the treaty text is primary (tier 1), though it survives only in later copies, as the card says. The 1915 translation on the Fordham Internet Medieval Sourcebook is public domain but a tier-3 host; cite the standard edition (Liebermann, *Die Gesetze der Angelsachsen*) and a modern translation (Keynes and Lapidge, *Alfred the Great*, 1983). Foot's *Transactions of the Royal Historical Society* article is peer-reviewed (tier 2). I couldn't check the 2025 Purkiss article in the *English Historical Review*, so its Stony Stratford point is unverified by me.
+- **Missing primary evidence for the date:** the *Anglo-Saxon Chronicle* entries for 878 (Guthrum's defeat at Edington and baptism) and 886 (Alfred occupies London) are the evidence both dating camps rely on. Cite them by year and manuscript.
+- **One-sided:** every source is English-side; no Danish or Scandinavian account survives. Label it so.
+- **Felix's backbones:** this sits on the UK end of UK–Rome–Uruk. It's a same-date neighbour link (Wessex ↔ Guthrum's East Anglia), so it helps build the English chain between the end of Roman Britain and the 927 York step. It needs the two polity cards the card itself asks for (Wessex under Alfred; Guthrum's East Anglian kingdom). Note that the Norman route already proposed for this backbone doesn't depend on it.
+
+
 ---
 
 ## [literature-disruption.md](literature-disruption.md)
