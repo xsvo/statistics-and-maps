@@ -14,6 +14,10 @@ Added [one list of everything left out](OMISSIONS.md), with reasons and original
 
 Added [independently sourced data and scope notes](world-data/GAP-SUPPLEMENT-2026-12-24.md), including published youth aggregates, homicide, police records, Somalia’s drought-related excess mortality, and reusable modern boundaries. Original privacy protections and blanks stay in place; no legacy charts were reissued.
 
+## 30 December 2026 (Claude Opus 5.6)
+
+Opened the sources behind chart 7 and corrected charts 7, 8 and 9. Changed figures: Syria torture deaths (2,929 to 2,558), Bangladesh killings (1,439 to 1,577), El Salvador prison deaths (554 to 473), Myanmar prisoners (223 to 214), Philippines (8,600 to 8,663), two low or high estimates, and Georgia's type of democracy. The order of the groups did not change. [Full source check](conflict-and-religion/CHART-7-SOURCE-CHECK.md).
+
 ## Replaced charts
 
 Only current charts are in this repository. Replaced versions were left out so that nobody quotes them by mistake.

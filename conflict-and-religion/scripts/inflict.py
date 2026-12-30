@@ -16,9 +16,9 @@ def X_(c,k):return next(q for q in X if q[0]==c and q[1]==k)
 y=X_('YEM','famine');g=X_('PSE','famine')
 E+=[('SAU','YEM','famine',y[2]//2,y[3]//2,y[4],0,'War famine 2016-21, half of the total','Half to the coalition blockade and bombing, half to Yemen’s own side: my assumption. Total: '+y[7],y[8]),
 ('ISR','PSE','famine',g[2],g[3],g[4],0,'Gaza hunger and disease to Aug 2025',g[7],g[8]),
-('ISR','PSE','custody',98,98,98,1,'Palestinian detainees, Oct 2023 to late 2025','Physicians for Human Rights Israel',''),
-('RUS','UKR','custody',170,170,170,1,'Ukrainian prisoners held by Russia','UN human rights office','https://ukraine.ohchr.org/'),
-('SAU','ETH','civ',655,655,655,0,'Ethiopian migrants killed at the border 2022-23','Human Rights Watch','https://www.hrw.org/news/2023/08/21/saudi-arabia-mass-killings-migrants-yemen-border')]
+('ISR','PSE','custody',98,98,98,1,'Palestinian detainees, Oct 2023 to late 2025',X_('ISR','custody')[7],X_('ISR','custody')[8]),
+('RUS','UKR','custody',170,170,170,1,'Ukrainian prisoners held by Russia',X_('RUS','custody')[7],X_('RUS','custody')[8]),
+('SAU','ETH','civ',655,655,655,0,'Ethiopian migrants killed at the border 2022-23','Human Rights Watch: at least 655, estimated by ten interviewees over 11 crossings','https://www.hrw.org/report/2023/08/21/they-fired-us-rain/saudi-arabian-mass-killings-ethiopian-migrants-yemen-saudi')]
 MOVED={('PSE','famine'),('ISR','custody'),('RUS','custody')}
 K=('battle','civ','famine','custody','executed')
 def build(mode):

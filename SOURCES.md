@@ -8,7 +8,7 @@ Terms were checked on 23 December 2026. This is a plain reading of them, not leg
 |---|---|---|---|
 | [UCDP Georeferenced Event Dataset 26.1](https://ucdp.uu.se/downloads/) | 1–10 | CC BY 4.0 | Totals by country and conflict |
 | [V-Dem](https://v-dem.net/data/the-v-dem-dataset/) v16 | 6–9, 12 | CC BY-SA 4.0 | Government types and average torture ratings |
-| [Pew Research Center](https://www.pewresearch.org/terms-and-conditions/) | 1–9, 12 | Attribution and a disclaimer; no full reproduction | Shares and labels used in the charts, not full tables |
+| [Pew Research Center](https://www.pewresearch.org/terms-and-conditions/) | 1–9, 12 | Attribution and a disclaimer; no full reproduction. Exact pages: [religion by country, 2020](https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020/), [Shia shares, 2009](https://www.pewresearch.org/wp-content/uploads/sites/7/2009/10/Shiarange.pdf), [Global Christianity, 2011](https://www.pewresearch.org/wp-content/uploads/sites/20/2011/12/Christianity-fullreport-web.pdf) | Shares and labels used in the charts, not full tables |
 | [Correlates of War](https://correlatesofwar.org/data-sets/), including the World Religion Project | 5, 6, 12 | **No redistribution without written permission; no commercial use** | Totals and labels only |
 | [Targeted Mass Killing dataset](https://politicsir.cass.anu.edu.au/about-targeted-mass-killing-dataset) | 6 | No license found | 44 figures used in chart 6 |
 | [Political Terror Scale 2026](https://www.politicalterrorscale.org/Data/Download.html) | 7, 8 | No license found for the data (its codebook is CC BY-NC 4.0) | Ten-year averages by country |
@@ -23,6 +23,8 @@ Terms were checked on 23 December 2026. This is a plain reading of them, not leg
 | [Bai, Chum and Liu](https://www.researchsquare.com/article/rs-8080057/v1), Beyond the Gender Binary (preprint) | 13 | CC BY 4.0 | Workers by group, worked out from table 2 |
 | [Sansone and Carpenter 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7673532), Turing's children | 13 | CC BY 4.0 | Rates from table 2, and counts worked out from it |
 | [Natural Earth](https://www.naturalearthdata.com) | 1, 4, 14 | Public domain | Outlines |
+
+Also used in charts 7 to 9: [Freedom House scores](https://freedomhouse.org/country/scores) for nine small states, and Wikipedia's [list of countries by system of government](https://en.wikipedia.org/wiki/List_of_countries_by_system_of_government) for types of democracy. Every source for chart 7, with the exact page and the result of checking it, is in the [chart 7 source check (Claude Opus 5.6)](conflict-and-religion/CHART-7-SOURCE-CHECK.md).
 
 Single figures quoted from reports, such as Amnesty International's yearly counts or an ACLED total, are cited row by row in the `-sources.csv` files. The reports and datasets themselves are not copied here.
 

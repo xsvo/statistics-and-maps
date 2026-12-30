@@ -12,7 +12,7 @@ On 23 December 2026 the raw inputs were downloaded again and the scripts rerun. 
 
 The [world-data](world-data/README.md) folder has no scripts here. Its figures can be checked against the linked sources, but not rerun.
 
-An identical rerun shows that the files match the scripts. It does not show that the choices, hand-entered numbers or sources are right. Those are what most need checking.
+An identical rerun shows that the files match the scripts. It does not show that the choices, hand-entered numbers or sources are right. Those are what most need checking. Charts 7 to 9 were corrected on 30 December 2026, so they match the current scripts and not the 23 December files.
 
 The PNG files were made by taking a screenshot of each SVG in Chrome, using the Inter font. Text may shift without that font.
 

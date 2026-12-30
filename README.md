@@ -110,10 +110,10 @@ More detail: [where each number comes from and what was withheld](SOURCES.md) ·
 ![Death rates by political system and largest religion, all causes, 2016 to 2025](conflict-and-religion/charts/political-systems-religions-all-deaths.png)
 
 - **Data:** [by country](conflict-and-religion/data/political-systems-religions-all-deaths-data.csv), [added deaths with a source for each](conflict-and-religion/data/added-deaths-and-sources-2016-2025.csv), [custody deaths](conflict-and-religion/data/custody-deaths-documented.csv) · **Scripts:** `extra.py`, `all_plot.py`
-- **Sources:** UCDP, V-Dem, Pew, Amnesty International, World Peace Foundation, UN bodies, Political Terror Scale, UNHCR, IDMC and others listed row by row.
+- **Sources:** UCDP, V-Dem, Pew, Amnesty International, World Peace Foundation, UN bodies, Political Terror Scale, UNHCR, IDMC and others listed row by row. [Each source checked against its figure (Claude Opus 5.6)](conflict-and-religion/CHART-7-SOURCE-CHECK.md).
 - **Method:** each country counts equally, whatever its population. Each sits in one political group, the type it held for most of the ten years. Muslim-majority countries form their own political group and are taken out of the others.
 - **Weak points:**
-  - First place depends on one estimate, for the Central African Republic. Without it, Muslim-majority countries come first.
+  - First place depends on one figure, 100,000 deaths in the Central African Republic. The source writes "100,000+" because data are lacking, so it is a floor and not a count. Without it, Muslim-majority countries come first.
   - Many famine and prison totals were spread evenly by year or carried forward for this chart. Some low estimates are just half the best one. North Korea's camp figure is prisoners multiplied by one former guard's report.
   - Giving Muslim-majority countries their own political group means that group mixes democracies, monarchies and dictatorships.
   - Ukraine counts as "other authoritarian" because V-Dem rated it below democracy in 7 of the 10 years. Its deaths come mostly from Russia's invasion.

@@ -1,6 +1,6 @@
 country_responsible,where_the_victims_were,type,low,best,high,source_strength,what,source,link
 Russia,Ukraine,conflict,124623,124623,124623,strong,"Fighting, strikes and killings of civilians",UCDP,
-Saudi Arabia,Yemen,famine,33500,111500,223000,weaker,"War famine 2016-21, half of the total","Half to the coalition blockade and bombing, half to Yemen’s own side: my assumption. Total: UNDP via de Waal 2025, Disasters, table of great famines; low Save the Children",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
+Saudi Arabia,Yemen,famine,33500,111500,223000,weaker,"War famine 2016-21, half of the total","Half to the coalition blockade and bombing, half to Yemen’s own side: my assumption. Total: UNDP via de Waal 2025, Disasters, table of great famines; low Save the Children, 85,000 children April 2015 to Oct 2018, share from 2016",https://pmc.ncbi.nlm.nih.gov/articles/PMC11603759/
 Israel,Palestine,conflict,62315,62315,62315,strong,"Fighting, strikes and killings of civilians",UCDP,
 Russia,Syria,battle,7937,18832,18832,weaker,Air strikes 2016 to Feb 2024,"Syrian Observatory for Human Rights: 21,203 to Feb 2024 minus 2,371 in 2015; low is civilians only",https://www.syriahr.com/en/326841/
 Israel,Palestine,famine,269,12675,51510,weaker,Gaza hunger and disease to Aug 2025,"Spagat et al. survey extended, via World Peace Foundation; low certified malnutrition deaths",https://worldpeacefoundation.org/blog/how-many-people-have-died-of-famine-in-gaza-updated/
@@ -20,7 +20,7 @@ Palestine,Israel,conflict,1259,1259,1259,strong,"Fighting, strikes and killings 
 United States,Somalia,battle,1129,1129,1536,weaker,Strikes 2017-21,"New America: 1,479-1,886 to 2021 minus 350 before 2017",https://www.newamerica.org/insights/americas-counterterrorism-wars/
 United States,Yemen,conflict,926,926,926,strong,"Fighting, strikes and killings of civilians",UCDP,
 Rwanda,Democratic Republic of Congo,conflict,874,874,874,strong,"Fighting, strikes and killings of civilians",UCDP,
-Saudi Arabia,Ethiopia,civ,655,655,655,weaker,Ethiopian migrants killed at the border 2022-23,Human Rights Watch,https://www.hrw.org/news/2023/08/21/saudi-arabia-mass-killings-migrants-yemen-border
+Saudi Arabia,Ethiopia,civ,655,655,655,weaker,Ethiopian migrants killed at the border 2022-23,"Human Rights Watch: at least 655, estimated by ten interviewees over 11 crossings",https://www.hrw.org/report/2023/08/21/they-fired-us-rain/saudi-arabian-mass-killings-ethiopian-migrants-yemen-saudi
 Pakistan,Afghanistan,conflict,430,430,430,strong,"Fighting, strikes and killings of civilians",UCDP,
 Russia,Mali,conflict,352,352,352,strong,"Fighting, strikes and killings of civilians",UCDP,
 India,Pakistan,conflict,347,347,347,strong,"Fighting, strikes and killings of civilians",UCDP,
@@ -30,12 +30,12 @@ Burundi,Democratic Republic of Congo,conflict,226,226,226,strong,"Fighting, stri
 Israel,Yemen,conflict,194,194,194,strong,"Fighting, strikes and killings of civilians",UCDP,
 United States,Afghanistan,conflict,187,187,187,strong,"Fighting, strikes and killings of civilians",UCDP,
 Thailand,Cambodia,conflict,174,174,174,strong,"Fighting, strikes and killings of civilians",UCDP,
-Russia,Ukraine,custody,170,170,170,strong,Ukrainian prisoners held by Russia,UN human rights office,https://ukraine.ohchr.org/
+Russia,Ukraine,custody,170,170,170,strong,Ukrainian prisoners held by Russia,"OHCHR: 42 prisoners of war and medics, 38 civilians, 90 detained civilians executed",https://ukraine.ohchr.org/sites/default/files/2025-12/2025-12-09%20OHCHR%2043rd%20periodic%20report%20on%20Ukraine%20ENG.pdf
 Russia,Central African Republic,conflict,167,167,167,strong,"Fighting, strikes and killings of civilians",UCDP,
 Azerbaijan,Armenia,conflict,153,153,153,strong,"Fighting, strikes and killings of civilians",UCDP,
 United States,at sea,battle,115,115,115,weaker,"Strikes on boats, Sept-Dec 2025",US government announcements via NPR,https://www.npr.org/2025/12/31/g-s1-104194/us-military-strikes-drug-boats-survivors
 Tajikistan,Kyrgyzstan,conflict,105,105,105,strong,"Fighting, strikes and killings of civilians",UCDP,
-Israel,Palestine,custody,98,98,98,strong,"Palestinian detainees, Oct 2023 to late 2025",Physicians for Human Rights Israel,
+Israel,Palestine,custody,98,98,98,strong,"Palestinian detainees, Oct 2023 to late 2025",Physicians for Human Rights Israel,https://www.972mag.com/98-palestinian-deaths-israeli-custody-prison-torture/
 Yemen,Saudi Arabia,conflict,96,96,96,strong,"Fighting, strikes and killings of civilians",UCDP,
 Kyrgyzstan,Tajikistan,conflict,96,96,96,strong,"Fighting, strikes and killings of civilians",UCDP,
 Cambodia,Thailand,conflict,65,65,65,strong,"Fighting, strikes and killings of civilians",UCDP,

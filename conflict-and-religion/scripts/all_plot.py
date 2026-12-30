@@ -1,6 +1,6 @@
 import sys,csv,statistics as st;sys.path.insert(0,'.')
 from eq2 import rows
-from extra import full,KS,X;from eq2 import kl
+from extra import full,KS,X,more;from eq2 import kl
 rows=full()
 for r in rows:r['old']=r['tot'];r['tot']=r['new'][1];r['q1']=kl(r['tot']);r['wk']=r['weak'][1]>r['tot']/2
 OUT='out/political-systems-religions-all-deaths';W=1600;INK='#15191E';MUT='#5A636D';BG='#F7F9FA'
@@ -95,12 +95,12 @@ tx(40,y,20,'What it shows',font_weight=700,fill=INK);tx(700,y,20,'The largest nu
 mm=lambda g:m(P[g],'tot');oa,mu_=P['Other authoritarian'],P['Muslim-majority'];car=[r for r in rows if r['c']=='CAF'][0]
 nc=(mm('Other authoritarian')*len(oa)-car['er']['famine',0][1])/len(oa)
 A=[f'Adding these deaths moves other authoritarian countries to first ({m(oa,"old"):.1f} becomes {mm("Other authoritarian"):.1f}),',f'ahead of Muslim-majority countries ({m(mu_,"old"):.1f} becomes {mm("Muslim-majority"):.1f}).',
-f'That order is not certain. It rests on one estimate, for the Central African Republic,','where most of those deaths were from disease as the state collapsed. If they are not',f'counted as man-made famine, other authoritarian is {nc:.1f} and Muslim-majority is first.',
+f'That order is not certain. It rests on one estimate, for the Central African Republic,','where the source gives “100,000+” as no full count exists. Most were from disease. If not',f'counted as man-made famine, other authoritarian is {nc:.1f} and Muslim-majority is first.',
 f'Communist countries rise from under 0.01 to {mm("Communist"):.1f}, almost all from North Korea.',
 f'Democracies stay at {mm("Democracy"):.2f}. The killings in Venezuela and the Philippines count under','other authoritarian, and US executions are too few to change the average.',
 'Counting only strong sources, Muslim-majority stays first (%.1f to %.1f).'%(m(mu_,'solid'),m(oa,'solid'))]
 for i,l in enumerate(A):tx(40,y+i*19,13,l,fill=INK)
-nm={r['c']:r['n'] for r in rows};L=sorted([q for q in X if q[3]>=2900],key=lambda q:-q[3])
+nm={r['c']:r['n'] for r in rows};L=sorted([q for q in X if q[3]>=2500],key=lambda q:-q[3])
 SR={'famine':'Conflict-famine study (de Waal)'}
 src={('SSD','famine'):'London School of Hygiene study',('SDN','famine'):'UK estimate, carried forward',('PSE','famine'):'Household survey, extended',('PRK','custody'):'UN prisoner count, guard testimony',('SYR','custody'):'Syrian Network for Human Rights',('NGA','custody'):'Amnesty, half of ten-year total',('CHN','executed'):'Dui Hua, carried forward',('PHL','executed'):'UN human rights office',('VEN','executed'):'UN human rights office',('IRN','executed'):'Amnesty, confirmed cases'}
 SH={'War famine 2016-21':'War famine, 2016–21','Tigray 2021-22 (disputed by Ethiopia)':'Tigray famine, 2021–22 (disputed)','Northeast Nigeria war 2016-19':'War famine in the northeast, 2016–19','War and state collapse 2020-23, mostly disease':'War and state collapse, 2020–23','War and siege, 8 of the 12 years 2012-23':'War and siege hunger','Gaza, hunger and disease to Aug 2025':'Gaza, hunger and disease to Aug 2025','Famine 2024-25':'Famine, 2024–25','Killings in security operations 2018 to May 2019':'Security killings, 2018 to May 2019','Drug war killings from July 2016':'Drug war killings','Death penalty (state secret)':'Death penalty (state secret)'}
@@ -109,7 +109,7 @@ for i,q in enumerate(L):
   tx(1330,yy,13,f'{q[3]:,}'+(f' ({q[2]:,}–{q[4]:,})' if q[2]!=q[4] else ''),text_anchor='end',fill=INK);tx(1345,yy,12,src.get((q[0],q[1]),SR.get(q[1],'')),fill=MUT)
 y+=max(len(L),len(A))*19+16
 for l in ['What was added: man-made famine means hunger and related disease that specialist studies or governments link to war, blockade or state policy; it is not proof of intent in each case. Camps and prisons covers deaths under torture, hunger or neglect in detention. Executions covers the death penalty and killings by security forces reported by the UN or rights groups. No country-level count of forced-labor deaths exists outside North Korea’s camps.',
-'Weaker sources, with diagonal lines: UN and academic models, rights-group estimates, testimony, and totals divided evenly by year or carried forward for this chart. North Korea’s camp figure is 80,000–120,000 prisoners multiplied by a former guard’s report of 3–4% dying each year. Strong sources count case by case: UCDP, Amnesty’s confirmed executions and documented prison deaths. A country with no added deaths may just have no records.',
+'Weaker sources, with diagonal lines: UN and academic models, rights-group estimates, testimony, and totals divided evenly by year or carried forward for this chart. North Korea’s camp figure is 80,000–120,000 prisoners multiplied by a former guard’s report of 3–4% dying each year. The Central African and Syrian famine figures come from a study that writes “100,000+” where data are lacking. Strong sources count case by case: UCDP, Amnesty’s confirmed executions and documented prison deaths. A country with no added deaths may just have no records.',
 'Left out: Somalia’s 71,000 excess deaths in 2022–24, because the study names drought as the main cause; including them would raise Muslim-majority by about 0.8. Death classes use the new totals. Some famine totals include disease and lack of health care.',
 'Political system: V-Dem yearly ratings; each country gets the type it had in most of the ten years, or the most recent type in a tie (19 changed type). Communist states are listed by hand. Territories take the type of the country that governs them. Nine small states that V-Dem does not rate, such as the Bahamas and Samoa, are classed as democracies, following Freedom House. Types of democracy follow Wikipedia’s lists of government systems, with a few placed by hand; “constitutional monarchy” means a parliamentary democracy with a king or queen. Switzerland and Micronesia, whose governments are chosen by parliament, count as parliamentary republics. India counts as authoritarian because V-Dem has rated it an electoral autocracy since 2017.',
 'Deaths: UCDP Georeferenced Event Dataset 26.1, best estimates, counted where they happened. Killings of civilians are deliberate killings by a government or organized group with at least 25 victims a year; UCDP leaves out killings inside prisons and other state facilities.',
@@ -132,5 +132,5 @@ for g in SUB:
   for q in SUB[g]:u=[r for r in G[g] if r['sub']==q];print(q,[round(m(u,k),2) for k in('rx','tot','pts','t','disp')])
 print(sum(r['civ'] for r in rows),sum(r['dl'] for r in rows));print(H)
 
-w=csv.writer(open('out/added-deaths-and-sources-2016-2025.csv','w',newline=''));w.writerow('country,code,type,low,best,high,source_strength,what,source,link'.split(','))
-for q in sorted(X,key=lambda q:-q[3]):w.writerow([nm[q[0]],q[0],XN[q[1]],q[2],q[3],q[4],'strong' if q[5] else 'weaker',q[6],q[7],q[8]])
+w=csv.writer(open('out/added-deaths-and-sources-2016-2025.csv','w',newline=''));w.writerow('country,code,type,low,best,high,source_strength,what,source,link,more_links'.split(','))
+for q in sorted(X,key=lambda q:-q[3]):w.writerow([nm[q[0]],q[0],XN[q[1]],q[2],q[3],q[4],'strong' if q[5] else 'weaker',q[6],q[7],q[8],' ; '.join(more(q))])
