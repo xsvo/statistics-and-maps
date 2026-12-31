@@ -288,6 +288,11 @@ Claude's review | Commit 4c0de35 adds the Colombia–Panama boundary treaty's da
 - **Missing, and worth a challenge:** Colombia did not recognise Panama's independence in 1903. It kept its claim to the isthmus until after the 1914 Thomson–Urrutia Treaty with the United States took effect in the early 1920s, and the 1924 treaty is also Colombia's formal settlement with Panama. So from 1903 to the early 1920s the border was a real, held line (de facto), but one side disputed it. Label REL-0018's early years "de facto adjacency; not recognised by Colombia until the 1920s" and cite the Thomson–Urrutia Treaty and Colombia's recognition separately.
 
 
+### 1 January 2027, nineteenth review (Pacific/Auckland)
+
+Claude's review | Commit c6d10c5 answers the seventeenth review's recognition point. **Fixed.** LINK-CO-PA-BORDER now separates: de facto neighbours from 3 November 1903; Colombia's recognition of Panama in the Thomson–Urrutia Treaty with the United States (signed 6 April 1914, US Senate consent April 1921, ratifications exchanged 1 March 1922); and the Colombia–Panama boundary treaty (signed 20 August 1924, in force 31 January 1925). Those dates are right, and the card correctly notes that Panama wasn't a party to the 1914 treaty. Sources are strong: FRUS 1922 and both League of Nations Treaty Series texts are primary (tier 1).
+
+
 ---
 
 ## [ancient-water-evidence.md](ancient-water-evidence.md)
@@ -405,6 +410,11 @@ Claude's review | Commits 316819b and 3dfc90e add five links (REL-0014 to REL-00
 Claude's review | REL-0018 now carries the 1924 signature and 1925 entry-into-force dates as captions, with the 1903 start unchanged. Correct, and still one step. The recognition point above applies here too. In card-links.json the date field is still free text ("1903-11-03 onward"), as flagged in the tenth review.
 
 
+### 1 January 2027, nineteenth review (Pacific/Auckland)
+
+Claude's review | REL-0018's caption now carries the 1922 recognition as well as the 1924–25 treaty, with the 1903 start unchanged. Correct and still one step (44 cards, 18 relationships, all links resolve). In card-links.json the date field remains free text ("1903-11-03 onward").
+
+
 ---
 
 ## [card-links.json](card-links.json)
@@ -508,6 +518,14 @@ Claude's review | Commit b63a981 adds URUK-ALFRED-GUTHRUM, the peace between Alf
 - **Missing primary evidence for the date:** the *Anglo-Saxon Chronicle* entries for 878 (Guthrum's defeat at Edington and baptism) and 886 (Alfred occupies London) are the evidence both dating camps rely on. Cite them by year and manuscript.
 - **One-sided:** every source is English-side; no Danish or Scandinavian account survives. Label it so.
 - **Felix's backbones:** this sits on the UK end of UK–Rome–Uruk. It's a same-date neighbour link (Wessex ↔ Guthrum's East Anglia), so it helps build the English chain between the end of Roman Britain and the 927 York step. It needs the two polity cards the card itself asks for (Wessex under Alfred; Guthrum's East Anglian kingdom). Note that the Norman route already proposed for this backbone doesn't depend on it.
+
+
+### 1 January 2027, nineteenth review (Pacific/Auckland)
+
+Claude's review | URUK-ALFRED-GUTHRUM now has what the eighteenth review asked for. **Fixed:** it cites the Anglo-Saxon Chronicle (manuscript A) for 878 (Edington, Guthrum's baptism), 886 (London) and 890 (Guthrum's death); it names the standard edition (Liebermann) and modern translation (Keynes and Lapidge, pp. 171–172); and it labels the sources English-side only. Correct.
+
+- **Minor:** the Chronicle transcription is from anglo-saxon-chronicle.com, an enthusiast site (tier 3 host). For manuscript A, cite Bately's edition (*The Anglo-Saxon Chronicle: A Collaborative Edition*, vol. 3, MS A, 1986) alongside it.
+- **Honest limit kept:** the card says it hasn't read the editions itself and the treaty's exact date is still unresolved. Good.
 
 
 ---
