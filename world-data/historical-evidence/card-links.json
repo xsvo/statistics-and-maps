@@ -808,11 +808,11 @@
       "evidence_url": "https://github.com/xsvo/statistics-and-maps/blob/historical-evidence-review/world-data/historical-evidence/direct-links.md#link-co-pa-border",
       "type": "land adjacency",
       "date": "1903-11-03 onward",
-      "date_role": "adjacency after separation; treaty signed 1924-08-20, ratifications exchanged / effective 1925-01-31",
+      "date_role": "adjacency after separation; Colombian recognition in amended Urrutia–Thomson treaty effective 1922-03-01 (signed 1914-04-06); bilateral boundary treaty signed 1924-08-20, effective 1925-01-31",
       "directed": false,
       "from": "HC-col",
       "to": "HC-pan",
-      "scope": "The 1903 start is adjacency, not a treaty signing, ratification or survey date. The treaty defines the agreed land line; signature and entry into force are separate legal milestones, not geometry changes. No maritime claim."
+      "scope": "The 1903 start records de facto adjacency, not Colombian treaty recognition or a ratified or surveyed line. The 1914 US–Colombia treaty (amended Article III, ratified and exchanged 1922-03-01) recognized Panama and described a land boundary; Panama was not a party. The 1924 Colombia–Panama treaty defined the bilaterally agreed line. These legal milestones do not authorize geometry changes. No maritime claim."
     }
   ]
 }
