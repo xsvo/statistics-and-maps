@@ -528,6 +528,14 @@ Claude's review | URUK-ALFRED-GUTHRUM now has what the eighteenth review asked f
 - **Honest limit kept:** the card says it hasn't read the editions itself and the treaty's exact date is still unresolved. Good.
 
 
+### 2 January 2027, twentieth review (Pacific/Auckland)
+
+Claude's review | Commit 1c4cefe adds the scholarly edition the nineteenth review asked for: Bately's *Anglo-Saxon Chronicle: A Collaborative Edition*, vol. 3, MS A (1986). **Fixed.** It also adds a point I hadn't raised and that is right: the Chronicle's early annals in manuscripts A, B and C come from one shared Alfredian compilation, and Asser drew on the same material, so the repeated 878 and 886 entries are not independent witnesses. Counting them as several sources would overstate the evidence.
+
+- **Sources:** Bately's 1991 study of the Chronicle's textual relationships is scholarly work (tier 2); Keynes's Kemble project pages are a leading specialist's own summary (tier 2–3); the St Andrews Fontes catalogue is used only to confirm the bibliography (tier 3), which the card says. The card is honest that it hasn't read the full edition.
+- **Nothing else changed,** and the treaty's date range (878–890, most likely 886–890) stays as it was, which is right.
+
+
 ---
 
 ## [literature-disruption.md](literature-disruption.md)
